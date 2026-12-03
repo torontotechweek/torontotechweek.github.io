@@ -1,0 +1,3459 @@
+{
+  "lastName": "Park",
+  "addresses": [
+    {
+      "countryCode": "CA",
+      "singleLineFormat": "University of Toronto, Rotman School of Managment, 105 St George St, Toronto, Toronto, ON, M5S 3E6, Canada",
+      "organisation": "University of Toronto",
+      "subOrganisation": "Rotman School of Managment",
+      "streetAddress": "105 St George St, Toronto",
+      "city": "Toronto",
+      "state": "ON",
+      "zipCode": "M5S 3E6",
+      "country": "Canada"
+    },
+    {
+      "countryCode": "CA",
+      "singleLineFormat": "University of Toronto Mississauga, Finance/Management, Kaneff Centre 207, 3359 Mississauga Rd N., Mississauga, Ontario, L5L 1C6, Canada",
+      "organisation": "University of Toronto Mississauga",
+      "subOrganisation": "Finance/Management",
+      "streetAddress": "Kaneff Centre 207, 3359 Mississauga Rd N.",
+      "city": "Mississauga",
+      "state": "Ontario",
+      "zipCode": "L5L 1C6",
+      "country": "Canada"
+    }
+  ],
+  "personalWebsites": [
+    {
+      "typeDisplayName": "Personal",
+      "label": "Prof. Park's Personal Website",
+      "url": "https://sites.google.com/site/parkandreas/home?authuser=0"
+    },
+    {
+      "typeDisplayName": "X (Twitter)",
+      "label": "Prof. Andreas's Twitter Profile",
+      "url": "https://twitter.com/financeutm?lang=en"
+    },
+    {
+      "typeDisplayName": "LinkedIn",
+      "label": "Prof. Park's LinkedIn Profile",
+      "url": "https://www.linkedin.com/in/andreaspark/?originalSubdomain=ca"
+    },
+    {
+      "typeDisplayName": "Google Scholar",
+      "label": "Prof. Park's Google Scholar Profile",
+      "url": "https://scholar.google.ca/citations?user=d68d39AAAAAJ&hl=en"
+    },
+    {
+      "typeDisplayName": "ResearchGate",
+      "label": "Prof. Andreas's ResearchGate Profile",
+      "url": "https://www.researchgate.net/profile/Andreas-Park"
+    },
+    {
+      "typeDisplayName": "Department",
+      "label": "Prof. Park's UofT Profile",
+      "url": "https://www.utm.utoronto.ca/management/people/andreas-park"
+    },
+    {
+      "typeDisplayName": "Other",
+      "label": "Prof. Andreas's CV",
+      "url": "https://www.dropbox.com/s/gg06lqcm1vdesj7/andreasparkCV.pdf?dl=0"
+    }
+  ],
+  "tabSummaryAbout": {
+    "value": "Andreas Park is a Professor of Finance at the University of Toronto, appointed to the Rotman School of Management and the Department of Management at UTM, and he currently holds the Canadian Securities Institute’s Research Foundation Limited-Term Chair. He serves as the Research Director at the FinHub, Rotman’s Financial Innovation Lab, he is the co-founder of the LedgerHub, the University of Toronto’s blockchain research lab. He has served as a lab economist for the Blockchain stream at the Creative Destruction Lab (a world-leading start-up accelerator program), and as a consultant to the Ontario Securities Commission (OSC) and the Investment Industry’s Regulatory Organization of Canada (IIROC). He served two terms on the Ontario Securities Commission’s Market Structure Advisory Committee.<br /><br />Media availability: TV, Radio, Print/Online",
+    "htmlStripped": "Andreas Park is a Professor of Finance at the University of Toronto, appointed to the Rotman School of Management and the Department of Management at UTM, and he currently holds the Canadian Securities Institute’s Research Foundation Limited-Term Chair. He serves as the Research Director at the FinHub, Rotman’s Financial Innovation Lab, he is the co-founder of the LedgerHub, the University of Toronto’s blockchain research lab. He has served as a lab economist for the Blockchain stream at the Creative Destruction Lab (a world-leading start-up accelerator program), and as a consultant to the Ontario Securities Commission (OSC) and the Investment Industry’s Regulatory Organization of Canada (IIROC). He served two terms on the Ontario Securities Commission’s Market Structure Advisory Committee.Media availability: TV, Radio, Print/Online"
+  },
+  "languageCompetencies": [
+    {
+      "canPeerReview": true,
+      "canRead": true,
+      "canSpeak": true,
+      "canUnderstandSpoken": true,
+      "canWrite": true,
+      "code": "ger",
+      "displayName": "German"
+    }
+  ],
+  "customFilterThree": [
+    "Media enquiries",
+    "Industry Projects",
+    "Membership of an advisory committee"
+  ],
+  "degrees": [
+    {
+      "endDate": {
+        "year": 2003,
+        "dateTime": "2003-01-01T00:00:00-06:00"
+      },
+      "startDate": {
+        "year": 1999,
+        "dateTime": "1999-01-01T00:00:00-06:00"
+      },
+      "institution": {
+        "countryCode": "GB",
+        "singleLineFormat": "Cambridge University, Cambridge, United Kingdom",
+        "organisation": "Cambridge University",
+        "city": "Cambridge",
+        "country": "United Kingdom"
+      },
+      "name": "PhD"
+    },
+    {
+      "endDate": {
+        "year": 1999,
+        "dateTime": "1999-01-01T00:00:00-06:00"
+      },
+      "startDate": {
+        "year": 1998,
+        "dateTime": "1998-01-01T00:00:00-06:00"
+      },
+      "institution": {
+        "countryCode": "GB",
+        "singleLineFormat": "Cambridge University, Cambridge, United Kingdom",
+        "organisation": "Cambridge University",
+        "city": "Cambridge",
+        "country": "United Kingdom"
+      },
+      "name": "M.Phil"
+    },
+    {
+      "endDate": {
+        "year": 1998,
+        "dateTime": "1998-01-01T00:00:00-06:00"
+      },
+      "startDate": {
+        "year": 1992,
+        "dateTime": "1992-01-01T00:00:00-06:00"
+      },
+      "institution": {
+        "countryCode": "DE",
+        "singleLineFormat": "Bielefeld University, Bielefeld, Germany",
+        "organisation": "Bielefeld University",
+        "city": "Bielefeld",
+        "country": "Germany"
+      },
+      "name": "Diplom (MSc) Wirtschaftsmathematik"
+    }
+  ],
+  "academicAppointments": [
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "position": "Professor",
+      "startDate": {
+        "year": 2021,
+        "month": 7,
+        "day": 1,
+        "dateTime": "2021-07-01T00:00:00-05:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "Rotman Financial Innovation Hub in Advanced An, Toronto, Canada",
+        "organisation": "Rotman Financial Innovation Hub in Advanced An",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2023,
+        "dateTime": "2023-01-01T00:00:00-06:00"
+      },
+      "position": "Research Director and Co-Founder",
+      "startDate": {
+        "year": 2018,
+        "dateTime": "2018-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "UofT LedgerHub: UofT’s Interdisciplinary Research Institute on Blockchain Technology, Toronto, Canada",
+        "organisation": "UofT LedgerHub: UofT’s Interdisciplinary Research Institute on Blockchain Technology",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2021,
+        "dateTime": "2021-01-01T00:00:00-06:00"
+      },
+      "position": "Co-Founder",
+      "startDate": {
+        "year": 2019,
+        "dateTime": "2019-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "DK",
+        "singleLineFormat": "Copenhagen Business School, Copenhagen, Denmark",
+        "organisation": "Copenhagen Business School",
+        "city": "Copenhagen",
+        "country": "Denmark"
+      },
+      "endDate": {
+        "year": 2015,
+        "dateTime": "2015-01-01T00:00:00-06:00"
+      },
+      "position": "Visiting Professor of Finance",
+      "startDate": {
+        "year": 2014,
+        "dateTime": "2014-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Mississauga, Canada",
+        "organisation": "University of Toronto",
+        "city": "Mississauga",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2021,
+        "dateTime": "2021-01-01T00:00:00-06:00"
+      },
+      "position": "Associate Professor",
+      "startDate": {
+        "year": 2010,
+        "dateTime": "2010-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Mississauga, Canada",
+        "organisation": "University of Toronto",
+        "city": "Mississauga",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2010,
+        "dateTime": "2010-01-01T00:00:00-06:00"
+      },
+      "position": "Assistant Professor",
+      "startDate": {
+        "year": 2003,
+        "dateTime": "2003-01-01T00:00:00-06:00"
+      }
+    }
+  ],
+  "discoveryId": "8684",
+  "emailAddress": {
+    "address": "andreas.park@utoronto.ca"
+  },
+  "explicitGroupMemberships": [
+    133,
+    138,
+    573
+  ],
+  "firstNameLastName": "Andreas Park",
+  "equipmentLinkTypes": [],
+  "objectId": 8684,
+  "updatedWhen": "2026-11-28T04:28:34.1602995-06:00",
+  "tabSummaryGrants": {
+    "value": "* Banking<br />* Bitcoin<br />* Blockchain technology<br />* Canada; U.S.; Europe<br />* Capital markets<br />* Distributed Ledger Technology<br />* Economics<br />* Equity market trading<br />* Financial economics<br />* Financial markets; services<br />* FinTech<br />* Game theory (timing games)<br />* Herding<br />* High frequency trading<br />* Securities<br />* Stock market<br /><br />His current research focuses on the economic impact of technological transformations such as blockchain technology. He works in market microstructure, equity and crypto trading, Canadian equity market structure, decentralized finance, crypto-economics, token design, and asset tokenization. He co-authored a design proposal for a central bank-issued digital currency, commissioned by the Bank of Canada.",
+    "htmlStripped": "* Banking* Bitcoin* Blockchain technology* Canada; U.S.; Europe* Capital markets* Distributed Ledger Technology* Economics* Equity market trading* Financial economics* Financial markets; services* FinTech* Game theory (timing games)* Herding* High frequency trading* Securities* Stock marketHis current research focuses on the economic impact of technological transformations such as blockchain technology. He works in market microstructure, equity and crypto trading, Canadian equity market structure, decentralized finance, crypto-economics, token design, and asset tokenization. He co-authored a design proposal for a central bank-issued digital currency, commissioned by the Bank of Canada."
+  },
+  "elementsUserProfileUrl": "https://utoronto.elements.symplectic.org/userprofile.html?uid=8684",
+  "hasThumbnail": true,
+  "discoveryUrlId": "8684-andreas-park",
+  "initials": "A",
+  "customFilterTwo": [
+    "Financial systems and banking",
+    "Financial economics",
+    "Financial management",
+    "Finance",
+    "Stock markets",
+    "Economics",
+    "Economics and business administration"
+  ],
+  "positions": [
+    {
+      "position": "Professor",
+      "department": "University of Toronto Mississauga, Department of Management",
+      "fromInstitutionalAppointment": false
+    }
+  ],
+  "groupLinkTypes": [],
+  "otherEmailAddresses": [
+    {
+      "address": "andreas.park@utoronto.ca",
+      "typeDisplayName": "Work"
+    }
+  ],
+  "categoriesWithLinkedFavourites": {
+    "grants": false,
+    "professionalActivities": false,
+    "publications": false,
+    "teachingActivities": false,
+    "impact": false,
+    "projects": false,
+    "groups": false
+  },
+  "tags": [
+    "Decentralized Finance",
+    "Blockchain and Tokenomics",
+    "Asset Tokenization",
+    "Financial Market Microstructure",
+    "Financial Economics",
+    "Financial Systems and Banking",
+    "Financial Regulation"
+  ],
+  "labels": [
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Media enquiries"
+    },
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Industry Projects"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Financial systems and banking"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Financial economics"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Financial management"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Finance"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Stock markets"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Economics"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Economics and business administration"
+    },
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Membership of an advisory committee"
+    }
+  ],
+  "firstName": "Andreas",
+  "tabSummaryTeachingActivities": {
+    "value": "Andreas teaches undergraduate, graduate, and executive courses on payments innovation, decentralized finance, and financial market trading. He currently teaches two courses on decentralized finance (DeFi) for the MBA and BCom program, he teaches a segment on DeFi for the MFRM, a course on FinTech for BCom, and a course on trading for the BCom. He is the academic director for the Business of Payments program, and he designed two online courses in Payments Innovation and Decentralized Finance with Rotman Executive Education and 2UGetSmarter.",
+    "htmlStripped": "Andreas teaches undergraduate, graduate, and executive courses on payments innovation, decentralized finance, and financial market trading. He currently teaches two courses on decentralized finance (DeFi) for the MBA and BCom program, he teaches a segment on DeFi for the MFRM, a course on FinTech for BCom, and a course on trading for the BCom. He is the academic director for the Business of Payments program, and he designed two online courses in Payments Innovation and Decentralized Finance with Rotman Executive Education and 2UGetSmarter."
+  },
+  "groupMemberships": [
+    133,
+    560,
+    138,
+    573
+  ],
+  "showAISummarisationButton": true,
+  "embeddableMediaList": [
+    {
+      "accessibleDescription": "Prof Park's YouTube Channel",
+      "embedLink": "https://www.youtube-nocookie.com/embed/Ma5w5DtTy2A",
+      "embedLinkAutoplay": "https://www.youtube-nocookie.com/embed/Ma5w5DtTy2A?autoplay=1",
+      "label": "Prof Park's YouTube Channel",
+      "thumbnailLink": "https://img.youtube.com/vi/Ma5w5DtTy2A/default.jpg"
+    },
+    {
+      "accessibleDescription": "Andreas Park on Cryptocurrency: What You Need to Know",
+      "embedLink": "https://www.youtube-nocookie.com/embed/I7FzBXMOeIE",
+      "embedLinkAutoplay": "https://www.youtube-nocookie.com/embed/I7FzBXMOeIE?autoplay=1",
+      "label": "Andreas Park on Cryptocurrency: What You Need to Know",
+      "thumbnailLink": "https://img.youtube.com/vi/I7FzBXMOeIE/default.jpg"
+    },
+    {
+      "accessibleDescription": "The video provides a short introduction to blockchain technology and decentralized finance for novices. This video was prepared for a presentation for UofT alumni and alumnae.",
+      "embedLink": "https://www.youtube-nocookie.com/embed/V4zVlr5lDVQ",
+      "embedLinkAutoplay": "https://www.youtube-nocookie.com/embed/V4zVlr5lDVQ?autoplay=1",
+      "label": "Intro to DeFi for UofT Alumni and Alumnae",
+      "thumbnailLink": "https://img.youtube.com/vi/V4zVlr5lDVQ/default.jpg"
+    }
+  ],
+  "hasCollaborationData": true,
+  "collaborators": [],
+  "publications": [
+    {
+      "abstract": "This article presents a securities tokenization solution that brings the accessibility, transparency, efficiency, and innovation of blockchain and decentralized finance (DeFi) to real-world securities. Tokenization in principle seems straightforward—an intermediary holds assets and issues 1:1 tokens—but DeFi applications introduce significant complications. Even basic DeFi mechanisms, such as liquidity pools, pose challenges for tokenizing stocks and bonds because when assets are pooled in smart contracts, ownership becomes unclear, hindering asset owners to access their entitlements, such as dividends, coupons, or voting rights. Existing solutions often fail to address these challenges and are typically limited to specific security types. Our solution, by contrast, generalizes to any security and any holding rights through fungible tokens and using separate smart contracts for shareholders to redeem their entitlements. To address the decentralized ownership issue, our solution employs off-chain accounting with additional logic for liquidity pools. We implement this on Ethereum, demonstrating that it is 27% cheaper in gas costs than current alternatives. We also analyze the liquidity logic of over 90% of Ethereum’s liquidity pools, confirming compatibility with our solution. Finally, we demonstrate its use for dividend-paying stocks, common stock, mergers, and coupon-paying bonds.",
+      "authors": [
+        {
+          "nameShortFormat": "Xin Li RK",
+          "firstNameLastName": "R Xin Li",
+          "fullName": "R K Xin Li"
+        },
+        {
+          "nameShortFormat": "Singh SF",
+          "firstNameLastName": "S Singh",
+          "fullName": "S F Singh"
+        },
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        },
+        {
+          "nameShortFormat": "Veneris A",
+          "firstNameLastName": "A Veneris",
+          "fullName": "A Veneris"
+        }
+      ],
+      "doi": "10.1145/3777461",
+      "issue": "1",
+      "journal": "Distributed Ledger Technologies",
+      "publicationDate": {
+        "year": 2026,
+        "month": 10,
+        "day": 14,
+        "dateTime": "2026-10-14T00:00:00-05:00"
+      },
+      "volume": "6",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2026,
+        "month": 10,
+        "day": 14,
+        "dateTime": "2026-10-14T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 2127994,
+      "discoveryId": "2127994",
+      "discoveryUrlId": "2127994",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, Finance and Investment"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:59:31.5126203-06:00",
+      "title": "Blockchain Meets Securities: A Scalable Tokenization Framework",
+      "openalex_related": {
+        "seed_id": "https://openalex.org/W4416332606",
+        "most_related": {
+          "id": "https://openalex.org/W7124877333",
+          "doi": "https://doi.org/10.3390/math14020345",
+          "title": "Graph Combinatorial Optimization Problems for Blockchain Transaction Network Analysis",
+          "publication_year": 2026,
+          "authors": [
+            "Michael Palk",
+            "Stefan Voß"
+          ],
+          "authors_count": 2,
+          "journal": "Mathematics",
+          "volume": "14",
+          "issue": "2",
+          "first_page": "345",
+          "last_page": "345",
+          "oa_url": "https://www.mdpi.com/2227-7390/14/2/345/pdf",
+          "cited_by_count": 6,
+          "primary_topic": "Complex Network Analysis Techniques",
+          "abstract": "Open data makes it possible to gain insights into the transaction patterns of blockchain projects. These patterns can be modeled as transaction networks, which support a wide range of analytical techniques. Depending on the trade-off between information preservation and complexity reduction, various graph representations can be used to capture additional features, temporal changes, and interoperability between protocols. Different analytical approaches,…"
+        },
+        "foundational": {
+          "id": "https://openalex.org/W3095424075",
+          "doi": "https://doi.org/10.1007/978-3-030-61638-0_5",
+          "title": "Tokenization of Real Estate Using Blockchain Technology",
+          "publication_year": 2020,
+          "authors": [
+            "Ashutosh Gupta",
+            "Jash Rathod",
+            "Dhiren Patel",
+            "Jay S. Bothra",
+            "Sanket Shanbhag"
+          ],
+          "authors_count": 6,
+          "journal": "Lecture notes in computer science",
+          "volume": null,
+          "issue": null,
+          "first_page": "77",
+          "last_page": "90",
+          "oa_url": null,
+          "cited_by_count": 108,
+          "primary_topic": "Blockchain Technology Applications and Security",
+          "abstract": null
+        },
+        "new_in_field": {
+          "id": "https://openalex.org/W4399168337",
+          "doi": "https://doi.org/10.1109/jiot.2024.3407584",
+          "title": "Decentralized Federated Learning: A Survey and Perspective",
+          "publication_year": 2024,
+          "authors": [
+            "Liangqi Yuan",
+            "Ziran Wang",
+            "Lichao Sun",
+            "Philip S. Yu",
+            "Christopher G. Brinton"
+          ],
+          "authors_count": 5,
+          "journal": "IEEE Internet of Things Journal",
+          "volume": "11",
+          "issue": "21",
+          "first_page": "34617",
+          "last_page": "34638",
+          "oa_url": "https://arxiv.org/pdf/2306.01603",
+          "cited_by_count": 497,
+          "primary_topic": "Privacy-Preserving Technologies in Data",
+          "abstract": "Federated learning (FL) has been gaining attention for its ability to share knowledge while maintaining user data, protecting privacy, increasing learning efficiency, and reducing communication overhead. Decentralized FL (DFL) is a decentralized network architecture that eliminates the need for a central server in contrast to centralized FL (CFL). DFL enables direct communication between clients, resulting in significant savings in communication…"
+        }
+      }
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Li RKX",
+          "firstNameLastName": "R Li",
+          "fullName": "R K X Li"
+        },
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        },
+        {
+          "nameShortFormat": "Veneris A",
+          "firstNameLastName": "A Veneris",
+          "fullName": "A Veneris"
+        },
+        {
+          "nameShortFormat": "Singh SF",
+          "firstNameLastName": "S Singh",
+          "fullName": "S F Singh"
+        }
+      ],
+      "doi": "10.4230/LIPIcs.AFT.2026.13",
+      "issn": "1868-8969",
+      "journal": "Leibniz International Proceedings in Informatics Lipics",
+      "publicationDate": {
+        "year": 2026,
+        "month": 10,
+        "day": 2,
+        "dateTime": "2026-10-02T00:00:00-05:00"
+      },
+      "volume": "395",
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2026,
+        "month": 10,
+        "day": 2,
+        "dateTime": "2026-10-02T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 2395961,
+      "discoveryId": "2395961",
+      "discoveryUrlId": "2395961",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and computing sciences"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T04:07:55.3796559-06:00",
+      "title": "Multi-Currency AMMs for Decentralized FOREX Markets: Feasibility & Optimal Design",
+      "openalex_related": {
+        "seed_id": "https://openalex.org/W7172068337",
+        "most_related": {
+          "id": "https://openalex.org/W4411540063",
+          "doi": "https://doi.org/10.1016/j.jedc.2025.105134",
+          "title": "Decentralised finance and automated market making: Execution and speculation",
+          "publication_year": 2025,
+          "authors": [
+            "Álvaro Cartea",
+            "Fayçal Drissi",
+            "Marcello Monga"
+          ],
+          "authors_count": 3,
+          "journal": "Journal of Economic Dynamics and Control",
+          "volume": "177",
+          "issue": null,
+          "first_page": "105134",
+          "last_page": "105134",
+          "oa_url": "https://doi.org/10.1016/j.jedc.2025.105134",
+          "cited_by_count": 62,
+          "primary_topic": "Financial Markets and Investment Strategies",
+          "abstract": "Automated market makers (AMMs) are a new prototype of decentralised exchanges which are revolutionising market interactions. The majority of AMMs are constant product markets (CPMs) where exchange rates are set by a trading function. This work studies optimal trading and statistical arbitrage in CPMs where balancing exchange rate risk and execution costs is key. Empirical evidence shows that execution costs…"
+        },
+        "foundational": {
+          "id": "https://openalex.org/W4232474910",
+          "doi": "https://doi.org/10.1111/j.1540-6261.1952.tb01525.x",
+          "title": "PORTFOLIO SELECTION*",
+          "publication_year": 1952,
+          "authors": [
+            "Harry M. Markowitz"
+          ],
+          "authors_count": 1,
+          "journal": "The Journal of Finance",
+          "volume": "7",
+          "issue": "1",
+          "first_page": "77",
+          "last_page": "91",
+          "oa_url": null,
+          "cited_by_count": 36931,
+          "primary_topic": "Risk and Portfolio Optimization",
+          "abstract": null
+        },
+        "new_in_field": {
+          "id": "https://openalex.org/W4399168337",
+          "doi": "https://doi.org/10.1109/jiot.2024.3407584",
+          "title": "Decentralized Federated Learning: A Survey and Perspective",
+          "publication_year": 2024,
+          "authors": [
+            "Liangqi Yuan",
+            "Ziran Wang",
+            "Lichao Sun",
+            "Philip S. Yu",
+            "Christopher G. Brinton"
+          ],
+          "authors_count": 5,
+          "journal": "IEEE Internet of Things Journal",
+          "volume": "11",
+          "issue": "21",
+          "first_page": "34617",
+          "last_page": "34638",
+          "oa_url": "https://arxiv.org/pdf/2306.01603",
+          "cited_by_count": 497,
+          "primary_topic": "Privacy-Preserving Technologies in Data",
+          "abstract": "Federated learning (FL) has been gaining attention for its ability to share knowledge while maintaining user data, protecting privacy, increasing learning efficiency, and reducing communication overhead. Decentralized FL (DFL) is a decentralized network architecture that eliminates the need for a central server in contrast to centralized FL (CFL). DFL enables direct communication between clients, resulting in significant savings in communication…"
+        }
+      }
+    },
+    {
+      "abstract": "This paper explores the tokenization of traditional financial assets, particularly equities, on public blockchains like Ethereum. We examine how tokenization can streamline complex financial market infrastructure, replacing fragmented intermediary networks and cumbersome reconciliation processes. Despite significant potential for operational efficiency and broader market accessibility, tokenizing complex securities poses distinct technological, economic, and regulatory challenges. A core issue is attributing beneficial ownership and associated investor rights on pseudonymous blockchain networks without compromising user privacy or usage of decentralized applications. We analyze current token standards, practical implementation pathways, and regulatory compliance mechanisms, highlighting unresolved issues such as managing ownership in a smart contract environment. Emphasizing permissionless blockchain features like self-custody, interoperability, and decentralized financial services, we discuss implications for financial market structures and regulatory frameworks. The paper identifies key considerations, proposes potential solutions such as opt-in ownership registries, and provides guidance for future regulatory and engineering research on effectively integrating tokenization into traditional financial markets.",
+      "authors": [
+        {
+          "nameShortFormat": "Malinova K",
+          "firstNameLastName": "K Malinova",
+          "fullName": "K Malinova"
+        },
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        }
+      ],
+      "doi": "10.1016/j.respol.2026.105497",
+      "issn": "0048-7333",
+      "issue": "7",
+      "journal": "Research Policy",
+      "publicationDate": {
+        "year": 2026,
+        "month": 9,
+        "day": 1,
+        "dateTime": "2026-09-01T00:00:00-05:00"
+      },
+      "volume": "55",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2026,
+        "month": 9,
+        "day": 1,
+        "dateTime": "2026-09-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 937418,
+      "discoveryId": "937418",
+      "discoveryUrlId": "937418",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, Finance and Investment"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "value": "blockchain"
+        },
+        {
+          "value": "asset tokenization"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Business and Management"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Marketing"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Science Studies"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Strategy, management and organisational behaviour"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:32:42.0527590-06:00",
+      "title": "Tokenized stocks for trading and capital raising",
+      "openalex_related": {
+        "seed_id": "https://openalex.org/W4322097274",
+        "most_related": {
+          "id": "https://openalex.org/W4404784152",
+          "doi": "https://doi.org/10.4018/979-8-3693-2157-7.ch007",
+          "title": "Prospective of Blockchain in Derivative Markets: An Empirical Review",
+          "publication_year": 2024,
+          "authors": [
+            "Vaishali Deepak Sahoo",
+            "Deepak Ranjan Sahoo"
+          ],
+          "authors_count": 2,
+          "journal": "Advances in computational intelligence and robotics book series",
+          "volume": null,
+          "issue": null,
+          "first_page": "229",
+          "last_page": "252",
+          "oa_url": null,
+          "cited_by_count": 26,
+          "primary_topic": "Blockchain Technology Applications and Security",
+          "abstract": "This chapter explores the evolving landscape of block chain technology within capital markets, examining its potential benefits and risks. It underscores the importance for regulators to balance innovation with vigilance, allowing block chain to progress naturally while remaining informed about legal developments. The chapter highlights the efficiencies block chain offers, such as reduced transaction costs and decreased reliance on central…"
+        },
+        "foundational": {
+          "id": "https://openalex.org/W1997911919",
+          "doi": "https://doi.org/10.1007/bf00196791",
+          "title": "How to time-stamp a digital document",
+          "publication_year": 1991,
+          "authors": [
+            "Stuart Haber",
+            "W. Scott Stornetta"
+          ],
+          "authors_count": 2,
+          "journal": "Journal of Cryptology",
+          "volume": "3",
+          "issue": "2",
+          "first_page": "99",
+          "last_page": "111",
+          "oa_url": "https://link.springer.com/content/pdf/10.1007/BF00196791.pdf",
+          "cited_by_count": 1891,
+          "primary_topic": "Cryptography and Data Security",
+          "abstract": null
+        },
+        "new_in_field": {
+          "id": "https://openalex.org/W4399168337",
+          "doi": "https://doi.org/10.1109/jiot.2024.3407584",
+          "title": "Decentralized Federated Learning: A Survey and Perspective",
+          "publication_year": 2024,
+          "authors": [
+            "Liangqi Yuan",
+            "Ziran Wang",
+            "Lichao Sun",
+            "Philip S. Yu",
+            "Christopher G. Brinton"
+          ],
+          "authors_count": 5,
+          "journal": "IEEE Internet of Things Journal",
+          "volume": "11",
+          "issue": "21",
+          "first_page": "34617",
+          "last_page": "34638",
+          "oa_url": "https://arxiv.org/pdf/2306.01603",
+          "cited_by_count": 497,
+          "primary_topic": "Privacy-Preserving Technologies in Data",
+          "abstract": "Federated learning (FL) has been gaining attention for its ability to share knowledge while maintaining user data, protecting privacy, increasing learning efficiency, and reducing communication overhead. Decentralized FL (DFL) is a decentralized network architecture that eliminates the need for a central server in contrast to centralized FL (CFL). DFL enables direct communication between clients, resulting in significant savings in communication…"
+        }
+      }
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        }
+      ],
+      "doi": "10.1016/j.jacceco.2026.101925",
+      "issn": "0165-4101",
+      "journal": "Journal of Accounting and Economics",
+      "publicationDate": {
+        "year": 2026,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2026-01-01T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2026,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2026-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 2347138,
+      "discoveryId": "2347138",
+      "discoveryUrlId": "2347138",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Accounting, auditing and accountability"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Accounting, Auditing and Accountability"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Banking, Finance and Investment"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Accounting"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T04:05:00.9268311-06:00",
+      "title": "Discussion of “Auditing smart contracts”: Assurance in the world of decentralized finance"
+    },
+    {
+      "abstract": "This chapter is based on the article “The Conceptual Flaws of Decentralized Automated Market Making” by Andreas Park, published in Management Science in 2023 (https://doi.org/10.1287/mnsc.2021.02802). Andreas, a Professor of Finance at the University of Toronto, appointed to the Rotman School of Management and the Department of Management at UTM, kindly agreed to summarize this research and serves as the corresponding author for this chapter.",
+      "authors": [
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        }
+      ],
+      "doi": "10.1007/978-981-95-2844-8_17",
+      "pagination": "87-91",
+      "parentTitle": "Blockchain Scholars Book Current Academic Insights Condensed for Busy Practitioners",
+      "publicationDate": {
+        "year": 2025,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2025-01-01T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Chapter",
+      "objectTypeSortIndex": 4,
+      "date1": {
+        "year": 2025,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2025-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 2141145,
+      "discoveryId": "2141145",
+      "discoveryUrlId": "2141145",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Education Policy, Sociology and Philosophy"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Education"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T04:00:26.4456653-06:00",
+      "title": "AMM Pricing Functions: Concepts and Challenges"
+    },
+    {
+      "abstract": "This chapter is based on the article “Tokenomics: When Tokens Beat Equity” by Katya Malinova and Andreas Park, published in Management Science in 2023 (https://doi.org/10.1287/mnsc.2023.4882). Katya, an Associate Professor and Mackenzie Investments Chair in Evidence-Based Investment Management at the DeGroote School of Business, McMaster University, kindly agreed to summarize their joint research and serves as the corresponding author for this chapter.",
+      "authors": [
+        {
+          "nameShortFormat": "Malinova K",
+          "firstNameLastName": "K Malinova",
+          "fullName": "K Malinova"
+        },
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        }
+      ],
+      "doi": "10.1007/978-981-95-2844-8_5",
+      "pagination": "23-27",
+      "parentTitle": "Blockchain Scholars Book Current Academic Insights Condensed for Busy Practitioners",
+      "publicationDate": {
+        "year": 2025,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2025-01-01T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Chapter",
+      "objectTypeSortIndex": 4,
+      "date1": {
+        "year": 2025,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2025-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 2141146,
+      "discoveryId": "2141146",
+      "discoveryUrlId": "2141146",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T04:00:26.4456653-06:00",
+      "title": "When Do Tokens Beat Equity? The Economics of Utility Tokens"
+    },
+    {
+      "abstract": "This paper presents a securities tokenization solution allowing real-world securities to benefit from the accessibility, transparency, efficiency, and innovation of blockchain and decentralized finance. While existing solutions limit their scope to specific types of securities, our solution is generalizable to the tokenization of any securities with any holding rights by representing the security by a fungible token and using separate smart contracts for shareholders to redeem the holding rights. Furthermore, unlike existing solutions, our solution addresses the complications regarding ownership accounting that arise from the decentralized nature of liquidity pools, a pivotal component of the decentralized finance ecosystem. Our solution achieves this by performing accounting off-chain with additional logic for liquidity pools. In this paper, we implement our solution on Ethereum, measuring its gas costs to demonstrate that it is 27% cheaper than existing solutions. We also analyse the liquidity logic of over 90% of liquidity pools on Ethereum, confirming their compatibility with our solution. Moreover, we demonstrate the application of our solution for three use cases: dividend-paying stocks, common stock, and mergers and acquisitions.",
+      "authors": [
+        {
+          "nameShortFormat": "Xin Li RK",
+          "firstNameLastName": "R Xin Li",
+          "fullName": "R K Xin Li"
+        },
+        {
+          "nameShortFormat": "Singh SF",
+          "firstNameLastName": "S Singh",
+          "fullName": "S F Singh"
+        },
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        },
+        {
+          "nameShortFormat": "Veneris A",
+          "firstNameLastName": "A Veneris",
+          "fullName": "A Veneris"
+        }
+      ],
+      "doi": "10.1109/BRAINS63024.2024.10732268",
+      "journal": "2024 6th Conference on Blockchain Research and Applications for Innovative Networks and Services Brains 2024",
+      "publicationDate": {
+        "year": 2024,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2024-01-01T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2024,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2024-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 1359460,
+      "discoveryId": "1359460",
+      "discoveryUrlId": "1359460",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, Finance and Investment"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-12-01T06:15:31.1347730-06:00",
+      "title": "On Tokenizing Securities in Contemporary Decentralized Finance Ecosystems"
+    },
+    {
+      "abstract": "Decentralized exchanges (DEXs) are an essential component of the nascent decentralized finance (DeFi) ecosystem. The most common DEXs are so-called automated market makers (AMMs): smart contracts that pool liquidity and process trades as atomic swaps of tokens. AMMs price transactions with a deterministic liquidity invariance rule that only uses the AMM’s token deposits as inputs and that has no precedent in traditional finance. Yet, in the context of transparent and open blockchain operations, any liquidity invariance pricing function allows so-called sandwich attacks (akin to front running) that increase the cost of trading and threaten the long-term viability of the DeFi ecosystem. Invariance pricing is also not regret free. Linear pricing rules have similar problems except for uniform pricing, which has regret-free prices and limits sandwich attack profits but which invites excessive order splitting. Comparing trading costs using a model of liquidity provision, constant product pricing is often cheaper except when the variance of the underlying asset is small or when the order is large. This paper was accepted by Will Cong, Special Section of Management Science: Blockchains and Crypto Economics. Funding: A. Park received financial support from the Global Risk Institute and the Social Sciences and Humanities Research Council of Canada [Grant 435-2017-0647]. Supplemental Material: The data files are available at https://doi.org/10.1287/mnsc.2021.02802 .",
+      "authors": [
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        }
+      ],
+      "doi": "10.1287/MNSC.2021.02802",
+      "issn": "0025-1909",
+      "issue": "11",
+      "journal": "Management Science",
+      "pagination": "6731-6751",
+      "publicationDate": {
+        "year": 2023,
+        "month": 11,
+        "day": 1,
+        "dateTime": "2023-11-01T00:00:00-05:00"
+      },
+      "volume": "69",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2023,
+        "month": 11,
+        "day": 1,
+        "dateTime": "2023-11-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 550429,
+      "discoveryId": "550429",
+      "discoveryUrlId": "550429",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, Finance and Investment"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, management, tourism and services"
+        },
+        {
+          "value": "decentralized trading"
+        },
+        {
+          "value": "swap exchanges"
+        },
+        {
+          "value": "uniswap"
+        },
+        {
+          "value": "blockchain"
+        },
+        {
+          "value": "crypto-economics"
+        },
+        {
+          "value": "automated market making"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Operations Research"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and computing sciences"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:14:14.2047101-06:00",
+      "title": "The Conceptual Flaws of Decentralized Automated Market Making"
+    },
+    {
+      "abstract": "In a token offering, investors fund a venture in exchange for tokens that grant rights to future economic output. To many financial industry insiders, tokens have no intrinsic merit and exist only as a way to evade regulations. We demonstrate that generic revenue-based token contracts are indeed economically inferior to equity and lead to over- or underproduction. However, an optimally designed token contract, which is a combination of an output presale and an incremental revenue-sharing agreement, yields the same payoffs as equity and debt. Moreover, with entrepreneurial moral hazard, tokens can finance a strictly larger set of ventures than equity. This paper was accepted by Will Cong, Special Section of Management Science: Blockchains and Crypto Economics. Funding: This work was supported by the Social Sciences and Humanities Research Council of Canada and Canadian Securities Institute Research Foundation [Grants 20013075 and 435-2017-064]. Financial support from the Global Risk Institute and the Mackenzie Investment Chair in Evidence-Based Decision Making is also acknowledged.",
+      "authors": [
+        {
+          "nameShortFormat": "Malinova K",
+          "firstNameLastName": "K Malinova",
+          "fullName": "K Malinova"
+        },
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        }
+      ],
+      "doi": "10.1287/mnsc.2023.4882",
+      "issn": "0025-1909",
+      "issue": "11",
+      "journal": "Management Science",
+      "pagination": "6568-6583",
+      "publicationDate": {
+        "year": 2023,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2023-01-01T00:00:00-06:00"
+      },
+      "volume": "69",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2023,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2023-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 971701,
+      "discoveryId": "971701",
+      "discoveryUrlId": "971701",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, Finance and Investment"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, management, tourism and services"
+        },
+        {
+          "value": "blockchain"
+        },
+        {
+          "value": "cryptoeconomics"
+        },
+        {
+          "value": "ICO"
+        },
+        {
+          "value": "FinTech"
+        },
+        {
+          "value": "coin offerings"
+        },
+        {
+          "value": "capital structure"
+        },
+        {
+          "value": "optimal contracts"
+        },
+        {
+          "value": "moral hazard"
+        },
+        {
+          "value": "cryptocurrency"
+        },
+        {
+          "value": "tokens"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Operations Research"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and computing sciences"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:35:37.4630206-06:00",
+      "title": "Tokenomics: When Tokens Beat Equity"
+    },
+    {
+      "abstract": "In statistics, samples are drawn from a population in a data- generating process (DGP). Standard errors measure the uncer- tainty in sample estimates of population parameters. In science, evidence is generated to test hypotheses in an evidence-generating process (EGP). We claim that EGP variation across researchers adds uncertainty: non-standard errors. To study them, we let 164 teams test six hypotheses on the same sample. We find that non-standard errors are sizeable, on par with standard errors. Their size (i) co-varies only weakly with team merits, reproducibility, or peer rating, (ii) declines significantly after peer-feedback, and (iii) is underestimated by participants.",
+      "authors": [
+        {
+          "nameShortFormat": "Menkveld AJ",
+          "firstNameLastName": "Albert Menkveld",
+          "fullName": "Albert J Menkveld"
+        },
+        {
+          "nameShortFormat": "Dreber A",
+          "firstNameLastName": "Anna Dreber",
+          "fullName": "Anna Dreber"
+        },
+        {
+          "nameShortFormat": "Holzmeister F",
+          "firstNameLastName": "Felix Holzmeister",
+          "fullName": "Felix Holzmeister"
+        },
+        {
+          "nameShortFormat": "Huber J",
+          "firstNameLastName": "Juergen Huber",
+          "fullName": "Juergen Huber"
+        },
+        {
+          "nameShortFormat": "Johannesson M",
+          "firstNameLastName": "Magnus Johannesson",
+          "fullName": "Magnus Johannesson"
+        },
+        {
+          "nameShortFormat": "Kirchler M",
+          "firstNameLastName": "Michael Kirchler",
+          "fullName": "Michael Kirchler"
+        },
+        {
+          "nameShortFormat": "Neusüss S",
+          "firstNameLastName": "Sebastian Neusüss",
+          "fullName": "Sebastian Neusüss"
+        },
+        {
+          "nameShortFormat": "Razen M",
+          "firstNameLastName": "Michael Razen",
+          "fullName": "Michael Razen"
+        },
+        {
+          "nameShortFormat": "Weitzel U",
+          "firstNameLastName": "Utz Weitzel",
+          "fullName": "Utz Weitzel"
+        }
+      ],
+      "doi": "10.2139/ssrn.3981597",
+      "issn": "1556-5068",
+      "parentTitle": "SSRN Electronic Journal",
+      "publicationDate": {
+        "year": 2021,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2021-01-01T00:00:00-06:00"
+      },
+      "publisher": "Elsevier",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2021,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2021-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 573009,
+      "discoveryId": "573009",
+      "discoveryUrlId": "573009",
+      "linkedObjectIds": {
+        "users": [
+          8684,
+          15852,
+          11359,
+          18020
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Clinical Research"
+        },
+        {
+          "value": "nonstandard errors"
+        },
+        {
+          "value": "multi-analyst study"
+        },
+        {
+          "value": "liquidity"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Banking, Finance and Investment"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Finance"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T09:38:07.5725893-06:00",
+      "title": "Non-Standard Errors"
+    },
+    {
+      "abstract": "Proof-of-work blockchains need to be carefully designed so as to create the proper incentives for miners to faithfully maintain the network in a sustainable way. This paper describes how the economic engineering of the Conflux Network, a high throughput proof-of-work blockchain, leads to sound economic incentives that support desirable and sustainable mining behavior. In detail, this paper parameterizes the level of income, and thus network security, that Conflux can generate, and it describes how this depends on user behavior and “policy variables” such as block and interest inflation. It also discusses how the underlying economic engineering design makes the Conflux Network resilient against double spending and selfish mining attacks.",
+      "authors": [
+        {
+          "nameShortFormat": "Cai Y",
+          "firstNameLastName": "Y Cai",
+          "fullName": "Y Cai"
+        },
+        {
+          "nameShortFormat": "Long F",
+          "firstNameLastName": "F Long",
+          "fullName": "F Long"
+        },
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        },
+        {
+          "nameShortFormat": "Veneris A",
+          "firstNameLastName": "A Veneris",
+          "fullName": "A Veneris"
+        }
+      ],
+      "doi": "10.1109/BRAINS49436.2020.9223310",
+      "journal": "2020 2nd Conference on Blockchain Research and Applications for Innovative Networks and Services Brains 2020",
+      "pagination": "160-167",
+      "publicationDate": {
+        "year": 2020,
+        "month": 9,
+        "day": 1,
+        "dateTime": "2020-09-01T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2020,
+        "month": 9,
+        "day": 1,
+        "dateTime": "2020-09-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 171997,
+      "discoveryId": "171997",
+      "discoveryUrlId": "171997",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economic Theory"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Behavioral and Social Science"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:32:46.1397446-06:00",
+      "title": "Engineering Economics in the Conflux Network"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "Andreas Park",
+          "fullName": "Andreas Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        },
+        {
+          "nameShortFormat": "Wang J",
+          "firstNameLastName": "Jinhua Wang",
+          "fullName": "Jinhua Wang"
+        }
+      ],
+      "publicationDate": {
+        "year": 2020,
+        "month": 4,
+        "day": 17,
+        "dateTime": "2020-04-17T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2020,
+        "month": 4,
+        "day": 17,
+        "dateTime": "2020-04-17T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 441633,
+      "discoveryId": "441633",
+      "discoveryUrlId": "441633",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "value": "automated quoting"
+        },
+        {
+          "value": "high-frequency trading"
+        },
+        {
+          "value": "machine learning"
+        },
+        {
+          "value": "market microstructure"
+        },
+        {
+          "value": "systematic risk"
+        },
+        {
+          "value": "causal random forests"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:05:05.3969653-06:00",
+      "title": "Did Trading Bots Resurrect the CAPM?"
+    },
+    {
+      "abstract": "We examine the impact of a rule in the Canadian equities market that requires dark orders to offer price improvement over displayed orders. We show that this rule eliminated intermediation of retail orders in the dark and shifted retail orders onto the lit market with the lowest trading fee. Intermediaries shifted liquidity supply to this market leading to increased displayed liquidity. We conclude that reducing retail order segmentation enhances lit liquidity. Despite the improvement in liquidity, retail traders receive less price improvement. Retail brokers pay higher trading fees to exchanges, and high-frequency traders earn higher revenues from trading fees.",
+      "authors": [
+        {
+          "nameShortFormat": "Comerton-Forde C",
+          "firstNameLastName": "C Comerton-Forde",
+          "fullName": "C Comerton-Forde"
+        },
+        {
+          "nameShortFormat": "Malinova K",
+          "firstNameLastName": "K Malinova",
+          "fullName": "K Malinova"
+        },
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        }
+      ],
+      "doi": "10.1016/j.jfineco.2018.07.002",
+      "issn": "0304-405X",
+      "issue": "2",
+      "journal": "Journal of Financial Economics",
+      "pagination": "347-366",
+      "publicationDate": {
+        "year": 2018,
+        "month": 11,
+        "day": 1,
+        "dateTime": "2018-11-01T00:00:00-05:00"
+      },
+      "volume": "130",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2018,
+        "month": 11,
+        "day": 1,
+        "dateTime": "2018-11-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 255871,
+      "discoveryId": "255871",
+      "discoveryUrlId": "255871",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Business, Finance"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Dark trading"
+        },
+        {
+          "value": "Trade-at rule"
+        },
+        {
+          "value": "Price improvement"
+        },
+        {
+          "value": "Segmentation"
+        },
+        {
+          "value": "Retail internalization"
+        },
+        {
+          "value": "EXECUTION COSTS"
+        },
+        {
+          "value": "LIQUIDITY"
+        },
+        {
+          "value": "EXCHANGE"
+        },
+        {
+          "value": "DEALERS"
+        },
+        {
+          "value": "high frequency trading"
+        },
+        {
+          "value": "retail investors"
+        },
+        {
+          "value": "internalization"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Banking, Finance and Investment"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Political Science"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Finance"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:44:11.5305879-06:00",
+      "title": "Regulating dark trading: Order flow segmentation and market quality"
+    },
+    {
+      "abstract": "We develop a continuum player timing game that subsumes standard wars of attrition and pre‐emption games, and introduces a new rushes phenomenon. Payoffs are continuous and single‐peaked functions of the stopping time and stopping quantile. We show that if payoffs are hump‐shaped in the quantile, then a sudden “rush” of players stops in any Nash or subgame perfect equilibrium. Fear relaxes the first mover advantage in pre‐emption games, asking that the least quantile beat the average; greed relaxes the last mover advantage in wars of attrition, asking just that the last quantile payoff exceed the average. With greed, play is inefficiently late: an accelerating war of attrition starting at optimal time, followed by a rush. With fear, play is inefficiently early: a slowing pre‐emption game, ending at the optimal time, preceded by a rush. The theory predicts the length, duration, and intensity of stopping, and the size and timing of rushes, and offers insights for many common timing games.",
+      "authors": [
+        {
+          "nameShortFormat": "Anderson A",
+          "firstNameLastName": "A Anderson",
+          "fullName": "A Anderson"
+        },
+        {
+          "nameShortFormat": "Smith L",
+          "firstNameLastName": "L Smith",
+          "fullName": "L Smith"
+        },
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        }
+      ],
+      "doi": "10.3982/ECTA13089",
+      "issn": "0012-9682",
+      "issue": "3",
+      "journal": "Econometrica",
+      "pagination": "871-913",
+      "publicationDate": {
+        "year": 2017,
+        "month": 5,
+        "day": 1,
+        "dateTime": "2017-05-01T00:00:00-05:00"
+      },
+      "volume": "85",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2017,
+        "month": 5,
+        "day": 1,
+        "dateTime": "2017-05-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 255872,
+      "discoveryId": "255872",
+      "discoveryUrlId": "255872",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economic theory"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Science & Technology"
+        },
+        {
+          "value": "Physical Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Mathematics, Interdisciplinary Applications"
+        },
+        {
+          "value": "Social Sciences, Mathematical Methods"
+        },
+        {
+          "value": "Statistics & Probability"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Mathematics"
+        },
+        {
+          "value": "Mathematical Methods In Social Sciences"
+        },
+        {
+          "value": "Timing games"
+        },
+        {
+          "value": "war of attrition"
+        },
+        {
+          "value": "pre-emption game"
+        },
+        {
+          "value": "tipping"
+        },
+        {
+          "value": "bubbles"
+        },
+        {
+          "value": "sorority rushes"
+        },
+        {
+          "value": "bank runs"
+        },
+        {
+          "value": "population games"
+        },
+        {
+          "value": "SEGREGATION"
+        },
+        {
+          "value": "PREEMPTION"
+        },
+        {
+          "value": "DISTRIBUTIONS"
+        },
+        {
+          "value": "TECHNOLOGY"
+        },
+        {
+          "value": "BUBBLE"
+        },
+        {
+          "value": "MODELS"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economic Theory"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Econometrics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:44:11.5305879-06:00",
+      "title": "Rushes in Large Timing Games"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "Andreas Park",
+          "fullName": "Andreas Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        },
+        {
+          "nameShortFormat": "Sgroi D",
+          "firstNameLastName": "Daniel Sgroi",
+          "fullName": "Daniel Sgroi"
+        }
+      ],
+      "startDate": {
+        "year": 2016,
+        "dateTime": "2016-01-01T00:00:00-06:00"
+      },
+      "publicationDate": {
+        "year": 2016,
+        "dateTime": "2016-01-01T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Scholarly Edition",
+      "objectTypeSortIndex": 26,
+      "date1": {
+        "year": 2016,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2016-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 468429,
+      "discoveryId": "468429",
+      "discoveryUrlId": "468429",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "value": "C91"
+        },
+        {
+          "value": "D82"
+        },
+        {
+          "value": "G14"
+        },
+        {
+          "value": "Herding"
+        },
+        {
+          "value": "Contrarianism"
+        },
+        {
+          "value": "Informational Efficiency"
+        },
+        {
+          "value": "Experiments"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:07:00.5959345-06:00",
+      "title": "Herding and Contrarian Behavior in Financial Markets - An Experimental Analysis"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "Andreas Park",
+          "fullName": "Andreas Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        },
+        {
+          "nameShortFormat": "Sgroi D",
+          "firstNameLastName": "Daniel Sgroi",
+          "fullName": "Daniel Sgroi"
+        }
+      ],
+      "startDate": {
+        "year": 2016,
+        "dateTime": "2016-01-01T00:00:00-06:00"
+      },
+      "publicationDate": {
+        "year": 2016,
+        "dateTime": "2016-01-01T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Scholarly Edition",
+      "objectTypeSortIndex": 26,
+      "date1": {
+        "year": 2016,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2016-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 468430,
+      "discoveryId": "468430",
+      "discoveryUrlId": "468430",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "value": "Herding"
+        },
+        {
+          "value": "Contrarianism"
+        },
+        {
+          "value": "Informational Efficiency"
+        },
+        {
+          "value": "Experiments\nJEL classification numbers: C91"
+        },
+        {
+          "value": "D82"
+        },
+        {
+          "value": "G14"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:07:00.5959345-06:00",
+      "title": "Herding and Contrarian Behavior in Financial Markets : An Experimental Analysis"
+    },
+    {
+      "abstract": "ABSTRACT Facing increased competition over the last decade, many stock exchanges changed their trading fees to maker‐taker pricing, an incentive scheme that rewards liquidity suppliers and charges liquidity demanders. Using a change in trading fees on the Toronto Stock Exchange, we study whether and why the breakdown of trading fees between liquidity demanders and suppliers matters. Posted quotes adjust after the change in fee composition, but the transaction costs for liquidity demanders remain unaffected once fees are taken into account. However, as posted bid‐ask spreads decline, traders (particularly retail) use aggressive orders more frequently, and adverse selection costs decrease.",
+      "authors": [
+        {
+          "nameShortFormat": "Malinova K",
+          "firstNameLastName": "K Malinova",
+          "fullName": "K Malinova"
+        },
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        }
+      ],
+      "doi": "10.1111/jofi.12230",
+      "issn": "0022-1082",
+      "issue": "2",
+      "journal": "Journal of Finance",
+      "pagination": "509-536",
+      "publicationDate": {
+        "year": 2015,
+        "month": 4,
+        "day": 1,
+        "dateTime": "2015-04-01T00:00:00-05:00"
+      },
+      "volume": "70",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2015,
+        "month": 4,
+        "day": 1,
+        "dateTime": "2015-04-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 255873,
+      "discoveryId": "255873",
+      "discoveryUrlId": "255873",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Business, Finance"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "NASDAQ"
+        },
+        {
+          "value": "DEALER"
+        },
+        {
+          "value": "COSTS"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Banking, Finance and Investment"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Finance"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:44:11.5305879-06:00",
+      "title": "Subsidizing Liquidity: The Impact of Make/Take Fees on Market Quality"
+    },
+    {
+      "abstract": "In a dynamic model of financial market trading multiple heterogeneously informed traders choose when to place orders. Better informed traders trade immediately, worse informed delay – even though they expect the market to move against them. This behavior generates intraday patterns with decreasing spreads, decreasing probability of informed trading (PIN), and increasing volume. We predict that policies that foster market entry improve the welfare of uninformed traders and lead to increased market participation by incumbent traders. Technological advances that lead to better signal processing also encourage market participation and increase volume but at the expense of uninformed traders’ welfare.",
+      "authors": [
+        {
+          "nameShortFormat": "Malinova K",
+          "firstNameLastName": "K Malinova",
+          "fullName": "K Malinova"
+        },
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        }
+      ],
+      "doi": "10.1016/j.jbankfin.2014.03.026",
+      "issn": "0378-4266",
+      "issue": "1",
+      "journal": "Journal of Banking and Finance",
+      "pagination": "55-71",
+      "publicationDate": {
+        "year": 2014,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2014-01-01T00:00:00-06:00"
+      },
+      "volume": "44",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2014,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2014-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 255874,
+      "discoveryId": "255874",
+      "discoveryUrlId": "255874",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Business, Finance"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Trading"
+        },
+        {
+          "value": "Market participation"
+        },
+        {
+          "value": "Intraday patterns"
+        },
+        {
+          "value": "Heterogeneous information"
+        },
+        {
+          "value": "PIN"
+        },
+        {
+          "value": "BID-ASK SPREADS"
+        },
+        {
+          "value": "IMPERFECT COMPETITION"
+        },
+        {
+          "value": "PRIVATE INFORMATION"
+        },
+        {
+          "value": "INFORMED TRADERS"
+        },
+        {
+          "value": "MARKET"
+        },
+        {
+          "value": "VOLUME"
+        },
+        {
+          "value": "PATTERNS"
+        },
+        {
+          "value": "RETURNS"
+        },
+        {
+          "value": "STOCKS"
+        },
+        {
+          "value": "SECURITIES"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Mathematics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economic Theory"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Banking, Finance and Investment"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Finance"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied mathematics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:44:11.5305879-06:00",
+      "title": "The impact of competition and information on intraday trading"
+    },
+    {
+      "abstract": "As equity trading becomes predominantly electronic, is there still value to a traditional, intermediated dealer system? We address this question by comparing the impact of the organization of trading on volume, liquidity, and price efficiency in a quote-driven dealer market and in an order-driven limit order book. Small order price impacts are higher and large order price impacts are lower in a dealer market. Prices are more efficient in the limit order book, except when the level of informed trading is high. Volume is higher in a limit order market, making this system most attractive for trading venues.",
+      "authors": [
+        {
+          "nameShortFormat": "Malinova K",
+          "firstNameLastName": "K Malinova",
+          "fullName": "K Malinova"
+        },
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        }
+      ],
+      "doi": "10.1016/j.finmar.2012.09.002",
+      "issn": "1386-4181",
+      "issue": "1",
+      "journal": "Journal of Financial Markets",
+      "pagination": "104-126",
+      "publicationDate": {
+        "year": 2013,
+        "month": 2,
+        "day": 1,
+        "dateTime": "2013-02-01T00:00:00-06:00"
+      },
+      "volume": "16",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2013,
+        "month": 2,
+        "day": 1,
+        "dateTime": "2013-02-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 255877,
+      "discoveryId": "255877",
+      "discoveryUrlId": "255877",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Business, Finance"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Order and quote driven trading"
+        },
+        {
+          "value": "Hybrid markets"
+        },
+        {
+          "value": "Execution costs"
+        },
+        {
+          "value": "Price efficiency"
+        },
+        {
+          "value": "Liquidity"
+        },
+        {
+          "value": "SECURITIES MARKETS"
+        },
+        {
+          "value": "INFORMATION"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Banking, Finance and Investment"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Finance"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Accounting, auditing and accountability"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:44:11.5305879-06:00",
+      "title": "Liquidity, volume and price efficiency: The impact of order vs. quote driven trading"
+    },
+    {
+      "abstract": "Herding and contrarian behaviour are often-cited features of real-world financial markets. Theoretical models of continuous trading that study herding and contrarianism, however, usually do not allow traders to choose when to trade or to trade more than once. We present a large-scale experiment to explore these features within a tightly controlled laboratory environment. Herding and contrarianism are more pronounced than in comparable studies that do not allow traders to time their decisions. Traders with extreme information tend to trade earliest, followed by those with information conducive to contrarianism, while those with the theoretical potential to herd delay the most. A sizeable fraction of trades is clustered in time.",
+      "authors": [
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        },
+        {
+          "nameShortFormat": "Sgroi D",
+          "firstNameLastName": "D Sgroi",
+          "fullName": "D Sgroi"
+        }
+      ],
+      "doi": "10.1016/j.euroecorev.2012.04.006",
+      "issn": "0014-2921",
+      "issue": "6",
+      "journal": "European Economic Review",
+      "pagination": "1020-1037",
+      "publicationDate": {
+        "year": 2012,
+        "month": 8,
+        "day": 1,
+        "dateTime": "2012-08-01T00:00:00-05:00"
+      },
+      "volume": "56",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2012,
+        "month": 8,
+        "day": 1,
+        "dateTime": "2012-08-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 255878,
+      "discoveryId": "255878",
+      "discoveryUrlId": "255878",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Herding"
+        },
+        {
+          "value": "Contrarianism"
+        },
+        {
+          "value": "Endogenous-time trading"
+        },
+        {
+          "value": "Experiments"
+        },
+        {
+          "value": "NORMAL-FORM GAMES"
+        },
+        {
+          "value": "PRIVATE VALUES"
+        },
+        {
+          "value": "BEHAVIOR"
+        },
+        {
+          "value": "INFORMATION"
+        },
+        {
+          "value": "INVESTMENT"
+        },
+        {
+          "value": "CASCADES"
+        },
+        {
+          "value": "PROFESSIONALS"
+        },
+        {
+          "value": "LIQUIDITY"
+        },
+        {
+          "value": "COMMON"
+        },
+        {
+          "value": "MODEL"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economic theory"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:44:11.5305879-06:00",
+      "title": "Herding, contrarianism and delay in financial market trading"
+    },
+    {
+      "abstract": "Rational herd behavior and informationally efficient security prices have long been considered to be mutually exclusive but for exceptional cases. In this paper we describe the conditions on the underlying information structure that are necessary and sufficient for informational herding and contrarianism. In a standard sequential security trading model, subject to sufficient noise trading, people herd if and only if, loosely, their information is sufficiently dispersed so that they consider extreme outcomes more likely than moderate ones. Likewise, people act as contrarians if and only if their information leads them to concentrate on middle values. Both herding and contrarianism generate more volatile prices, and they lower liquidity. They are also resilient phenomena, although by themselves herding trades are self‐enforcing whereas contrarian trades are self‐defeating. We complete the characterization by providing conditions for the absence of herding and contrarianism.",
+      "authors": [
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        },
+        {
+          "nameShortFormat": "Sabourian H",
+          "firstNameLastName": "H Sabourian",
+          "fullName": "H Sabourian"
+        }
+      ],
+      "doi": "10.3982/ECTA8602",
+      "issn": "0012-9682",
+      "issue": "4",
+      "journal": "Econometrica",
+      "pagination": "973-1026",
+      "publicationDate": {
+        "year": 2011,
+        "month": 7,
+        "day": 1,
+        "dateTime": "2011-07-01T00:00:00-05:00"
+      },
+      "volume": "79",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2011,
+        "month": 7,
+        "day": 1,
+        "dateTime": "2011-07-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 255883,
+      "discoveryId": "255883",
+      "discoveryUrlId": "255883",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Science & Technology"
+        },
+        {
+          "value": "Physical Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Mathematics, Interdisciplinary Applications"
+        },
+        {
+          "value": "Social Sciences, Mathematical Methods"
+        },
+        {
+          "value": "Statistics & Probability"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Mathematics"
+        },
+        {
+          "value": "Mathematical Methods In Social Sciences"
+        },
+        {
+          "value": "Social learning"
+        },
+        {
+          "value": "herding"
+        },
+        {
+          "value": "contrarians"
+        },
+        {
+          "value": "asset price volatility"
+        },
+        {
+          "value": "market transparency"
+        },
+        {
+          "value": "INFORMATION"
+        },
+        {
+          "value": "EXPECTATIONS"
+        },
+        {
+          "value": "LIQUIDITY"
+        },
+        {
+          "value": "MOMENTUM"
+        },
+        {
+          "value": "FADS"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economic Theory"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economic theory"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:44:11.5305879-06:00",
+      "title": "Herding and contrarian behavior in financial markets"
+    },
+    {
+      "abstract": "Abstract\n                  We develop a financial market trading model in the tradition of Glosten and Milgrom (1985) that allows us to incorporate nontrivial volume. We observe that in this model price volatility is positively related to the trading volume and to the absolute value of the net order flow (i.e., the order imbalance). Moreover, higher volume leads to higher order imbalances. These findings are consistent with well-established empirical findings. Our model further predicts that higher trader participation and systematic improvements in the quality of traders’ information lead to higher volume, larger order imbalances, lower market depth, shorter duration, and higher price volatility.",
+      "authors": [
+        {
+          "nameShortFormat": "Malinova K",
+          "firstNameLastName": "K Malinova",
+          "fullName": "K Malinova"
+        },
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        }
+      ],
+      "doi": "10.1017/S002210901000061X",
+      "issn": "0022-1090",
+      "issue": "6",
+      "journal": "Journal of Financial and Quantitative Analysis",
+      "pagination": "1447-1484",
+      "publicationDate": {
+        "year": 2010,
+        "month": 12,
+        "day": 1,
+        "dateTime": "2010-12-01T00:00:00-06:00"
+      },
+      "volume": "45",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2010,
+        "month": 12,
+        "day": 1,
+        "dateTime": "2010-12-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 255887,
+      "discoveryId": "255887",
+      "discoveryUrlId": "255887",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Business, Finance"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "ORDER IMBALANCE"
+        },
+        {
+          "value": "VOLATILITY"
+        },
+        {
+          "value": "INFORMATION"
+        },
+        {
+          "value": "LIQUIDITY"
+        },
+        {
+          "value": "RETURNS"
+        },
+        {
+          "value": "PRICES"
+        },
+        {
+          "value": "COSTS"
+        },
+        {
+          "value": "MODEL"
+        },
+        {
+          "value": "TIME"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Accounting, Auditing and Accountability"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Banking, Finance and Investment"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Finance"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Accounting, auditing and accountability"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:44:11.5305879-06:00",
+      "title": "Trading volume in dealer markets"
+    },
+    {
+      "abstract": "In goods markets, an equilibrium price balances demand and supply. In a financial market, an equilibrium price also aggregates people's information to reveal the true value of a financial security. Although the underlying idea of informationally efficient markets is one of the centerpieces of capital market theory, students often have difficulties in grasping and accepting that asset prices fulfill this dual role of information revelation and demand-supply aggregation. The author presents two simple classroom games that illustrate the workings of information transmission and aggregation through prices. The games are easy to comprehend, simple to implement, and short. Each game, including classroom discussions, takes about 30 minutes. By the end, students will have an intuitive feel for informational efficiency.",
+      "authors": [
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        }
+      ],
+      "doi": "10.1080/00220485.2010.510391",
+      "issn": "0022-0485",
+      "issue": "4",
+      "journal": "Journal of Economic Education",
+      "pagination": "353-369",
+      "publicationDate": {
+        "year": 2010,
+        "month": 9,
+        "day": 1,
+        "dateTime": "2010-09-01T00:00:00-05:00"
+      },
+      "volume": "41",
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2010,
+        "month": 9,
+        "day": 1,
+        "dateTime": "2010-09-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 255882,
+      "discoveryId": "255882",
+      "discoveryUrlId": "255882",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Curriculum and pedagogy"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Education"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Education & Educational Research"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "efficient capital markets"
+        },
+        {
+          "value": "information aggregation"
+        },
+        {
+          "value": "trading"
+        },
+        {
+          "value": "SPOT ASSET MARKETS"
+        },
+        {
+          "value": "RATIONAL-EXPECTATIONS"
+        },
+        {
+          "value": "DIVERSE INFORMATION"
+        },
+        {
+          "value": "BUBBLES"
+        },
+        {
+          "value": "AGGREGATION"
+        },
+        {
+          "value": "BEHAVIOR"
+        },
+        {
+          "value": "CRASHES"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Curriculum and Pedagogy"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:44:11.5305879-06:00",
+      "title": "Experiential learning of the efficient market hypothesis: Two trading games"
+    },
+    {
+      "abstract": "Abstract\n                  When a company goes public, it is standard practice that the underwriting syndicate allocates more shares than are issued. The underwriter thus holds a short position that it commonly fills by aftermarket trading when market prices fall or, when prices rise, by executing the so-called overallotment option. This option is a standard feature of initial public offering (IPO) arrangements that allows the underwriter to purchase more shares from the issuer at the original offer price. We propose a theoretical model to study the implications of this combination of short position and overallotment option on the pricing of the IPO. Maximizing the sum of both the profits from their share of the offer revenue and the potential profits from aftermarket trading, we show that underwriters strategically distort the offer price. This results either in exacerbated underpricing when favorably informed underwriters lower prices to secure a signaling benefit, or in informationally inefficient offer prices when underwriters pool in offer prices irrespective of their information.",
+      "authors": [
+        {
+          "nameShortFormat": "Bartling B",
+          "firstNameLastName": "B Bartling",
+          "fullName": "B Bartling"
+        },
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        }
+      ],
+      "doi": "10.1017/S0022109010000128",
+      "issn": "0022-1090",
+      "issue": "2",
+      "journal": "Journal of Financial and Quantitative Analysis",
+      "pagination": "441-471",
+      "publicationDate": {
+        "year": 2010,
+        "month": 4,
+        "day": 1,
+        "dateTime": "2010-04-01T00:00:00-05:00"
+      },
+      "volume": "45",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2010,
+        "month": 4,
+        "day": 1,
+        "dateTime": "2010-04-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 255885,
+      "discoveryId": "255885",
+      "discoveryUrlId": "255885",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Accounting, auditing and accountability"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Business, Finance"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "MARKET"
+        },
+        {
+          "value": "STABILIZATION"
+        },
+        {
+          "value": "UNDERWRITERS"
+        },
+        {
+          "value": "ISSUES"
+        },
+        {
+          "value": "AFTERMARKET"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Accounting, Auditing and Accountability"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Banking, Finance and Investment"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Finance"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:44:11.5305879-06:00",
+      "title": "How syndicate short sales affect the informational efficiency of IPO prices and underpricing"
+    },
+    {
+      "abstract": "This paper addresses three empirical findings of the literature on initial public offerings. (i) Why do investment banks earn positive profits in a competitive market? (ii) Why do banks receive lower gross spreads in venture capitalist (VC) backed than in non-VC backed IPOs? (iii) Why is underpricing more pronounced in VC than in non-VC backed IPOs? While each phenomenon can be explained by itself, there is no explanation yet why all three occur simultaneously. We propose an integrated theoretical framework to address this issue. The IPO procedure is modeled as a two-stage signaling game: In the second stage banks set offer prices given their private information and the level of the spread. Issuing firms anticipate their bank's pricing decision and, in the first stage, set spreads to maximize expected revenue. Investors are aware of this process and subscribe only if their expected profits are non-negative. Firms' equilibrium spreads are large so as to induce banks to set high prices, allowing banks to make profits. Superiorly informed VC backed firms impose smaller spreads but face larger underpricing than non-VC backed firms.",
+      "authors": [
+        {
+          "nameShortFormat": "Bartling B",
+          "firstNameLastName": "B Bartling",
+          "fullName": "B Bartling"
+        },
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        }
+      ],
+      "doi": "10.1016/j.iref.2007.06.006",
+      "issn": "1059-0560",
+      "issue": "1",
+      "journal": "International Review of Economics and Finance",
+      "pagination": "81-109",
+      "publicationDate": {
+        "year": 2009,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2009-01-01T00:00:00-06:00"
+      },
+      "volume": "18",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2009,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2009-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 255888,
+      "discoveryId": "255888",
+      "discoveryUrlId": "255888",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Accounting, auditing and accountability"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Strategy, Management and Organisational Behaviour"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Business, Finance"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Initial public offering"
+        },
+        {
+          "value": "Gross spread"
+        },
+        {
+          "value": "Venture capital"
+        },
+        {
+          "value": "Underpricing"
+        },
+        {
+          "value": "VENTURE"
+        },
+        {
+          "value": "ALLOCATIONS"
+        },
+        {
+          "value": "CERTIFICATION"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economic Theory"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Banking, Finance and Investment"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:44:11.5305879-06:00",
+      "title": "What determines the level of IPO gross spreads? Underwriter profits and the cost of going public"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "A Park",
+          "fullName": "A Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        },
+        {
+          "nameShortFormat": "Smith L",
+          "firstNameLastName": "L Smith",
+          "fullName": "L Smith"
+        }
+      ],
+      "issue": "2",
+      "journal": "Theoretical Economics",
+      "pagination": "231-256",
+      "publicationDate": {
+        "year": 2008,
+        "month": 8,
+        "day": 19,
+        "dateTime": "2008-08-19T00:00:00-05:00"
+      },
+      "publicUrl": "http://hdl.handle.net/1807/10420",
+      "volume": "3",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2008,
+        "month": 8,
+        "day": 19,
+        "dateTime": "2008-08-19T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 255879,
+      "discoveryId": "255879",
+      "discoveryUrlId": "255879",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Games of timing"
+        },
+        {
+          "value": "war of attrition"
+        },
+        {
+          "value": "preemption game"
+        },
+        {
+          "value": "C73"
+        },
+        {
+          "value": "D81"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economic Theory"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economic Theory"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economic theory"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:44:11.5305879-06:00",
+      "title": "Caller number five and related timing games"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "Andreas Park",
+          "fullName": "Andreas Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        },
+        {
+          "nameShortFormat": "Sgroi D",
+          "firstNameLastName": "Daniel Sgroi",
+          "fullName": "Daniel Sgroi"
+        }
+      ],
+      "startDate": {
+        "year": 2008,
+        "dateTime": "2008-01-01T00:00:00-06:00"
+      },
+      "publicationDate": {
+        "year": 2008,
+        "dateTime": "2008-01-01T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Scholarly Edition",
+      "objectTypeSortIndex": 26,
+      "date1": {
+        "year": 2008,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2008-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 468432,
+      "discoveryId": "468432",
+      "discoveryUrlId": "468432",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "value": "C91"
+        },
+        {
+          "value": "D82"
+        },
+        {
+          "value": "G14"
+        },
+        {
+          "value": "Herding"
+        },
+        {
+          "value": "Contrarianism"
+        },
+        {
+          "value": "Endogenous-time"
+        },
+        {
+          "value": "Informational Efficiency, Experiments"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:07:00.5959345-06:00",
+      "title": "Herding and Contrarianism in a Financial Trading Experiment with Endogenous Timing"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "Andreas Park",
+          "fullName": "Andreas Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        },
+        {
+          "nameShortFormat": "Sgroi D",
+          "firstNameLastName": "Daniel Sgroi",
+          "fullName": "Daniel Sgroi"
+        }
+      ],
+      "startDate": {
+        "year": 2008,
+        "dateTime": "2008-01-01T00:00:00-06:00"
+      },
+      "publicationDate": {
+        "year": 2008,
+        "dateTime": "2008-01-01T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Scholarly Edition",
+      "objectTypeSortIndex": 26,
+      "date1": {
+        "year": 2008,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2008-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 468431,
+      "discoveryId": "468431",
+      "discoveryUrlId": "468431",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "value": "G14"
+        },
+        {
+          "value": "G24"
+        },
+        {
+          "value": "G28"
+        },
+        {
+          "value": "Herding"
+        },
+        {
+          "value": "Informational Efficiency"
+        },
+        {
+          "value": "Experiments"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:07:00.5959345-06:00",
+      "title": "When Herding and Contrarianism Foster Market Efficiency : A Financial Trading Experiment"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Smith L",
+          "firstNameLastName": "Lones Smith",
+          "fullName": "Lones Smith"
+        },
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "Andreas Park",
+          "fullName": "Andreas Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        }
+      ],
+      "number": "468",
+      "startDate": {
+        "year": 2005,
+        "dateTime": "2005-01-01T00:00:00-06:00"
+      },
+      "publicationDate": {
+        "year": 2005,
+        "dateTime": "2005-01-01T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Scholarly Edition",
+      "objectTypeSortIndex": 26,
+      "date1": {
+        "year": 2005,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2005-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 468428,
+      "discoveryId": "468428",
+      "discoveryUrlId": "468428",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "value": "C73"
+        },
+        {
+          "value": "D81"
+        },
+        {
+          "value": "Games of Timing"
+        },
+        {
+          "value": "War of Attrition"
+        },
+        {
+          "value": "Preemption Game"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:07:00.5959345-06:00",
+      "title": "Endogenous Herding and The Gold Rush: Timing Models with Both Explosive and Timed Entry"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Park A",
+          "firstNameLastName": "Andreas Park",
+          "fullName": "Andreas Park",
+          "resolvedUser": {
+            "objectId": 8684,
+            "discoveryId": "8684",
+            "discoveryUrlId": "8684-andreas-park"
+          }
+        },
+        {
+          "nameShortFormat": "Smith L",
+          "firstNameLastName": "Lones Smith",
+          "fullName": "Lones Smith"
+        }
+      ],
+      "number": "1554",
+      "objectTypeDisplayName": "Scholarly Edition",
+      "objectTypeSortIndex": 26,
+      "favouritedByUserIds": [],
+      "objectId": 468433,
+      "discoveryId": "468433",
+      "discoveryUrlId": "468433",
+      "linkedObjectIds": {
+        "users": [
+          8684
+        ]
+      },
+      "labels": [
+        {
+          "value": "C73"
+        },
+        {
+          "value": "timing game"
+        },
+        {
+          "value": "war of attrition"
+        },
+        {
+          "value": "pre-emption game"
+        },
+        {
+          "value": "potential\n function"
+        },
+        {
+          "value": "Nash equilibrium"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:07:00.5959345-06:00",
+      "title": "Caller Number Five: Timing Games that Morph from One Form to\n Another"
+    }
+  ],
+  "related_ttw_events": [
+    {
+      "url": "https://luma.com/DASCANADA",
+      "slug": "DASCANADA",
+      "title": "DIGITAL ASSET SUMMIT | CANADA",
+      "description": "DIGITAL ASSET SUMMIT CANADA🍁\nToronto Tech Week’s Premier Digital Asset & Blockchain Event\n📍 Toronto, Canada\n📅 Tuesday May 26, 2026\n\n\n\nDigital Asset Summit Canada is one of Web3TO’s flagship 2026 events and a premier gathering for leaders across blockchain, digital assets, AI, fintech, and emerging technology during Toronto Tech Week.\nThe summit brings together government leaders, regulators, institutions, founders, investors, builders, innovators, and global industry participants to explore how Canada and the world are shaping the future of digital finance and blockchain infrastructure.\nAs Canada continues to position itself as a global hub for fintech and innovation, Digital Asset Summit Canada creates a space for meaningful conversations around:\nDigital asset regulation & policy\nStablecoins & digital payments\nTokenization & Real World Assets (RWA)\nInstitutional adoption\nCustody & settlement infrastructure\nMarket structure & onchain liquidity\nAI, blockchain & emerging technologies\nThe intersection of traditional finance and Web3\nThe event will feature insightful panels, keynote discussions, networking opportunities, ecosystem activations, and conversations focused on the next era of innovation in Canada and globally 🌎\nTaking place during Toronto Tech Week, DAS Canada connects Canada’s thriving technology ecosystem with the rapidly evolving world of digital assets, blockchain infrastructure, AI, and institutional finance.\n⚡ Whether you’re a founder, investor, institution, developer, policymaker, or technology leader . Digital Asset Summit Canada is where the future of the industry comes together."
+    },
+    {
+      "url": "https://luma.com/oo2s8i1i",
+      "slug": "oo2s8i1i",
+      "title": "CADD & Coffee: The Why Behind Canada’s Digital Dollar",
+      "description": "Tetra Digital Group is hosting a curated fintech brunch during Toronto Tech Week, bringing together leaders from financial institutions, fintech companies, investment firms and the broader tech ecosystem.\nHear firsthand how forward-thinking institutions are adapting blockchain technology and discover how Tetra Digital Group is leading Canada's digital asset revolution with the newly launched CADD, Canada's own stablecoin (backed by Wealthsimple, Purpose Unlimited, National Bank, and Shopify) and the future of the digital dollar.\nJoin us for an exclusive industry conversation on how digital assets - from stablecoins and tokenization to payments and decentralized finance, are fundamentally transforming the financial world.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/77gsy7qj",
+      "slug": "77gsy7qj",
+      "title": "IEEE Canada Blockchain Forum 2026 (4th edition)",
+      "description": "The IEEE Blockchain Forum is returning for the fourth time as part of Toronto Tech Week. The goal of this compact one-day event is to congregate builders, researchers, academics, and engineers building blockchain protocols, infrastructure, and decentralized software applications.\nThe call for speakers is live!\nTheme\nJoin us to explore the intersection of payments and agentic AI, where stablecoins might meet OpenClaw and ERC-8004 among others...\nLunch will be provided.\nHow to register (IMPORTANT: it's not on Luma!)\n\nThis Luma page is only a façade to showcase the event. More information about the program and the registration process is provided on the official IEEE site.\nEarly bid pricing is in effect (70% off) until mid-April.\nBuilt by Toronto, for the World\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/tr486kov",
+      "slug": "tr486kov",
+      "title": "Fixing Crypto's Trust Problem: Regulation, Lending, and What’s Next",
+      "description": "Event Overview\nAn invitation-only morning event for investors who hold or are considering significant crypto positions. \n\nHosted by APX Lending and DLA Piper during Toronto Tech, this session will bring together industry leaders to unpack what recent regulatory developments mean for digital assets. \n\nThe discussion will also explore how crypto-backed lending can serve as a sophisticated wealth management tool, and what the next chapter of compliant, institutional-grade crypto finance may look like in the Canadian market. Designed for forward-thinking investors, founders, and advisors, this event offers a practical and informed perspective on navigating opportunity and risk in a rapidly evolving landscape.\nSchedule   \n\n9:00 AM - Doors Open & Networking  \n\n9:30 AM - Fireside: Crypto's Trust Problem with Andrei Poliakov, CEO at APX + Jarrod Isfeld, Partner, DLA Piper\n\nHow regulator-approved infrastructure is rebuilding institutional confidence in crypto lending  \n\n10:15 AM - Break & Networking\n\n10:30 AM - Panel: Crypto-Backed Lending as a Wealth Tool  \nAccessing liquidity from your crypto holdings, evaluating platforms, and what sophisticated investors need to know  \n\nSpeakers: \nAndrei Poliakov (CEO and Co-founder, APX Lending), Fraser Matthews (CEO, BIGG Digital Assets; CEO, Netcoins), Jaime Leverton (CEO, ReserveOne), \nJarrod Isfeld (Partner, DLA Piper)\n\n11:15 AM - Open Q&A  Audience questions for all speakers  \n\n11:30 AM - Closing Remarks\n11:35 AM - Networking  Open networking until noon\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/183u4p3z",
+      "slug": "183u4p3z",
+      "title": "Where Crypto is Headed Next: Founder & Exec Panel (Presented by Uniblock & Superteam Canada)",
+      "description": "What will crypto development look like in 12, 24, and 36 months? Uniblock’s CEO Kevin Callahan hosts a panel of leading crypto operators, founders, and executives to unpack their predictions and hot takes - what’s breaking, what’s emerging, and what technical leaders should be planning for now. This session is designed for crypto founders, CTOs, product and engineering teams looking to hear unfiltered perspectives.\n\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    }
+  ]
+}

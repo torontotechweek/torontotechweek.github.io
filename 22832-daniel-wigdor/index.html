@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WIGDOR, D. // 22832-daniel-wigdor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Modern Paper TUI Palette */
+            --desk-bg: #E6E2D8;
+            --paper-screen: #FAF8F3;
+            --paper-chrome: #F1EDE3;
+            --tui-border: #BDB5A4;
+            --tui-rule: #D6CFC0;
+            
+            /* Colored Ink Syntax Palette */
+            --ink-primary: #22252A;
+            --ink-muted: #757168;
+            --ink-blue: #1D6496;
+            --ink-green: #246A46;
+            --ink-rust: #B8522E;
+            --ink-purple: #6A488E;
+            --ink-ochre: #A66E1E;
+
+            /* Standardized Type Scale */
+            --font-mono: 'JetBrains Mono', monospace;
+            --text-lg: 0.92rem;
+            --text-md: 0.65rem;
+            --text-base: 0.61rem;
+            --text-sm: 0.58rem;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--desk-bg);
+            color: var(--ink-primary);
+            font-family: var(--font-mono);
+            font-size: var(--text-base);
+            line-height: 1.45;
+            min-height: 100vh;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            padding: 1.5rem 0.75rem;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* =========================
+           LAYOUT & WINDOW CHROME
+           ========================= */
+        .layout {
+            width: 100%;
+            max-width: 1040px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.25rem;
+        }
+
+        .column {
+            width: 100%;
+            max-width: 332px;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .column.wide {
+            flex: 1;
+            min-width: 0;
+        }
+
+        @media (min-width: 780px) {
+            body {
+                align-items: center;
+                padding: 2.5rem 1.5rem;
+            }
+
+            .layout {
+                flex-direction: row;
+                align-items: flex-start;
+                justify-content: center;
+                gap: 1.5rem;
+            }
+
+            .column.wide {
+                max-width: 660px;
+            }
+        }
+
+        .tui-window {
+            width: 100%;
+            background: var(--paper-screen);
+            border: 1px solid var(--tui-border);
+            border-radius: 14px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 
+                0 2px 6px rgba(34, 37, 42, 0.04),
+                0 14px 28px -8px rgba(34, 37, 42, 0.12);
+        }
+
+        .window-header {
+            background: var(--paper-chrome);
+            border-bottom: 1px solid var(--tui-border);
+            padding: 0.6rem 0.95rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+        }
+
+        .window-controls {
+            display: flex;
+            gap: 0.35rem;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+        }
+
+        .dot-close { background: #E07A5F; }
+        .dot-min   { background: #E9C46A; }
+        .dot-max   { background: #81B29A; }
+
+        .window-title {
+            font-weight: 500;
+            letter-spacing: 0.03em;
+        }
+
+        .tui-canvas {
+            padding: 0.95rem 0.9rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.95rem;
+        }
+
+        .tui-pane {
+            border: 1px solid var(--tui-border);
+            border-radius: 4px;
+            padding: 0.85rem 0.8rem 0.75rem;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+        }
+
+        .pane-title {
+            position: absolute;
+            top: -0.58rem;
+            left: 0.55rem;
+            background: var(--paper-screen);
+            padding: 0 0.35rem;
+            font-size: var(--text-base);
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.04em;
+            white-space: nowrap;
+        }
+
+        /* =========================
+           STANDARDIZED CONTENT RULES
+           ========================= */
+
+        /* Rule 1: Bullets are ONLY for compact inline/wrapped keyword tags */
+        .tag-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.3rem 0.65rem;
+        }
+
+        .tag-item {
+            display: inline-flex;
+            align-items: baseline;
+            gap: 0.28rem;
+            font-size: var(--text-base);
+            color: var(--ink-primary);
+            line-height: 1.35;
+        }
+
+        .tag-glyph {
+            color: var(--ink-green);
+            user-select: none;
+        }
+
+        /* Rule 2: Structured items use clean vertical stacks + dashed rules (no bullets) */
+        .record-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+
+        .record-list.spacious {
+            gap: 0.95rem;
+        }
+
+        .record-list.compact {
+            gap: 0.45rem;
+        }
+
+        .record-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.22rem;
+            min-width: 0;
+        }
+
+        .record-sep {
+            border: 0;
+            border-top: 1px dashed var(--tui-rule);
+        }
+
+        /* Rule 3: Consistent typography & link tokens across all panes */
+        .record-title {
+            font-size: var(--text-md);
+            font-weight: 700;
+            color: var(--ink-primary);
+            line-height: 1.4;
+        }
+
+        .record-title.sub {
+            font-size: var(--text-base);
+        }
+
+        .record-meta {
+            font-size: var(--text-sm);
+            color: var(--ink-blue);
+            line-height: 1.4;
+        }
+
+        .record-meta em {
+            font-style: italic;
+        }
+
+        .record-body {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            line-height: 1.48;
+        }
+
+        .record-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+            margin-top: 0.05rem;
+        }
+
+        .record-footer.end {
+            justify-content: flex-end;
+        }
+
+        .record-links {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+
+        .record-tag {
+            font-size: var(--text-sm);
+            font-weight: 700;
+            color: var(--ink-ochre);
+            letter-spacing: 0.03em;
+        }
+
+        .action-link {
+            font-size: var(--text-sm);
+            font-weight: 700;
+            color: var(--ink-green);
+            text-decoration: none;
+            letter-spacing: 0.02em;
+            transition: color 0.15s ease;
+        }
+
+        .action-link:hover {
+            color: var(--ink-primary);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        /* Nested Subcategory Block */
+        .sub-section {
+            margin-top: 0.35rem;
+            padding: 0.55rem 0.65rem;
+            background: var(--paper-chrome);
+            border: 1px solid var(--tui-rule);
+            border-radius: 4px;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+        }
+
+        .sub-label {
+            font-size: var(--text-sm);
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.04em;
+        }
+
+        .empty-state {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            font-style: italic;
+        }
+
+        /* Identity Header Block */
+        .identity-grid {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.85rem;
+        }
+
+        .portrait-box {
+            width: 72px;
+            margin-top: 0.14rem;
+            background: var(--paper-chrome);
+            border: 1px solid var(--tui-border);
+            border-radius: 3px;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .portrait-box img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .identity-info {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            min-width: 0;
+        }
+
+        .faculty-name {
+            font-size: var(--text-lg);
+            font-weight: 700;
+            color: var(--ink-primary);
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+        }
+
+        .faculty-role {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            line-height: 1.45;
+        }
+
+        /* TUI Footer Action Bar */
+        .tui-footer {
+            background: var(--paper-chrome);
+            border-top: 1px solid var(--tui-border);
+            display: flex;
+            align-items: stretch;
+            font-size: var(--text-base);
+        }
+
+        .footer-link {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.55rem 0.4rem;
+            text-decoration: none;
+            color: var(--ink-green);
+            font-weight: 700;
+            letter-spacing: 0.03em;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+
+        .footer-link.secondary {
+            color: var(--ink-rust);
+        }
+
+        .footer-link + .footer-link {
+            border-left: 1px solid var(--tui-border);
+        }
+
+        .footer-link:hover {
+            background: var(--ink-primary);
+            color: var(--paper-screen);
+        }
+    </style>
+</head>
+<body>
+
+    <main class="layout">
+
+        <!-- Column 1 -->
+        <div class="column">
+
+            <!-- Window 1: Faculty Profile -->
+            <section class="tui-window" aria-label="Faculty Profile">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">22832-daniel-wigdor</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Identity -->
+                    <div class="tui-pane">
+                        <span class="pane-title">IDENTITY</span>
+                        <div class="identity-grid">
+                            <div class="portrait-box">
+                                <img src="thumbnail.png" alt="Daniel Wigdor">
+                            </div>
+                            <div class="identity-info">
+                                <h1 class="faculty-name">Daniel Wigdor</h1>
+                                <p class="faculty-role">Professor, Faculty of Arts and Science, Department of Computer Science</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pane: Research Areas -->
+                    <div class="tui-pane">
+                        <span class="pane-title">RESEARCH_AREAS</span>
+                        <div class="tag-grid">
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Human-Computer Interaction</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Haptic Feedback Systems</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Virtual and Augmented Reality</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Human-AI Interaction</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Intelligent User Interfaces</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Ubiquitous and Mobile Computing</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Brain-Computer Interfaces</span></span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <footer class="tui-footer">
+                    <a href="https://discover.research.utoronto.ca/22832-daniel-wigdor" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/22832-daniel-wigdor">
+                        Profile ↗
+                    </a>
+                    <a href="mailto:" class="footer-link secondary" title="">
+                        Contact ↗
+                    </a>
+                </footer>
+
+            </section>
+
+            <!-- Window 2: TTW Events -->
+            <section class="tui-window" aria-label="Toronto Tech Week Events">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">22832-daniel-wigdor</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Related TTW Events -->
+                    <div class="tui-pane">
+                        <span class="pane-title">RELATED_TTW_EVENTS</span>
+                        <div class="record-list">
+                            <article class="record-item">
+                                <span class="record-title">Build with AI: A hands-on lab for product, design, and innovation teams</span>
+                                <p class="record-body">Build with AI: A hands-on lab for product , design, and innovation teams Toronto Tech Week · OCAD Waterfront Campus AI is already changing…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://luma.com/qfew5x5v" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Ship an AI Integration in 2 Hours: React + Apollo + MCP Apps</span>
+                                <p class="record-body">You&#x27;ve built a React app. It has data, logic, and real functionality. Now imagine letting an AI agent actually use it, displaying your UI…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://luma.com/h5d8uvn1" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Krista Kim’s Heart Space at Toronto Tech Week 2026</span>
+                                <p class="record-body">When Worlds Converge: Art, AI &amp; the Future of Human-Centered Innovation. Co‑Hosted by Schulich Office of Innovation &amp; Entrepreneurship, Pursuits Inc. and Demo Room!…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://luma.com/6zzd1jlt" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Building a Generative AI Product</span>
+                                <p class="record-body">Join us at Ideogram&#x27;s Toronto HQ for a founder conversation and live demo exploring the technical challenges behind building generative AI that actually understands…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://luma.com/r5r1znvf" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Games + AI: Good Start Labs Happy Hour</span>
+                                <p class="record-body">Join us for our Good Start Labs x Toronto Tech Week Happy Hour! What is Good Start Labs? Good Start Labs trains and evaluates…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://luma.com/myn8tddo" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- Column 2 -->
+        <div class="column wide">
+
+            <!-- Window 3: Publications -->
+            <section class="tui-window" aria-label="Publications">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">22832-daniel-wigdor</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Recent Publications -->
+                    <div class="tui-pane">
+                        <span class="pane-title">RECENT_PUBLICATIONS</span>
+                        <div id="recent-pub" class="record-list spacious">
+                            <article class="record-item">
+                                <h2 class="record-title">Where Do i &#x27;Add the Egg&#x27;?: Exploring Agency and Ownership in AI Creative Co-Writing Systems</h2>
+                                <div class="record-meta">Carrera, D., Thomas-Mitchell, J., &amp; Wigdor, D. (2026). <em>Conference on Human Factors in Computing Systems Proceedings</em>.</div>
+                                <p class="record-body">AI co-writing systems challenge long held ideals about agency and ownership in the creative process, thereby hindering widespread adoption. To address this, we investigate conceptions of agency and ownership in AI creative co-writing. Drawing on insights…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://doi.org/10.1145/3772318.3791952" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Constella: Supporting Storywriters’ Interconnected Character Creation through LLM-Based Multi-Agents</div>
+                                        <div class="record-meta">Park, S., Park, S., &amp; Lim, Y. (2026). <em>ACM Transactions on Computer-Human Interaction</em>, <em>33</em>(3), 1–56.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">MOST_RELATED</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://doi.org/10.1145/3796234" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1145/3796234" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Thematic analysis</div>
+                                        <div class="record-meta">Clarke, V. &amp; Braun, V. (2016). <em>The Journal of Positive Psychology</em>, <em>12</em>(3), 297–298.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">FOUNDATIONAL</span>
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1080/17439760.2016.1262613" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">The Technology Acceptance Model: 30 Years of TAM</div>
+                                        <div class="record-meta">Davis, F. D. &amp; Granić, A. (2024). <em>Human-computer interaction series</em>.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">NEW_IN_FIELD</span>
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1007/978-3-030-45274-2" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <h2 class="record-title">Investigating Aggregated vs. Sequential Command Recommendation in Graphical User Interfaces</h2>
+                                <div class="record-meta">Lafreniere, B. et al. (2026). <em>Proceedings of the 51st Graphics Interface Conference Gi 2025</em>.</div>
+                                <p class="record-body">Advances in artificial intelligence open the possibility of predicting and recommending sequences of GUI commands to a user. An interesting question raised by this capability is how to present such recommendations to the user – as…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://doi.org/10.1145/3769872.3769883" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">CommunityCommands: command recommendations for software applications</div>
+                                        <div class="record-meta">Matejka, J. et al. (2009). <em>ACM Symposium on User Interface Software and Technology (UIST)</em>, 193–202.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">MOST_RELATED</span>
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1145/1622176.1622214" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Guidelines for Human-AI Interaction</div>
+                                        <div class="record-meta">Amershi, S. et al. (2019). <em>CHI Conference on Human Factors in Computing Systems</em>, 1–13.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">FOUNDATIONAL</span>
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1145/3290605.3300233" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">A survey on large language models for recommendation</div>
+                                        <div class="record-meta">Wu, L. et al. (2024). <em>World Wide Web</em>, <em>27</em>(5), 60.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">NEW_IN_FIELD</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://arxiv.org/pdf/2305.19860" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1007/s11280-024-01291-2" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <h2 class="record-title">Input Technologies and Techniques</h2>
+                                <div class="record-meta">Hinckley, K. &amp; Wigdor, D. (2026). Chapter.</div>
+                                <p class="record-body">The landscape of input technologies and techniques is rapidly evolving, driven by the increasing prevalence of direct-touch input on displays. This chapter explores the shifting dynamics between input and output, emphasizing the integration of various input…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://doi.org/10.1201/9781003401797-8" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">VRSketchIn: Exploring the Design Space of Pen and Tablet Interaction for 3D Sketching in Virtual Reality</div>
+                                        <div class="record-meta">Drey, T. et al. (2020). <em>CHI Conference on Human Factors in Computing Systems</em>, 1–14.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">MOST_RELATED</span>
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1145/3313831.3376628" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">The Computer for the 21st Century</div>
+                                        <div class="record-meta">Weiser, M. (1991). <em>Scientific American</em>, <em>265</em>(3), 94–104.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">FOUNDATIONAL</span>
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1038/scientificamerican0991-94" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">AppAgent: Multimodal Agents as Smartphone Users</div>
+                                        <div class="record-meta">Zhang, C. et al. (2025). <em>CHI Conference on Human Factors in Computing Systems</em>, 1–20.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">NEW_IN_FIELD</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://doi.org/10.1145/3706598.3713600" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1145/3706598.3713600" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

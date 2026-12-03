@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KRISHNAN, R. G. // 33309-rahul-g-krishnan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Modern Paper TUI Palette */
+            --desk-bg: #E6E2D8;
+            --paper-screen: #FAF8F3;
+            --paper-chrome: #F1EDE3;
+            --tui-border: #BDB5A4;
+            --tui-rule: #D6CFC0;
+            
+            /* Colored Ink Syntax Palette */
+            --ink-primary: #22252A;
+            --ink-muted: #757168;
+            --ink-blue: #1D6496;
+            --ink-green: #246A46;
+            --ink-rust: #B8522E;
+            --ink-purple: #6A488E;
+            --ink-ochre: #A66E1E;
+
+            /* Standardized Type Scale */
+            --font-mono: 'JetBrains Mono', monospace;
+            --text-lg: 0.92rem;
+            --text-md: 0.65rem;
+            --text-base: 0.61rem;
+            --text-sm: 0.58rem;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--desk-bg);
+            color: var(--ink-primary);
+            font-family: var(--font-mono);
+            font-size: var(--text-base);
+            line-height: 1.45;
+            min-height: 100vh;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            padding: 1.5rem 0.75rem;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* =========================
+           LAYOUT & WINDOW CHROME
+           ========================= */
+        .layout {
+            width: 100%;
+            max-width: 1040px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.25rem;
+        }
+
+        .column {
+            width: 100%;
+            max-width: 332px;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .column.wide {
+            flex: 1;
+            min-width: 0;
+        }
+
+        @media (min-width: 780px) {
+            body {
+                align-items: center;
+                padding: 2.5rem 1.5rem;
+            }
+
+            .layout {
+                flex-direction: row;
+                align-items: flex-start;
+                justify-content: center;
+                gap: 1.5rem;
+            }
+
+            .column.wide {
+                max-width: 660px;
+            }
+        }
+
+        .tui-window {
+            width: 100%;
+            background: var(--paper-screen);
+            border: 1px solid var(--tui-border);
+            border-radius: 14px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 
+                0 2px 6px rgba(34, 37, 42, 0.04),
+                0 14px 28px -8px rgba(34, 37, 42, 0.12);
+        }
+
+        .window-header {
+            background: var(--paper-chrome);
+            border-bottom: 1px solid var(--tui-border);
+            padding: 0.6rem 0.95rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+        }
+
+        .window-controls {
+            display: flex;
+            gap: 0.35rem;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+        }
+
+        .dot-close { background: #E07A5F; }
+        .dot-min   { background: #E9C46A; }
+        .dot-max   { background: #81B29A; }
+
+        .window-title {
+            font-weight: 500;
+            letter-spacing: 0.03em;
+        }
+
+        .tui-canvas {
+            padding: 0.95rem 0.9rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.95rem;
+        }
+
+        .tui-pane {
+            border: 1px solid var(--tui-border);
+            border-radius: 4px;
+            padding: 0.85rem 0.8rem 0.75rem;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+        }
+
+        .pane-title {
+            position: absolute;
+            top: -0.58rem;
+            left: 0.55rem;
+            background: var(--paper-screen);
+            padding: 0 0.35rem;
+            font-size: var(--text-base);
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.04em;
+            white-space: nowrap;
+        }
+
+        /* =========================
+           STANDARDIZED CONTENT RULES
+           ========================= */
+
+        /* Rule 1: Bullets are ONLY for compact inline/wrapped keyword tags */
+        .tag-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.3rem 0.65rem;
+        }
+
+        .tag-item {
+            display: inline-flex;
+            align-items: baseline;
+            gap: 0.28rem;
+            font-size: var(--text-base);
+            color: var(--ink-primary);
+            line-height: 1.35;
+        }
+
+        .tag-glyph {
+            color: var(--ink-green);
+            user-select: none;
+        }
+
+        /* Rule 2: Structured items use clean vertical stacks + dashed rules (no bullets) */
+        .record-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+
+        .record-list.spacious {
+            gap: 0.95rem;
+        }
+
+        .record-list.compact {
+            gap: 0.45rem;
+        }
+
+        .record-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.22rem;
+            min-width: 0;
+        }
+
+        .record-sep {
+            border: 0;
+            border-top: 1px dashed var(--tui-rule);
+        }
+
+        /* Rule 3: Consistent typography & link tokens across all panes */
+        .record-title {
+            font-size: var(--text-md);
+            font-weight: 700;
+            color: var(--ink-primary);
+            line-height: 1.4;
+        }
+
+        .record-title.sub {
+            font-size: var(--text-base);
+        }
+
+        .record-meta {
+            font-size: var(--text-sm);
+            color: var(--ink-blue);
+            line-height: 1.4;
+        }
+
+        .record-meta em {
+            font-style: italic;
+        }
+
+        .record-body {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            line-height: 1.48;
+        }
+
+        .record-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+            margin-top: 0.05rem;
+        }
+
+        .record-footer.end {
+            justify-content: flex-end;
+        }
+
+        .record-links {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+
+        .record-tag {
+            font-size: var(--text-sm);
+            font-weight: 700;
+            color: var(--ink-ochre);
+            letter-spacing: 0.03em;
+        }
+
+        .action-link {
+            font-size: var(--text-sm);
+            font-weight: 700;
+            color: var(--ink-green);
+            text-decoration: none;
+            letter-spacing: 0.02em;
+            transition: color 0.15s ease;
+        }
+
+        .action-link:hover {
+            color: var(--ink-primary);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        /* Nested Subcategory Block */
+        .sub-section {
+            margin-top: 0.35rem;
+            padding: 0.55rem 0.65rem;
+            background: var(--paper-chrome);
+            border: 1px solid var(--tui-rule);
+            border-radius: 4px;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+        }
+
+        .sub-label {
+            font-size: var(--text-sm);
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.04em;
+        }
+
+        .empty-state {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            font-style: italic;
+        }
+
+        /* Identity Header Block */
+        .identity-grid {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.85rem;
+        }
+
+        .portrait-box {
+            width: 72px;
+            margin-top: 0.14rem;
+            background: var(--paper-chrome);
+            border: 1px solid var(--tui-border);
+            border-radius: 3px;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .portrait-box img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .identity-info {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            min-width: 0;
+        }
+
+        .faculty-name {
+            font-size: var(--text-lg);
+            font-weight: 700;
+            color: var(--ink-primary);
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+        }
+
+        .faculty-role {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            line-height: 1.45;
+        }
+
+        /* TUI Footer Action Bar */
+        .tui-footer {
+            background: var(--paper-chrome);
+            border-top: 1px solid var(--tui-border);
+            display: flex;
+            align-items: stretch;
+            font-size: var(--text-base);
+        }
+
+        .footer-link {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.55rem 0.4rem;
+            text-decoration: none;
+            color: var(--ink-green);
+            font-weight: 700;
+            letter-spacing: 0.03em;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+
+        .footer-link.secondary {
+            color: var(--ink-rust);
+        }
+
+        .footer-link + .footer-link {
+            border-left: 1px solid var(--tui-border);
+        }
+
+        .footer-link:hover {
+            background: var(--ink-primary);
+            color: var(--paper-screen);
+        }
+    </style>
+</head>
+<body>
+
+    <main class="layout">
+
+        <!-- Column 1 -->
+        <div class="column">
+
+            <!-- Window 1: Faculty Profile -->
+            <section class="tui-window" aria-label="Faculty Profile">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">33309-rahul-g-krishnan</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Identity -->
+                    <div class="tui-pane">
+                        <span class="pane-title">IDENTITY</span>
+                        <div class="identity-grid">
+                            <div class="portrait-box">
+                                <img src="thumbnail.png" alt="Rahul G. Krishnan">
+                            </div>
+                            <div class="identity-info">
+                                <h1 class="faculty-name">Rahul G. Krishnan</h1>
+                                <p class="faculty-role">Assistant Professor, Faculty of Arts and Science, Department of Computer Science</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pane: Research Areas -->
+                    <div class="tui-pane">
+                        <span class="pane-title">RESEARCH_AREAS</span>
+                        <div class="tag-grid">
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Clinical Machine Learning</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Medical Image Analysis</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Self-Supervised Learning</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Algorithmic Fairness</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Causal Inference</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Precision Medicine</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Computational Epidemiology</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Multimodal Machine Learning</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Pane: Initiatives -->
+                    <div class="tui-pane">
+                        <span class="pane-title">INITIATIVES</span>
+                        <div class="record-list">
+                            <div class="record-item">
+                                <span class="record-title">Data Sciences Institute (DSI)</span>
+                            </div>
+                            <hr class="record-sep">
+                            <div class="record-item">
+                                <span class="record-title">Schwartz Reisman Institute for Technology and Society (SRI)</span>
+                            </div>
+                            <hr class="record-sep">
+                            <div class="record-item">
+                                <span class="record-title">PRiME (Precision Medicine Initiative)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <footer class="tui-footer">
+                    <a href="https://discover.research.utoronto.ca/33309-rahul-g-krishnan" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/33309-rahul-g-krishnan">
+                        Profile ↗
+                    </a>
+                    <a href="mailto:" class="footer-link secondary" title="">
+                        Contact ↗
+                    </a>
+                </footer>
+
+            </section>
+
+            <!-- Window 2: TTW Events -->
+            <section class="tui-window" aria-label="Toronto Tech Week Events">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">33309-rahul-g-krishnan</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Related TTW Events -->
+                    <div class="tui-pane">
+                        <span class="pane-title">RELATED_TTW_EVENTS</span>
+                        <div class="record-list">
+                            <article class="record-item">
+                                <span class="record-title">Anchored in Innovation: Australia Canada Case Study - Catalyzing Clinical AI</span>
+                                <p class="record-body">What happens when frontline clinical reality meets AI innovation, national leadership, and global collaboration? Anchoram Canada is pleased to host an executive roundtable featuring…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://luma.com/gi9pffc5" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Beyond the Baseline: Women&#x27;s Health x AI</span>
+                                <p class="record-body">About Event Beyond the Baseline: Women’s Health x AI A curated evening spotlighting women founders building at the intersection of health and AI as…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://luma.com/sqjb7cy0" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Built for Her: Women&#x27;s Health, AI &amp; the Future of Care</span>
+                                <p class="record-body">89% of women feel dismissed by their healthcare providers. Half the population. Centuries of data gaps. One question: what happens when AI finally listens?…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://luma.com/ik7e50rf" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">From Pilot to Clinic: Deploying Voice AI in Healthcare (Reliability, Compliance, ROI)</span>
+                                <p class="record-body">Phone calls still run healthcare, but clinics are overwhelmed, patients wait on hold, and front-desk teams burn out. This event brings together entrepreneurs, builders,…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://luma.com/1dvrsejb" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- Column 2 -->
+        <div class="column wide">
+
+            <!-- Window 3: Publications -->
+            <section class="tui-window" aria-label="Publications">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">33309-rahul-g-krishnan</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Recent Publications -->
+                    <div class="tui-pane">
+                        <span class="pane-title">RECENT_PUBLICATIONS</span>
+                        <div id="recent-pub" class="record-list spacious">
+                            <article class="record-item">
+                                <h2 class="record-title">Seeing the forest through the traits: a four-dimensional framework for modeling and measuring latent user traits</h2>
+                                <div class="record-meta">Yanez, F. et al. (2026). <em>User Modeling and User Adapted Interaction</em>, <em>36</em>(4).</div>
+                                <p class="record-body">Understanding latent user traits is critical for designing adaptive systems that personalize effectively and responsibly. However, most existing methods rely on lengthy psychometric instruments or focus narrowly on observable behaviors, limiting their scalability and psychological depth.…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://doi.org/10.1007/s11257-026-09453-9" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Towards user psychological profile</div>
+                                        <div class="record-meta">Nunes, M. A. S. N., Cerri, S. A., &amp; Blanc, N. (2008). Monograph / Archive.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">MOST_RELATED</span>
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://openalex.org/W1660692540" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">A Mathematical Theory of Communication</div>
+                                        <div class="record-meta">Shannon, C. E. (1948). <em>Bell System Technical Journal</em>, <em>27</em>(3), 379–423.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">FOUNDATIONAL</span>
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1002/j.1538-7305.1948.tb01338.x" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">A survey on large language models for recommendation</div>
+                                        <div class="record-meta">Wu, L. et al. (2024). <em>World Wide Web</em>, <em>27</em>(5), 60.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">NEW_IN_FIELD</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://arxiv.org/pdf/2305.19860" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1007/s11280-024-01291-2" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <h2 class="record-title">Development and silent trial of DynaMELD, a Dynamic Model of End-Stage Liver Disease for personalized waitlist prioritization</h2>
+                                <div class="record-meta">Cooper, M. J. et al. (2026). <em>EClinicalMedicine</em>, 104287.</div>
+                                <p class="record-body">Background While the current prioritization system (MELD 3.0) improved waitlist mortality prediction, equity gaps persist, particularly for patients with cholestatic liver diseases whose clinical trajectories are poorly captured by static lab values. The sex disparity, while…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://doi.org/10.1016/j.eclinm.2026.104287" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Prioritization of patients with liver cancer within the MELD system</div>
+                                        <div class="record-meta">Roberts, J. P. (2002). <em>Liver Transplantation</em>, <em>8</em>(4), 329–330.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">MOST_RELATED</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1053/jlts.2002.32622" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1053/jlts.2002.32622" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">A Unified Approach to Interpreting Model Predictions</div>
+                                        <div class="record-meta">Lundberg, S. &amp; Lee, S. (2017). <em>neural information processing systems</em>, <em>30</em>.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">FOUNDATIONAL</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://proceedings.neurips.cc/paper_files/paper/2017/hash/8a20a8621978632d76c43dfd28b67767-Abstract.html" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.48550/arxiv.1705.07874" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Toward expert-level medical question answering with large language models</div>
+                                        <div class="record-meta">Singhal, K. et al. (2025). <em>Nature Medicine</em>, <em>31</em>(3), 943–950.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">NEW_IN_FIELD</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://www.nature.com/articles/s41591-024-03423-7.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1038/s41591-024-03423-7" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <h2 class="record-title">Multidimensional social exposure clusters and incident multimorbidity in a population-based cohort</h2>
+                                <div class="record-meta">Giesinger, I. et al. (2026). <em>American Journal of Epidemiology</em>, <em>195</em>(11), 2937–2949.</div>
+                                <p class="record-body">Multimorbidity follows a strong social gradient, yet how the co-occurrence of social determinants shapes risk remains poorly understood. Most research examines individual determinants in isolation, potentially obscuring socially patterned subgroups relevant to multimorbidity risk. This study…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://doi.org/10.1093/aje/kwag172" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Social determinants of multimorbidity patterns: A systematic review</div>
+                                        <div class="record-meta">Álvarez‐Gálvez, J. et al. (2023). <em>Frontiers in Public Health</em>, <em>11</em>, 1081518.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">MOST_RELATED</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://www.frontiersin.org/articles/10.3389/fpubh.2023.1081518/pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.3389/fpubh.2023.1081518" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Global, regional, and national incidence, prevalence, and years lived with disability for 328 diseases and injuries for 195 countries, 1990–2016: a systematic analysis for the Global Burden of Disease Study 2016</div>
+                                        <div class="record-meta">Vos, T. et al. (2017). <em>The Lancet</em>, <em>390</em>(10100), 1211–1259.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">FOUNDATIONAL</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://www.thelancet.com/article/S0140673617321542/pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1016/s0140-6736(17)32154-2" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">The Burden of Chronic Disease</div>
+                                        <div class="record-meta">Hacker, K. A. (2024). <em>Mayo Clinic Proceedings Innovations Quality &amp; Outcomes</em>, <em>8</em>(1), 112–119.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">NEW_IN_FIELD</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://www.mcpiqojournal.org/article/S2542454823000577/pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1016/j.mayocpiqo.2023.08.005" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

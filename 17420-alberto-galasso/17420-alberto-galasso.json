@@ -1,0 +1,4157 @@
+{
+  "lastName": "Galasso",
+  "addresses": [
+    {
+      "countryCode": "CA",
+      "singleLineFormat": "University of Toronto, Joseph L. Rotman School of Management, 105 St George Street, Toronto, ON, M5S 3E6, Canada",
+      "organisation": "University of Toronto",
+      "subOrganisation": "Joseph L. Rotman School of Management",
+      "streetAddress": "105 St George Street",
+      "city": "Toronto",
+      "state": "ON",
+      "zipCode": "M5S 3E6",
+      "country": "Canada"
+    }
+  ],
+  "personalWebsites": [
+    {
+      "typeDisplayName": "Personal",
+      "label": "Personal",
+      "url": "https://sites.google.com/view/albertogalassoswebpage/home"
+    }
+  ],
+  "tabSummaryAbout": {
+    "value": "<p>Alberto Galasso is a Professor of Strategic Management at the University of Toronto, where he holds the Anthony S. Fell Chair in New Technologies and Commercialization. He is Research Associate at the National Bureau of Economic Research (NBER) and Research Fellow at the Centre for Economic Policy Research (CEPR).</p>\n<p>&#160;</p>\n<p>He serves as co-editor for the Journal of Economics and Management Strategy, as associate editor for the Journal of Industrial Economics and the International Journal of Industrial Organization, and as member of the editorial board for the Strategic Management Journal.</p>\n<p>&#160;</p>\n<p>His research agenda focuses on the determinants of innovative activity, the management of innovation and the functioning of markets for technology.</p>\n<p><br /><br />Media availability: TV, Radio, Print/Online</p>",
+    "htmlStripped": "Alberto Galasso is a Professor of Strategic Management at the University of Toronto, where he holds the Anthony S. Fell Chair in New Technologies and Commercialization. He is Research Associate at the National Bureau of Economic Research (NBER) and Research Fellow at the Centre for Economic Policy Research (CEPR).\n&nbsp;\nHe serves as co-editor for the Journal of Economics and Management Strategy, as associate editor for the Journal of Industrial Economics and the International Journal of Industrial Organization, and as member of the editorial board for the Strategic Management Journal.\n&nbsp;\nHis research agenda focuses on the determinants of innovative activity, the management of innovation and the functioning of markets for technology.\nMedia availability: TV, Radio, Print/Online"
+  },
+  "languageCompetencies": [
+    {
+      "canPeerReview": false,
+      "canRead": false,
+      "canSpeak": false,
+      "canUnderstandSpoken": false,
+      "canWrite": false,
+      "code": "ita",
+      "displayName": "Italian"
+    },
+    {
+      "canPeerReview": false,
+      "canRead": false,
+      "canSpeak": false,
+      "canUnderstandSpoken": false,
+      "canWrite": false,
+      "code": "eng",
+      "displayName": "English"
+    }
+  ],
+  "customFilterThree": [
+    "Media enquiries",
+    "Industry Projects",
+    "Masters Research or PhD student supervision"
+  ],
+  "degrees": [
+    {
+      "institution": {
+        "countryCode": "GB",
+        "singleLineFormat": "London School of Economics and Political Science, London, United Kingdom",
+        "organisation": "London School of Economics and Political Science",
+        "city": "London",
+        "country": "United Kingdom"
+      },
+      "name": "PhD in Economics"
+    },
+    {
+      "institution": {
+        "countryCode": "BE",
+        "singleLineFormat": "Université Catholique de Louvain, Louvain-la-Neuve, Belgium",
+        "organisation": "Université Catholique de Louvain",
+        "city": "Louvain-la-Neuve",
+        "country": "Belgium"
+      },
+      "name": "MA in Economics"
+    },
+    {
+      "institution": {
+        "countryCode": "IT",
+        "singleLineFormat": "Universita degli Studi di Udine, Italy",
+        "organisation": "Universita degli Studi di Udine",
+        "country": "Italy"
+      },
+      "name": "BA in Economics and Management"
+    }
+  ],
+  "phoneNumbers": [
+    {
+      "typeDisplayName": "Work",
+      "number": "416-946-0287"
+    }
+  ],
+  "academicAppointments": [
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "position": "Professor of Strategic Management",
+      "startDate": {
+        "year": 2019,
+        "dateTime": "2019-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2018,
+        "dateTime": "2018-01-01T00:00:00-06:00"
+      },
+      "position": "Associate Professor of Management",
+      "startDate": {
+        "year": 2013,
+        "dateTime": "2013-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Massachusetts Institute of Technology, Cambridge, United States",
+        "organisation": "Massachusetts Institute of Technology",
+        "city": "Cambridge",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 2015,
+        "dateTime": "2015-01-01T00:00:00-06:00"
+      },
+      "position": "Visiting Scholar",
+      "startDate": {
+        "year": 2014,
+        "dateTime": "2014-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2013,
+        "dateTime": "2013-01-01T00:00:00-06:00"
+      },
+      "position": "Assistant Professor of Management",
+      "startDate": {
+        "year": 2007,
+        "dateTime": "2007-01-01T00:00:00-06:00"
+      }
+    }
+  ],
+  "discoveryId": "17420",
+  "emailAddress": {
+    "address": "a.galasso@utoronto.ca"
+  },
+  "explicitGroupMemberships": [
+    81,
+    291,
+    573
+  ],
+  "firstNameLastName": "Alberto Galasso",
+  "equipmentLinkTypes": [],
+  "objectId": 17420,
+  "updatedWhen": "2026-11-28T04:29:29.5387440-06:00",
+  "tabSummaryGrants": {
+    "value": "<p>Please visit Alberto Galasso's personal web page to access the latest research: &#160;https://sites.google.com/view/albertogalassoswebpage/home</p>",
+    "htmlStripped": "Please visit Alberto Galasso's personal web page to access the latest research: &nbsp;https://sites.google.com/view/albertogalassoswebpage/home"
+  },
+  "elementsUserProfileUrl": "https://utoronto.elements.symplectic.org/userprofile.html?uid=17420",
+  "hasThumbnail": true,
+  "discoveryUrlId": "17420-alberto-galasso",
+  "initials": "A",
+  "customFilterTwo": [
+    "Business policy",
+    "Competitiveness and innovation",
+    "Economics",
+    "Economics and business administration",
+    "Economics of innovation and technical change",
+    "Entrepreneurship",
+    "Intellectual property law",
+    "Management and trade",
+    "Critical studies of technology"
+  ],
+  "orcid": {
+    "value": "0000-0003-4718-7514",
+    "uri": "https://orcid.org/0000-0003-4718-7514"
+  },
+  "positions": [
+    {
+      "position": "Professor",
+      "department": "Joseph L. Rotman School of Management",
+      "fromInstitutionalAppointment": false
+    }
+  ],
+  "groupLinkTypes": [],
+  "otherEmailAddresses": [
+    {
+      "address": "alberto.galasso@rotman.utoronto.ca"
+    }
+  ],
+  "categoriesWithLinkedFavourites": {
+    "grants": false,
+    "professionalActivities": false,
+    "publications": false,
+    "teachingActivities": false,
+    "impact": false,
+    "projects": false,
+    "groups": false
+  },
+  "tags": [
+    "Economics of Innovation",
+    "Intellectual Property Rights",
+    "Law and Economics",
+    "Innovation Policy",
+    "Product Liability",
+    "Industrial Organization",
+    "Strategic Management"
+  ],
+  "labels": [
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Media enquiries"
+    },
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Industry Projects"
+    },
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Masters Research or PhD student supervision"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Business policy"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Competitiveness and innovation"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Economics"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Economics and business administration"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Economics of innovation and technical change"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Entrepreneurship"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Intellectual property law"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Management and trade"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Critical studies of technology"
+    }
+  ],
+  "firstName": "Alberto",
+  "groupMemberships": [
+    81,
+    560,
+    291,
+    573
+  ],
+  "showAISummarisationButton": true,
+  "hasCollaborationData": true,
+  "collaborators": [],
+  "publications": [
+    {
+      "authors": [
+        {
+          "nameShortFormat": "McGahan A",
+          "firstNameLastName": "Anita McGahan",
+          "fullName": "Anita McGahan",
+          "resolvedUser": {
+            "objectId": 17372,
+            "discoveryId": "17372",
+            "discoveryUrlId": "17372-anita-mcgahan"
+          }
+        },
+        {
+          "nameShortFormat": "Luo H",
+          "firstNameLastName": "Hong Luo",
+          "fullName": "Hong Luo"
+        },
+        {
+          "nameShortFormat": "Chandra K",
+          "firstNameLastName": "Kevin Chandra",
+          "fullName": "Kevin Chandra"
+        },
+        {
+          "nameShortFormat": "Cunningham C",
+          "firstNameLastName": "Colleen Cunningham",
+          "fullName": "Colleen Cunningham"
+        },
+        {
+          "nameShortFormat": "Park M",
+          "firstNameLastName": "Michael Park",
+          "fullName": "Michael Park"
+        },
+        {
+          "nameShortFormat": "Tang S",
+          "firstNameLastName": "Shirley Tang",
+          "fullName": "Shirley Tang"
+        },
+        {
+          "nameShortFormat": "Zhu Y",
+          "firstNameLastName": "Yiying Zhu",
+          "fullName": "Yiying Zhu"
+        },
+        {
+          "nameShortFormat": "BELENZON S",
+          "firstNameLastName": "SHARON BELENZON",
+          "fullName": "SHARON BELENZON"
+        },
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "Alberto Galasso",
+          "fullName": "Alberto Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Ge Z",
+          "firstNameLastName": "Zhen Ge",
+          "fullName": "Zhen Ge"
+        },
+        {
+          "nameShortFormat": "Kao J",
+          "firstNameLastName": "Jennifer Kao",
+          "fullName": "Jennifer Kao"
+        },
+        {
+          "nameShortFormat": "Lee H",
+          "firstNameLastName": "Honggi Lee",
+          "fullName": "Honggi Lee"
+        },
+        {
+          "nameShortFormat": "McLaughlin P",
+          "firstNameLastName": "Patrick McLaughlin",
+          "fullName": "Patrick McLaughlin"
+        },
+        {
+          "nameShortFormat": "Wu S",
+          "firstNameLastName": "Shuping Wu",
+          "fullName": "Shuping Wu"
+        }
+      ],
+      "doi": "10.5465/amproc.2026.14413symposium",
+      "issn": "0065-0668",
+      "issue": "1",
+      "journal": "Academy of Management Proceedings",
+      "publicationDate": {
+        "year": 2026,
+        "month": 7,
+        "dateTime": "2026-07-01T00:00:00-05:00"
+      },
+      "publisher": "Academy of Management",
+      "volume": "2026",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2026,
+        "month": 7,
+        "day": 1,
+        "dateTime": "2026-07-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 2343093,
+      "discoveryId": "2343093",
+      "discoveryUrlId": "2343093",
+      "linkedObjectIds": {
+        "users": [
+          17372,
+          17420
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T04:04:47.7138768-06:00",
+      "title": "Safety, Scrutiny, and Substitution: Innovation Under Transparency and Liability",
+      "openalex_related": {
+        "seed_id": "https://openalex.org/W7169623640",
+        "most_related": {
+          "id": "https://openalex.org/W2215162643",
+          "doi": "https://doi.org/10.2139/ssrn.2743136",
+          "title": "Towards Innovation Democracy? Participation, Responsibility and Precaution in Innovation Governance.",
+          "publication_year": 2016,
+          "authors": [
+            "Andy Stirling"
+          ],
+          "authors_count": 1,
+          "journal": "SSRN Electronic Journal",
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null,
+          "oa_url": "http://sro.sussex.ac.uk/39718/1/Innovation-Democracy.pdf",
+          "cited_by_count": 98,
+          "primary_topic": "Innovation, Technology, and Society",
+          "abstract": null
+        },
+        "foundational": null,
+        "new_in_field": {
+          "id": "https://openalex.org/W4392295937",
+          "doi": "https://doi.org/10.1257/aer.20221215",
+          "title": "Does the Squeaky Wheel Get More Grease? The Direct and Indirect Effects of Citizen Participation on Environmental Governance in China",
+          "publication_year": 2024,
+          "authors": [
+            "Mark T Buntaine",
+            "Michael Greenstone",
+            "Guojun He",
+            "Mengdi Liu",
+            "Shaoda Wang"
+          ],
+          "authors_count": 6,
+          "journal": "American Economic Review",
+          "volume": "114",
+          "issue": "3",
+          "first_page": "815",
+          "last_page": "850",
+          "oa_url": "https://escholarship.org/content/qt07z5f6n6/qt07z5f6n6.pdf?t=smza6k",
+          "cited_by_count": 264,
+          "primary_topic": "Regulation and Compliance Studies",
+          "abstract": "We conducted a nationwide field experiment in China to evaluate the direct and indirect impacts of assigning firms to public or private citizen appeals when they violate pollution standards. There are three main findings. First, public appeals to the regulator through social media substantially reduce violations and pollution emissions, while private appeals cause more modest environmental improvements. Second, public appeals…"
+        }
+      }
+    },
+    {
+      "abstract": "We study the impact of product liability litigation on new product introductions by leading medical device firms. We find that the defendant firms, and other firms to a lesser extent, reduce their propensity to introduce new products in the litigated product categories during litigation years. We also show that changes to safety regulation influence the likelihood of litigation. Lastly, we show that the potential welfare loss due to litigation appears relatively contained: The decline in new product introductions is not permanent, it does not spill over beyond the litigated categories, and litigation induces firms to develop safer devices. (JEL D83, K13, L64, O31, O34)",
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Luo H",
+          "firstNameLastName": "H Luo",
+          "fullName": "H Luo",
+          "resolvedUser": {
+            "objectId": 63817,
+            "discoveryId": "63817",
+            "discoveryUrlId": "63817-hong-luo"
+          }
+        }
+      ],
+      "doi": "10.1257/MIC.20240255",
+      "issn": "1945-7669",
+      "issue": "3",
+      "journal": "American Economic Journal Microeconomics",
+      "pagination": "481-513",
+      "publicationDate": {
+        "year": 2026,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2026-01-01T00:00:00-06:00"
+      },
+      "volume": "18",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2026,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2026-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 1109397,
+      "discoveryId": "1109397",
+      "discoveryUrlId": "1109397",
+      "linkedObjectIds": {
+        "users": [
+          63817,
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economic theory"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:43:40.2642424-06:00",
+      "title": "Product Liability Litigation and Innovation: Evidence from Medical Devices",
+      "openalex_related": {
+        "seed_id": "https://openalex.org/W4392708838",
+        "most_related": {
+          "id": "https://openalex.org/W7225083658",
+          "doi": "https://doi.org/10.3386/w35966",
+          "title": "Public R&D and the Automation of Manufacturing: Evidence from the Space Race",
+          "publication_year": 2026,
+          "authors": [
+            "Apoorva Babbar",
+            "Shawn Kantor",
+            "Alexander Whalley",
+            "Jingyuan Zeng"
+          ],
+          "authors_count": 4,
+          "journal": "National Bureau of Economic Research",
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null,
+          "oa_url": "https://doi.org/10.3386/w35966",
+          "cited_by_count": 0,
+          "primary_topic": "Innovation Policy and R&D",
+          "abstract": "This paper examines how public research and development shaped the direction of technological change during the Cold War-era Space Race and its consequences for US manufacturing. While prior research has documented the effects of public R&D on innovation and economic growth, less is known about whether mission-oriented public investment directed innovation toward automation and how this affected labor markets. We…"
+        },
+        "foundational": {
+          "id": "https://openalex.org/W2577227262",
+          "doi": "https://doi.org/10.1515/9781400829828",
+          "title": "Mostly Harmless Econometrics: An Empiricist's Companion",
+          "publication_year": 2008,
+          "authors": [
+            "Joshua D. Angrist",
+            "Jörn‐Steffen Pischke"
+          ],
+          "authors_count": 2,
+          "journal": "Princeton University Press eBooks",
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null,
+          "oa_url": null,
+          "cited_by_count": 20290,
+          "primary_topic": "Advanced Causal Inference Techniques",
+          "abstract": "The core methods in today's econometric toolkit are linear regression for statistical control, instrumental variables methods for the analysis of natural experiments, and differences-in-differences methods that exploit policy changes. In the modern experimentalist paradigm, these techniques address clear causal questions such as: Do smaller classes increase learning? Should wife batterers be arrested? How much does education raise wages? Mostly Harmless…"
+        },
+        "new_in_field": {
+          "id": "https://openalex.org/W4405131493",
+          "doi": "https://doi.org/10.1007/978-3-031-73545-5_98",
+          "title": "The Cases Where the Judge’s Ruling Act as an Execution Order",
+          "publication_year": 2024,
+          "authors": [
+            "Ahmed Awad Al-Bnian",
+            "Omar Almakhzoumi"
+          ],
+          "authors_count": 2,
+          "journal": "Studies in systems, decision and control",
+          "volume": null,
+          "issue": null,
+          "first_page": "1085",
+          "last_page": "1094",
+          "oa_url": null,
+          "cited_by_count": 142,
+          "primary_topic": "Legal principles and applications",
+          "abstract": null
+        }
+      }
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        }
+      ],
+      "doi": "10.1086/734321",
+      "issn": "0022-2186",
+      "issue": "4",
+      "journal": "Journal of Law and Economics",
+      "pagination": "805-843",
+      "publicationDate": {
+        "year": 2025,
+        "month": 11,
+        "day": 1,
+        "dateTime": "2025-11-01T00:00:00-05:00"
+      },
+      "volume": "68",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2025,
+        "month": 11,
+        "day": 1,
+        "dateTime": "2025-11-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 1109396,
+      "discoveryId": "1109396",
+      "discoveryUrlId": "1109396",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "value": "copyright"
+        },
+        {
+          "value": "music"
+        },
+        {
+          "value": "litigation"
+        },
+        {
+          "value": "courts"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Law"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:43:40.2642424-06:00",
+      "title": "The “Blurred Lines” of Copyright Infringement",
+      "openalex_related": {
+        "seed_id": "https://openalex.org/W7104278364",
+        "most_related": {
+          "id": "https://openalex.org/W4239409549",
+          "doi": "https://doi.org/10.2307/3480618",
+          "title": "An Improved Framework for Music Plagiarism Litigation",
+          "publication_year": 1988,
+          "authors": [
+            "Aaron Keyt"
+          ],
+          "authors_count": 1,
+          "journal": "California Law Review",
+          "volume": "76",
+          "issue": "2",
+          "first_page": "421",
+          "last_page": "421",
+          "oa_url": "https://doi.org/10.15779/z380446",
+          "cited_by_count": 31,
+          "primary_topic": "Intellectual Property Law",
+          "abstract": "This Comment examines existing and suggested criteria for distinguishing legitimate creative uses of copyrighted musical material from illegitimate use It argues that current copyright law fails to take into account both modern theoretical insights into the nature of musical compositions and the social context in which composers create. Abstract tests for \"infringement\" should be replaced with fact-specific inquiries into market…"
+        },
+        "foundational": {
+          "id": "https://openalex.org/W3125057276",
+          "doi": "https://doi.org/10.1198/jasa.2009.ap08746",
+          "title": "Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California’s Tobacco Control Program",
+          "publication_year": 2010,
+          "authors": [
+            "Alberto Abadie",
+            "Alexis Diamond",
+            "Jens Hainmueller"
+          ],
+          "authors_count": 3,
+          "journal": "Journal of the American Statistical Association",
+          "volume": "105",
+          "issue": "490",
+          "first_page": "493",
+          "last_page": "505",
+          "oa_url": "http://hdl.handle.net/1721.1/59447",
+          "cited_by_count": 7102,
+          "primary_topic": "Advanced Causal Inference Techniques",
+          "abstract": "Building on an idea in Abadie and Gardeazabal (2003), this article investigates the application of synthetic control methods to comparative case studies. We discuss the advantages of these methods and apply them to study the effects of Proposition 99, a large-scale tobacco control program that California implemented in 1988. We demonstrate that, following Proposition 99, tobacco consumption fell markedly in…"
+        },
+        "new_in_field": {
+          "id": "https://openalex.org/W4399354518",
+          "doi": "https://doi.org/10.52214/stlr.v25i2.12761",
+          "title": "How Generative AI Turns Copyright Law Upside Down",
+          "publication_year": 2024,
+          "authors": [
+            "Mark A. Lemley"
+          ],
+          "authors_count": 1,
+          "journal": "Science and Technology Law Review",
+          "volume": "25",
+          "issue": "2",
+          "first_page": null,
+          "last_page": null,
+          "oa_url": "https://journals.library.columbia.edu/index.php/stlr/article/download/12761/6285",
+          "cited_by_count": 136,
+          "primary_topic": "Law, AI, and Intellectual Property",
+          "abstract": "While courts are litigating many copyright issues involving generative AI, from who owns AI-generated works to the fair use of training to infringement by AI outputs, the most fundamental changes generative AI will bring to copyright law don’t fit in any of those categories. The new model of creativity, generative AI puts considerable strain on copyright’s two most fundamental legal…"
+        }
+      }
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        }
+      ],
+      "doi": "10.1093/epolic/eiae060",
+      "issn": "0266-4658",
+      "issue": "121",
+      "journal": "Economic Policy Papers on European and Global Issues",
+      "pagination": "221-224",
+      "publicationDate": {
+        "year": 2025,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2025-01-01T00:00:00-06:00"
+      },
+      "volume": "40",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2025,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2025-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 1569877,
+      "discoveryId": "1569877",
+      "discoveryUrlId": "1569877",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economic theory"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:52:26.1396040-06:00",
+      "title": "Alberto Galasso discussion of: AI harm & adoption"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Caoui EH",
+          "firstNameLastName": "El Caoui",
+          "fullName": "El Hadi Caoui",
+          "resolvedUser": {
+            "objectId": 19225,
+            "discoveryId": "19225",
+            "discoveryUrlId": "19225-el-hadi-caoui"
+          }
+        },
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "Alberto Galasso",
+          "fullName": "Alberto Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        }
+      ],
+      "publicationDate": {
+        "year": 2024,
+        "month": 11,
+        "day": 5,
+        "dateTime": "2024-11-05T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2024,
+        "month": 11,
+        "day": 5,
+        "dateTime": "2024-11-05T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 1571960,
+      "discoveryId": "1571960",
+      "discoveryUrlId": "1571960",
+      "linkedObjectIds": {
+        "users": [
+          19225,
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "value": "copyright licensing"
+        },
+        {
+          "value": "ownership fractionalization"
+        },
+        {
+          "value": "music industry"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:52:40.6195964-06:00",
+      "title": "Fractional Ownership and Copyright Licensing: Evidence from the Music Industry"
+    },
+    {
+      "abstract": "Abstract We study the effects of the Medicines Patent Pool (MPP)—an institution that pools patents across geographical markets—on the licensing and adoption of life-saving drugs in low- and middle-income countries. We show the presence of an immediate and large increase in licensing when a patent is included in the MPP. We also show evidence that the pool increases actual entry and volume of sales, but these impacts are much smaller than on licensing, which is due to the geographic bundling of licenses. The paper highlights the potential of pools in promoting diffusion of biomedical innovation in developing countries.",
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Schankerman M",
+          "firstNameLastName": "M Schankerman",
+          "fullName": "M Schankerman"
+        }
+      ],
+      "doi": "10.1162/rest_a_01253",
+      "issn": "0034-6535",
+      "issue": "6",
+      "journal": "Review of Economics and Statistics",
+      "pagination": "1529-1541",
+      "publicationDate": {
+        "year": 2024,
+        "month": 11,
+        "day": 1,
+        "dateTime": "2024-11-01T00:00:00-05:00"
+      },
+      "publicUrl": "http://hdl.handle.net/1807/138340",
+      "volume": "106",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2024,
+        "month": 11,
+        "day": 1,
+        "dateTime": "2024-11-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 534866,
+      "discoveryId": "534866",
+      "discoveryUrlId": "534866",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Health Disparities"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Health Disparities and Racial or Ethnic Minority Health Research"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Social Sciences, Mathematical Methods"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Mathematical Methods In Social Sciences"
+        },
+        {
+          "value": "INNOVATION"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T13:46:32.9761044-06:00",
+      "title": "Licensing Life-Saving Drugs for Developing Countries: Evidence from the Medicines Patent Pool"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "Alberto Galasso",
+          "fullName": "Alberto Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Luo H",
+          "firstNameLastName": "Hong Luo",
+          "fullName": "Hong Luo"
+        }
+      ],
+      "publicationDate": {
+        "year": 2024,
+        "month": 3,
+        "dateTime": "2024-03-01T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2024,
+        "month": 3,
+        "day": 1,
+        "dateTime": "2024-03-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 1109398,
+      "discoveryId": "1109398",
+      "discoveryUrlId": "1109398",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:43:40.2642424-06:00",
+      "title": "Product Liability Litigation and Innovation: Evidence from Medical Devices"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "Alberto Galasso",
+          "fullName": "Alberto Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Luo H",
+          "firstNameLastName": "Hong Luo",
+          "fullName": "Hong Luo"
+        },
+        {
+          "nameShortFormat": "Zhu B",
+          "firstNameLastName": "Brooklynn Zhu",
+          "fullName": "Brooklynn Zhu"
+        }
+      ],
+      "publicationDate": {
+        "year": 2023,
+        "month": 6,
+        "dateTime": "2023-06-01T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2023,
+        "month": 6,
+        "day": 1,
+        "dateTime": "2023-06-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 973872,
+      "discoveryId": "973872",
+      "discoveryUrlId": "973872",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:35:46.3984175-06:00",
+      "title": "Laboratory Safety and Research Productivity"
+    },
+    {
+      "abstract": "Liability laws designed to compensate for harms caused by defective products may also affect innovation. We examine this issue by exploiting a major quasi-exogenous increase in liability risk faced by US suppliers of polymers used to manufacture medical implants. Difference-in-difference analyses show that this surge in suppliers’ liability risk had a large and negative impact on downstream innovation in medical implants, but it had no signifi-cant effect on upstream polymer patenting. Our findings suggest that liability risk can percolate throughout a vertical chain and may have a significant chilling effect on downstream innovation. (JEL K13, L64, L65, O31, O34)",
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Luo H",
+          "firstNameLastName": "H Luo",
+          "fullName": "H Luo",
+          "resolvedUser": {
+            "objectId": 63817,
+            "discoveryId": "63817",
+            "discoveryUrlId": "63817-hong-luo"
+          }
+        }
+      ],
+      "doi": "10.1257/pol.20190757",
+      "issn": "1945-7731",
+      "issue": "2",
+      "journal": "American Economic Journal Economic Policy",
+      "pagination": "366-401",
+      "publicationDate": {
+        "year": 2022,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2022-01-01T00:00:00-06:00"
+      },
+      "publicUrl": "http://hdl.handle.net/1807/138339",
+      "volume": "14",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2022,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2022-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 534869,
+      "discoveryId": "534869",
+      "discoveryUrlId": "534869",
+      "linkedObjectIds": {
+        "users": [
+          17420,
+          63817
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "RESEARCH-AND-DEVELOPMENT"
+        },
+        {
+          "value": "TORT REFORM"
+        },
+        {
+          "value": "IMPACT"
+        },
+        {
+          "value": "STANDARDS"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T12:46:34.5719153-06:00",
+      "title": "When Does Product Liability Risk Chill Innovation? Evidence from Medical Implants†"
+    },
+    {
+      "abstract": "We study the impact of consumers’ risk perception on firm innovation. Our analysis exploits a major surge in the perceived risk of radiation diagnostic devices following extensive media coverage of a set of overradiation accidents involving computed tomography (CT) scanners in late 2009. Using data on radiation diagnostic device patents and Food and Drug Administration (FDA) product clearances, we find that the increased perception of radiation risk spurred the development of new technologies that mitigated such risk and led to a greater number of new products. Using CT scanners as a case study, we provide an in-depth characterization of two different types of risk-mitigating technologies that firms developed after the shock. Firm-level analysis shows that, although firms were similarly responsive in their patenting activities, large incumbents were significantly more responsive than smaller firms in terms of new product introductions, and, in the case of CT scanners, large incumbents were also significantly more responsive in terms of the more radical type of risk-mitigating technologies. We also provide qualitative evidence and describe patterns of equipment usage and upgrade that are consistent with increased risk perception and, consequently, a greater willingness to pay for safety. Overall, our findings suggest that changes in risk perception can be an important driver of innovation, can shape the direction of technological progress, and can impact market structure.\n                  This paper was accepted by Ashish Arora, entrepreneurship and innovation.",
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Luo H",
+          "firstNameLastName": "H Luo",
+          "fullName": "H Luo",
+          "resolvedUser": {
+            "objectId": 63817,
+            "discoveryId": "63817",
+            "discoveryUrlId": "63817-hong-luo"
+          }
+        }
+      ],
+      "doi": "10.1287/mnsc.2020.3634",
+      "issn": "0025-1909",
+      "issue": "5",
+      "journal": "Management Science",
+      "pagination": "3022-3040",
+      "publicationDate": {
+        "year": 2021,
+        "month": 5,
+        "day": 1,
+        "dateTime": "2021-05-01T00:00:00-05:00"
+      },
+      "publicUrl": "http://hdl.handle.net/1807/138327",
+      "volume": "67",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2021,
+        "month": 5,
+        "day": 1,
+        "dateTime": "2021-05-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 452590,
+      "discoveryId": "452590",
+      "discoveryUrlId": "452590",
+      "linkedObjectIds": {
+        "users": [
+          63817,
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Business Systems In Context"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, management, tourism and services"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Bioengineering"
+        },
+        {
+          "schemeDisplayName": "UN Sustainable Development Goals",
+          "value": "9 Industry, Innovation and Infrastructure"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Science & Technology"
+        },
+        {
+          "value": "Technology"
+        },
+        {
+          "value": "Management"
+        },
+        {
+          "value": "Operations Research & Management Science"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "risk perception"
+        },
+        {
+          "value": "innovation"
+        },
+        {
+          "value": "medical devices"
+        },
+        {
+          "value": "liability risk"
+        },
+        {
+          "value": "PRODUCT"
+        },
+        {
+          "value": "DEMAND"
+        },
+        {
+          "value": "DISCONTINUITIES"
+        },
+        {
+          "value": "DIRECTIONS"
+        },
+        {
+          "value": "NECESSITY"
+        },
+        {
+          "value": "PHYSICIAN"
+        },
+        {
+          "value": "RESPONSES"
+        },
+        {
+          "value": "INVENTION"
+        },
+        {
+          "value": "EXPOSURE"
+        },
+        {
+          "value": "product liabilities"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Operations Research"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and computing sciences"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:06:06.8794050-06:00",
+      "title": "Risk-mitigating technologies: The case of radiation diagnostic devices"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "Alberto Galasso",
+          "fullName": "Alberto Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Schankerman M",
+          "firstNameLastName": "Mark Schankerman",
+          "fullName": "Mark Schankerman"
+        }
+      ],
+      "publicationDate": {
+        "year": 2021,
+        "month": 3,
+        "dateTime": "2021-03-01T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2021,
+        "month": 3,
+        "day": 1,
+        "dateTime": "2021-03-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 576137,
+      "discoveryId": "576137",
+      "discoveryUrlId": "576137",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:16:28.1691478-06:00",
+      "title": "Licensing Life-Saving Drugs for Developing Countries: Evidence from the Medicines Patent Pool"
+    },
+    {
+      "abstract": "This paper exploits the introduction of the first regularized patent system, which appeared in the Venetian Republic in 1474, to examine the factors shaping inventors’ propensity to use a new form of intellectual property. We combine detailed information on craft guilds and patents in Renaissance Venice and show a negative association between patenting activity and guild statutory norms that strongly restricted entry and price competition. Our analysis shows that the heterogeneity in patenting activity documented by the industrial organization literature is not a special feature of modern technologies, but is rather a persistent phenomenon affected by market power.",
+      "authors": [
+        {
+          "nameShortFormat": "Comino S",
+          "firstNameLastName": "S Comino",
+          "fullName": "S Comino"
+        },
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Graziano C",
+          "firstNameLastName": "C Graziano",
+          "fullName": "C Graziano"
+        }
+      ],
+      "doi": "10.1111/joie.12223",
+      "issn": "0022-1821",
+      "issue": "2",
+      "journal": "Journal of Industrial Economics",
+      "pagination": "226-269",
+      "publicationDate": {
+        "year": 2020,
+        "month": 6,
+        "day": 1,
+        "dateTime": "2020-06-01T00:00:00-05:00"
+      },
+      "volume": "68",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2020,
+        "month": 6,
+        "day": 1,
+        "dateTime": "2020-06-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 293900,
+      "discoveryId": "293900",
+      "discoveryUrlId": "293900",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economic theory"
+        },
+        {
+          "schemeDisplayName": "UN Sustainable Development Goals",
+          "value": "9 Industry, Innovation and Infrastructure"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Business, Finance"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "TECHNICAL KNOWLEDGE"
+        },
+        {
+          "value": "PROPERTY-RIGHTS"
+        },
+        {
+          "value": "INNOVATION"
+        },
+        {
+          "value": "COMPETITION"
+        },
+        {
+          "value": "TECHNOLOGY"
+        },
+        {
+          "value": "POISSON"
+        },
+        {
+          "value": "GROWTH"
+        },
+        {
+          "value": "GUILDS"
+        },
+        {
+          "value": "IMPACT"
+        },
+        {
+          "value": "RISE"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economic Theory"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T18:29:39.6421099-06:00",
+      "title": "Market Power and Patent Strategies: Evidence from Renaissance Venice"
+    },
+    {
+      "abstract": "This paper compares the performance of a variety of innovation policy instruments when the government cannot commit to transfer cash rewards to an innovator and has the option to divert resources to alternative investments. In a dynamic environment in which government’s investment opportunities evolve stochastically, we provide conditions under which the optimal mechanism is a price regulation system where the inventor owns intellectual property and receives a cash transfer when price equals marginal cost. We illustrate how a dynamic complementarity between cash rewards and intellectual property may arises when the government’s budget is limited and monopoly distortions are not too severe. We discuss how other forms of complementarity between cash transfers and intellectual property may emerge, with patent rights serving as a discipline device that ensures the payment of the reward.",
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        }
+      ],
+      "doi": "10.1016/j.jebo.2019.11.027",
+      "issn": "0167-2681",
+      "journal": "Journal of Economic Behavior and Organization",
+      "pagination": "397-411",
+      "publicationDate": {
+        "year": 2020,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2020-01-01T00:00:00-06:00"
+      },
+      "volume": "169",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2020,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2020-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 293901,
+      "discoveryId": "293901",
+      "discoveryUrlId": "293901",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Intellectual property"
+        },
+        {
+          "value": "Patents"
+        },
+        {
+          "value": "Prizes"
+        },
+        {
+          "value": "Innovation"
+        },
+        {
+          "value": "R&D"
+        },
+        {
+          "value": "FISCAL RULES"
+        },
+        {
+          "value": "INCENTIVES"
+        },
+        {
+          "value": "DISCRETION"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economic Theory"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:52:34.8140502-06:00",
+      "title": "Rewards versus intellectual property rights when commitment is limited"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Ziedonis RH",
+          "firstNameLastName": "Rosemarie Ziedonis",
+          "fullName": "Rosemarie H Ziedonis"
+        },
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "Alberto Galasso",
+          "fullName": "Alberto Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        }
+      ],
+      "doi": "10.4337/9781789903997.00062",
+      "parentTitle": "Research Handbook on the Economics of Intellectual Property Law",
+      "publicationDate": {
+        "year": 2019,
+        "month": 8,
+        "day": 30,
+        "dateTime": "2019-08-30T00:00:00-05:00"
+      },
+      "publisher": "Edward Elgar Publishing",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2019,
+        "month": 8,
+        "day": 30,
+        "dateTime": "2019-08-30T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 443839,
+      "discoveryId": "443839",
+      "discoveryUrlId": "443839",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Law"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Government & Law"
+        },
+        {
+          "value": "INTELLECTUAL PROPERTY"
+        },
+        {
+          "value": "VERTICAL INTEGRATION"
+        },
+        {
+          "value": "PERFORMANCE"
+        },
+        {
+          "value": "TECHNOLOGY"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:05:21.6912704-06:00",
+      "title": "Patent rights and innovation: evidence from the semiconductor industry"
+    },
+    {
+      "abstract": "The past decade has witnessed a resurgence in innovation awards, in particular of grand innovation prizes (GIPs) which are rewards to innovators developing technologies reaching performance goals and requiring breakthrough solutions. GIPs typically do not preclude the winner also obtaining patent rights. This is in stark contrast with mainstream economics of innovation theories where prizes and patents are substitute ways to generate revenue and encourage innovation. Building on the management of innovation literature which stresses the difficulty to specify ex-ante all the technical features of the winning technologies, we develop a model in which innovative effort is multi-dimensional and only a subset of innovation tasks can be measured and contracted upon. We show that in this environment patent rights and cash rewards are complements, and that GIPs are often preferable to patent races or prizes requiring technologies to be placed in the public domain. Moreover, our model uncovers a tendency for patent races to encourage speed of discovery over quality of innovation, which can be corrected by GIPs. We explore robustness to endogenous entry, costly public funds, and incomplete information by GIP organizers on the surplus created by the technology.",
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Mitchell M",
+          "firstNameLastName": "M Mitchell",
+          "fullName": "M Mitchell",
+          "resolvedUser": {
+            "objectId": 17427,
+            "discoveryId": "17427",
+            "discoveryUrlId": "17427-matthew-mitchell"
+          }
+        },
+        {
+          "nameShortFormat": "Virag G",
+          "firstNameLastName": "G Virag",
+          "fullName": "G Virag",
+          "resolvedUser": {
+            "objectId": 23810,
+            "discoveryId": "23810",
+            "discoveryUrlId": "23810-gabor-virag"
+          }
+        }
+      ],
+      "doi": "10.1016/j.respol.2017.11.009",
+      "issn": "0048-7333",
+      "issue": "2",
+      "journal": "Research Policy",
+      "pagination": "343-362",
+      "publicationDate": {
+        "year": 2018,
+        "month": 3,
+        "day": 1,
+        "dateTime": "2018-03-01T00:00:00-06:00"
+      },
+      "publicUrl": "http://hdl.handle.net/1807/138330",
+      "volume": "47",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2018,
+        "month": 3,
+        "day": 1,
+        "dateTime": "2018-03-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 137165,
+      "discoveryId": "137165",
+      "discoveryUrlId": "137165",
+      "linkedObjectIds": {
+        "users": [
+          17420,
+          17427,
+          23810
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "UN Sustainable Development Goals",
+          "value": "9 Industry, Innovation and Infrastructure"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Management"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Patents"
+        },
+        {
+          "value": "Innovation"
+        },
+        {
+          "value": "Grand innovation prizes"
+        },
+        {
+          "value": "RANK-ORDER TOURNAMENTS"
+        },
+        {
+          "value": "CUMULATIVE INNOVATION"
+        },
+        {
+          "value": "PATENT BUYOUTS"
+        },
+        {
+          "value": "INCENTIVES"
+        },
+        {
+          "value": "CONTRACTS"
+        },
+        {
+          "value": "DESIGN"
+        },
+        {
+          "value": "MULTITASKING"
+        },
+        {
+          "value": "DISCLOSURE"
+        },
+        {
+          "value": "CONTESTS"
+        },
+        {
+          "value": "PAY"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Business and Management"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Marketing"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Science Studies"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Strategy, management and organisational behaviour"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:27:24.7614449-06:00",
+      "title": "A theory of grand innovation prizes"
+    },
+    {
+      "abstract": "Abstract We study the causal impact of patent invalidation on subsequent innovation and exit by patent holders. The analysis uses patent litigation data from the US Federal Circuit Court and exploits random allocation of judges to control for endogeneity of the decision. Invalidation causes patent holders to reduce patenting over a five‐year window by 50% on average, but the effect is heterogeneous. The impact is large for small‐ and medium‐sized firms, particularly where they face many large competitors, and for patents central to their research portfolio. We find no significant effect for large firms. Invalidation also increases exit from patenting by small firms.",
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Schankerman M",
+          "firstNameLastName": "M Schankerman",
+          "fullName": "M Schankerman"
+        }
+      ],
+      "doi": "10.1111/1756-2171.12219",
+      "issn": "0741-6261",
+      "issue": "1",
+      "journal": "RAND Journal of Economics",
+      "pagination": "64-86",
+      "publicationDate": {
+        "year": 2018,
+        "month": 3,
+        "day": 1,
+        "dateTime": "2018-03-01T00:00:00-06:00"
+      },
+      "publicUrl": "http://hdl.handle.net/1807/138336",
+      "volume": "49",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2018,
+        "month": 3,
+        "day": 1,
+        "dateTime": "2018-03-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 293903,
+      "discoveryId": "293903",
+      "discoveryUrlId": "293903",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economic theory"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "RESEARCH-AND-DEVELOPMENT"
+        },
+        {
+          "value": "PRODUCT MARKET"
+        },
+        {
+          "value": "CREATIVE DESTRUCTION"
+        },
+        {
+          "value": "TECHNOLOGY"
+        },
+        {
+          "value": "STRATEGIES"
+        },
+        {
+          "value": "GROWTH"
+        },
+        {
+          "value": "COURTS"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T18:16:24.5722003-06:00",
+      "title": "Patent rights, innovation, and firm exit"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Comino S",
+          "firstNameLastName": "Stefano Comino",
+          "fullName": "Stefano Comino"
+        },
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "Alberto Galasso",
+          "fullName": "Alberto Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Graziano C",
+          "firstNameLastName": "Clara Graziano",
+          "fullName": "Clara Graziano"
+        }
+      ],
+      "publicationDate": {
+        "year": 2017,
+        "month": 12,
+        "dateTime": "2017-12-01T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2017,
+        "month": 12,
+        "day": 1,
+        "dateTime": "2017-12-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 576139,
+      "discoveryId": "576139",
+      "discoveryUrlId": "576139",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:16:28.1691478-06:00",
+      "title": "The Diffusion of New Institutions: Evidence from Renaissance Venice's Patent System"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Comino S",
+          "firstNameLastName": "Stefano Comino",
+          "fullName": "Stefano Comino"
+        },
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "Alberto Galasso",
+          "fullName": "Alberto Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Graziano C",
+          "firstNameLastName": "Clara Graziano",
+          "fullName": "Clara Graziano"
+        }
+      ],
+      "issue": "6612",
+      "journal": "CESifo Working Paper Series",
+      "publicationDate": {
+        "year": 2017,
+        "month": 8,
+        "day": 24,
+        "dateTime": "2017-08-24T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2017,
+        "month": 8,
+        "day": 24,
+        "dateTime": "2017-08-24T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 576138,
+      "discoveryId": "576138",
+      "discoveryUrlId": "576138",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "value": "patents"
+        },
+        {
+          "value": "competition"
+        },
+        {
+          "value": "guilds"
+        },
+        {
+          "value": "institutions"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:16:28.1691478-06:00",
+      "title": "The Diffusion of New Institutions: Evidence from Renaissance Venice's Patent System"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Luo H",
+          "firstNameLastName": "H Luo",
+          "fullName": "H Luo",
+          "resolvedUser": {
+            "objectId": 63817,
+            "discoveryId": "63817",
+            "discoveryUrlId": "63817-hong-luo"
+          }
+        }
+      ],
+      "doi": "10.1086/694337",
+      "issn": "0022-2186",
+      "issue": "3",
+      "journal": "Journal of Law and Economics",
+      "pagination": "385-412",
+      "publicationDate": {
+        "year": 2017,
+        "month": 8,
+        "day": 1,
+        "dateTime": "2017-08-01T00:00:00-05:00"
+      },
+      "publicUrl": "http://hdl.handle.net/1807/138337",
+      "volume": "60",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2017,
+        "month": 8,
+        "day": 1,
+        "dateTime": "2017-08-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 293902,
+      "discoveryId": "293902",
+      "discoveryUrlId": "293902",
+      "linkedObjectIds": {
+        "users": [
+          63817,
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Law"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Government & Law"
+        },
+        {
+          "value": "RESEARCH-AND-DEVELOPMENT"
+        },
+        {
+          "value": "MEDICAL MALPRACTICE INSURANCE"
+        },
+        {
+          "value": "DIRECTED TECHNICAL CHANGE"
+        },
+        {
+          "value": "MARKET-SIZE"
+        },
+        {
+          "value": "INDUSTRY"
+        },
+        {
+          "value": "HEALTH"
+        },
+        {
+          "value": "LIABILITY"
+        },
+        {
+          "value": "IMPACT"
+        },
+        {
+          "value": "SYSTEM"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Law"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:52:34.8140502-06:00",
+      "title": "Tort reform and innovation"
+    },
+    {
+      "abstract": "We exploit historical data on planned highways, railroads, and exploration routes as sources of exogenous variation in order to estimate the effect of interstate highways on regional innovation: a 10% increase in a region's stock of highways causes a 1.7% increase in regional patenting over a five-year period. In terms of the mechanism, we report evidence that roads facilitate local knowledge flows, increasing the likelihood that innovators access knowledge inputs from local but more distant neighbors. Thus, transportation infrastructure may spur regional growth above and beyond the more commonly discussed agglomeration economies predicated on an inflow of new workers.",
+      "authors": [
+        {
+          "nameShortFormat": "Agrawal A",
+          "firstNameLastName": "A Agrawal",
+          "fullName": "A Agrawal",
+          "resolvedUser": {
+            "objectId": 4927,
+            "discoveryId": "4927",
+            "discoveryUrlId": "4927-ajay-agrawal"
+          }
+        },
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Oettl A",
+          "firstNameLastName": "A Oettl",
+          "fullName": "A Oettl"
+        }
+      ],
+      "doi": "10.1162/REST_a_00619",
+      "issn": "0034-6535",
+      "issue": "3",
+      "journal": "Review of Economics and Statistics",
+      "pagination": "417-434",
+      "publicationDate": {
+        "year": 2017,
+        "month": 7,
+        "day": 1,
+        "dateTime": "2017-07-01T00:00:00-05:00"
+      },
+      "volume": "99",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2017,
+        "month": 7,
+        "day": 1,
+        "dateTime": "2017-07-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 293904,
+      "discoveryId": "293904",
+      "discoveryUrlId": "293904",
+      "linkedObjectIds": {
+        "users": [
+          17420,
+          4927
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "schemeDisplayName": "UN Sustainable Development Goals",
+          "value": "9 Industry, Innovation and Infrastructure"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Social Sciences, Mathematical Methods"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Mathematical Methods In Social Sciences"
+        },
+        {
+          "value": "SPILLOVERS"
+        },
+        {
+          "value": "GROWTH"
+        },
+        {
+          "value": "LOCALIZATION"
+        },
+        {
+          "value": "PATENTS"
+        },
+        {
+          "value": "POLICY"
+        },
+        {
+          "value": "TRADE"
+        },
+        {
+          "value": "FIRMS"
+        },
+        {
+          "value": "innovation"
+        },
+        {
+          "value": "transportation"
+        },
+        {
+          "value": "highways"
+        },
+        {
+          "value": "regional growth"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Econometrics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:52:34.8140502-06:00",
+      "title": "Roads and innovation"
+    },
+    {
+      "abstract": "Patents are a useful but imperfect reward for innovation. In sectors like pharmaceuticals, where monopoly distortions seem particularly severe, there is growing international political pressure to identify new reward mechanisms which complement the patent system and reduce prices. Innovation prizes and other non-patent rewards are becoming more prevalent in government’s innovation policy, and are also widely implemented by private philanthropists. In this paper we describe situations in which a patent buyout is effective, using information from market outcomes as a guide to the payment amount. We allow for the fact that sales may be manipulable by the innovator in search of the buyout payment, and show that in a wide variety of cases the optimal policy still involves some form of patent buyout. The buyout uses two key pieces of information: market outcomes observed during the patent’s life, and the competitive outcome after the patent is bought out. We show that such dynamic market information can be effective at determining both marginal and total willingness to pay of consumers in many important cases, and therefore can generate the right innovation incentives.",
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Mitchell M",
+          "firstNameLastName": "M Mitchell",
+          "fullName": "M Mitchell",
+          "resolvedUser": {
+            "objectId": 17427,
+            "discoveryId": "17427",
+            "discoveryUrlId": "17427-matthew-mitchell"
+          }
+        },
+        {
+          "nameShortFormat": "Virag G",
+          "firstNameLastName": "G Virag",
+          "fullName": "G Virag",
+          "resolvedUser": {
+            "objectId": 23810,
+            "discoveryId": "23810",
+            "discoveryUrlId": "23810-gabor-virag"
+          }
+        }
+      ],
+      "doi": "10.1016/j.ijindorg.2016.06.007",
+      "issn": "0167-7187",
+      "journal": "International Journal of Industrial Organization",
+      "pagination": "207-243",
+      "publicationDate": {
+        "year": 2016,
+        "month": 9,
+        "day": 1,
+        "dateTime": "2016-09-01T00:00:00-05:00"
+      },
+      "publicUrl": "http://hdl.handle.net/1807/138398",
+      "volume": "48",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2016,
+        "month": 9,
+        "day": 1,
+        "dateTime": "2016-09-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 137168,
+      "discoveryId": "137168",
+      "discoveryUrlId": "137168",
+      "linkedObjectIds": {
+        "users": [
+          17427,
+          17420,
+          23810
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "UK Health Research Classification System Research Activity Code",
+          "value": "8.3 Policy, ethics, and research governance"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Innovation incentives"
+        },
+        {
+          "value": "Patents"
+        },
+        {
+          "value": "Buyouts"
+        },
+        {
+          "value": "Market information"
+        },
+        {
+          "value": "PRIZES"
+        },
+        {
+          "value": "INCENTIVES"
+        },
+        {
+          "value": "DEMAND"
+        },
+        {
+          "value": "PRICES"
+        },
+        {
+          "value": "POLICY"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economic Theory"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Strategy, management and organisational behaviour"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economic theory"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:27:24.7770670-06:00",
+      "title": "Market outcomes and dynamic patent buyouts"
+    },
+    {
+      "abstract": "Abstract\n                  Cumulative innovation is central to economic growth. Do patent rights facilitate or impede follow-on innovation? We study the causal effect of removing patent rights by court invalidation on subsequent research related to the focal patent, as measured by later citations. We exploit random allocation of judges at the U.S. Court of Appeals for the Federal Circuit to control for endogeneity of patent invalidation. Patent invalidation leads to a 50% increase in citations to the focal patent, on average, but the impact is heterogeneous and depends on characteristics of the bargaining environment. Patent rights block downstream innovation in computers, electronics, and medical instruments, but not in drugs, chemicals, or mechanical technologies. Moreover, the effect is entirely driven by invalidation of patents owned by large patentees that triggers more follow-on innovation by small firms.",
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Schankerman M",
+          "firstNameLastName": "M Schankerman",
+          "fullName": "M Schankerman"
+        }
+      ],
+      "doi": "10.1093/qje/qju029",
+      "issn": "0033-5533",
+      "issue": "1",
+      "journal": "Quarterly Journal of Economics",
+      "pagination": "317-369",
+      "publicationDate": {
+        "year": 2015,
+        "month": 2,
+        "day": 1,
+        "dateTime": "2015-02-01T00:00:00-06:00"
+      },
+      "publicUrl": "http://hdl.handle.net/1807/138335",
+      "volume": "130",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2015,
+        "month": 2,
+        "day": 1,
+        "dateTime": "2015-02-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 293905,
+      "discoveryId": "293905",
+      "discoveryUrlId": "293905",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economic theory"
+        },
+        {
+          "schemeDisplayName": "UN Sustainable Development Goals",
+          "value": "9 Industry, Innovation and Infrastructure"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "INTELLECTUAL PROPERTY-RIGHTS"
+        },
+        {
+          "value": "CHILD PROTECTION"
+        },
+        {
+          "value": "POLICY"
+        },
+        {
+          "value": "MARKET"
+        },
+        {
+          "value": "TECHNOLOGY"
+        },
+        {
+          "value": "ASSIGNMENT"
+        },
+        {
+          "value": "STRATEGIES"
+        },
+        {
+          "value": "IMPACT"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T18:29:39.6421099-06:00",
+      "title": "Patents and cumulative innovation: Causal evidence from the courts"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Agrawal A",
+          "firstNameLastName": "Ajay Agrawal",
+          "fullName": "Ajay Agrawal"
+        },
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "Alberto Galasso",
+          "fullName": "Alberto Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Oettl A",
+          "firstNameLastName": "Alexander Oettl",
+          "fullName": "Alexander Oettl"
+        }
+      ],
+      "publicationDate": {
+        "year": 2014,
+        "month": 8,
+        "dateTime": "2014-08-01T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2014,
+        "month": 8,
+        "day": 1,
+        "dateTime": "2014-08-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 442186,
+      "discoveryId": "442186",
+      "discoveryUrlId": "442186",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "value": "highways"
+        },
+        {
+          "value": "innovation"
+        },
+        {
+          "value": "regional growth"
+        },
+        {
+          "value": "transportation"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:05:09.3824452-06:00",
+      "title": "Roads and Innovation"
+    },
+    {
+      "abstract": "We develop a timing game for adopting a product technology that features a public good. We investigate the effects of the degree of product market competition, product differentiation, the private benefits from contributing to the public good, and firm asymmetries on the timing of adoption. We then examine the effects of consumer subsidies on equilibrium timings and the proliferation of the public good.",
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Tombak M",
+          "firstNameLastName": "M Tombak",
+          "fullName": "M Tombak",
+          "resolvedUser": {
+            "objectId": 8674,
+            "discoveryId": "8674",
+            "discoveryUrlId": "8674-mihkel-tombak"
+          }
+        }
+      ],
+      "doi": "10.1111/jems.12064",
+      "issn": "1058-6407",
+      "issue": "3",
+      "journal": "Journal of Economics and Management Strategy",
+      "pagination": "669-691",
+      "publicationDate": {
+        "year": 2014,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2014-01-01T00:00:00-06:00"
+      },
+      "publicUrl": "http://hdl.handle.net/1807/138329",
+      "volume": "23",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2014,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2014-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 255852,
+      "discoveryId": "255852",
+      "discoveryUrlId": "255852",
+      "linkedObjectIds": {
+        "users": [
+          17420,
+          8674
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economic Theory"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Strategy, Management and Organisational Behaviour"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Management"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "TECHNOLOGY ADOPTION"
+        },
+        {
+          "value": "PUBLIC-GOODS"
+        },
+        {
+          "value": "DIFFUSION"
+        },
+        {
+          "value": "COMPETITION"
+        },
+        {
+          "value": "IMITATION"
+        },
+        {
+          "value": "FIRMS"
+        },
+        {
+          "value": "Corporate Social Responsibility"
+        },
+        {
+          "value": "Public Goods"
+        },
+        {
+          "value": "Timing Games"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:44:10.6360158-06:00",
+      "title": "Switching to Green: The Timing of Socially Responsible Innovation"
+    },
+    {
+      "abstract": "We study the impact of small firms on innovation in regions where large labs are present. Small firms generate demand for specialized services that lower entry costs for others. This effect is particularly relevant in the presence of large firms that spawn spin-outs caused by innovations deemed unrelated to the firm’s overall business. We examine MSA-level patent data during the period 1975–2000 and find that innovation output is higher in regions where both a sizable population of small firms and large labs are present. The finding is robust to across-region as well as within-region analysis and the effect is stronger in certain subsamples in a manner that is consistent with our explanation.",
+      "authors": [
+        {
+          "nameShortFormat": "Agrawal A",
+          "firstNameLastName": "A Agrawal",
+          "fullName": "A Agrawal",
+          "resolvedUser": {
+            "objectId": 4927,
+            "discoveryId": "4927",
+            "discoveryUrlId": "4927-ajay-agrawal"
+          }
+        },
+        {
+          "nameShortFormat": "Cockburn I",
+          "firstNameLastName": "I Cockburn",
+          "fullName": "I Cockburn"
+        },
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Oettl A",
+          "firstNameLastName": "A Oettl",
+          "fullName": "A Oettl"
+        }
+      ],
+      "doi": "10.1016/j.jue.2014.03.003",
+      "issn": "0094-1190",
+      "journal": "Journal of Urban Economics",
+      "pagination": "149-165",
+      "publicationDate": {
+        "year": 2014,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2014-01-01T00:00:00-06:00"
+      },
+      "volume": "81",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2014,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2014-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 293906,
+      "discoveryId": "293906",
+      "discoveryUrlId": "293906",
+      "linkedObjectIds": {
+        "users": [
+          17420,
+          4927
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Development studies"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Human Society"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Urban Studies"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Innovation"
+        },
+        {
+          "value": "Spin-outs"
+        },
+        {
+          "value": "Cities"
+        },
+        {
+          "value": "Patents"
+        },
+        {
+          "value": "Firm size diversity"
+        },
+        {
+          "value": "Externalities"
+        },
+        {
+          "value": "RESEARCH-AND-DEVELOPMENT"
+        },
+        {
+          "value": "MARKET-STRUCTURE"
+        },
+        {
+          "value": "SCOPE"
+        },
+        {
+          "value": "TAX"
+        },
+        {
+          "value": "PRODUCTIVITY"
+        },
+        {
+          "value": "OPPORTUNITY"
+        },
+        {
+          "value": "SCALE"
+        },
+        {
+          "value": "GALE"
+        },
+        {
+          "value": "SIZE"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Urban and Regional Planning"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:52:34.8140502-06:00",
+      "title": "Why are some regions more innovative than others? The role of small firms in the presence of large labs"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Agrawal A",
+          "firstNameLastName": "Ajay Agrawal",
+          "fullName": "Ajay Agrawal",
+          "resolvedUser": {
+            "objectId": 4927,
+            "discoveryId": "4927",
+            "discoveryUrlId": "4927-ajay-agrawal"
+          }
+        },
+        {
+          "nameShortFormat": "Cockburn IM",
+          "firstNameLastName": "Iain Cockburn",
+          "fullName": "Iain M Cockburn"
+        },
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "Alberto Galasso",
+          "fullName": "Alberto Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Oettl A",
+          "firstNameLastName": "Alexander Oettl",
+          "fullName": "Alexander Oettl"
+        }
+      ],
+      "publicationDate": {
+        "year": 2013,
+        "month": 12,
+        "dateTime": "2013-12-01T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2013,
+        "month": 12,
+        "day": 1,
+        "dateTime": "2013-12-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 442173,
+      "discoveryId": "442173",
+      "discoveryUrlId": "442173",
+      "linkedObjectIds": {
+        "users": [
+          4927,
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "value": "cities"
+        },
+        {
+          "value": "externalities"
+        },
+        {
+          "value": "firm size diversity"
+        },
+        {
+          "value": "innovation"
+        },
+        {
+          "value": "patents"
+        },
+        {
+          "value": "spin-outs"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:05:08.4243183-06:00",
+      "title": "Why are Some Regions More Innovative than Others? The Role of Firm Size Diversity"
+    },
+    {
+      "abstract": "We study how the market for innovation affects enforcement of patent rights. We show that patent transactions arising from comparative advantages in commercialization increase litigation, but trades driven by advantages in patent enforcement reduce it. Using data on trade and litigation of individually owned patents in the United States, we exploit variation in capital gains tax rates across states as an instrument to identify the causal effect of trade on litigation. We find that taxes strongly affect patent transactions, and that trade reduces litigation on average, but the impact is heterogeneous. Patents with larger potential gains from trade are more likely to change ownership, and the impact depends critically on transaction characteristics.",
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Schankerman M",
+          "firstNameLastName": "M Schankerman",
+          "fullName": "M Schankerman"
+        },
+        {
+          "nameShortFormat": "Serrano CJ",
+          "firstNameLastName": "C Serrano",
+          "fullName": "C J Serrano"
+        }
+      ],
+      "doi": "10.1111/1756-2171.12020",
+      "issn": "0741-6261",
+      "issue": "2",
+      "journal": "RAND Journal of Economics",
+      "pagination": "275-312",
+      "publicationDate": {
+        "year": 2013,
+        "month": 6,
+        "day": 1,
+        "dateTime": "2013-06-01T00:00:00-05:00"
+      },
+      "publicUrl": "http://hdl.handle.net/1807/138338",
+      "volume": "44",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2013,
+        "month": 6,
+        "day": 1,
+        "dateTime": "2013-06-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 293907,
+      "discoveryId": "293907",
+      "discoveryUrlId": "293907",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "INSTRUMENTAL VARIABLES"
+        },
+        {
+          "value": "MODELS"
+        },
+        {
+          "value": "INCENTIVES"
+        },
+        {
+          "value": "PROTECTION"
+        },
+        {
+          "value": "KNOWLEDGE"
+        },
+        {
+          "value": "NETWORKS"
+        },
+        {
+          "value": "THICKETS"
+        },
+        {
+          "value": "capital gains taxation"
+        },
+        {
+          "value": "litigation"
+        },
+        {
+          "value": "market for innovation"
+        },
+        {
+          "value": "patents"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economic theory"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:52:34.8140502-06:00",
+      "title": "Trading and enforcing patent rights"
+    },
+    {
+      "abstract": "In many industries, broad cross‐license agreements are considered a useful method to obtain freedom to operate and to avoid patent litigation. In this paper, I study firm incentives to sign a broad cross‐license as well as the duration of broad cross‐license negotiations. I develop a model of bargaining with learning, which predicts that two firms will enter a broad cross‐license agreement only if their capital intensities are large enough. The model also predicts faster negotiations when firms have high capital intensities and when the frequency of future disputes is low. I confirm these predictions empirically using a novel data set on cross‐licensing and litigation in the US semiconductor industry.",
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        }
+      ],
+      "doi": "10.1111/j.1530-9134.2012.00348.x",
+      "issn": "1058-6407",
+      "issue": "4",
+      "journal": "Journal of Economics and Management Strategy",
+      "pagination": "873-911",
+      "publicationDate": {
+        "year": 2012,
+        "month": 12,
+        "day": 1,
+        "dateTime": "2012-12-01T00:00:00-06:00"
+      },
+      "publicUrl": "http://hdl.handle.net/1807/138328",
+      "volume": "21",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2012,
+        "month": 12,
+        "day": 1,
+        "dateTime": "2012-12-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 293908,
+      "discoveryId": "293908",
+      "discoveryUrlId": "293908",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Management"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "RESEARCH-AND-DEVELOPMENT"
+        },
+        {
+          "value": "PATENT"
+        },
+        {
+          "value": "MARKET"
+        },
+        {
+          "value": "TECHNOLOGY"
+        },
+        {
+          "value": "STRATEGIES"
+        },
+        {
+          "value": "LITIGATION"
+        },
+        {
+          "value": "cross-license"
+        },
+        {
+          "value": "semiconductors"
+        },
+        {
+          "value": "patent litigation"
+        },
+        {
+          "value": "bargaining"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:52:34.8140502-06:00",
+      "title": "Broad Cross-License Negotiations"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "Alberto Galasso",
+          "fullName": "Alberto Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Serrano CJ",
+          "firstNameLastName": "Carlos Serrano",
+          "fullName": "Carlos J Serrano"
+        },
+        {
+          "nameShortFormat": "Arora A",
+          "firstNameLastName": "Ashish Arora",
+          "fullName": "Ashish Arora"
+        }
+      ],
+      "doi": "10.5465/ambpp.2012.14025symposium",
+      "issn": "0065-0668",
+      "issue": "1",
+      "journal": "Academy of Management Proceedings",
+      "pagination": "14025",
+      "publicationDate": {
+        "year": 2012,
+        "month": 7,
+        "dateTime": "2012-07-01T00:00:00-05:00"
+      },
+      "publisher": "Academy of Management",
+      "volume": "2012",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2012,
+        "month": 7,
+        "day": 1,
+        "dateTime": "2012-07-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 529866,
+      "discoveryId": "529866",
+      "discoveryUrlId": "529866",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:12:17.1172055-06:00",
+      "title": "Managing Innovation in the Market for Ideas: Open Access, Patent Enforcement and Creativity."
+    },
+    {
+      "abstract": "This paper reviews the literature that applies behavioral economic models to managerial decisions. It organizes the literature into research that focuses on alternative utility functions and research that focuses on non-equilibrium models. Generally, behavioral models have seen less application to manager decisions than to consumer decisions and therefore there are many opportunities to develop new theoretical models, new laboratory experiments, and new field applications. The application of these models to field data is particularly underdeveloped.",
+      "authors": [
+        {
+          "nameShortFormat": "Goldfarb A",
+          "firstNameLastName": "A Goldfarb",
+          "fullName": "A Goldfarb",
+          "resolvedUser": {
+            "objectId": 7532,
+            "discoveryId": "7532",
+            "discoveryUrlId": "7532-avi-goldfarb"
+          }
+        },
+        {
+          "nameShortFormat": "Ho TH",
+          "firstNameLastName": "T Ho",
+          "fullName": "T H Ho"
+        },
+        {
+          "nameShortFormat": "Amaldoss W",
+          "firstNameLastName": "W Amaldoss",
+          "fullName": "W Amaldoss"
+        },
+        {
+          "nameShortFormat": "Brown AL",
+          "firstNameLastName": "A Brown",
+          "fullName": "A L Brown"
+        },
+        {
+          "nameShortFormat": "Chen Y",
+          "firstNameLastName": "Y Chen",
+          "fullName": "Y Chen"
+        },
+        {
+          "nameShortFormat": "Cui TH",
+          "firstNameLastName": "T Cui",
+          "fullName": "T H Cui"
+        },
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Hossain T",
+          "firstNameLastName": "T Hossain",
+          "fullName": "T Hossain",
+          "resolvedUser": {
+            "objectId": 14763,
+            "discoveryId": "14763",
+            "discoveryUrlId": "14763-tanjim-hossain"
+          }
+        },
+        {
+          "nameShortFormat": "Hsu M",
+          "firstNameLastName": "M Hsu",
+          "fullName": "M Hsu"
+        },
+        {
+          "nameShortFormat": "Lim N",
+          "firstNameLastName": "N Lim",
+          "fullName": "N Lim"
+        },
+        {
+          "nameShortFormat": "Xiao M",
+          "firstNameLastName": "M Xiao",
+          "fullName": "M Xiao"
+        },
+        {
+          "nameShortFormat": "Yang B",
+          "firstNameLastName": "B Yang",
+          "fullName": "B Yang"
+        }
+      ],
+      "doi": "10.1007/s11002-012-9183-4",
+      "issn": "0923-0645",
+      "issue": "2",
+      "journal": "Marketing Letters",
+      "pagination": "405-421",
+      "publicationDate": {
+        "year": 2012,
+        "month": 6,
+        "day": 1,
+        "dateTime": "2012-06-01T00:00:00-05:00"
+      },
+      "publicUrl": "http://hdl.handle.net/1807/137441",
+      "volume": "23",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2012,
+        "month": 6,
+        "day": 1,
+        "dateTime": "2012-06-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 149333,
+      "discoveryId": "149333",
+      "discoveryUrlId": "149333",
+      "linkedObjectIds": {
+        "users": [
+          7532,
+          17420,
+          14763
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Marketing"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Business"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Behavioral economics"
+        },
+        {
+          "value": "Managerial decision-making"
+        },
+        {
+          "value": "BOUNDEDLY RATIONAL CUSTOMERS"
+        },
+        {
+          "value": "CEO OVERCONFIDENCE"
+        },
+        {
+          "value": "LOSS AVERSION"
+        },
+        {
+          "value": "FAIRNESS"
+        },
+        {
+          "value": "GAMES"
+        },
+        {
+          "value": "COMPETITION"
+        },
+        {
+          "value": "PSYCHOLOGY"
+        },
+        {
+          "value": "ECONOMICS"
+        },
+        {
+          "value": "IDENTITY"
+        },
+        {
+          "value": "ENTRY"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Marketing"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Marketing"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:29:25.4513613-06:00",
+      "title": "Behavioral models of managerial decision-making"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Agrawal AK",
+          "firstNameLastName": "Ajay Agrawal",
+          "fullName": "Ajay K Agrawal",
+          "resolvedUser": {
+            "objectId": 4927,
+            "discoveryId": "4927",
+            "discoveryUrlId": "4927-ajay-agrawal"
+          }
+        },
+        {
+          "nameShortFormat": "Cockburn IM",
+          "firstNameLastName": "Iain Cockburn",
+          "fullName": "Iain M Cockburn"
+        },
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "Alberto Galasso",
+          "fullName": "Alberto Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Oettl A",
+          "firstNameLastName": "Alexander Oettl",
+          "fullName": "Alexander Oettl"
+        }
+      ],
+      "publicationDate": {
+        "year": 2012,
+        "month": 1,
+        "dateTime": "2012-01-01T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2012,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2012-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 442172,
+      "discoveryId": "442172",
+      "discoveryUrlId": "442172",
+      "linkedObjectIds": {
+        "users": [
+          4927,
+          17420
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:05:08.4243183-06:00",
+      "title": "Why are Some Regions More Innovative than Others? The Role of Firm Size Diversity"
+    },
+    {
+      "abstract": "Are the attitudes and beliefs of chief executive officers (CEOs) linked to their firms' innovative performance? This paper uses a measure of overconfidence, based on CEO stock-option exercise, to study the relationship between a CEO's “revealed beliefs” about future performance and standard measures of corporate innovation. We begin by developing a career concern model where CEOs innovate to provide evidence of their ability. The model predicts that overconfident CEOs, who underestimate the probability of failure, are more likely to pursue innovation, and that this effect is larger in more competitive industries. We test these predictions on a panel of large publicly traded firms for the years from 1980 to 1994. We find a robust positive association between overconfidence and citation-weighted patent counts in both cross-sectional and fixed-effect models. This effect is larger in more competitive industries. Our results suggest that overconfident CEOs are more likely to take their firms in a new technological direction.\n                  This paper was accepted by Kamalini Ramdas, entrepreneurship and innovation.",
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Simcoe TS",
+          "firstNameLastName": "T Simcoe",
+          "fullName": "T S Simcoe"
+        }
+      ],
+      "doi": "10.1287/mnsc.1110.1374",
+      "issn": "0025-1909",
+      "issue": "8",
+      "journal": "Management Science",
+      "pagination": "1469-1484",
+      "publicationDate": {
+        "year": 2011,
+        "month": 8,
+        "day": 1,
+        "dateTime": "2011-08-01T00:00:00-05:00"
+      },
+      "publicUrl": "http://hdl.handle.net/1807/138334",
+      "volume": "57",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2011,
+        "month": 8,
+        "day": 1,
+        "dateTime": "2011-08-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 293912,
+      "discoveryId": "293912",
+      "discoveryUrlId": "293912",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, management, tourism and services"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, Finance and Investment"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Strategy, Management and Organisational Behaviour"
+        },
+        {
+          "schemeDisplayName": "UN Sustainable Development Goals",
+          "value": "9 Industry, Innovation and Infrastructure"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Science & Technology"
+        },
+        {
+          "value": "Technology"
+        },
+        {
+          "value": "Management"
+        },
+        {
+          "value": "Operations Research & Management Science"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "innovation"
+        },
+        {
+          "value": "R&D"
+        },
+        {
+          "value": "CEO overconfidence"
+        },
+        {
+          "value": "managerial biases"
+        },
+        {
+          "value": "MARKET VALUE"
+        },
+        {
+          "value": "CORPORATE"
+        },
+        {
+          "value": "INVESTMENT"
+        },
+        {
+          "value": "OPTIMISM"
+        },
+        {
+          "value": "PATENTS"
+        },
+        {
+          "value": "SEEKING"
+        },
+        {
+          "value": "PANEL"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Operations Research"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and computing sciences"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T18:28:38.2371606-06:00",
+      "title": "CEO overconfidence and innovation"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "Alberto Galasso",
+          "fullName": "Alberto Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Schankerman MA",
+          "firstNameLastName": "Mark Schankerman",
+          "fullName": "Mark A Schankerman"
+        },
+        {
+          "nameShortFormat": "Serrano CJ",
+          "firstNameLastName": "Carlos Serrano",
+          "fullName": "Carlos J Serrano"
+        }
+      ],
+      "publicationDate": {
+        "year": 2011,
+        "month": 8,
+        "dateTime": "2011-08-01T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2011,
+        "month": 8,
+        "day": 1,
+        "dateTime": "2011-08-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 534868,
+      "discoveryId": "534868",
+      "discoveryUrlId": "534868",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:12:55.4966811-06:00",
+      "title": "Trading and Enforcing Patent Rights"
+    },
+    {
+      "abstract": "When a seller negotiates with multiple buyers, how does over-confidence affect the timing of trade? In this paper we distinguish between over-confidence about trade opportunities and over-confidence about the terms of trade. In bargaining environments without externalities both types of over-confidence can cause delays in agreement. If externalities are present the two forms of subjective bias have very different impacts on delay. In particular, over-confidence about trade opportunities may reduce bargaining delay.",
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        }
+      ],
+      "doi": "10.1016/j.jebo.2010.09.006",
+      "issn": "0167-2681",
+      "issue": "3",
+      "journal": "Journal of Economic Behavior and Organization",
+      "pagination": "716-733",
+      "publicationDate": {
+        "year": 2010,
+        "month": 12,
+        "day": 1,
+        "dateTime": "2010-12-01T00:00:00-06:00"
+      },
+      "publicUrl": "http://hdl.handle.net/1807/138333",
+      "volume": "76",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2010,
+        "month": 12,
+        "day": 1,
+        "dateTime": "2010-12-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 293910,
+      "discoveryId": "293910",
+      "discoveryUrlId": "293910",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Bargaining"
+        },
+        {
+          "value": "Over-confidence"
+        },
+        {
+          "value": "Externalities"
+        },
+        {
+          "value": "UNREALISTIC OPTIMISM"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economic Theory"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:52:34.8140502-06:00",
+      "title": "Over-confidence may reduce negotiation delay"
+    },
+    {
+      "abstract": "We study how fragmentation of patent rights and the formation of the Court of Appeals for the Federal Circuit (CAFC) affected the duration of patent disputes, and thus the speed of technology diffusion through licensing. We develop a model of patent litigation which predicts faster settlement when patent rights are fragmented and when there is less uncertainty about court outcomes, as was associated with the “pro‐patent shift” of the CAFC. We confirm these predictions empirically using a data set that covers patent suits in U.S. district courts during the period 1975–2000. Finally, we analyze how fragmentation affects total settlement delay, considering both the reduction in dispute duration and the increase in the number of patent negotiations.",
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        },
+        {
+          "nameShortFormat": "Schankerman M",
+          "firstNameLastName": "M Schankerman",
+          "fullName": "M Schankerman"
+        }
+      ],
+      "doi": "10.1111/j.1756-2171.2010.00108.x",
+      "issn": "0741-6261",
+      "issue": "3",
+      "journal": "RAND Journal of Economics",
+      "pagination": "472-503",
+      "publicationDate": {
+        "year": 2010,
+        "month": 9,
+        "day": 30,
+        "dateTime": "2010-09-30T00:00:00-05:00"
+      },
+      "volume": "41",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2010,
+        "month": 9,
+        "day": 30,
+        "dateTime": "2010-09-30T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 293909,
+      "discoveryId": "293909",
+      "discoveryUrlId": "293909",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economic theory"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "LITIGATION"
+        },
+        {
+          "value": "SETTLEMENT"
+        },
+        {
+          "value": "TECHNOLOGY"
+        },
+        {
+          "value": "CIRCUIT"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:52:34.8140502-06:00",
+      "title": "Patent thickets, courts, and the market for innovation"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Simcoe T",
+          "firstNameLastName": "Timothy Simcoe",
+          "fullName": "Timothy Simcoe"
+        },
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "Alberto Galasso",
+          "fullName": "Alberto Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        }
+      ],
+      "publicationDate": {
+        "year": 2010,
+        "month": 5,
+        "day": 24,
+        "dateTime": "2010-05-24T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2010,
+        "month": 5,
+        "day": 24,
+        "dateTime": "2010-05-24T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 443840,
+      "discoveryId": "443840",
+      "discoveryUrlId": "443840",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "value": "Innovation"
+        },
+        {
+          "value": "R&D"
+        },
+        {
+          "value": "CEO Overconfidence Managerial biases"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:05:21.6912704-06:00",
+      "title": "CEO Over-Confidence and Innovation"
+    },
+    {
+      "abstract": "Building on Genicot and Ray [G. Genicot, D. Ray, Contracts and externalities: How things fall apart, J. Econ. Theory 131 (2006) 71–100] we develop a model of non-cooperative bargaining that combines the two main approaches in the literature of contracting with externalities: the offer game (in which the principal makes simultaneous offers to the agents) and the bidding game (in which the agents make simultaneous offers to the principal). Allowing for agent coordination, we show that the outcome of our bargaining procedure may differ remarkably from those of the offer and the bidding games. In particular, we find that bargaining can break agents' coordination and that the principal's payoff can be decreasing in his own bargaining power.",
+      "authors": [
+        {
+          "nameShortFormat": "Galasso A",
+          "firstNameLastName": "A Galasso",
+          "fullName": "A Galasso",
+          "resolvedUser": {
+            "objectId": 17420,
+            "discoveryId": "17420",
+            "discoveryUrlId": "17420-alberto-galasso"
+          }
+        }
+      ],
+      "doi": "10.1016/j.jet.2007.12.001",
+      "issn": "0022-0531",
+      "issue": "1",
+      "journal": "Journal of Economic Theory",
+      "pagination": "558-570",
+      "publicationDate": {
+        "year": 2008,
+        "month": 11,
+        "day": 1,
+        "dateTime": "2008-11-01T00:00:00-05:00"
+      },
+      "volume": "143",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2008,
+        "month": 11,
+        "day": 1,
+        "dateTime": "2008-11-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 293913,
+      "discoveryId": "293913",
+      "discoveryUrlId": "293913",
+      "linkedObjectIds": {
+        "users": [
+          17420
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economic theory"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Coordination"
+        },
+        {
+          "value": "Bargaining"
+        },
+        {
+          "value": "Multilateral externalities"
+        },
+        {
+          "value": "Multi-agent games"
+        },
+        {
+          "value": "PROOF NASH EQUILIBRIA"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economic Theory"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Other Economics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economic Theory"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:52:34.8140502-06:00",
+      "title": "Coordination and bargaining power in contracting with externalities"
+    }
+  ],
+  "related_ttw_events": [
+    {
+      "url": "https://luma.com/dbyusoao",
+      "slug": "dbyusoao",
+      "title": "BCCC PowerTech Roundtable 2026",
+      "description": "Event Overview\nCanada and Brazil share strong innovation ecosystems and growing opportunities for collaboration across technology, research and entrepreneurship.\nThe BCCC PowerTech Roundtable 2026 brings together senior leaders from government, academia and industry to explore how the two countries can further strengthen bilateral ties in applied research, technology commercialization, talent integration and intellectual property governance.\nHosted during Toronto Tech Week at Toronto Metropolitan University, this executive-level dialogue will focus on practical pathways for cross-border expansion, nearshore innovation and strategic market diversification.\nAttendees\nThis event welcomes professionals, executives, entrepreneurs, investors, academics, and institutions from the Technology and Education sectors, as well as organizations whose business activities connect with innovation, digital transformation, talent development, research, or international collaboration.\nIt is also an excellent opportunity for those interested in learning more about how the Brazil-Canada Chamber of Commerce (BCCC) is helping strengthen the bilateral innovation and education ecosystem between Brazil and Canada.\nOrganizer\nPromoted by the Brazil-Canada Chamber of Commerce (BCCC), and supported by Toronto Metropolitan University, Science Discovery Zone, Canada Starthub and Prima IP, the roundtable is designed to foster meaningful executive dialogue and strengthen long-term bilateral alignment.\nRegistrations\nApply now to attend the event as an Observer. Attendance is curated to ensure a high-level, focused exchange.\nToronto Tech Week\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/j4ykgnkm",
+      "slug": "j4ykgnkm",
+      "title": "Prompting Better Policy: AI & the Future of Government",
+      "description": "AI is reshaping how governments regulate, legislate, and deliver services — but the policy conversation is just getting started. Join Crestview Strategy during Toronto Tech Week for drinks, debate, and a look at what happens when artificial intelligence meets public policy.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/jxj32nm2",
+      "slug": "jxj32nm2",
+      "title": "The Business Case for Safe Autonomy: Efficiency, Accountability, and Remote Oversight",
+      "description": "Autonomy can deliver real efficiency , lower operating costs, better utilization, and more consistent service , but only when deployments are designed with clear accountability and a credible safety approach. \n\nThis virtual session is for founders and companies evaluating autonomy as an operational advantage. We will share a practical, non-proprietary framework to assess autonomy initiatives: where ROI is most achievable, how to define measurable efficiency outcomes, what “safe enough” means in day-to-day operations, and how remote oversight (human-in-the-loop support and escalation) helps maintain control, uptime, and responsible decision-making. \n\nWe will also cover common reasons pilots fail, mis-scoped use cases, unclear success metrics, missing incident processes, and stakeholder misalignment and how to structure pilots that can progress toward scalable deployments. Attendees will leave with a buyer-ready checklist for evaluating autonomy solutions and designing pilots that satisfy both efficiency goals and safety requirements. Q&A included.\nAbout Speaker\nOmid Sadeghi, a Toronto-based product leader with 15 years of experience in bridging innovation and commercialization. Over the past 5 years in mobility product commercialization domain, I have built over 20 partnerships worth $3M+ through grants, pilots, and industry collaborations, aligning R&D with market goals. As an early-stage product developer and commercialization strategist, I help startups validate products faster, refine investor narratives, and turn complex tech into scalable solutions.\n\nAbout Telebotics\nTelebotics is developing cost-effective autonomy for urban and campus fleets, helping them operate more safely and efficiently.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/ityq2j78",
+      "slug": "ityq2j78",
+      "title": "Democracy & AI at Toronto Tech Week 2026",
+      "description": "Join us during Toronto Tech Week for a panel discussion that will bring together civil society and academic perspectives to consider how advances in AI and declining transparency from social media platforms are shaping Canada's democratic culture.\nHow can citizens be equipped to navigate online spaces and engage with accurate and trustworthy political information online? How can our government respond to this moment of rapid change with effective and common-sense methods to safeguard our country’s security?\nThis event includes a 45-minute discussion with a networking reception to follow.\nThe Samara Centre for Democracy is Canada’s leading non-partisan organization focused on strengthening and protecting Canadian democracy.\nSpeakers List:\nSabreena Delhon - CEO of the Samara Centre for Democracy\nDr. Beatrice Wayne - Director of Research and Policy at the Samara Centre for Democracy\nPhilip Mai - Executive Director and Senior Researcher, Social Media Lab at Toronto Metropolitan University\nAna Brandusescu - PhD Candidate at McGill University\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech."
+    },
+    {
+      "url": "https://luma.com/ij099f2v",
+      "slug": "ij099f2v",
+      "title": "From Concept to Manufacturing: Building Hardware in Canada",
+      "description": "Hosted at NeuronicWorks Inc.’s Toronto facility, this half-day Toronto Tech Week event is designed for founders and innovators building hardware and connected products. The session offers a practical view of what it takes to move from early concept to manufacturable, scalable products in a Canadian context.\nThe event will feature sessions on concept-to-manufacturing decision-making, non-dilutive government funding pathways for hardware startups and intellectual property strategies tailored to physical product companies. A candid panel discussion with startup founders will explore the real challenges, and support systems involved in building technical products.\nAttendees will also have the opportunity to tour NeuronicWorks’ manufacturing facility, covering prototyping, PCB assembly, and box build, and participate in complimentary one-on-one consultations with technical leads across hardware, firmware, software, industrial, and mechanical design.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com\n\nEvent Agenda\nFrom Concept to Manufacturing: Building Real Hardware in Canada\nLocation: NeuronicWorks Inc. | Toronto\nTime: 10:00 AM – 2:00 PM\n10:00 – 10:15 | Arrival & Check-In\n10:15 – 10:30 | Welcome & Opening Remarks\n10:30 – 11:00 | Session: Concept to Manufacturing — What It Means for a Product Innovator\nSpeaker: Titu Botos, CEO and Founder, NeuronicWorks Inc.\n11:00 – 11:30 | Funding Pathways for Hardware Startups (Government Programs)\nSpeaker: Mustafa Jaffer, Industrial Technology Advisor Ontario NRC IRAP\n11:30 – 12:00 | Protecting Innovation: IP Considerations for Hardware Companies\nSpeaker: Tony Orsi, Principal, Smart & Biggar\n12:00 – 12:30 | Lunch & Networking\n12:30 – 1:15 | Panel Discussion: The Realities of Building a Technical Product Startup\n1:15 – 1:20 | Closing Remarks\n1:20 – 2:00 | Parallel Sessions\nA: Facility Tour — Inside Electronics Manufacturing\nB: One-on-One Technical Consultations\nComplementary 30-minute meetings with technical leads in:Hardware Engineering\nFirmware Development\nIndustrial Design\nMechanical Engineering\nPre-booked slots; limited availability"
+    }
+  ]
+}

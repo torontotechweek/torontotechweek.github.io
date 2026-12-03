@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHAN, T. // 13303-timothy-chan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Modern Paper TUI Palette */
+            --desk-bg: #E6E2D8;
+            --paper-screen: #FAF8F3;
+            --paper-chrome: #F1EDE3;
+            --tui-border: #BDB5A4;
+            --tui-rule: #D6CFC0;
+            
+            /* Colored Ink Syntax Palette */
+            --ink-primary: #22252A;
+            --ink-muted: #757168;
+            --ink-blue: #1D6496;
+            --ink-green: #246A46;
+            --ink-rust: #B8522E;
+            --ink-purple: #6A488E;
+            --ink-ochre: #A66E1E;
+
+            /* Standardized Type Scale */
+            --font-mono: 'JetBrains Mono', monospace;
+            --text-lg: 0.92rem;
+            --text-md: 0.65rem;
+            --text-base: 0.61rem;
+            --text-sm: 0.58rem;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--desk-bg);
+            color: var(--ink-primary);
+            font-family: var(--font-mono);
+            font-size: var(--text-base);
+            line-height: 1.45;
+            min-height: 100vh;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            padding: 1.5rem 0.75rem;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* =========================
+           LAYOUT & WINDOW CHROME
+           ========================= */
+        .layout {
+            width: 100%;
+            max-width: 1040px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.25rem;
+        }
+
+        .column {
+            width: 100%;
+            max-width: 332px;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .column.wide {
+            flex: 1;
+            min-width: 0;
+        }
+
+        @media (min-width: 780px) {
+            body {
+                align-items: center;
+                padding: 2.5rem 1.5rem;
+            }
+
+            .layout {
+                flex-direction: row;
+                align-items: flex-start;
+                justify-content: center;
+                gap: 1.5rem;
+            }
+
+            .column.wide {
+                max-width: 660px;
+            }
+        }
+
+        .tui-window {
+            width: 100%;
+            background: var(--paper-screen);
+            border: 1px solid var(--tui-border);
+            border-radius: 14px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 
+                0 2px 6px rgba(34, 37, 42, 0.04),
+                0 14px 28px -8px rgba(34, 37, 42, 0.12);
+        }
+
+        .window-header {
+            background: var(--paper-chrome);
+            border-bottom: 1px solid var(--tui-border);
+            padding: 0.6rem 0.95rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+        }
+
+        .window-controls {
+            display: flex;
+            gap: 0.35rem;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+        }
+
+        .dot-close { background: #E07A5F; }
+        .dot-min   { background: #E9C46A; }
+        .dot-max   { background: #81B29A; }
+
+        .window-title {
+            font-weight: 500;
+            letter-spacing: 0.03em;
+        }
+
+        .tui-canvas {
+            padding: 0.95rem 0.9rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.95rem;
+        }
+
+        .tui-pane {
+            border: 1px solid var(--tui-border);
+            border-radius: 4px;
+            padding: 0.85rem 0.8rem 0.75rem;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+        }
+
+        .pane-title {
+            position: absolute;
+            top: -0.58rem;
+            left: 0.55rem;
+            background: var(--paper-screen);
+            padding: 0 0.35rem;
+            font-size: var(--text-base);
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.04em;
+            white-space: nowrap;
+        }
+
+        /* =========================
+           STANDARDIZED CONTENT RULES
+           ========================= */
+
+        /* Rule 1: Bullets are ONLY for compact inline/wrapped keyword tags */
+        .tag-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.3rem 0.65rem;
+        }
+
+        .tag-item {
+            display: inline-flex;
+            align-items: baseline;
+            gap: 0.28rem;
+            font-size: var(--text-base);
+            color: var(--ink-primary);
+            line-height: 1.35;
+        }
+
+        .tag-glyph {
+            color: var(--ink-green);
+            user-select: none;
+        }
+
+        /* Rule 2: Structured items use clean vertical stacks + dashed rules (no bullets) */
+        .record-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+
+        .record-list.spacious {
+            gap: 0.95rem;
+        }
+
+        .record-list.compact {
+            gap: 0.45rem;
+        }
+
+        .record-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.22rem;
+            min-width: 0;
+        }
+
+        .record-sep {
+            border: 0;
+            border-top: 1px dashed var(--tui-rule);
+        }
+
+        /* Rule 3: Consistent typography & link tokens across all panes */
+        .record-title {
+            font-size: var(--text-md);
+            font-weight: 700;
+            color: var(--ink-primary);
+            line-height: 1.4;
+        }
+
+        .record-title.sub {
+            font-size: var(--text-base);
+        }
+
+        .record-meta {
+            font-size: var(--text-sm);
+            color: var(--ink-blue);
+            line-height: 1.4;
+        }
+
+        .record-meta em {
+            font-style: italic;
+        }
+
+        .record-body {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            line-height: 1.48;
+        }
+
+        .record-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+            margin-top: 0.05rem;
+        }
+
+        .record-footer.end {
+            justify-content: flex-end;
+        }
+
+        .record-links {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+
+        .record-tag {
+            font-size: var(--text-sm);
+            font-weight: 700;
+            color: var(--ink-ochre);
+            letter-spacing: 0.03em;
+        }
+
+        .action-link {
+            font-size: var(--text-sm);
+            font-weight: 700;
+            color: var(--ink-green);
+            text-decoration: none;
+            letter-spacing: 0.02em;
+            transition: color 0.15s ease;
+        }
+
+        .action-link:hover {
+            color: var(--ink-primary);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        /* Nested Subcategory Block */
+        .sub-section {
+            margin-top: 0.35rem;
+            padding: 0.55rem 0.65rem;
+            background: var(--paper-chrome);
+            border: 1px solid var(--tui-rule);
+            border-radius: 4px;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+        }
+
+        .sub-label {
+            font-size: var(--text-sm);
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.04em;
+        }
+
+        .empty-state {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            font-style: italic;
+        }
+
+        /* Identity Header Block */
+        .identity-grid {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.85rem;
+        }
+
+        .portrait-box {
+            width: 72px;
+            margin-top: 0.14rem;
+            background: var(--paper-chrome);
+            border: 1px solid var(--tui-border);
+            border-radius: 3px;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .portrait-box img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .identity-info {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            min-width: 0;
+        }
+
+        .faculty-name {
+            font-size: var(--text-lg);
+            font-weight: 700;
+            color: var(--ink-primary);
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+        }
+
+        .faculty-role {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            line-height: 1.45;
+        }
+
+        /* TUI Footer Action Bar */
+        .tui-footer {
+            background: var(--paper-chrome);
+            border-top: 1px solid var(--tui-border);
+            display: flex;
+            align-items: stretch;
+            font-size: var(--text-base);
+        }
+
+        .footer-link {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.55rem 0.4rem;
+            text-decoration: none;
+            color: var(--ink-green);
+            font-weight: 700;
+            letter-spacing: 0.03em;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+
+        .footer-link.secondary {
+            color: var(--ink-rust);
+        }
+
+        .footer-link + .footer-link {
+            border-left: 1px solid var(--tui-border);
+        }
+
+        .footer-link:hover {
+            background: var(--ink-primary);
+            color: var(--paper-screen);
+        }
+    </style>
+</head>
+<body>
+
+    <main class="layout">
+
+        <!-- Column 1 -->
+        <div class="column">
+
+            <!-- Window 1: Faculty Profile -->
+            <section class="tui-window" aria-label="Faculty Profile">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">13303-timothy-chan</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Identity -->
+                    <div class="tui-pane">
+                        <span class="pane-title">IDENTITY</span>
+                        <div class="identity-grid">
+                            <div class="portrait-box">
+                                <img src="thumbnail.png" alt="Timothy Chan">
+                            </div>
+                            <div class="identity-info">
+                                <h1 class="faculty-name">Timothy Chan</h1>
+                                <p class="faculty-role">Professor, Faculty of Applied Science and Engineering, Department of Mechanical and Industrial Engineering</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pane: Research Areas -->
+                    <div class="tui-pane">
+                        <span class="pane-title">RESEARCH_AREAS</span>
+                        <div class="tag-grid">
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Operations Research</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Healthcare Operations Management</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Machine Learning</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Robust Optimization</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Prescriptive Analytics</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Sports Analytics</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Reinforcement Learning</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Pane: Initiatives -->
+                    <div class="tui-pane">
+                        <span class="pane-title">INITIATIVES</span>
+                        <div class="record-list">
+                            <div class="record-item">
+                                <span class="record-title">TRANSFORM Heart Failure (TRANSFORM HF)</span>
+                            </div>
+                            <hr class="record-sep">
+                            <div class="record-item">
+                                <span class="record-title">Data Sciences Institute (DSI)</span>
+                            </div>
+                            <hr class="record-sep">
+                            <div class="record-item">
+                                <span class="record-title">Tanenbaum Institute for Science in Sport (TISS)</span>
+                            </div>
+                            <hr class="record-sep">
+                            <div class="record-item">
+                                <span class="record-title">Schwartz Reisman Institute for Technology and Society (SRI)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <footer class="tui-footer">
+                    <a href="https://discover.research.utoronto.ca/13303-timothy-chan" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/13303-timothy-chan">
+                        Profile ↗
+                    </a>
+                    <a href="mailto:" class="footer-link secondary" title="">
+                        Contact ↗
+                    </a>
+                </footer>
+
+            </section>
+
+            <!-- Window 2: TTW Events -->
+            <section class="tui-window" aria-label="Toronto Tech Week Events">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">13303-timothy-chan</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Related TTW Events -->
+                    <div class="tui-pane">
+                        <span class="pane-title">RELATED_TTW_EVENTS</span>
+                        <div class="record-list">
+                            <article class="record-item">
+                                <span class="record-title">Games + AI: Good Start Labs Happy Hour</span>
+                                <p class="record-body">Join us for our Good Start Labs x Toronto Tech Week Happy Hour! What is Good Start Labs? Good Start Labs trains and evaluates…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://luma.com/myn8tddo" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Anchored in Innovation: Australia Canada Case Study - Catalyzing Clinical AI</span>
+                                <p class="record-body">What happens when frontline clinical reality meets AI innovation, national leadership, and global collaboration? Anchoram Canada is pleased to host an executive roundtable featuring…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://luma.com/gi9pffc5" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Sports and Tech Re-imagined</span>
+                                <p class="record-body">Sports and Tech Re-imagined hosted by QSLA in partnership with Toronto Tech Week will bring together sport enthusiasts, industry leaders, entrepreneurs, tech founders and…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://luma.com/v0vyddr1" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">From Pilot to Clinic: Deploying Voice AI in Healthcare (Reliability, Compliance, ROI)</span>
+                                <p class="record-body">Phone calls still run healthcare, but clinics are overwhelmed, patients wait on hold, and front-desk teams burn out. This event brings together entrepreneurs, builders,…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://luma.com/1dvrsejb" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Building the Future of Community Health: A Roundtable on Modernization and Innovation</span>
+                                <p class="record-body">Ontario is investing $2.1B to connect 2 million people to primary care by 2029, with Community Health Centres (CHCs) positioned as a key delivery…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://luma.com/9e45aagr" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- Column 2 -->
+        <div class="column wide">
+
+            <!-- Window 3: Publications -->
+            <section class="tui-window" aria-label="Publications">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">13303-timothy-chan</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Recent Publications -->
+                    <div class="tui-pane">
+                        <span class="pane-title">RECENT_PUBLICATIONS</span>
+                        <div id="recent-pub" class="record-list spacious">
+                            <article class="record-item">
+                                <h2 class="record-title">Machine learning identifies age-specific preoperative hemoglobin thresholds for mortality risk stratification in open vascular surgery</h2>
+                                <div class="record-meta">Raju, S. et al. (2027). <em>Jvs Vascular Insights</em>, <em>5</em>(1).</div>
+                                <p class="record-body">Objective Preoperative anemia is an important determinant in postoperative mortality. Given the negative impact of blood transfusions in the perioperative period, we sought to examine preoperative hemoglobin thresholds associated with all-cause mortality using machine learning (ML)…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://doi.org/10.1016/j.jvsvi.2026.100564" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Preoperative hemoglobin thresholds for increased risk of “medical” complications in fast‐track total hip and knee arthroplasty, a secondary analysis of a machine‐learning algorithm</div>
+                                        <div class="record-meta">Jørgensen, C. C. et al. (2024). <em>Transfusion</em>, <em>64</em>(3), 438–442.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">MOST_RELATED</span>
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1111/trf.17735" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">A Unified Approach to Interpreting Model Predictions</div>
+                                        <div class="record-meta">Lundberg, S. &amp; Lee, S. (2017). <em>neural information processing systems</em>, <em>30</em>.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">FOUNDATIONAL</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://proceedings.neurips.cc/paper_files/paper/2017/hash/8a20a8621978632d76c43dfd28b67767-Abstract.html" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.48550/arxiv.1705.07874" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Restrictive vs Liberal Transfusion Strategy in Patients With Acute Brain Injury: The TRAIN Randomized Clinical Trial</div>
+                                        <div class="record-meta">Taccone, F. S. et al. (2024). <em>JAMA</em>, <em>332</em>(19), 1623.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">NEW_IN_FIELD</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://www.ncbi.nlm.nih.gov/pmc/articles/11581574" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1001/jama.2024.20424" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <h2 class="record-title">Rural–urban differences for integrated first responder and drone automated external defibrillator delivery in North Carolina</h2>
+                                <div class="record-meta">Chu, J. et al. (2027). <em>American Heart Journal</em>, <em>303</em>.</div>
+                                <p class="record-body">BACKGROUND: Early defibrillation for out-of-hospital cardiac arrest (OHCA) improves survival, but timely automated external defibrillator (AED) access remains challenging, especially in rural areas. We conducted a computational modeling study to estimate how existing urban-rural differences in…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://doi.org/10.1016/j.ahj.2026.107604" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">American Heart Association Automated External Defibrillator Symposium: Summary and Recommendations</div>
+                                        <div class="record-meta">Cabañas, J. G. et al. (2025). <em>Journal of the American Heart Association</em>, <em>14</em>(7), e039291.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">MOST_RELATED</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://doi.org/10.1161/jaha.124.039291" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1161/jaha.124.039291" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Heart Disease and Stroke Statistics—2023 Update: A Report From the American Heart Association</div>
+                                        <div class="record-meta">Tsao, C. W. et al. (2023). <em>Circulation</em>, <em>147</em>(8), e93–e621.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">FOUNDATIONAL</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://doi.org/10.1161/cir.0000000000001123" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1161/cir.0000000000001123" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">The effectiveness of simulation-based learning (SBL) on students’ knowledge and skills in nursing programs: a systematic review</div>
+                                        <div class="record-meta">Alharbi, A. et al. (2024). <em>BMC Medical Education</em>, <em>24</em>(1), 1099.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">NEW_IN_FIELD</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://bmcmededuc.biomedcentral.com/counter/pdf/10.1186/s12909-024-06080-z" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1186/s12909-024-06080-z" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <h2 class="record-title">Markov Decision Processes and Reinforcement Learning</h2>
+                                <div class="record-meta">Puterman, M. L. &amp; Chan, T. C. Y. (2026). Book.</div>
+                                <p class="record-body">This book offers a comprehensive introduction to Markov decision process and reinforcement learning fundamentals using common mathematical notation and language. Its goal is to provide a solid foundation that enables readers to engage meaningfully with these…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://doi.org/10.1017/9781009093118" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Community Responder Crowdsourcing for Time-Sensitive Medical Emergencies</div>
+                                        <div class="record-meta">Liu, W. et al. (2024). <em>SSRN Electronic Journal</em>.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">MOST_RELATED</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://doi.org/10.2139/ssrn.4863710" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.2139/ssrn.4863710" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">OpenVLA: An Open-Source Vision-Language-Action Model</div>
+                                        <div class="record-meta">Kim, M. J. et al. (2025). <em>Conference on Robot Learning</em>.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">NEW_IN_FIELD</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://raw.githubusercontent.com/mlresearch/v270/main/assets/kim25c/kim25c.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.48550/arxiv.2406.09246" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

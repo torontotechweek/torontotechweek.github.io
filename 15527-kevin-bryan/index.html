@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRYAN, K. // 15527-kevin-bryan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Modern Paper TUI Palette */
+            --desk-bg: #E6E2D8;
+            --paper-screen: #FAF8F3;
+            --paper-chrome: #F1EDE3;
+            --tui-border: #BDB5A4;
+            --tui-rule: #D6CFC0;
+            
+            /* Colored Ink Syntax Palette */
+            --ink-primary: #22252A;
+            --ink-muted: #757168;
+            --ink-blue: #1D6496;
+            --ink-green: #246A46;
+            --ink-rust: #B8522E;
+            --ink-purple: #6A488E;
+            --ink-ochre: #A66E1E;
+
+            /* Standardized Type Scale */
+            --font-mono: 'JetBrains Mono', monospace;
+            --text-lg: 0.92rem;
+            --text-md: 0.65rem;
+            --text-base: 0.61rem;
+            --text-sm: 0.58rem;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--desk-bg);
+            color: var(--ink-primary);
+            font-family: var(--font-mono);
+            font-size: var(--text-base);
+            line-height: 1.45;
+            min-height: 100vh;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            padding: 1.5rem 0.75rem;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* =========================
+           LAYOUT & WINDOW CHROME
+           ========================= */
+        .layout {
+            width: 100%;
+            max-width: 1040px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.25rem;
+        }
+
+        .column {
+            width: 100%;
+            max-width: 332px;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .column.wide {
+            flex: 1;
+            min-width: 0;
+        }
+
+        @media (min-width: 780px) {
+            body {
+                align-items: center;
+                padding: 2.5rem 1.5rem;
+            }
+
+            .layout {
+                flex-direction: row;
+                align-items: flex-start;
+                justify-content: center;
+                gap: 1.5rem;
+            }
+
+            .column.wide {
+                max-width: 660px;
+            }
+        }
+
+        .tui-window {
+            width: 100%;
+            background: var(--paper-screen);
+            border: 1px solid var(--tui-border);
+            border-radius: 14px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 
+                0 2px 6px rgba(34, 37, 42, 0.04),
+                0 14px 28px -8px rgba(34, 37, 42, 0.12);
+        }
+
+        .window-header {
+            background: var(--paper-chrome);
+            border-bottom: 1px solid var(--tui-border);
+            padding: 0.6rem 0.95rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+        }
+
+        .window-controls {
+            display: flex;
+            gap: 0.35rem;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+        }
+
+        .dot-close { background: #E07A5F; }
+        .dot-min   { background: #E9C46A; }
+        .dot-max   { background: #81B29A; }
+
+        .window-title {
+            font-weight: 500;
+            letter-spacing: 0.03em;
+        }
+
+        .tui-canvas {
+            padding: 0.95rem 0.9rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.95rem;
+        }
+
+        .tui-pane {
+            border: 1px solid var(--tui-border);
+            border-radius: 4px;
+            padding: 0.85rem 0.8rem 0.75rem;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+        }
+
+        .pane-title {
+            position: absolute;
+            top: -0.58rem;
+            left: 0.55rem;
+            background: var(--paper-screen);
+            padding: 0 0.35rem;
+            font-size: var(--text-base);
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.04em;
+            white-space: nowrap;
+        }
+
+        /* =========================
+           STANDARDIZED CONTENT RULES
+           ========================= */
+
+        /* Rule 1: Bullets are ONLY for compact inline/wrapped keyword tags */
+        .tag-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.3rem 0.65rem;
+        }
+
+        .tag-item {
+            display: inline-flex;
+            align-items: baseline;
+            gap: 0.28rem;
+            font-size: var(--text-base);
+            color: var(--ink-primary);
+            line-height: 1.35;
+        }
+
+        .tag-glyph {
+            color: var(--ink-green);
+            user-select: none;
+        }
+
+        /* Rule 2: Structured items use clean vertical stacks + dashed rules (no bullets) */
+        .record-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+
+        .record-list.spacious {
+            gap: 0.95rem;
+        }
+
+        .record-list.compact {
+            gap: 0.45rem;
+        }
+
+        .record-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.22rem;
+            min-width: 0;
+        }
+
+        .record-sep {
+            border: 0;
+            border-top: 1px dashed var(--tui-rule);
+        }
+
+        /* Rule 3: Consistent typography & link tokens across all panes */
+        .record-title {
+            font-size: var(--text-md);
+            font-weight: 700;
+            color: var(--ink-primary);
+            line-height: 1.4;
+        }
+
+        .record-title.sub {
+            font-size: var(--text-base);
+        }
+
+        .record-meta {
+            font-size: var(--text-sm);
+            color: var(--ink-blue);
+            line-height: 1.4;
+        }
+
+        .record-meta em {
+            font-style: italic;
+        }
+
+        .record-body {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            line-height: 1.48;
+        }
+
+        .record-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+            margin-top: 0.05rem;
+        }
+
+        .record-footer.end {
+            justify-content: flex-end;
+        }
+
+        .record-links {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+
+        .record-tag {
+            font-size: var(--text-sm);
+            font-weight: 700;
+            color: var(--ink-ochre);
+            letter-spacing: 0.03em;
+        }
+
+        .action-link {
+            font-size: var(--text-sm);
+            font-weight: 700;
+            color: var(--ink-green);
+            text-decoration: none;
+            letter-spacing: 0.02em;
+            transition: color 0.15s ease;
+        }
+
+        .action-link:hover {
+            color: var(--ink-primary);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        /* Nested Subcategory Block */
+        .sub-section {
+            margin-top: 0.35rem;
+            padding: 0.55rem 0.65rem;
+            background: var(--paper-chrome);
+            border: 1px solid var(--tui-rule);
+            border-radius: 4px;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+        }
+
+        .sub-label {
+            font-size: var(--text-sm);
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.04em;
+        }
+
+        .empty-state {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            font-style: italic;
+        }
+
+        /* Identity Header Block */
+        .identity-grid {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.85rem;
+        }
+
+        .portrait-box {
+            width: 72px;
+            margin-top: 0.14rem;
+            background: var(--paper-chrome);
+            border: 1px solid var(--tui-border);
+            border-radius: 3px;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .portrait-box img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .identity-info {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            min-width: 0;
+        }
+
+        .faculty-name {
+            font-size: var(--text-lg);
+            font-weight: 700;
+            color: var(--ink-primary);
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+        }
+
+        .faculty-role {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            line-height: 1.45;
+        }
+
+        /* TUI Footer Action Bar */
+        .tui-footer {
+            background: var(--paper-chrome);
+            border-top: 1px solid var(--tui-border);
+            display: flex;
+            align-items: stretch;
+            font-size: var(--text-base);
+        }
+
+        .footer-link {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.55rem 0.4rem;
+            text-decoration: none;
+            color: var(--ink-green);
+            font-weight: 700;
+            letter-spacing: 0.03em;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+
+        .footer-link.secondary {
+            color: var(--ink-rust);
+        }
+
+        .footer-link + .footer-link {
+            border-left: 1px solid var(--tui-border);
+        }
+
+        .footer-link:hover {
+            background: var(--ink-primary);
+            color: var(--paper-screen);
+        }
+    </style>
+</head>
+<body>
+
+    <main class="layout">
+
+        <!-- Column 1 -->
+        <div class="column">
+
+            <!-- Window 1: Faculty Profile -->
+            <section class="tui-window" aria-label="Faculty Profile">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">15527-kevin-bryan</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Identity -->
+                    <div class="tui-pane">
+                        <span class="pane-title">IDENTITY</span>
+                        <div class="identity-grid">
+                            <div class="portrait-box">
+                                <img src="thumbnail.png" alt="Kevin Bryan">
+                            </div>
+                            <div class="identity-info">
+                                <h1 class="faculty-name">Kevin Bryan</h1>
+                                <p class="faculty-role">Associate Professor, Joseph L. Rotman School of Management</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pane: Research Areas -->
+                    <div class="tui-pane">
+                        <span class="pane-title">RESEARCH_AREAS</span>
+                        <div class="tag-grid">
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Economics of Innovation</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Entrepreneurship and Startups</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Industrial Organization</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Strategic Management</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Science and Technology Policy</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Antitrust and Competition Policy</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Health and Economic Policy</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Pane: Initiatives -->
+                    <div class="tui-pane">
+                        <span class="pane-title">INITIATIVES</span>
+                        <div class="record-list">
+                            <div class="record-item">
+                                <span class="record-title">School of Cities</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <footer class="tui-footer">
+                    <a href="https://discover.research.utoronto.ca/15527-kevin-bryan" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/15527-kevin-bryan">
+                        Profile ↗
+                    </a>
+                    <a href="mailto:" class="footer-link secondary" title="">
+                        Contact ↗
+                    </a>
+                </footer>
+
+            </section>
+
+            <!-- Window 2: TTW Events -->
+            <section class="tui-window" aria-label="Toronto Tech Week Events">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">15527-kevin-bryan</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Related TTW Events -->
+                    <div class="tui-pane">
+                        <span class="pane-title">RELATED_TTW_EVENTS</span>
+                        <div class="record-list">
+                            <article class="record-item">
+                                <span class="record-title">Is Your Startup One Announcement Away From Irrelevant?</span>
+                                <p class="record-body">OpenAI ships. Anthropic ships. Google ships. And sometimes — they ship your product. This event is for anyone building with AI who&#x27;s asked themselves:…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://luma.com/tq1ljkn8" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Compute costs: Accounting for AI’s hidden energy bill</span>
+                                <p class="record-body">This panel explores how energy prices, data centres and infrastructure constraints are reshaping AI economics and how innovators are tackling AI’s energy issues. We…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://luma.com/MaRSTTW-ComputeCostsAI" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">BetaKit Most Ambitious: Town Hall</span>
+                                <p class="record-body">BetaKit Most Ambitious: Town Hall is the marquee opening event of Toronto Tech Week 2026. Hosted at the iconic TIFF Lightbox, BetaKit Most Ambitious:…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://luma.com/betakit-mostambitious" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Backing Breakthroughs: Building and Investing in Deep Tech Companies</span>
+                                <p class="record-body">Overview Deep tech investing requires more than capital. It demands conviction in science, sharp judgment on timing, and the ability to navigate uncertainty long…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://luma.com/6ikrrqk9" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Prompting Better Policy: AI &amp; the Future of Government</span>
+                                <p class="record-body">AI is reshaping how governments regulate, legislate, and deliver services — but the policy conversation is just getting started. Join Crestview Strategy during Toronto…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://luma.com/j4ykgnkm" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- Column 2 -->
+        <div class="column wide">
+
+            <!-- Window 3: Publications -->
+            <section class="tui-window" aria-label="Publications">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">15527-kevin-bryan</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Recent Publications -->
+                    <div class="tui-pane">
+                        <span class="pane-title">RECENT_PUBLICATIONS</span>
+                        <div id="recent-pub" class="record-list spacious">
+                            <article class="record-item">
+                                <h2 class="record-title">Entrepreneurial Migration</h2>
+                                <div class="record-meta">Bryan, K. A. &amp; Guzman, J. (2026). <em>Review of Economics and Statistics</em>, <em>108</em>(2), 327–343.</div>
+                                <p class="record-body">Abstract We track the movement of high-potential startups using cross-state business registrations and estimate the utility of cities to moving startups using a revealed preference approach. 6.6% of these startups move across state borders during their…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://doi.org/10.1162/rest_a_01381" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Venture Capital and Startup Agglomeration</div>
+                                        <div class="record-meta">Chen, J. &amp; Ewens, M. (2025). <em>The Journal of Finance</em>, <em>80</em>(4), 2153–2198.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">MOST_RELATED</span>
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1111/jofi.13451" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Selection and the Evolution of Industry</div>
+                                        <div class="record-meta">Jovanovic, B. (1982). <em>Econometrica</em>, <em>50</em>(3), 649.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">FOUNDATIONAL</span>
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.2307/1912606" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">World Urbanization Prospects 2025: Summary of Results</div>
+                                        <div class="record-meta">Affairs, U. N. D. O. E. A. S. (2025). <em>Statistical papers - United Nations. Series A, Population and vital statistics report</em>.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">NEW_IN_FIELD</span>
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.18356/9789211576788" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <h2 class="record-title">The Economic Impacts of Artificial Intelligence: A Multidisciplinary, Multi-book Review</h2>
+                                <div class="record-meta">Bryan, K. A. (2026). <em>Journal of Economic Literature</em>, <em>64</em>(1), 281–300.</div>
+                                <p class="record-body">This essay reviews seven books from the past dozen years by social scientists examining the economic impact of artificial intelligence (AI). These works offer valuable insights—AI as cheap prediction, architectural barriers to adoption, data as an…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://doi.org/10.1257/jel.20251799" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Canaries in the Gold Mine: Early Productivity Gains from Artificial Intelligence Creating Organization Capital</div>
+                                        <div class="record-meta">Babina, T., He, A. X., &amp; Jiang, R. (2026). <em>National Bureau of Economic Research</em>.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">MOST_RELATED</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://doi.org/10.3386/w35684" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.3386/w35684" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Deep learning</div>
+                                        <div class="record-meta">LeCun, Y., Bengio, Y., &amp; Hinton, G. E. (2015). <em>Nature</em>, <em>521</em>(7553), 436–444.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">FOUNDATIONAL</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://hal.science/hal-04206682" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1038/nature14539" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality</div>
+                                        <div class="record-meta">Dell’Acqua, F. et al. (2026). <em>Organization Science</em>, <em>37</em>(2), 403–423.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">NEW_IN_FIELD</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://doi.org/10.2139/ssrn.4573321" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1287/orsc.2025.21838" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <h2 class="record-title">Information Frictions and Employee Sorting between Start-ups†</h2>
+                                <div class="record-meta">Bryan, K. A., Hoffman, M., &amp; Sariri, A. (2026). <em>American Economic Journal Applied Economics</em>, <em>18</em>(2), 369–406.</div>
+                                <p class="record-body">Would workers apply to better firms if they were more informed about firm quality? Collaborating with 26 science-based start-ups, we create a custom job board and invite business school alumni to apply. The job board randomizes…</p>
+                                <div class="record-footer end">
+                                    <a class="action-link" href="https://doi.org/10.1257/APP.20240722" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Nondisclosure agreements and externalities from silence</div>
+                                        <div class="record-meta">Sockin, J., Sojourner, A., &amp; Starr, E. P. (2026). <em>Proceedings of the National Academy of Sciences</em>, <em>123</em>(23), e2533147123.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">MOST_RELATED</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://doi.org/10.1073/pnas.2533147123" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1073/pnas.2533147123" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Measuring and Explaining Management Practices Across Firms and Countries</div>
+                                        <div class="record-meta">Bloom, N. &amp; Reenen, J. M. V. (2007). <em>The Quarterly Journal of Economics</em>, <em>122</em>(4), 1351–1408.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">FOUNDATIONAL</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=922368" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1162/qjec.2007.122.4.1351" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Fairness and Bias in Algorithmic Hiring: A Multidisciplinary Survey</div>
+                                        <div class="record-meta">Fabris, A. et al. (2025). <em>ACM Transactions on Intelligent Systems and Technology</em>, <em>16</em>(1), 1–54.</div>
+                                        <div class="record-footer">
+                                            <span class="record-tag">NEW_IN_FIELD</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://doi.org/10.1145/3696457" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1145/3696457" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

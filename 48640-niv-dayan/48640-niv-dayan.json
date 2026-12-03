@@ -1,0 +1,3713 @@
+{
+  "lastName": "Dayan",
+  "personalWebsites": [
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=16LSwPEAAAAJ&hl=en"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/niv-dayan-26636663"
+    },
+    {
+      "label": "Personal research website",
+      "url": "https://www.nivdayan.net/"
+    },
+    {
+      "label": "ResearchGate",
+      "url": "https://www.researchgate.net/scientific-contributions/Niv-Dayan-2008440970"
+    }
+  ],
+  "tabSummaryAbout": {
+    "value": "Niv Dayan is an Assistant Professor in the Department of Computer Science at the University of Toronto. Niv Dayan designs and optimizes the data structures used by modern database systems. He works at the intersection of theory and practice, combining mathematical insight with hands-on engineering. After completing his PhD at the IT University of Copenhagen, he was a postdoc at Harvard and Copenhagen University. He collaborates with industry partners, especially young startups, to keep his work helpful to real-world users. He has spent three years as a research scientist at Pliops and is now on the advisory board of Speedb.",
+    "htmlStripped": "Niv Dayan is an Assistant Professor in the Department of Computer Science at the University of Toronto. Niv Dayan designs and optimizes the data structures used by modern database systems. He works at the intersection of theory and practice, combining mathematical insight with hands-on engineering. After completing his PhD at the IT University of Copenhagen, he was a postdoc at Harvard and Copenhagen University. He collaborates with industry partners, especially young startups, to keep his work helpful to real-world users. He has spent three years as a research scientist at Pliops and is now on the advisory board of Speedb."
+  },
+  "customFilterThree": [
+    "Industry Projects",
+    "Collaborative projects",
+    "Masters Research or PhD student supervision"
+  ],
+  "degrees": [
+    {
+      "endDate": {
+        "year": 2015,
+        "dateTime": "2015-01-01T00:00:00-06:00"
+      },
+      "startDate": {
+        "year": 2012,
+        "dateTime": "2012-01-01T00:00:00-06:00"
+      },
+      "institution": {
+        "countryCode": "DK",
+        "singleLineFormat": "IT University of Copenhagen, Copenhagen, Denmark",
+        "organisation": "IT University of Copenhagen",
+        "city": "Copenhagen",
+        "country": "Denmark"
+      },
+      "name": "PhD"
+    },
+    {
+      "endDate": {
+        "year": 2012,
+        "dateTime": "2012-01-01T00:00:00-06:00"
+      },
+      "startDate": {
+        "year": 2010,
+        "dateTime": "2010-01-01T00:00:00-06:00"
+      },
+      "institution": {
+        "countryCode": "DK",
+        "singleLineFormat": "IT University of Copenhagen, Copenhagen, Denmark",
+        "organisation": "IT University of Copenhagen",
+        "city": "Copenhagen",
+        "country": "Denmark"
+      },
+      "name": "MSc"
+    },
+    {
+      "endDate": {
+        "year": 2010,
+        "dateTime": "2010-01-01T00:00:00-06:00"
+      },
+      "startDate": {
+        "year": 2007,
+        "dateTime": "2007-01-01T00:00:00-06:00"
+      },
+      "institution": {
+        "countryCode": "GB",
+        "singleLineFormat": "University of Dundee, Dundee, United Kingdom",
+        "organisation": "University of Dundee",
+        "city": "Dundee",
+        "country": "United Kingdom"
+      },
+      "name": "BSc"
+    }
+  ],
+  "academicAppointments": [
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "position": "Assistant Professor",
+      "startDate": {
+        "year": 2023,
+        "month": 1,
+        "dateTime": "2023-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "DK",
+        "singleLineFormat": "University of Copenhagen, Copenhagen, Denmark",
+        "organisation": "University of Copenhagen",
+        "city": "Copenhagen",
+        "country": "Denmark"
+      },
+      "position": "Postdoctoral Researcher",
+      "startDate": {
+        "year": 2022,
+        "dateTime": "2022-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "IL",
+        "singleLineFormat": "Pliops, Israel",
+        "organisation": "Pliops",
+        "country": "Israel"
+      },
+      "endDate": {
+        "year": 2022,
+        "dateTime": "2022-01-01T00:00:00-06:00"
+      },
+      "position": "Research Scientist",
+      "startDate": {
+        "year": 2019,
+        "dateTime": "2019-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Harvard University, Cambridge, United States",
+        "organisation": "Harvard University",
+        "city": "Cambridge",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 2019,
+        "dateTime": "2019-01-01T00:00:00-06:00"
+      },
+      "position": "Postdoctoral Researcher",
+      "startDate": {
+        "year": 2015,
+        "dateTime": "2015-01-01T00:00:00-06:00"
+      }
+    }
+  ],
+  "discoveryId": "48640",
+  "nonAcademicAppointments": [
+    {
+      "employer": {
+        "singleLineFormat": "Speedb",
+        "organisation": "Speedb"
+      },
+      "position": "Advisor",
+      "startDate": {
+        "year": 2022,
+        "month": 11,
+        "dateTime": "2022-11-01T00:00:00-05:00"
+      }
+    }
+  ],
+  "explicitGroupMemberships": [
+    10,
+    175
+  ],
+  "firstNameLastName": "Niv Dayan",
+  "equipmentLinkTypes": [],
+  "objectId": 48640,
+  "updatedWhen": "2026-11-28T04:30:29.7560830-06:00",
+  "tabSummaryGrants": {
+    "value": "Database<br />Data structure",
+    "htmlStripped": "DatabaseData structure"
+  },
+  "elementsUserProfileUrl": "https://utoronto.elements.symplectic.org/userprofile.html?uid=48640",
+  "hasThumbnail": true,
+  "discoveryUrlId": "48640-niv-dayan",
+  "initials": "N",
+  "customFilterTwo": [
+    "Algorithms and data structures",
+    "Database management",
+    "Computer memory systems and storage"
+  ],
+  "orcid": {
+    "value": "0000-0003-0314-0167",
+    "uri": "https://orcid.org/0000-0003-0314-0167"
+  },
+  "positions": [
+    {
+      "position": "Assistant Professor",
+      "department": "Faculty of Arts and Science, Department of Computer Science",
+      "fromInstitutionalAppointment": false
+    }
+  ],
+  "groupLinkTypes": [],
+  "categoriesWithLinkedFavourites": {
+    "grants": false,
+    "professionalActivities": false,
+    "publications": false,
+    "teachingActivities": false,
+    "impact": false,
+    "projects": false,
+    "groups": false
+  },
+  "tags": [
+    "Database Management Systems",
+    "Probabilistic Data Structures",
+    "Algorithms and Data Structures",
+    "Memory and Storage Systems",
+    "Key-Value Storage Systems",
+    "Data Stream Processing",
+    "Approximate Query Processing"
+  ],
+  "labels": [
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Industry Projects"
+    },
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Collaborative projects"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Algorithms and data structures"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Database management"
+    },
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Masters Research or PhD student supervision"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Computer memory systems and storage"
+    }
+  ],
+  "firstName": "Niv",
+  "groupMemberships": [
+    10,
+    175
+  ],
+  "showAISummarisationButton": true,
+  "hasCollaborationData": false,
+  "collaborators": [],
+  "publications": [
+    {
+      "abstract": "Modern stream processing systems often need to track the frequency of distinct keys in a data stream in real-time. Since maintaining exact counts can require a prohibitive amount of memory, many applications rely on compact, probabilistic data structures known as frequency estimation sketches to approximate them. However, mainstream frequency estimation sketches fall short in two critical aspects. First, they are memory-inefficient under skewed workloads because they use uniformly-sized counters to count the keys, thus wasting memory on storing the leading zeros of many small counts. Second, their estimation error deteriorates at least linearly with the length of the stream --- which may grow indefinitely --- because they rely on a fixed number of counters. We present Sublime, a framework that generalizes frequency estimation sketches to address these challenges. To reduce memory footprint under skew, Sublime begins with short counters and dynamically elongates them as they overflow, storing their extensions within the same cache line. It employs efficient bit manipulation routines to quickly locate and access a counter's extensions. To maintain accuracy as the stream grows, Sublime also expands its number of counters at a configurable rate, exposing a new spectrum of accuracy-memory tradeoffs that applications can tune to their needs. We apply Sublime to both Count-Min Sketch and Count Sketch. Through theoretical analysis and empirical evaluation, we show that Sublime significantly improves accuracy and memory over the state of the art while maintaining competitive or superior performance.",
+      "authors": [
+        {
+          "nameShortFormat": "Eslami N",
+          "firstNameLastName": "Navid Eslami",
+          "fullName": "Navid Eslami"
+        },
+        {
+          "nameShortFormat": "Bercea I",
+          "firstNameLastName": "Ioana Bercea",
+          "fullName": "Ioana Bercea"
+        },
+        {
+          "nameShortFormat": "Pagh R",
+          "firstNameLastName": "Rasmus Pagh",
+          "fullName": "Rasmus Pagh"
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "Niv Dayan",
+          "fullName": "Niv Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        }
+      ],
+      "doi": "10.1145/3802116",
+      "issn": "2836-6573",
+      "issue": "3 (SIGMOD)",
+      "journal": "Proceedings of the ACM on Management of Data",
+      "pagination": "1-29",
+      "publicationDate": {
+        "year": 2026,
+        "month": 5,
+        "day": 18,
+        "dateTime": "2026-05-18T00:00:00-05:00"
+      },
+      "publisher": "Association for Computing Machinery (ACM)",
+      "volume": "4",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2026,
+        "month": 5,
+        "day": 18,
+        "dateTime": "2026-05-18T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 2304673,
+      "discoveryId": "2304673",
+      "discoveryUrlId": "2304673",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Distributed Computing and Systems Software"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T04:03:33.1669073-06:00",
+      "title": "Sublime: Sublinear Error & Space for Unbounded Skewed Streams",
+      "openalex_related": {
+        "seed_id": "https://openalex.org/W7161570762",
+        "most_related": {
+          "id": "https://openalex.org/W7221770267",
+          "doi": "https://doi.org/10.48550/arxiv.2610.14483",
+          "title": "TurboProm: Low Cost and High Performance Metrics Observability at Scale",
+          "publication_year": 2026,
+          "authors": [
+            "Milind Srivastava",
+            "Zeying Zhu",
+            "Peilin Xin",
+            "Yancheng Yuan",
+            "Zaoxing Liu"
+          ],
+          "authors_count": 6,
+          "journal": "arXiv",
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null,
+          "oa_url": "https://arxiv.org/pdf/2610.14483",
+          "cited_by_count": 0,
+          "primary_topic": "Advanced Database Systems and Queries",
+          "abstract": "Many large enterprise and cloud deployments rely on metrics observability solutions (e.g., Prometheus) to monitor key performance indicators of system health (e.g., CPU, memory, network, app-level statistics). Monitoring and analyzing these metrics presents a significant challenge in terms of cost-latency tradeoffs at scale. Ideally, system operators would like immediately deployable and backwards compatible solutions to improve the cost-latency tradeoffs without…"
+        },
+        "foundational": {
+          "id": "https://openalex.org/W2080234606",
+          "doi": "https://doi.org/10.1016/j.jalgor.2003.12.001",
+          "title": "An improved data stream summary: the count-min sketch and its applications",
+          "publication_year": 2004,
+          "authors": [
+            "Graham Cormode",
+            "Subramanian Muthukrishnan"
+          ],
+          "authors_count": 2,
+          "journal": "Journal of Algorithms",
+          "volume": "55",
+          "issue": "1",
+          "first_page": "58",
+          "last_page": "75",
+          "oa_url": null,
+          "cited_by_count": 2574,
+          "primary_topic": "Advanced Database Systems and Queries",
+          "abstract": null
+        },
+        "new_in_field": {
+          "id": "https://openalex.org/W4415124086",
+          "doi": "https://doi.org/10.1109/tbdata.2025.3618474",
+          "title": "The Faiss Library",
+          "publication_year": 2025,
+          "authors": [
+            "Matthijs Douze",
+            "Alexandr Guzhva",
+            "Chengqi Deng",
+            "Jeff Johnson",
+            "Gergely Szilvasy"
+          ],
+          "authors_count": 9,
+          "journal": "IEEE Transactions on Big Data",
+          "volume": "12",
+          "issue": "2",
+          "first_page": "346",
+          "last_page": "361",
+          "oa_url": "https://doi.org/10.1109/tbdata.2025.3618474",
+          "cited_by_count": 2481,
+          "primary_topic": "Advanced Image and Video Retrieval Techniques",
+          "abstract": "Vector databases typically manage large collections of embedding vectors. As AI applications are growing rapidly, the number of embeddings that need to be stored and indexed is increasing. The Faiss library is dedicated to vector similarity search, a core functionality of vector databases. Faiss is a toolkit of indexing methods and related primitives used to search, cluster, compress and transform…"
+        }
+      }
+    },
+    {
+      "abstract": "Filters are compact probabilistic data structures that answer ''have I seen this before?'' without storing everything they have seen so far. Databases rely on them to skip unnecessary storage lookups and save time. In many applications, the total data size is unknown in advance, creating the need for filters that can expand as the dataset grows. However, existing expandable filters suffer from two forms of space inefficiency. First, they double in size to prevent hash collisions, leaving 50% of space wasted immediately after expansion. Second, they expand out-of-place, temporarily keeping both the old and new filters in memory, further inflating space usage. We introduce Zeno Filter to resolve this wastage. It addresses the first problem by enabling expansions of less than 2×, achieved by stretching the distance between entries until hash collisions can be resolved. It addresses the second by expanding in-place, using a succinct and efficient indirection layer to relocate entries without duplication. The result is an expandable filter that cuts space by up to 60% while matching the speed and accuracy of existing designs.",
+      "authors": [
+        {
+          "nameShortFormat": "Kim HM",
+          "firstNameLastName": "Hyuhng Kim",
+          "fullName": "Hyuhng Min Kim"
+        },
+        {
+          "nameShortFormat": "Eslami N",
+          "firstNameLastName": "Navid Eslami",
+          "fullName": "Navid Eslami"
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "Niv Dayan",
+          "fullName": "Niv Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        }
+      ],
+      "doi": "10.1145/3802128",
+      "issn": "2836-6573",
+      "issue": "3 (SIGMOD)",
+      "journal": "Proceedings of the ACM on Management of Data",
+      "pagination": "1-26",
+      "publicationDate": {
+        "year": 2026,
+        "month": 5,
+        "day": 18,
+        "dateTime": "2026-05-18T00:00:00-05:00"
+      },
+      "publisher": "Association for Computing Machinery (ACM)",
+      "volume": "4",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2026,
+        "month": 5,
+        "day": 18,
+        "dateTime": "2026-05-18T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 2304672,
+      "discoveryId": "2304672",
+      "discoveryUrlId": "2304672",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Graphics, Augmented Reality and Games"
+        },
+        {
+          "schemeDisplayName": "UK Health Research Classification System Health Category",
+          "value": "Generic health relevance"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T04:03:33.1669073-06:00",
+      "title": "Zeno Filter: To Infinity in Tiny Steps",
+      "openalex_related": {
+        "seed_id": "https://openalex.org/W7161572173",
+        "most_related": {
+          "id": "https://openalex.org/W7161570762",
+          "doi": "https://doi.org/10.1145/3802116",
+          "title": "Sublime: Sublinear Error & Space for Unbounded Skewed Streams",
+          "publication_year": 2026,
+          "authors": [
+            "Navid Eslami",
+            "Ioana O. Bercea",
+            "Rasmus Pagh",
+            "Niv Dayan"
+          ],
+          "authors_count": 4,
+          "journal": "Proceedings of the ACM on Management of Data",
+          "volume": "4",
+          "issue": "3",
+          "first_page": "1",
+          "last_page": "29",
+          "oa_url": "https://doi.org/10.1145/3802116",
+          "cited_by_count": 1,
+          "primary_topic": "Advanced Database Systems and Queries",
+          "abstract": "Modern stream processing systems often need to track the frequency of distinct keys in a data stream in real-time. Since maintaining exact counts can require a prohibitive amount of memory, many applications rely on compact, probabilistic data structures known as frequency estimation sketches to approximate them. However, mainstream frequency estimation sketches fall short in two critical aspects. First, they are…"
+        },
+        "foundational": {
+          "id": "https://openalex.org/W2123845384",
+          "doi": "https://doi.org/10.1145/362686.362692",
+          "title": "Space/time trade-offs in hash coding with allowable errors",
+          "publication_year": 1970,
+          "authors": [
+            "Burton H. Bloom"
+          ],
+          "authors_count": 1,
+          "journal": "Communications of the ACM",
+          "volume": "13",
+          "issue": "7",
+          "first_page": "422",
+          "last_page": "426",
+          "oa_url": "https://dl.acm.org/doi/pdf/10.1145/362686.362692",
+          "cited_by_count": 8654,
+          "primary_topic": "Algorithms and Data Compression",
+          "abstract": "In this paper trade-offs among certain computational factors in hash coding are analyzed. The paradigm problem considered is that of testing a series of messages one-by-one for membership in a given set of messages. Two new hash-coding methods are examined and compared with a particular conventional hash-coding method. The computational factors considered are the size of the hash area (space),…"
+        },
+        "new_in_field": {
+          "id": "https://openalex.org/W4386908184",
+          "doi": "https://doi.org/10.48550/arxiv.2309.10668",
+          "title": "Language Modeling Is Compression",
+          "publication_year": 2024,
+          "authors": [
+            "Grégoire Delétang",
+            "Anian Ruoss",
+            "Paul-Ambroise Duquenne",
+            "Elliot Catt",
+            "Tim Genewein"
+          ],
+          "authors_count": 12,
+          "journal": "International Conference on Learning Representations",
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null,
+          "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+          "cited_by_count": 408,
+          "primary_topic": "Topic Modeling",
+          "abstract": "It has long been established that predictive models can be transformed into lossless compressors and vice versa. Incidentally, in recent years, the machine learning community has focused on training increasingly large and powerful self-supervised (language) models. Since these large language models exhibit impressive predictive capabilities, they are well-positioned to be strong compressors. In this work, we advocate for viewing the…"
+        }
+      }
+    },
+    {
+      "abstract": "Range filters are probabilistic data structures used to efficiently perform range emptiness queries, with applications in databases, big data analytics, and key-value stores. Modern range filters are compact and can guarantee a bounded false positive rate irrespective of the spatial skew in queries. However, existing range filters are still susceptible to temporal skew: in skewed workloads where a few queries are repeated disproportionately more often, the false positive rate of a range filter may be unbounded. We introduce the Aeris filter, an adaptive expandable range filter that guarantees a robust false positive rate irrespective of spatial or temporal skew. The Aeris filter achieves this by dynamically resolving and adapting to false positives. More specifically, the Aeris filter is monotonic adaptive, i.e., it never forgets a previously encountered false positive. The Aeris filter introduces a novel encoding scheme to implement adaptivity in a range filter with no additional space or operational overhead. Furthermore, the Aeris filter deamortizes the I/O cost to expand monotonic adaptive filters by utilizing on-disk adaptivity structures, resulting in fewer system disruptions. Experimental results demonstrate that the Aeris filter achieves up to a 10× reduction in false positive rates on skewed query distributions compared to other non-adaptive range filters. When integrated into a database, the Aeris filter delivers 1.5-8× higher throughput for adversarial workloads, and is able to deliver this high throughput using a cache of smaller size. The Aeris filter also reduces expansion overhead by up to 3× compared to the Memento filter, a spatially-robust expandable range filter. These improvements ensure scalable, efficient, and adaptive range query handling in dynamic environments.",
+      "authors": [
+        {
+          "nameShortFormat": "Chesetti Y",
+          "firstNameLastName": "Yuvaraj Chesetti",
+          "fullName": "Yuvaraj Chesetti"
+        },
+        {
+          "nameShortFormat": "Eslami N",
+          "firstNameLastName": "Navid Eslami",
+          "fullName": "Navid Eslami"
+        },
+        {
+          "nameShortFormat": "Zhang H",
+          "firstNameLastName": "Huanchen Zhang",
+          "fullName": "Huanchen Zhang"
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "Niv Dayan",
+          "fullName": "Niv Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Pandey P",
+          "firstNameLastName": "Prashant Pandey",
+          "fullName": "Prashant Pandey"
+        }
+      ],
+      "doi": "10.1145/3786621",
+      "issn": "2836-6573",
+      "issue": "1 (SIGMOD)",
+      "journal": "Proceedings of the ACM on Management of Data",
+      "pagination": "1-26",
+      "publicationDate": {
+        "year": 2026,
+        "month": 4,
+        "day": 2,
+        "dateTime": "2026-04-02T00:00:00-05:00"
+      },
+      "publisher": "Association for Computing Machinery (ACM)",
+      "volume": "4",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2026,
+        "month": 4,
+        "day": 2,
+        "dateTime": "2026-04-02T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 2269481,
+      "discoveryId": "2269481",
+      "discoveryUrlId": "2269481",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Data Management and Data Science"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Distributed Computing and Systems Software"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T04:02:37.5630451-06:00",
+      "title": "Aeris Filter: A Strongly and Monotonically Adaptive Range Filter",
+      "openalex_related": {
+        "seed_id": "https://openalex.org/W7151602384",
+        "most_related": {
+          "id": "https://openalex.org/W7161572173",
+          "doi": "https://doi.org/10.1145/3802128",
+          "title": "Zeno Filter: To Infinity in Tiny Steps",
+          "publication_year": 2026,
+          "authors": [
+            "Hyuhng Min Kim",
+            "Navid Eslami",
+            "Niv Dayan"
+          ],
+          "authors_count": 3,
+          "journal": "Proceedings of the ACM on Management of Data",
+          "volume": "4",
+          "issue": "3",
+          "first_page": "1",
+          "last_page": "26",
+          "oa_url": "https://doi.org/10.1145/3802128",
+          "cited_by_count": 2,
+          "primary_topic": "Algorithms and Data Compression",
+          "abstract": "Filters are compact probabilistic data structures that answer ''have I seen this before?'' without storing everything they have seen so far. Databases rely on them to skip unnecessary storage lookups and save time. In many applications, the total data size is unknown in advance, creating the need for filters that can expand as the dataset grows. However, existing expandable filters…"
+        },
+        "foundational": {
+          "id": "https://openalex.org/W2123845384",
+          "doi": "https://doi.org/10.1145/362686.362692",
+          "title": "Space/time trade-offs in hash coding with allowable errors",
+          "publication_year": 1970,
+          "authors": [
+            "Burton H. Bloom"
+          ],
+          "authors_count": 1,
+          "journal": "Communications of the ACM",
+          "volume": "13",
+          "issue": "7",
+          "first_page": "422",
+          "last_page": "426",
+          "oa_url": "https://dl.acm.org/doi/pdf/10.1145/362686.362692",
+          "cited_by_count": 8654,
+          "primary_topic": "Algorithms and Data Compression",
+          "abstract": "In this paper trade-offs among certain computational factors in hash coding are analyzed. The paradigm problem considered is that of testing a series of messages one-by-one for membership in a given set of messages. Two new hash-coding methods are examined and compared with a particular conventional hash-coding method. The computational factors considered are the size of the hash area (space),…"
+        },
+        "new_in_field": {
+          "id": "https://openalex.org/W4415124086",
+          "doi": "https://doi.org/10.1109/tbdata.2025.3618474",
+          "title": "The Faiss Library",
+          "publication_year": 2025,
+          "authors": [
+            "Matthijs Douze",
+            "Alexandr Guzhva",
+            "Chengqi Deng",
+            "Jeff Johnson",
+            "Gergely Szilvasy"
+          ],
+          "authors_count": 9,
+          "journal": "IEEE Transactions on Big Data",
+          "volume": "12",
+          "issue": "2",
+          "first_page": "346",
+          "last_page": "361",
+          "oa_url": "https://doi.org/10.1109/tbdata.2025.3618474",
+          "cited_by_count": 2481,
+          "primary_topic": "Advanced Image and Video Retrieval Techniques",
+          "abstract": "Vector databases typically manage large collections of embedding vectors. As AI applications are growing rapidly, the number of embeddings that need to be stored and indexed is increasing. The Faiss library is dedicated to vector similarity search, a core functionality of vector databases. Faiss is a toolkit of indexing methods and related primitives used to search, cluster, compress and transform…"
+        }
+      }
+    },
+    {
+      "abstract": "Range filters are compact data structures that answer approximate range emptiness queries. They are used in many domains, e.g., in key-value stores, to quickly rule out the existence of keys in a given query range and avoid having to search for them in storage. However, all existing range filters exhibit at least one of the following shortcomings: (1) they do not provide robust false positive rate and performance guarantees, (2) they do not support variable-length keys and query ranges, and (3) they do not allow dynamic operations such as insertions, deletions, or expansions. We introduce Diva, the first range filter to address all the above challenges simultaneously. Diva learns the dataset's distribution by sampling keys and storing them in a cacheefficient trie. It compresses the keys in-between samples by removing their longest common prefix and truncating their suffixes while leaving enough bits in the middle (i.e., an infix) to allow differentiating between the keys in the sorted order. It stores infixes in constant-time dynamic data blocks, which it stretches and eventually splits to handle insertions and expansions. It processes a range query by traversing the trie and checking for the inclusion of at least one infix in the target query range. Diva is the culmination of several years of research on filters from Orca Lab at the University of Toronto, in collaboration with KTH and Copenhagen University. This paper describes how Diva builds on this body of work, and how it addresses the limitations of prior art.",
+      "authors": [
+        {
+          "nameShortFormat": "Eslami N",
+          "firstNameLastName": "N Eslami",
+          "fullName": "N Eslami"
+        },
+        {
+          "nameShortFormat": "Bercea IO",
+          "firstNameLastName": "I Bercea",
+          "fullName": "I O Bercea"
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        }
+      ],
+      "doi": "10.1145/3810900.3810910",
+      "issn": "0163-5808",
+      "issue": "1",
+      "journal": "SIGMOD Record",
+      "pagination": "51-60",
+      "publicationDate": {
+        "year": 2026,
+        "month": 3,
+        "day": 1,
+        "dateTime": "2026-03-01T00:00:00-06:00"
+      },
+      "volume": "55",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2026,
+        "month": 3,
+        "day": 1,
+        "dateTime": "2026-03-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 2287872,
+      "discoveryId": "2287872",
+      "discoveryUrlId": "2287872",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Data Management and Data Science"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Information Systems"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T04:03:09.7942896-06:00",
+      "title": "Dynamic Range Filtering Beyond Worst-Case Bounds"
+    },
+    {
+      "abstract": "Multimodal Retrieval-Augmented Generation (MRAG) systems depend on geo-distributed vector database management systems (GVDBMS) to deliver low-latency multimedia retrieval. Multimedia content that encodes spatial information (e.g., images from Toronto or audio from the Amazon) is produced worldwide. Consequently, GVDBMS face a fundamental trade-off when serving approximate nearest neighbor (ANN) queries: full data replication or broadcast querying. We hypothesize that embeddings produced by pre-trained models exhibit strong geographic locality. By exploiting this non-IID characteristic, query routing can be optimized to reduce cross-region traffic for these datasets and avoid the costs of full replication or query broadcasting. Our evaluation on real-world datasets shows that 42–93% of queries are satisfied by a single geographic partition, and 65–85% require at most half of the partitions to retrieve the top-10 results. Across five datasets (including street-view images and geo-tagged sounds) and multiple embedding models, our approach yields a 2–4× overall system throughput improvement while maintaining 90% accuracy over broadcast querying.",
+      "authors": [
+        {
+          "nameShortFormat": "Pineda V",
+          "firstNameLastName": "V Pineda",
+          "fullName": "V Pineda"
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "de Lara E",
+          "firstNameLastName": "E de Lara",
+          "fullName": "E de Lara",
+          "resolvedUser": {
+            "objectId": 9052,
+            "discoveryId": "9052",
+            "discoveryUrlId": "9052-eyal-de-lara"
+          }
+        }
+      ],
+      "doi": "10.1145/3769102.3774388",
+      "journal": "Sec 2025 Proceedings of the 2025 10th ACM IEEE Symposium on Edge Computing",
+      "publicationDate": {
+        "year": 2025,
+        "month": 12,
+        "day": 3,
+        "dateTime": "2025-12-03T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2025,
+        "month": 12,
+        "day": 3,
+        "dateTime": "2025-12-03T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 2129114,
+      "discoveryId": "2129114",
+      "discoveryUrlId": "2129114",
+      "linkedObjectIds": {
+        "users": [
+          9052,
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Data Management and Data Science"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T19:01:28.2620158-06:00",
+      "title": "Leveraging Geo-Spatiality in Geo-Distributed Vector Databases"
+    },
+    {
+      "abstract": "This issue's contributors cover papers that focus on different aspects of accessing data: RDFs, approximate nearest neighbor search, and compact hash tables. Furthermore, they all highlight the impact of the papers not only on their own research and career but also for the community in general. Enjoy reading! While I will keep inviting members of the data management community, and neighboring communities, to contribute to this column, I also welcome unsolicited contributions. Please contact me if you are interested.",
+      "authors": [
+        {
+          "nameShortFormat": "Kaoudi Z",
+          "firstNameLastName": "Zoi Kaoudi",
+          "fullName": "Zoi Kaoudi"
+        },
+        {
+          "nameShortFormat": "Nargesian F",
+          "firstNameLastName": "Fatemeh Nargesian",
+          "fullName": "Fatemeh Nargesian"
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "Niv Dayan",
+          "fullName": "Niv Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        }
+      ],
+      "doi": "10.1145/3749116.3749124",
+      "issn": "0163-5808",
+      "issue": "2",
+      "journal": "ACM SIGMOD Record",
+      "pagination": "43-46",
+      "publicationDate": {
+        "year": 2025,
+        "month": 7,
+        "day": 14,
+        "dateTime": "2025-07-14T00:00:00-05:00"
+      },
+      "publisher": "Association for Computing Machinery (ACM)",
+      "volume": "54",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2025,
+        "month": 7,
+        "day": 14,
+        "dateTime": "2025-07-14T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 1840504,
+      "discoveryId": "1840504",
+      "discoveryUrlId": "1840504",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Library and Information Studies"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Information Systems"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:56:04.8440897-06:00",
+      "title": "Reminiscences on Influential Papers"
+    },
+    {
+      "abstract": "Range filters are compact probabilistic data structures that answer approximate range emptiness queries. They are used in many domains, e.g., in key-value stores, to quickly rule out the existence of keys in a given query range and avoid having to search for them in storage. However, all existing range filters exhibit at least one of the following shortcomings: (1) they do not provide robust false positive rate and performance guarantees, (2) they do not support variable-length keys and query ranges, and (3) they do not allow dynamic operations such as insertions, deletions, or expansions. We introduce Diva, the first range filter to address all the above challenges simultaneously. Diva learns the dataset's distribution by sampling keys and storing them in a cache-efficient trie. It compresses the keys in-between samples by removing their longest common prefix and truncating their suffixes while leaving enough bits in the middle (i.e., an infix) to allow differentiating between the keys in the sorted order. It stores infixes in constant time dynamic data blocks, which it splits to handle insertions and expansions. It processes a range query by traversing the trie and checking for the inclusion of infixes in the target query range. We show, theoretically and empirically, that Diva achieves a false positive rate on par with the state of the art on real-world datasets while supporting dynamicity and variable-length queries and keys.",
+      "authors": [
+        {
+          "nameShortFormat": "Eslami N",
+          "firstNameLastName": "N Eslami",
+          "fullName": "N Eslami"
+        },
+        {
+          "nameShortFormat": "Bercea IO",
+          "firstNameLastName": "I Bercea",
+          "fullName": "I O Bercea"
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        }
+      ],
+      "doi": "10.14778/3749646.3749664",
+      "issue": "11",
+      "journal": "Proceedings of the VLDB Endowment",
+      "pagination": "3923-3936",
+      "publicationDate": {
+        "year": 2025,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2025-01-01T00:00:00-06:00"
+      },
+      "volume": "18",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2025,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2025-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 2102870,
+      "discoveryId": "2102870",
+      "discoveryUrlId": "2102870",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Data management and data science"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information Systems"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Computation Theory and Mathematics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Information Systems"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Library and Information Studies"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:57:18.2472157-06:00",
+      "title": "Diva: Dynamic Range Filter for Var-Length Keys and Queries"
+    },
+    {
+      "abstract": "Many modern key-value stores rely on an in-memory index to map the location of each data entry in storage. The size of this index often becomes a memory bottleneck that makes it difficult to scale the system to large data sizes. To address this problem, the state-of-the-art approach is to structure this index as a succinct perfect hash table using only ≈ 4 bits per key. The downside is that the hash table encoding is computationally expensive to parse and may harm overall system performance. We introduce Sphinx, a succinct perfect hash table reengineered for high performance on commodity CPUs. Sphinx is encoded in a manner that lends itself to efficient access using rank and select primitives, and it uses auxiliary metadata to decode common hash table slots instantaneously. Sphinx is also expandable and parallelizable. We compare Sphinx to the best alternatives and show that it leads to a 2x reduction in query latency, update latency, and memory footprint.",
+      "authors": [
+        {
+          "nameShortFormat": "Maghrebi SF",
+          "firstNameLastName": "S Maghrebi",
+          "fullName": "S F Maghrebi"
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        }
+      ],
+      "doi": "10.14778/3749646.3749703",
+      "issue": "11",
+      "journal": "Proceedings of the VLDB Endowment",
+      "pagination": "4424-4437",
+      "publicationDate": {
+        "year": 2025,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2025-01-01T00:00:00-06:00"
+      },
+      "volume": "18",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2025,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2025-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 2102869,
+      "discoveryId": "2102869",
+      "discoveryUrlId": "2102869",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Data management and data science"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Computation Theory and Mathematics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Information Systems"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Library and Information Studies"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:57:18.2472157-06:00",
+      "title": "Sphinx: A Succinct Perfect Hash Index for x86"
+    },
+    {
+      "abstract": "Range filters are probabilistic data structures that answer approximate range emptiness queries. They aid in avoiding processing empty range queries and have use cases in many application domains such as key-value stores and social web analytics. However, current range filters do not support dynamically changing and growing datasets. Moreover, several of these designs also exhibit impractically high false positive rates under correlated workloads, which are common in practice. These impediments restrict the applicability of range filters across a wide range of use cases. We introduce Memento filter, the first range filter to simultaneously offer dynamicity, fast operations, and a robust false positive rate for any workload. Memento filter partitions the key universe and clusters its keys according to this partitioning. For each cluster, it stores a fingerprint and a list of key suffixes contiguously. The encoding of these lists makes them amenable to existing dynamic filter structures. Due to the one-to-one mapping from keys to suffixes, Memento filter supports inserts and deletes and can even expand to accommodate a growing dataset. We implement Memento filter on top of a Rank-and-Select Quotient filter and InfiniFilter and demonstrate that it achieves a competitive false positive rate and performance with the state of the art while also providing dynamicity. Due to its dynamicity, Memento filter is the first range filter applicable to B-Trees. We showcase this by integrating Memento filter into WiredTiger, a B-Tree-based key-value store, significantly boosting its performance for mixed workloads.",
+      "authors": [
+        {
+          "nameShortFormat": "Eslami N",
+          "firstNameLastName": "Navid Eslami",
+          "fullName": "Navid Eslami"
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "Niv Dayan",
+          "fullName": "Niv Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        }
+      ],
+      "doi": "10.1145/3698820",
+      "issn": "2836-6573",
+      "issue": "6",
+      "journal": "Proceedings of the ACM on Management of Data",
+      "pagination": "1-27",
+      "publicationDate": {
+        "year": 2024,
+        "month": 12,
+        "day": 18,
+        "dateTime": "2024-12-18T00:00:00-06:00"
+      },
+      "publisher": "Association for Computing Machinery (ACM)",
+      "volume": "2",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2024,
+        "month": 12,
+        "day": 18,
+        "dateTime": "2024-12-18T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 1375879,
+      "discoveryId": "1375879",
+      "discoveryUrlId": "1375879",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Distributed Computing and Systems Software"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:51:39.0437749-06:00",
+      "title": "Memento Filter: A Fast, Dynamic, and Robust Range Filter"
+    },
+    {
+      "abstract": "LSM-Trees are the backbone of modern key-value stores, supporting write-intensive workloads with balanced performance for point and range queries. Compaction in LSM-trees optimizes queries but poses significant overhead on the write path, especially for medium to large values. Key-value (KV) separation addresses this by storing values in a separate value log and pointing to them from the LSM-tree. This reduces write amplification as values are no longer rewritten during compaction. This KV separation, however, presents its own challenges. First, query performance suffers as the LSM-tree must first be searched for an address followed by querying the log for the associated value. Second, the value log requires expensive garbage collection as (1) the LSM-tree must be queried to determine whether a given value in the log is still the most recent version, and (2) a reinsertion is needed to update the LSM-tree with the addresses of the relocated KV pairs. To address these challenges, this paper investigates how to map values in the log via an in-memory hash table while using the LSM-tree to store small values and handle range queries. We implement Wayfinder on top of RocksDB and show its effectiveness in improving throughput while reducing space and write amplification.",
+      "authors": [
+        {
+          "nameShortFormat": "Khazma G",
+          "firstNameLastName": "G Khazma",
+          "fullName": "G Khazma"
+        },
+        {
+          "nameShortFormat": "Thiessen M",
+          "firstNameLastName": "M Thiessen",
+          "fullName": "M Thiessen"
+        },
+        {
+          "nameShortFormat": "De Lara E",
+          "firstNameLastName": "E De Lara",
+          "fullName": "E De Lara",
+          "resolvedUser": {
+            "objectId": 9052,
+            "discoveryId": "9052",
+            "discoveryUrlId": "9052-eyal-de-lara"
+          }
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        }
+      ],
+      "doi": "10.1145/3663351.3663880",
+      "journal": "ACM International Conference Proceeding Series",
+      "publicationDate": {
+        "year": 2024,
+        "month": 6,
+        "day": 24,
+        "dateTime": "2024-06-24T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2024,
+        "month": 6,
+        "day": 24,
+        "dateTime": "2024-06-24T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 1109287,
+      "discoveryId": "1109287",
+      "discoveryUrlId": "1109287",
+      "linkedObjectIds": {
+        "users": [
+          9052,
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Data Management and Data Science"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Distributed Computing and Systems Software"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "value": "Science & Technology"
+        },
+        {
+          "value": "Technology"
+        },
+        {
+          "value": "Computer Science, Information Systems"
+        },
+        {
+          "value": "Computer Science"
+        },
+        {
+          "value": "LSM Trees"
+        },
+        {
+          "value": "Key-Value Separation"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T16:14:57.2600019-06:00",
+      "title": "Wayfinder: Speeding up Key-Value Separation by Avoiding I/O Based Indirection"
+    },
+    {
+      "abstract": "Filters, such as Bloom, quotient, and cuckoo, save space by maintaining an approximate representation of a set and occasionally returning false positives. Filters play a critical role in building modern dataintensive applications and are used across various domains such as databases, storage engines, computational biology, cyber- security, and networks. There has been extensive research on filters in the past few decades resulting in filters with much improved performance and features. Yet modern data-intensive applications are still designed around the limitations of traditional filters resulting in complex designs and sub-optimal performance. This tutorial aims to bring together researchers at the forefront of filter data structure research to help the database community learn about the recent advancements in the theory and practice of filters. The tutorial will cover real-world case studies of redesigning applications using the modern filter APIs to achieve simplicity and improved application performance. The tutorial will further help uncover the open research problems, both in theory and systems, and increase interaction among researchers to tackle those problems.",
+      "authors": [
+        {
+          "nameShortFormat": "Pandey P",
+          "firstNameLastName": "P Pandey",
+          "fullName": "P Pandey"
+        },
+        {
+          "nameShortFormat": "Farach-Colton M",
+          "firstNameLastName": "M Farach-Colton",
+          "fullName": "M Farach-Colton"
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Zhang H",
+          "firstNameLastName": "H Zhang",
+          "fullName": "H Zhang"
+        }
+      ],
+      "doi": "10.1145/3626246.3654681",
+      "issn": "0730-8078",
+      "journal": "Proceedings of the ACM SIGMOD International Conference on Management of Data",
+      "pagination": "636-644",
+      "publicationDate": {
+        "year": 2024,
+        "month": 6,
+        "day": 9,
+        "dateTime": "2024-06-09T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2024,
+        "month": 6,
+        "day": 9,
+        "dateTime": "2024-06-09T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 1094279,
+      "discoveryId": "1094279",
+      "discoveryUrlId": "1094279",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Communications Engineering"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Engineering"
+        },
+        {
+          "value": "Science & Technology"
+        },
+        {
+          "value": "Technology"
+        },
+        {
+          "value": "Computer Science, Information Systems"
+        },
+        {
+          "value": "Computer Science, Theory & Methods"
+        },
+        {
+          "value": "Computer Science"
+        },
+        {
+          "value": "Dictionary data structure"
+        },
+        {
+          "value": "Filters"
+        },
+        {
+          "value": "Membership query"
+        },
+        {
+          "value": "SPACE-EFFICIENT"
+        },
+        {
+          "value": "SEARCH"
+        },
+        {
+          "value": "REPRESENTATION"
+        },
+        {
+          "value": "CLASSIFICATION"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T19:20:55.5120383-06:00",
+      "title": "Beyond Bloom: A Tutorial on Future Feature-Rich Filters"
+    },
+    {
+      "abstract": "In network monitoring applications, it is often beneficial to employ a fast approximate set-membership filter to check if a given packet belongs to a monitored flow. Recent adaptive filter designs, such as the Adaptive Cuckoo Filter, are especially promising for such use cases as they adapt fingerprints to eliminate recurring false positives. In many traffic monitoring applications, it is also of interest to know the number of distinct flows that traverse a link or the number of nodes that are sending traffic. This is commonly done using cardinality estimation sketches. Therefore, on a given switch or network device, the same packets are typically processed using both a filter and a cardinality estimator. Having to process each packet with two independent data structures adds complexity to the implementation and limits performance. This paper shows that adaptive cuckoo filters can also be used to estimate the number of distinct negative elements queried on the filter. In flow monitoring, those distinct queries correspond to distinct flows. This is interesting as we get the cardinality estimation for free as part of the normal adaptive filter’s operation. We provide (1) a theoretical analysis, (2) simulation results, and (3) an evaluation with real packet traces to show that adaptive cuckoo filters can accurately estimate a wide range of cardinalities in practical scenarios.",
+      "authors": [
+        {
+          "nameShortFormat": "Reviriego P",
+          "firstNameLastName": "P Reviriego",
+          "fullName": "P Reviriego"
+        },
+        {
+          "nameShortFormat": "Apple J",
+          "firstNameLastName": "J Apple",
+          "fullName": "J Apple"
+        },
+        {
+          "nameShortFormat": "Alonso A",
+          "firstNameLastName": "A Alonso",
+          "fullName": "A Alonso"
+        },
+        {
+          "nameShortFormat": "Ertl O",
+          "firstNameLastName": "O Ertl",
+          "fullName": "O Ertl"
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        }
+      ],
+      "doi": "10.1109/TNET.2023.3302306",
+      "issn": "1063-6692",
+      "issue": "2",
+      "journal": "IEEE ACM Transactions on Networking",
+      "pagination": "959-970",
+      "publicationDate": {
+        "year": 2024,
+        "month": 4,
+        "day": 1,
+        "dateTime": "2024-04-01T00:00:00-05:00"
+      },
+      "volume": "32",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2024,
+        "month": 4,
+        "day": 1,
+        "dateTime": "2024-04-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 995848,
+      "discoveryId": "995848",
+      "discoveryUrlId": "995848",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Data Management and Data Science"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Distributed computing and systems software"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "value": "Science & Technology"
+        },
+        {
+          "value": "Technology"
+        },
+        {
+          "value": "Computer Science, Hardware & Architecture"
+        },
+        {
+          "value": "Computer Science, Theory & Methods"
+        },
+        {
+          "value": "Engineering, Electrical & Electronic"
+        },
+        {
+          "value": "Telecommunications"
+        },
+        {
+          "value": "Computer Science"
+        },
+        {
+          "value": "Engineering"
+        },
+        {
+          "value": "Flow monitoring"
+        },
+        {
+          "value": "cardinality estimation"
+        },
+        {
+          "value": "approximate membership checking"
+        },
+        {
+          "value": "adaptive cuckoo filters"
+        },
+        {
+          "value": "ALGORITHM"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Distributed Computing"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Electrical and Electronic Engineering"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Communications Technologies"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Networking & Telecommunications"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Communications engineering"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T14:20:12.5857484-06:00",
+      "title": "Cardinality Estimation Adaptive Cuckoo Filters (CE-ACF): Approximate Membership Check and Distinct Query Count for High-Speed Network Monitoring"
+    },
+    {
+      "abstract": "Filter data structures are widely used in various areas of computer science to answer approximate set-membership queries. In many applications, the data grows dynamically, requiring their filters to expand along with the data. However, existing methods for expanding filters cannot maintain stable performance, memory footprint, and false positive rate (FPR) simultaneously. We address this problem with Aleph Filter, which makes the following contributions. (1) It supports all operations (insertions, queries, deletes, etc.) in constant time, no matter how much the data grows. (2) Given an estimate of how much the data will ultimately grow, Aleph Filter provides a memory vs. FPR trade-offs on par with static filters.",
+      "authors": [
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Bercea IO",
+          "firstNameLastName": "I Bercea",
+          "fullName": "I O Bercea"
+        },
+        {
+          "nameShortFormat": "Pagh R",
+          "firstNameLastName": "R Pagh",
+          "fullName": "R Pagh"
+        }
+      ],
+      "doi": "10.14778/3681954.3682027",
+      "issue": "11",
+      "journal": "Proceedings of the VLDB Endowment",
+      "pagination": "3644-3656",
+      "publicationDate": {
+        "year": 2024,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2024-01-01T00:00:00-06:00"
+      },
+      "volume": "17",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2024,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2024-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 1141901,
+      "discoveryId": "1141901",
+      "discoveryUrlId": "1141901",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Data management and data science"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Computation Theory and Mathematics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Information Systems"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Library and Information Studies"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T16:52:41.3914650-06:00",
+      "title": "Aleph Filter: To Infinity in Constant Time"
+    },
+    {
+      "abstract": "The security of probabilistic data structures is increasingly important due to their wide adoption in many computing systems and applications. In particular, the security of approximate membership check filters such as Bloom or cuckoo filters has been recently studied showing how an attacker can degrade the filter performance in some settings. In this paper, we consider for the first time the security of another popular approximate membership check filter, the Quotient Filter (QF). Our analysis and simulations show that quotient filters are vulnerable to both white and black box attackers that can cause insertion failures and degrade the filter performance very significantly. An interesting finding is that quotient filters are vulnerable to a new type of attack, not applicable to Bloom or cuckoo filters, that can degrade the speed of queries dramatically. The paper also briefly discusses and evaluates potential countermeasures to detect and protect against those attacks.",
+      "authors": [
+        {
+          "nameShortFormat": "Reviriego P",
+          "firstNameLastName": "P Reviriego",
+          "fullName": "P Reviriego"
+        },
+        {
+          "nameShortFormat": "Gonzalez M",
+          "firstNameLastName": "M Gonzalez",
+          "fullName": "M Gonzalez"
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Huecas G",
+          "firstNameLastName": "G Huecas",
+          "fullName": "G Huecas"
+        },
+        {
+          "nameShortFormat": "Liu S",
+          "firstNameLastName": "S Liu",
+          "fullName": "S Liu"
+        },
+        {
+          "nameShortFormat": "Lombardi F",
+          "firstNameLastName": "F Lombardi",
+          "fullName": "F Lombardi"
+        }
+      ],
+      "doi": "10.1109/TC.2024.3371793",
+      "issn": "0018-9340",
+      "issue": "9",
+      "journal": "IEEE Transactions on Computers",
+      "pagination": "2165-2177",
+      "publicationDate": {
+        "year": 2024,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2024-01-01T00:00:00-06:00"
+      },
+      "volume": "73",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2024,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2024-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 1061069,
+      "discoveryId": "1061069",
+      "discoveryUrlId": "1061069",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Distributed computing and systems software"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Cybersecurity and Privacy"
+        },
+        {
+          "value": "Science & Technology"
+        },
+        {
+          "value": "Technology"
+        },
+        {
+          "value": "Computer Science, Hardware & Architecture"
+        },
+        {
+          "value": "Engineering, Electrical & Electronic"
+        },
+        {
+          "value": "Computer Science"
+        },
+        {
+          "value": "Engineering"
+        },
+        {
+          "value": "Fingerprint recognition"
+        },
+        {
+          "value": "Adaptive filters"
+        },
+        {
+          "value": "Security"
+        },
+        {
+          "value": "Information filters"
+        },
+        {
+          "value": "Electronic mail"
+        },
+        {
+          "value": "Hash functions"
+        },
+        {
+          "value": "Probabilistic logic"
+        },
+        {
+          "value": "approximate membership checking"
+        },
+        {
+          "value": "quotient filters"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Computer Software"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Distributed Computing"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Computer Hardware"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Computer Hardware & Architecture"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Electronics, sensors and digital hardware"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T09:05:29.6699601-06:00",
+      "title": "On the Security of Quotient Filters: Attacks and Potential Countermeasures"
+    },
+    {
+      "abstract": "Filter data structures have been used ubiquitously since the 1970s to answer approximate set-membership queries in various areas of computer science including architecture, networks, operating systems, and databases. Such filters need to be allocated with a given capacity in advance to provide a guarantee over the false positive rate. In many applications, however, the data size is not known in advance, requiring filters to dynamically expand. This paper shows that existing methods for expanding filters exhibit at least one of the following flaws: (1) they entail an expensive scan over the whole data set, (2) they require a lavish memory footprint, (3) their query, delete and/or insertion performance plummets, (4) their false positive rate skyrockets, and/or (5)~they cannot expand indefinitely. We introduce InfiniFilter, a new method for expanding filters that addresses these shortcomings. InfiniFilter is a hash table that stores a fingerprint for each entry. It doubles in size when it reaches capacity, and it sacrifices one bit from each fingerprint to map it to the expanded hash table. The core novelty is a new and flexible hash slot format that sets longer fingerprints to newer entries. This keeps the average fingerprint length long and thus the false positive rate stable. At the same time, InfiniFilter provides stable insertion/query/delete performance as it is comprised of a unified hash table. We implement InfiniFilter on top of Quotient Filter, and we demonstrate theoretically and empirically that it offers superior cost properties compared to existing methods: it better scales performance, the false positive rate, and the memory footprint, all at the same time.",
+      "authors": [
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "Niv Dayan",
+          "fullName": "Niv Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Bercea I",
+          "firstNameLastName": "Ioana Bercea",
+          "fullName": "Ioana Bercea"
+        },
+        {
+          "nameShortFormat": "Reviriego P",
+          "firstNameLastName": "Pedro Reviriego",
+          "fullName": "Pedro Reviriego"
+        },
+        {
+          "nameShortFormat": "Pagh R",
+          "firstNameLastName": "Rasmus Pagh",
+          "fullName": "Rasmus Pagh"
+        }
+      ],
+      "doi": "10.1145/3589285",
+      "issn": "2836-6573",
+      "issue": "2",
+      "journal": "Proceedings of the ACM on Management of Data",
+      "pagination": "1-27",
+      "publicationDate": {
+        "year": 2023,
+        "month": 6,
+        "day": 13,
+        "dateTime": "2023-06-13T00:00:00-05:00"
+      },
+      "publisher": "Association for Computing Machinery (ACM)",
+      "volume": "1",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2023,
+        "month": 6,
+        "day": 13,
+        "dateTime": "2023-06-13T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 966252,
+      "discoveryId": "966252",
+      "discoveryUrlId": "966252",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Data Management and Data Science"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T14:12:58.1064728-06:00",
+      "title": "InfiniFilter: Expanding Filters to Infinity and Beyond"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "Niv Dayan",
+          "fullName": "Niv Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Idreos S",
+          "firstNameLastName": "Stratos Idreos",
+          "fullName": "Stratos Idreos"
+        },
+        {
+          "nameShortFormat": "Abdul W",
+          "firstNameLastName": "Wasay Abdul",
+          "fullName": "Wasay Abdul"
+        }
+      ],
+      "publicationDate": {
+        "year": 2023,
+        "month": 1,
+        "day": 31,
+        "dateTime": "2023-01-31T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Software / Code",
+      "objectTypeSortIndex": 27,
+      "date1": {
+        "year": 2023,
+        "month": 1,
+        "day": 31,
+        "dateTime": "2023-01-31T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 939017,
+      "discoveryId": "939017",
+      "discoveryUrlId": "939017",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:32:49.9931863-06:00",
+      "title": "Systems and methods for accelerating exploratory statistical analysis"
+    },
+    {
+      "abstract": "Log-structured merge (LSM) trees have emerged as one of the most commonly used storage-based data structures in modern data systems as they offer high throughput for writes and good utilization of storage space. However, LSM-trees were not originally designed to facilitate efficient reads. Thus, state-of-the-art LSM engines employ numerous optimization techniques to make reads efficient. The goal of this tutorial is to present the fundamental principles of the LSM paradigm along with the various optimization techniques and hybrid designs adopted by LSM engines to accelerate reads. Toward this, we first discuss the basic LSM operations and their access patterns. We then discuss techniques and designs that optimize point and range lookups in LSM-trees: (i) index and (ii) filter data structures, (iii) caching, and (iv) read-friendly data layouts. Next, we present the performance tradeoff between writes and reads, outlining the rich design space of the LSM paradigm and how one can navigate it to improve query performance. We conclude by discussing practical problems and open research challenges. This will be a 1.5-hour tutorial.",
+      "authors": [
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "Niv Dayan",
+          "fullName": "Niv Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Sarkar S",
+          "firstNameLastName": "Subhadeep Sarkar",
+          "fullName": "Subhadeep Sarkar"
+        },
+        {
+          "nameShortFormat": "Athanassoulis M",
+          "firstNameLastName": "Manos Athanassoulis",
+          "fullName": "Manos Athanassoulis"
+        }
+      ],
+      "doi": "10.1109/ICDE55515.2023.00273",
+      "publicationDate": {
+        "year": 2023,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2023-01-01T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2023,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2023-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 939022,
+      "discoveryId": "939022",
+      "discoveryUrlId": "939022",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Data Management and Data Science"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T14:34:29.8697274-06:00",
+      "title": "The LSM Design Space and its Read Optimizations"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "Niv Dayan",
+          "fullName": "Niv Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Idreos S",
+          "firstNameLastName": "Stratos Idreos",
+          "fullName": "Stratos Idreos"
+        },
+        {
+          "nameShortFormat": "Athanassoulis MG",
+          "firstNameLastName": "Manoussos Athanassoulis",
+          "fullName": "Manoussos Gavriil Athanassoulis"
+        }
+      ],
+      "publicationDate": {
+        "year": 2022,
+        "month": 7,
+        "day": 19,
+        "dateTime": "2022-07-19T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Software / Code",
+      "objectTypeSortIndex": 27,
+      "date1": {
+        "year": 2022,
+        "month": 7,
+        "day": 19,
+        "dateTime": "2022-07-19T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 939018,
+      "discoveryId": "939018",
+      "discoveryUrlId": "939018",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:32:49.9931863-06:00",
+      "title": "Optimized navigable key-value store"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "Niv Dayan",
+          "fullName": "Niv Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Idreos S",
+          "firstNameLastName": "Stratos Idreos",
+          "fullName": "Stratos Idreos"
+        }
+      ],
+      "publicationDate": {
+        "year": 2022,
+        "month": 6,
+        "day": 28,
+        "dateTime": "2022-06-28T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Software / Code",
+      "objectTypeSortIndex": 27,
+      "date1": {
+        "year": 2022,
+        "month": 6,
+        "day": 28,
+        "dateTime": "2022-06-28T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 939016,
+      "discoveryId": "939016",
+      "discoveryUrlId": "939016",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:32:49.9931863-06:00",
+      "title": "File management with log-structured merge bush"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "Niv Dayan",
+          "fullName": "Niv Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        }
+      ],
+      "publicationDate": {
+        "year": 2022,
+        "month": 3,
+        "day": 10,
+        "dateTime": "2022-03-10T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Software / Code",
+      "objectTypeSortIndex": 27,
+      "date1": {
+        "year": 2022,
+        "month": 3,
+        "day": 10,
+        "dateTime": "2022-03-10T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 939019,
+      "discoveryId": "939019",
+      "discoveryUrlId": "939019",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:32:49.9931863-06:00",
+      "title": "Managing a lsm tree of key value pairs that is stored in a non-volatile memory"
+    },
+    {
+      "abstract": "Modern storage engines and key-value stores have come to rely on the log-structured merge-tree (LSM-tree) as their core data structure. LSM-tree operates by gradually merge-sorting data across levels of exponentially increasing capacities in storage. A crucial design dimension of LSM-tree is its compaction granularity. Some designs perform\n                    Full Merge\n                    , whereby entire levels get compacted at once. Others perform\n                    Partial Merge\n                    , whereby smaller groups of files with overlapping key ranges are compacted independently. This paper shows that both strategies exhibit serious flaws. With Full Merge, space-amplification is exorbitant. The reason is that while compacting the LSM-tree's largest level, there must be at least twice as much storage space as data to store both the original and new files until the compaction is finished. On the other hand, Partial Merge exhibits excessive write-amplification. The reason is twofold. (1) The files getting compacted typically do not have perfectly overlapping key ranges, and so some non-overlapping data is superfluously rewritten in each compaction. (2) Files with different lifetimes become interspersed within the SSD leading to high SSD garbage-collection overheads. As the data size grows, these problems grow in magnitude.\n                  \n                  We introduce Spooky, a novel compaction granulation method to address these problems. Spooky partitions data at the largest level into equally sized files, and it partitions data at smaller levels based on the file boundaries at the largest level. This allows merging one group of perfectly overlapping files at a time to limit space-amplification and compaction overheads. At the same time, Spooky writes larger though fewer files simultaneously so that files with different lifetimes do not become as interspersed within the SSD. This cheapens garbage-collection. We show empirically that Spooky achieves >2x lower space-amplification than Full Merge and >2x lower write-amplification than Partial Merge at the same time.",
+      "authors": [
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Weiss T",
+          "firstNameLastName": "T Weiss",
+          "fullName": "T Weiss"
+        },
+        {
+          "nameShortFormat": "Dashevsky S",
+          "firstNameLastName": "S Dashevsky",
+          "fullName": "S Dashevsky"
+        },
+        {
+          "nameShortFormat": "Pan M",
+          "firstNameLastName": "M Pan",
+          "fullName": "M Pan"
+        },
+        {
+          "nameShortFormat": "Bortnikov E",
+          "firstNameLastName": "E Bortnikov",
+          "fullName": "E Bortnikov"
+        },
+        {
+          "nameShortFormat": "Twitto M",
+          "firstNameLastName": "M Twitto",
+          "fullName": "M Twitto"
+        }
+      ],
+      "doi": "10.14778/3551793.3551853",
+      "issue": "11",
+      "journal": "Proceedings of the VLDB Endowment",
+      "pagination": "3071-3084",
+      "publicationDate": {
+        "year": 2022,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2022-01-01T00:00:00-06:00"
+      },
+      "volume": "15",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2022,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2022-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 813698,
+      "discoveryId": "813698",
+      "discoveryUrlId": "813698",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Data management and data science"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Computation Theory and Mathematics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Information Systems"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Library and Information Studies"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:29:34.2140689-06:00",
+      "title": "Spooky: Granulating LSM-Tree Compactions Correctly"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "Niv Dayan",
+          "fullName": "Niv Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        }
+      ],
+      "publicationDate": {
+        "year": 2021,
+        "month": 11,
+        "day": 4,
+        "dateTime": "2021-11-04T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Software / Code",
+      "objectTypeSortIndex": 27,
+      "date1": {
+        "year": 2021,
+        "month": 11,
+        "day": 4,
+        "dateTime": "2021-11-04T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 939020,
+      "discoveryId": "939020",
+      "discoveryUrlId": "939020",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:32:49.9931863-06:00",
+      "title": "Key-value stores with optimized merge policies and optimized lsm-tree structures"
+    },
+    {
+      "abstract": "Modern key-value stores typically rely on an LSM-tree in storage (SSD) to handle writes and Bloom filters in memory (DRAM) to optimize reads. With ongoing advances in SSD technology shrinking the performance gap between storage and memory devices, the Bloom filters are now emerging as a performance bottleneck. We propose Chucky, a new design that replaces the multiple Bloom filters by a single Cuckoo filter that maps each data entry to an auxiliary address of its location within the LSM-tree. We show that while such a design entails fewer memory accesses than with Bloom filters, its false positive rate off the bat is higher. The reason is that the auxiliary addresses occupy bits that would otherwise be used as parts of the Cuckoo filter's fingerprints. To address this, we harness techniques from information theory to succinctly encode the auxiliary addresses so that the fingerprints can stay large. As a result, Chucky achieves the best of both worlds: a modest access cost and a low false positive rate at the same time.",
+      "authors": [
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Twitto M",
+          "firstNameLastName": "M Twitto",
+          "fullName": "M Twitto"
+        }
+      ],
+      "doi": "10.1145/3448016.3457273",
+      "issn": "0730-8078",
+      "journal": "Proceedings of the ACM SIGMOD International Conference on Management of Data",
+      "pagination": "365-378",
+      "publicationDate": {
+        "year": 2021,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2021-01-01T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2021,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2021-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 820950,
+      "discoveryId": "820950",
+      "discoveryUrlId": "820950",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Built Environment and Design"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Engineering"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Architecture"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T12:34:24.0856491-06:00",
+      "title": "Chucky: A Succinct Cuckoo Filter for LSM-Tree"
+    },
+    {
+      "abstract": "With the end of Moore's Law, database architects are turning to hardware accelerators to offload computationally intensive tasks from the CPU. In this paper, we show that accelerators can facilitate far more than just computation: they enable algorithms and data structures that lavishly expand computation in order to optimize for disparate cost metrics. We introduce the Pliops Extreme Data Processor (XDP), a novel storage engine implemented from the ground up using customized hardware. At its core, XDP consists of an accelerated hash table to index the data in storage using less memory and fewer storage accesses for queries than the best alternative. XDP also employs an accelerated compressor, a capacitor, and a lock-free RAID sub-system to minimize storage space and recovery time while minimizing performance penalties. As a result, XDP overcomes cost contentions that have so far been inescapable.",
+      "authors": [
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Twitto M",
+          "firstNameLastName": "M Twitto",
+          "fullName": "M Twitto"
+        },
+        {
+          "nameShortFormat": "Rochman Y",
+          "firstNameLastName": "Y Rochman",
+          "fullName": "Y Rochman"
+        },
+        {
+          "nameShortFormat": "Beitler U",
+          "firstNameLastName": "U Beitler",
+          "fullName": "U Beitler"
+        },
+        {
+          "nameShortFormat": "Zion IB",
+          "firstNameLastName": "I Zion",
+          "fullName": "I B Zion"
+        },
+        {
+          "nameShortFormat": "Bortnikov E",
+          "firstNameLastName": "E Bortnikov",
+          "fullName": "E Bortnikov"
+        },
+        {
+          "nameShortFormat": "Dashevsky S",
+          "firstNameLastName": "S Dashevsky",
+          "fullName": "S Dashevsky"
+        },
+        {
+          "nameShortFormat": "Frishman O",
+          "firstNameLastName": "O Frishman",
+          "fullName": "O Frishman"
+        },
+        {
+          "nameShortFormat": "Ginzburg E",
+          "firstNameLastName": "E Ginzburg",
+          "fullName": "E Ginzburg"
+        },
+        {
+          "nameShortFormat": "Maly I",
+          "firstNameLastName": "I Maly",
+          "fullName": "I Maly"
+        },
+        {
+          "nameShortFormat": "Meir AP",
+          "firstNameLastName": "A Meir",
+          "fullName": "A P Meir"
+        },
+        {
+          "nameShortFormat": "Mokryn M",
+          "firstNameLastName": "M Mokryn",
+          "fullName": "M Mokryn"
+        },
+        {
+          "nameShortFormat": "Naiss I",
+          "firstNameLastName": "I Naiss",
+          "fullName": "I Naiss"
+        },
+        {
+          "nameShortFormat": "Rabinovich N",
+          "firstNameLastName": "N Rabinovich",
+          "fullName": "N Rabinovich"
+        }
+      ],
+      "doi": "10.14778/3476311.3476373",
+      "issue": "12",
+      "journal": "Proceedings of the VLDB Endowment",
+      "pagination": "2932-2944",
+      "publicationDate": {
+        "year": 2021,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2021-01-01T00:00:00-06:00"
+      },
+      "volume": "14",
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2021,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2021-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 820949,
+      "discoveryId": "820949",
+      "discoveryUrlId": "820949",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Data management and data science"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Computation Theory and Mathematics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Information Systems"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Library and Information Studies"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T12:32:22.3595252-06:00",
+      "title": "The end of moore’s law and the rise of the data processor"
+    },
+    {
+      "abstract": "We introduce Rosetta, a probabilistic range filter designed specifically for LSM-tree based key-value stores. The core intuition is that we can sacrifice filter probe time because it is not visible in end-to-end key-value store performance, which in turn allows us to significantly reduce the filter false positive rate for every level of the tree. Rosetta indexes all binary prefixes of a key using a hierarchically arranged set of Bloom filters. It then converts each range query into multiple probes, one for each non-overlapping binary prefix. Rosetta has the ability to track workload patterns and adopt a beneficial tuning for each individual LSM-tree run by adjusting the number of Bloom filters it uses and how memory is spread among them to optimize the FPR/CPU cost balance. We show how to integrate Rosetta in a full system, RocksDB, and we demonstrate that it brings as much as a 40x improvement compared to default RocksDB and 2-5x improvement compared to state-of-the-art range filters in a variety of workloads and across different levels of the memory hierarchy (memory, SSD, hard disk). We also show that, unlike state-of-the-art filters, Rosetta brings a net benefit in RocksDB's overall performance, i.e., it improves range queries without losing any performance for point queries.",
+      "authors": [
+        {
+          "nameShortFormat": "Luo S",
+          "firstNameLastName": "S Luo",
+          "fullName": "S Luo"
+        },
+        {
+          "nameShortFormat": "Chatterjee S",
+          "firstNameLastName": "S Chatterjee",
+          "fullName": "S Chatterjee"
+        },
+        {
+          "nameShortFormat": "Ketsetsidis R",
+          "firstNameLastName": "R Ketsetsidis",
+          "fullName": "R Ketsetsidis"
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Qin W",
+          "firstNameLastName": "W Qin",
+          "fullName": "W Qin"
+        },
+        {
+          "nameShortFormat": "Idreos S",
+          "firstNameLastName": "S Idreos",
+          "fullName": "S Idreos"
+        }
+      ],
+      "doi": "10.1145/3318464.3389731",
+      "issn": "0730-8078",
+      "journal": "Proceedings of the ACM SIGMOD International Conference on Management of Data",
+      "pagination": "2071-2086",
+      "publicationDate": {
+        "year": 2020,
+        "month": 6,
+        "day": 14,
+        "dateTime": "2020-06-14T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2020,
+        "month": 6,
+        "day": 14,
+        "dateTime": "2020-06-14T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 820951,
+      "discoveryId": "820951",
+      "discoveryUrlId": "820951",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Distributed Computing and Systems Software"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T12:33:23.2321073-06:00",
+      "title": "Rosetta: A Robust Space-Time Optimized Range Filter for Key-Value Stores"
+    },
+    {
+      "abstract": "Many modern applications produce massive streams of data series that need to be analyzed, requiring efficient similarity search operations. However, the state-of-the-art data series indexes that are used for this purpose do not scale well for massive datasets in terms of performance, or storage costs. We pinpoint the problem to the fact that existing summarizations of data series used for indexing cannot be sorted while keeping similar data series close to each other in the sorted order. To address this problem, we present Coconut, the first data series index based on sortable summarizations and the first efficient solution for indexing and querying streaming series. The first innovation in Coconut is an inverted, sortable data series summarization that organizes data series based on a z-order curve, keeping similar series close to each other in the sorted order. As a result, Coconut is able to use bulk loading and updating techniques that rely on sorting to quickly build and maintain a contiguous index using large sequential disk I/Os. We then explore prefix-based and median-based splitting policies for bottom-up bulk loading, showing that median-based splitting outperforms the state of the art, ensuring that all nodes are densely populated. Finally, we explore the impact of sortable summarizations on variable-sized window queries, showing that they can be supported in the presence of updates through efficient merging of temporal partitions. Overall, we show analytically and empirically that Coconut dominates the state-of-the-art data series indexes in terms of construction speed, query speed, and storage costs.",
+      "authors": [
+        {
+          "nameShortFormat": "Kondylakis H",
+          "firstNameLastName": "H Kondylakis",
+          "fullName": "H Kondylakis"
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Zoumpatianos K",
+          "firstNameLastName": "K Zoumpatianos",
+          "fullName": "K Zoumpatianos"
+        },
+        {
+          "nameShortFormat": "Palpanas T",
+          "firstNameLastName": "T Palpanas",
+          "fullName": "T Palpanas"
+        }
+      ],
+      "doi": "10.1007/s00778-019-00573-w",
+      "issn": "1066-8888",
+      "issue": "6",
+      "journal": "VLDB Journal",
+      "pagination": "847-869",
+      "publicationDate": {
+        "year": 2019,
+        "month": 12,
+        "day": 1,
+        "dateTime": "2019-12-01T00:00:00-06:00"
+      },
+      "volume": "28",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2019,
+        "month": 12,
+        "day": 1,
+        "dateTime": "2019-12-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 820955,
+      "discoveryId": "820955",
+      "discoveryUrlId": "820955",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Data management and data science"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Data Format"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Distributed Computing"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Information Systems"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Information Systems"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T12:32:22.3595252-06:00",
+      "title": "Coconut: sortable summarizations for scalable indexes over static and streaming data series"
+    },
+    {
+      "abstract": "Many modern applications produce massive streams of data series and maintain them in indexes to be able to explore them through nearest neighbor search. Existing data series indexes, however, are expensive to operate as they issue many random I/Os to storage. To address this problem, we recently proposed Coconut, a new infrastructure that organizes data series based on a new sortable format. In this way, Coconut is able to leverage state-of-the-art indexing techniques that rely on sorting for the first time to build, maintain and query data series indexes using fast sequential I/Os. In this demonstration, we present Coconut Palm, a new exploration tool that allows to interactively combine different indexing techniques from within the Coconut infrastructure and to thereby seamlessly explore data series from across various scientific domains. We highlight the rich indexing design choices that Coconut opens up, and we present a new recommender tool that allows users to intelligently navigate them for both static and streaming data exploration scenarios.",
+      "authors": [
+        {
+          "nameShortFormat": "Kondylakis H",
+          "firstNameLastName": "H Kondylakis",
+          "fullName": "H Kondylakis"
+        },
+        {
+          "nameShortFormat": "Zoumpatianos K",
+          "firstNameLastName": "K Zoumpatianos",
+          "fullName": "K Zoumpatianos"
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Palpanas T",
+          "firstNameLastName": "T Palpanas",
+          "fullName": "T Palpanas"
+        }
+      ],
+      "doi": "10.1145/3299869.3320233",
+      "issn": "0730-8078",
+      "journal": "Proceedings of the ACM SIGMOD International Conference on Management of Data",
+      "pagination": "1941-1944",
+      "publicationDate": {
+        "year": 2019,
+        "month": 6,
+        "day": 25,
+        "dateTime": "2019-06-25T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2019,
+        "month": 6,
+        "day": 25,
+        "dateTime": "2019-06-25T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 820956,
+      "discoveryId": "820956",
+      "discoveryUrlId": "820956",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Data Management and Data Science"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T12:32:22.3595252-06:00",
+      "title": "Coconut palm: Static and streaming data series exploration now in your palm"
+    },
+    {
+      "abstract": "Data-intensive key-value stores based on the Log-Structured Merge-Tree are used in numerous modern applications ranging from social media and data science to cloud infrastructure. We show that such designs exhibit an intrinsic contention between the costs of point reads, writes and memory, and that this trade-off deteriorates as the data size grows. The root of the problem is that in all existing designs, the capacity ratio between any pair of levels is fixed. This causes write cost to increase with the data size while yielding exponentially diminishing returns for point reads and memory. We introduce the Log-Structured Merge-Bush (LSM-Bush), a new data structure that sets increasing capacity ratios between adjacent pairs of smaller levels. As a result, smaller levels get lazier by gathering more runs before merging them. By using a doubly-exponential ratio growth rate, LSM-bush brings write cost down from \\small$O(łog N)$ to \\small$O(łogłog N)$, and it can trade this gain to either improve point reads or memory. Thus, it enables more scalable trade-offs all around. We further introduce Wacky, a design continuum that includes LSM-Bush as well as all state-of-the-art merge policies, from laziest to greediest, and can assume any of them within a single implementation. Wacky encompasses a vast space of performance properties, including ones that favor range reads, and it can be searched analytically to find the design that performs best for a given workload in practice.",
+      "authors": [
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Idreos S",
+          "firstNameLastName": "S Idreos",
+          "fullName": "S Idreos"
+        }
+      ],
+      "doi": "10.1145/3299869.3319903",
+      "issn": "0730-8078",
+      "journal": "Proceedings of the ACM SIGMOD International Conference on Management of Data",
+      "pagination": "449-466",
+      "publicationDate": {
+        "year": 2019,
+        "month": 6,
+        "day": 25,
+        "dateTime": "2019-06-25T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2019,
+        "month": 6,
+        "day": 25,
+        "dateTime": "2019-06-25T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 820959,
+      "discoveryId": "820959",
+      "discoveryUrlId": "820959",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Distributed Computing and Systems Software"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T12:32:22.3595252-06:00",
+      "title": "The log-structured merge-bush & the wacky continuum"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Idreos S",
+          "firstNameLastName": "S Idreos",
+          "fullName": "S Idreos"
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Qin W",
+          "firstNameLastName": "W Qin",
+          "fullName": "W Qin"
+        },
+        {
+          "nameShortFormat": "Akmanalp M",
+          "firstNameLastName": "M Akmanalp",
+          "fullName": "M Akmanalp"
+        },
+        {
+          "nameShortFormat": "Hilgard S",
+          "firstNameLastName": "S Hilgard",
+          "fullName": "S Hilgard"
+        },
+        {
+          "nameShortFormat": "Ross A",
+          "firstNameLastName": "A Ross",
+          "fullName": "A Ross"
+        },
+        {
+          "nameShortFormat": "Lennon J",
+          "firstNameLastName": "J Lennon",
+          "fullName": "J Lennon"
+        },
+        {
+          "nameShortFormat": "Jain V",
+          "firstNameLastName": "V Jain",
+          "fullName": "V Jain"
+        },
+        {
+          "nameShortFormat": "Gupta H",
+          "firstNameLastName": "H Gupta",
+          "fullName": "H Gupta"
+        },
+        {
+          "nameShortFormat": "Li D",
+          "firstNameLastName": "D Li",
+          "fullName": "D Li"
+        },
+        {
+          "nameShortFormat": "Zhu Z",
+          "firstNameLastName": "Z Zhu",
+          "fullName": "Z Zhu"
+        }
+      ],
+      "journal": "Cidr 2019 9th Biennial Conference on Innovative Data Systems Research",
+      "publicationDate": {
+        "year": 2019,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2019-01-01T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2019,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2019-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 820952,
+      "discoveryId": "820952",
+      "discoveryUrlId": "820952",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:30:01.6992467-06:00",
+      "title": "Design continuums and the path toward self-designing key-value stores that know and learn"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "Niv Dayan",
+          "fullName": "Niv Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        }
+      ],
+      "issue": "2",
+      "journal": "Bulletin of the IEEE Computer Society Technical Committee on Data Engineering",
+      "publicationDate": {
+        "year": 2019,
+        "dateTime": "2019-01-01T00:00:00-06:00"
+      },
+      "volume": "42",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2019,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2019-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 939014,
+      "discoveryId": "939014",
+      "discoveryUrlId": "939014",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:32:49.9931863-06:00",
+      "title": "Learning data structure alchemy"
+    },
+    {
+      "abstract": "Data systems with adaptive storage can autonomously change their behavior by altering how data is stored and accessed. Such systems have been studied primarily for the case of adaptive indexing to automatically create the right indexes at the right granularity. More recently work on adaptive loading and adaptive data layouts brought even more flexibility. We survey this work and describe the need for even deeper adaptivity that goes beyond adjusting knobs in a single architecture; instead it can adapt the fundamental architecture of a data system to drastically alter its behavior.",
+      "authors": [
+        {
+          "nameShortFormat": "Idreos S",
+          "firstNameLastName": "S Idreos",
+          "fullName": "S Idreos"
+        },
+        {
+          "nameShortFormat": "Athanassoulis M",
+          "firstNameLastName": "M Athanassoulis",
+          "fullName": "M Athanassoulis"
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Guo D",
+          "firstNameLastName": "D Guo",
+          "fullName": "D Guo"
+        },
+        {
+          "nameShortFormat": "Kester MS",
+          "firstNameLastName": "M Kester",
+          "fullName": "M S Kester"
+        },
+        {
+          "nameShortFormat": "Maas L",
+          "firstNameLastName": "L Maas",
+          "fullName": "L Maas"
+        },
+        {
+          "nameShortFormat": "Zoumpatianos K",
+          "firstNameLastName": "K Zoumpatianos",
+          "fullName": "K Zoumpatianos"
+        }
+      ],
+      "doi": "10.1007/978-3-030-24124-7_6",
+      "issn": "1865-1348",
+      "journal": "Lecture Notes in Business Information Processing",
+      "pagination": "85-94",
+      "publicationDate": {
+        "year": 2019,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2019-01-01T00:00:00-06:00"
+      },
+      "volume": "337",
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2019,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2019-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 820954,
+      "discoveryId": "820954",
+      "discoveryUrlId": "820954",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Architecture"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Built Environment and Design"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:30:01.6992467-06:00",
+      "title": "Past and Future Steps for Adaptive Storage Data Systems: From Shallow to Deep Adaptivity"
+    },
+    {
+      "abstract": "In this article, we show that key-value stores backed by a log-structured merge-tree (LSM-tree) exhibit an intrinsic tradeoff between lookup cost, update cost, and main memory footprint, yet all existing designs expose a suboptimal and difficult to tune tradeoff among these metrics. We pinpoint the problem to the fact that modern key-value stores suboptimally co-tune the merge policy, the buffer size, and the Bloom filters’ false-positive rates across the LSM-tree’s different levels. We present Monkey, an LSM-tree based key-value store that strikes the optimal balance between the costs of updates and lookups with any given main memory budget. The core insight is that worst-case lookup cost is proportional to the sum of the false-positive rates of the Bloom filters across all levels of the LSM-tree. Contrary to state-of-the-art key-value stores that assign a fixed number of bits-per-element to all Bloom filters, Monkey allocates memory to filters across different levels so as to minimize the sum of their false-positive rates. We show analytically that Monkey reduces the asymptotic complexity of the worst-case lookup I/O cost, and we verify empirically using an implementation on top of RocksDB that Monkey reduces lookup latency by an increasing margin as the data volume grows (50--80% for the data sizes we experimented with). Furthermore, we map the design space onto a closed-form model that enables adapting the merging frequency and memory allocation to strike the best tradeoff among lookup cost, update cost and main memory, depending on the workload (proportion of lookups and updates), the dataset (number and size of entries), and the underlying hardware (main memory available, disk vs. flash). We show how to use this model to answer what-if design questions about how changes in environmental parameters impact performance and how to adapt the design of the key-value store for optimal performance.",
+      "authors": [
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Athanassoulis M",
+          "firstNameLastName": "M Athanassoulis",
+          "fullName": "M Athanassoulis"
+        },
+        {
+          "nameShortFormat": "Idreos S",
+          "firstNameLastName": "S Idreos",
+          "fullName": "S Idreos"
+        }
+      ],
+      "doi": "10.1145/3276980",
+      "issn": "0362-5915",
+      "issue": "4",
+      "journal": "ACM Transactions on Database Systems",
+      "publicationDate": {
+        "year": 2018,
+        "month": 12,
+        "day": 1,
+        "dateTime": "2018-12-01T00:00:00-06:00"
+      },
+      "volume": "43",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2018,
+        "month": 12,
+        "day": 1,
+        "dateTime": "2018-12-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 820957,
+      "discoveryId": "820957",
+      "discoveryUrlId": "820957",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Engineering"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Electrical Engineering"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Data Format"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Information Systems"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Information Systems"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Electronics, sensors and digital hardware"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Data management and data science"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information systems"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T12:32:22.3595252-06:00",
+      "title": "Optimal bloom filters and adaptive merging for LSM-trees"
+    },
+    {
+      "abstract": "In this paper, we show that all mainstream LSM-tree based key-value stores in the literature and in industry are suboptimal with respect to how they trade off among the I/O costs of updates, point lookups, range lookups, as well as the cost of storage, measured as space-amplification. The reason is that they perform expensive merge operations in order to (1) bound the number of runs that a lookup has to probe, and to (2) remove obsolete entries to reclaim space. However, most of these merge operations reduce point lookup cost, long range lookup cost, and space-amplification by a negligible amount. To address this problem, we expand the LSM-tree design space with Lazy Leveling, a new design that prohibits merge operations at all levels of LSM-tree but the largest. We show that Lazy Leveling improves the worst-case cost complexity of updates while maintaining the same bounds on point lookup cost, long range lookup cost, and space-amplification. To be able to navigate between Lazy Leveling and other designs, we make the LSM-tree design space fluid by introducing Fluid LSM-tree, a generalization of LSM-tree that can be parameterized to assume all existing LSM-tree designs. We show how to fluidly transition from Lazy Leveling to (1) designs that are more optimized for updates by merging less at the largest level, and (2) designs that are more optimized for small range lookups by merging more at all other levels. We put everything together to design Dostoevsky, a key-value store that navigates the entire Fluid LSM-tree design space based on the application workload and hardware to maximize throughput using a novel closed-form performance model. We implemented Dostoevsky on top of RocksDB, and we show that it strictly dominates state-of-the-art LSM-tree based key-value stores in terms of performance and space-amplification.",
+      "authors": [
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Idreos S",
+          "firstNameLastName": "S Idreos",
+          "fullName": "S Idreos"
+        }
+      ],
+      "doi": "10.1145/3183713.3196927",
+      "issn": "0730-8078",
+      "journal": "Proceedings of the ACM SIGMOD International Conference on Management of Data",
+      "pagination": "505-520",
+      "publicationDate": {
+        "year": 2018,
+        "month": 5,
+        "day": 27,
+        "dateTime": "2018-05-27T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2018,
+        "month": 5,
+        "day": 27,
+        "dateTime": "2018-05-27T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 820958,
+      "discoveryId": "820958",
+      "discoveryUrlId": "820958",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Engineering"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Electronics, Sensors and Digital Hardware"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T12:32:22.3595252-06:00",
+      "title": "Dostoevsky: Better space-time trade-offs for LSM-tree based key-value stores via adaptive removal of superfluous merging"
+    },
+    {
+      "abstract": "Many modern applications produce massive amounts of data series that need to be analyzed, requiring efficient similarity search operations. However, the state-of-the-art data series indexes that are used for this purpose do not scale well for massive datasets in terms of performance, or storage costs. We pinpoint the problem to the fact that existing summarizations of data series used for indexing cannot be sorted while keeping similar data series close to each other in the sorted order. This leads to two design problems. First, traditional bulk-loading algorithms based on sorting cannot be used. Instead, index construction takes place through slow top-down insertions, which create a non-contiguous index that results in many random I/Os. Second, data series cannot be sorted and split across nodes evenly based on their median value; thus, most leaf nodes are in practice nearly empty. This further slows down query speed and amplifies storage costs. To address these problems, we present Coconut. The first innovation in Coconut is an inverted, sortable data series summarization that organizes data series based on a z-order curve, keeping similar series close to each other in the sorted order. As a result, Coconut is able to use bulk-loading techniques that rely on sorting to quickly build a contiguous index using large sequential disk I/Os. We then explore prefix-based and median-based splitting policies for bottom-up bulk-loading, showing that median-based splitting outperforms the state of the art, ensuring that all nodes are densely populated. Overall, we show analytically and empirically that Coconut dominates the state-of-the-art data series indexes in terms of construction speed, query speed, and storage costs.",
+      "authors": [
+        {
+          "nameShortFormat": "Kondylakis H",
+          "firstNameLastName": "Haridimos Kondylakis",
+          "fullName": "Haridimos Kondylakis"
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "Niv Dayan",
+          "fullName": "Niv Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Zoumpatianos K",
+          "firstNameLastName": "Kostas Zoumpatianos",
+          "fullName": "Kostas Zoumpatianos"
+        },
+        {
+          "nameShortFormat": "Palpanas T",
+          "firstNameLastName": "Themis Palpanas",
+          "fullName": "Themis Palpanas"
+        }
+      ],
+      "doi": "10.14778/3199517.3199519",
+      "issn": "2150-8097",
+      "issue": "6",
+      "journal": "Proceedings of the VLDB Endowment",
+      "pagination": "677-690",
+      "publicationDate": {
+        "year": 2018,
+        "month": 2,
+        "dateTime": "2018-02-01T00:00:00-06:00"
+      },
+      "publisher": "Association for Computing Machinery (ACM)",
+      "volume": "11",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2018,
+        "month": 2,
+        "day": 1,
+        "dateTime": "2018-02-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 820970,
+      "discoveryId": "820970",
+      "discoveryUrlId": "820970",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Data management and data science"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Computation Theory and Mathematics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Information Systems"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Library and Information Studies"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T12:33:23.2163734-06:00",
+      "title": "Coconut"
+    },
+    {
+      "abstract": "Many modern applications produce massive amounts of data series that need to be analyzed, requiring efficient similarity search operations. However, the state-of-the-art data series indexes that are used for this purpose do not scale well for massive datasets in terms of performance, or storage costs. We pinpoint the problem to the fact that existing summarizations of data series used for indexing cannot be sorted while keeping similar data series close to each other in the sorted order. This leads to two design problems. First, traditional bulk-loading algorithms based on sorting cannot be used. Instead, index construction takes place through slow top-down insertions, which create a non-contiguous index that results in many random I/Os. Second, data series cannot be sorted and split across nodes evenly based on their median value; thus, most leaf nodes are in practice nearly empty. This further slows down query speed and amplifies storage costs. To address these problems, we present Coconut. The first innovation in Coconut is an inverted, sortable data series summarization that organizes data series based on a z-order curve, keeping similar series close to each other in the sorted order. As a result, Coconut is able to use bulk-loading techniques that rely on sorting to quickly build a contiguous index using large sequential disk I/Os. We then explore prefix-based and median-based splitting policies for bottom-up bulk-loading, showing that median-based splitting outperforms the state of the art, ensuring that all nodes are densely populated. Overall, we show analytically and empirically that Coconut dominates the state-of-the-art data series indexes in terms of construction speed, query speed, and storage costs.",
+      "authors": [
+        {
+          "nameShortFormat": "Kondylakis H",
+          "firstNameLastName": "H Kondylakis",
+          "fullName": "H Kondylakis"
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Zoumpatianos K",
+          "firstNameLastName": "K Zoumpatianos",
+          "fullName": "K Zoumpatianos"
+        },
+        {
+          "nameShortFormat": "Palpanas T",
+          "firstNameLastName": "T Palpanas",
+          "fullName": "T Palpanas"
+        }
+      ],
+      "doi": "10.14778/3184470.3184472",
+      "issue": "6",
+      "journal": "Proceedings of the VLDB Endowment",
+      "pagination": "677-690",
+      "publicationDate": {
+        "year": 2018,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2018-01-01T00:00:00-06:00"
+      },
+      "volume": "11",
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2018,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2018-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 820960,
+      "discoveryId": "820960",
+      "discoveryUrlId": "820960",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Data management and data science"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Computation Theory and Mathematics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Information Systems"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Library and Information Studies"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:30:01.6992467-06:00",
+      "title": "Coconut: A scalable bottom-up approach for building data series indexes"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "Niv Dayan",
+          "fullName": "Niv Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Idreos S",
+          "firstNameLastName": "Stratos Idreos",
+          "fullName": "Stratos Idreos"
+        },
+        {
+          "nameShortFormat": "Zoumpatianos K",
+          "firstNameLastName": "Kostas Zoumpatianos",
+          "fullName": "Kostas Zoumpatianos"
+        },
+        {
+          "nameShortFormat": "Athanassoulis M",
+          "firstNameLastName": "Manos Athanassoulis",
+          "fullName": "Manos Athanassoulis"
+        },
+        {
+          "nameShortFormat": "Hentschel B",
+          "firstNameLastName": "Brian Hentschel",
+          "fullName": "Brian Hentschel"
+        },
+        {
+          "nameShortFormat": "Kester MS",
+          "firstNameLastName": "Michael Kester",
+          "fullName": "Michael S Kester"
+        },
+        {
+          "nameShortFormat": "Guo D",
+          "firstNameLastName": "Demi Guo",
+          "fullName": "Demi Guo"
+        },
+        {
+          "nameShortFormat": "Maas LM",
+          "firstNameLastName": "Lukas Maas",
+          "fullName": "Lukas M Maas"
+        },
+        {
+          "nameShortFormat": "Qin W",
+          "firstNameLastName": "Wilson Qin",
+          "fullName": "Wilson Qin"
+        },
+        {
+          "nameShortFormat": "Wasay A",
+          "firstNameLastName": "Abdul Wasay",
+          "fullName": "Abdul Wasay"
+        },
+        {
+          "nameShortFormat": "Sun Y",
+          "firstNameLastName": "Yiyou Sun",
+          "fullName": "Yiyou Sun"
+        }
+      ],
+      "authorUrl": "https://open.bu.edu/ds2/stream/?#/documents/412943/page/1",
+      "journal": "IEEE Data Eng. Bull.",
+      "publicationDate": {
+        "year": 2018,
+        "dateTime": "2018-01-01T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2018,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2018-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 939013,
+      "discoveryId": "939013",
+      "discoveryUrlId": "939013",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:32:49.9931863-06:00",
+      "title": "The periodic table of data structures"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "Niv Dayan",
+          "fullName": "Niv Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Bonnet P",
+          "firstNameLastName": "Philippe Bonnet",
+          "fullName": "Philippe Bonnet"
+        }
+      ],
+      "publicationDate": {
+        "year": 2017,
+        "month": 8,
+        "day": 31,
+        "dateTime": "2017-08-31T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Software / Code",
+      "objectTypeSortIndex": 27,
+      "date1": {
+        "year": 2017,
+        "month": 8,
+        "day": 31,
+        "dateTime": "2017-08-31T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 939015,
+      "discoveryId": "939015",
+      "discoveryUrlId": "939015",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:32:49.9931863-06:00",
+      "title": "Solid-state storage device flash translation layer"
+    },
+    {
+      "abstract": "During exploratory statistical analysis, data scientists repeatedly compute statistics on data sets to infer knowledge. Moreover, statistics form the building blocks of core machine learning classification and filtering algorithms. Modern data systems, software libraries, and domain-specific tools provide support to compute statistics but lack a cohesive framework for storing, organizing, and reusing them. This creates a significant problem for exploratory statistical analysis as data grows: Despite existing overlap in exploratory workloads (which are repetitive in nature), statistics are always computed from scratch. This leads to repeated data movement and recomputation, hindering interactive data exploration. We address this challenge in Data Canopy, where descriptive and dependence statistics are synthesized from a library of basic aggregates. These basic aggregates are stored within an in-memory data structure, and and are reused for overlapping data parts and for various statistical measures. What this means for exploratory statistical analysis is that repeated requests to compute different statistics do not trigger a full pass over the data. We discuss in detail the basic design elements in Data Canopy, which address multiple challenges: (1) How to decompose statistics into basic aggregates for maximal reuse? (2) How to represent, store, maintain, and access these basic aggregates? (3) Under different scenarios, which basic aggregates to maintain? (4) How to tune Data Canopy in a hardware conscious way for maximum performance and how to maintain good performance as data grows and memory pressure increases? We demonstrate experimentally that Data Canopy results in an average speed-up of at least 10x after just 100 exploratory queries when compared with state-of-the-art systems used for exploratory statistical analysis.",
+      "authors": [
+        {
+          "nameShortFormat": "Wasay A",
+          "firstNameLastName": "A Wasay",
+          "fullName": "A Wasay"
+        },
+        {
+          "nameShortFormat": "Wei X",
+          "firstNameLastName": "X Wei",
+          "fullName": "X Wei"
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Idreos S",
+          "firstNameLastName": "S Idreos",
+          "fullName": "S Idreos"
+        }
+      ],
+      "doi": "10.1145/3035918.3064051",
+      "issn": "0730-8078",
+      "journal": "Proceedings of the ACM SIGMOD International Conference on Management of Data",
+      "pagination": "557-572",
+      "publicationDate": {
+        "year": 2017,
+        "month": 5,
+        "day": 9,
+        "dateTime": "2017-05-09T00:00:00-05:00"
+      },
+      "volume": "Part F127746",
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2017,
+        "month": 5,
+        "day": 9,
+        "dateTime": "2017-05-09T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 820962,
+      "discoveryId": "820962",
+      "discoveryUrlId": "820962",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Distributed Computing and Systems Software"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Networking and Information Technology R&D (NITRD)"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Data Science"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Bioengineering"
+        },
+        {
+          "schemeDisplayName": "UK Health Research Classification System Health Category",
+          "value": "Generic health relevance"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T12:33:23.2163734-06:00",
+      "title": "Data Canopy: Accelerating exploratory statistical analysis"
+    },
+    {
+      "abstract": "In this paper, we show that key-value stores backed by an LSM-tree exhibit an intrinsic trade-off between lookup cost, update cost, and main memory footprint, yet all existing designs expose a suboptimal and difficult to tune trade-off among these metrics. We pinpoint the problem to the fact that all modern key-value stores suboptimally co-tune the merge policy, the buffer size, and the Bloom filters' false positive rates in each level. We present Monkey, an LSM-based key-value store that strikes the optimal balance between the costs of updates and lookups with any given main memory budget. The insight is that worst-case lookup cost is proportional to the sum of the false positive rates of the Bloom filters across all levels of the LSM-tree. Contrary to state-of-the-art key-value stores that assign a fixed number of bits-per-element to all Bloom filters, Monkey allocates memory to filters across different levels so as to minimize this sum. We show analytically that Monkey reduces the asymptotic complexity of the worst-case lookup I/O cost, and we verify empirically using an implementation on top of LevelDB that Monkey reduces lookup latency by an increasing margin as the data volume grows (50%-80% for the data sizes we experimented with). Furthermore, we map the LSM-tree design space onto a closed-form model that enables co-tuning the merge policy, the buffer size and the filters' false positive rates to trade among lookup cost, update cost and/or main memory, depending on the workload (proportion of lookups and updates), the dataset (number and size of entries), and the underlying hardware (main memory available, disk vs. flash). We show how to use this model to answer what-if design questions about how changes in environmental parameters impact performance and how to adapt the various LSM-tree design elements accordingly.",
+      "authors": [
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Athanassoulis M",
+          "firstNameLastName": "M Athanassoulis",
+          "fullName": "M Athanassoulis"
+        },
+        {
+          "nameShortFormat": "Idreos S",
+          "firstNameLastName": "S Idreos",
+          "fullName": "S Idreos"
+        }
+      ],
+      "doi": "10.1145/3035918.3064054",
+      "issn": "0730-8078",
+      "journal": "Proceedings of the ACM SIGMOD International Conference on Management of Data",
+      "pagination": "79-94",
+      "publicationDate": {
+        "year": 2017,
+        "month": 5,
+        "day": 9,
+        "dateTime": "2017-05-09T00:00:00-05:00"
+      },
+      "volume": "Part F127746",
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2017,
+        "month": 5,
+        "day": 9,
+        "dateTime": "2017-05-09T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 820961,
+      "discoveryId": "820961",
+      "discoveryUrlId": "820961",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Distributed Computing and Systems Software"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T12:32:22.3595252-06:00",
+      "title": "Monkey: Optimal navigable key-value store"
+    },
+    {
+      "abstract": "The volume of metadata needed by a flash translation layer (FTL) is proportional to the storage capacity of a flash device. Ideally, this metadata should reside in the device's integrated RAM to enable fast access. However, as flash devices scale to terabytes, the necessary volume of metadata is exceeding the available integrated RAM. Moreover, recovery time after power failure, which is proportional to the size of the metadata, is becoming impractical. The simplest solution is to persist more metadata in flash. The problem is that updating metadata in flash increases the amount of internal IOs thereby harming performance and device lifetime. In this paper, we identify a key component of the metadata called the Page Validity Bitmap (PVB) as the bottleneck. PVB is used by the garbage-collectors of state-of-the-art FTLs to keep track of which physical pages in the device are invalid. PVB constitutes 95% of the FTL's RAM-resident metadata, and recovering PVB after power fails takes a significant proportion of the overall recovery time. To solve this problem, we propose a page-associative FTL called GeckoFTL, whose central innovation is replacing PVB with a new data structure called Logarithmic Gecko. Logarithmic Gecko is similar to an LSM-tree in that it first logs updates and later reorganizes them to ensure fast and scalable access time. Relative to the baseline of storing PVB in flash, Logarithmic Gecko enables cheaper updates at the cost of slightly more expensive garbage-collection queries. We show that this is a good trade-off because (1) updates are intrinsically more frequent than garbage-collection queries to page validity metadata, and (2) flash writes are more expensive than flash reads. We demonstrate analytically and empirically through simulation that GeckoFTL achieves a 95% reduction in space requirements and at least a 51% reduction in recovery time by storing page validity metadata in flash while keeping the contribution to internal IO overheads 98% lower than the baseline.",
+      "authors": [
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Bonnet P",
+          "firstNameLastName": "P Bonnet",
+          "fullName": "P Bonnet"
+        },
+        {
+          "nameShortFormat": "Idreos S",
+          "firstNameLastName": "S Idreos",
+          "fullName": "S Idreos"
+        }
+      ],
+      "doi": "10.1145/2882903.2915219",
+      "issn": "0730-8078",
+      "journal": "Proceedings of the ACM SIGMOD International Conference on Management of Data",
+      "pagination": "327-342",
+      "publicationDate": {
+        "year": 2016,
+        "month": 6,
+        "day": 26,
+        "dateTime": "2016-06-26T00:00:00-05:00"
+      },
+      "volume": "26-June-2016",
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2016,
+        "month": 6,
+        "day": 26,
+        "dateTime": "2016-06-26T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 820963,
+      "discoveryId": "820963",
+      "discoveryUrlId": "820963",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Data Management and Data Science"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T12:33:23.2163734-06:00",
+      "title": "GeckoFTL: Scalable flash translation techniques for very large flash devices"
+    },
+    {
+      "abstract": "Solid State Drives (SSDs) are a moving target for system designers: they are black boxes, their internals are undocumented, and their performance characteristics vary across models. There is no appropriate analytical model and experimenting with commercial SSDs is cumbersome, as it requires a careful experimental methodology to ensure repeatability. Worse, performance results obtained on a given SSD cannot be generalized. Overall, it is impossible to explore how a given algorithm, say a hash join or LSM-tree insertions, leverages the intrinsic parallelism of a modern SSD, or how a slight change in the internals of an SSD would impact its overall performance. In this paper, we propose a new SSD simulation framework, named EagleTree, which addresses these problems, and enables a principled study of SSD-Based algorithms. The demonstration scenario illustrates the design space for algorithms based on an SSD-based IO stack, and shows how researchers and practitioners can use EagleTree to perform tractable explorations of this complex design space.",
+      "authors": [
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        },
+        {
+          "nameShortFormat": "Svendsen MK",
+          "firstNameLastName": "M Svendsen",
+          "fullName": "M K Svendsen"
+        },
+        {
+          "nameShortFormat": "Bjørling M",
+          "firstNameLastName": "M Bjørling",
+          "fullName": "M Bjørling"
+        },
+        {
+          "nameShortFormat": "Bonnet P",
+          "firstNameLastName": "P Bonnet",
+          "fullName": "P Bonnet"
+        },
+        {
+          "nameShortFormat": "Bouganim L",
+          "firstNameLastName": "L Bouganim",
+          "fullName": "L Bouganim"
+        }
+      ],
+      "doi": "10.14778/2536274.2536298",
+      "issue": "12",
+      "journal": "Proceedings of the VLDB Endowment",
+      "pagination": "1290-1293",
+      "publicationDate": {
+        "year": 2013,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2013-01-01T00:00:00-06:00"
+      },
+      "volume": "6",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2013,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2013-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 820964,
+      "discoveryId": "820964",
+      "discoveryUrlId": "820964",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Data management and data science"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Information and Computing Sciences"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Computation Theory and Mathematics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Information Systems"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Library and Information Studies"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:30:01.6992467-06:00",
+      "title": "Eagletree: Exploring the design space of SSD-based algorithms"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Bjørling M",
+          "firstNameLastName": "M Bjørling",
+          "fullName": "M Bjørling"
+        },
+        {
+          "nameShortFormat": "Bonnet P",
+          "firstNameLastName": "P Bonnet",
+          "fullName": "P Bonnet"
+        },
+        {
+          "nameShortFormat": "Bouganim L",
+          "firstNameLastName": "L Bouganim",
+          "fullName": "L Bouganim"
+        },
+        {
+          "nameShortFormat": "Dayan N",
+          "firstNameLastName": "N Dayan",
+          "fullName": "N Dayan",
+          "resolvedUser": {
+            "objectId": 48640,
+            "discoveryId": "48640",
+            "discoveryUrlId": "48640-niv-dayan"
+          }
+        }
+      ],
+      "journal": "Cidr 2013 6th Biennial Conference on Innovative Data Systems Research",
+      "publicationDate": {
+        "year": 2013,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2013-01-01T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2013,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2013-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 820953,
+      "discoveryId": "820953",
+      "discoveryUrlId": "820953",
+      "linkedObjectIds": {
+        "users": [
+          48640
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:30:01.6992467-06:00",
+      "title": "The necessary death of the block device interface"
+    }
+  ],
+  "related_ttw_events": [
+    {
+      "url": "https://luma.com/pxxqxcfy",
+      "slug": "pxxqxcfy",
+      "title": "Carta: Engineering the Future of Private Markets (Tech Talk and Happy Hour)",
+      "description": "Join us at our brand-new Toronto office for an evening of deep-tech discussions, tactical AI applications, and a first look at how Carta is architecting the next generation of financial infrastructure.\n\nAs we plant our flag in Toronto, we’re opening our doors to the city’s engineering community to discuss the complex challenges of moving from a \"cap table tool\" to a full-scale Financial ERP. If you’re interested in how high-scale data infrastructure meets the cutting edge of Agentic AI, this is the room you want to be in.\n\nThe Agenda:\n\n6:00 PM: Doors Open | Drinks, snacks, and Networking\n\n6:30 PM: Talk 1: Architecture for the ERP Vision\n\nExplore how we built the Customer Data Warehouse (DWH), a centerpiece of our modern data stack. We’ll dive into the technical hurdles of centralizing multi-product data and how we use Agentic AI to turn static records into dynamic, custom product experiences.\n\n7:15 PM: Talk 2: Mastering Unstructured Data at Scale\nLearn how we transform fragmented documents into a structured, queryable data repository. We’ll showcase how our platform team bridges the gap between raw LLM outputs and production-grade data products\n\n8:00 PM: Mix & Mingle with the Carta Engineering team\nDrinks and food will be provided!\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/8fdz95s0",
+      "slug": "8fdz95s0",
+      "title": "Bits & Bikes: Scaling Infrastructure in the Cloud and on the Streets",
+      "description": "The Digital: Josh and Gabe will cover the evolution of a massive-scale metrics platform and the migration strategies used to modernize the stack. This talk focuses on how the Lyft team ensured the systems powering operations remained resilient while swapping the engine mid-flight.\nThe Physical: Rob will explore how we apply reliability engineering practices to \"real-world\" infrastructure like Bike Share Toronto. We’ll dive into the complexities of managing a fleet of heterogeneous, low-power IoT devices over cellular modems and the creative ways we’ve used engineering to reduce hardware theft and loss.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech.\nTorontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/m7xed1iw",
+      "slug": "m7xed1iw",
+      "title": "AI at Lyft: From Data Foundations to Shipping Faster",
+      "description": "Join Lyft Engineering during Toronto Tech Week 2026!\nAI only works when the foundation does. In this fast-paced lightning session, two Lyft practitioners cover both ends of the spectrum—followed by a panel discussion on lessons learned, trade-offs, and what's next.\n\nPart 1 — Unifying Data and Metadata for Reliable AI\nShankar Vedaraman, Head of Corporate Data & Analytics\n\nMost AI failures aren't model failures—they're data failures. Shankar shares how Lyft is converging a fragmented data estate into a metadata-driven platform, the prerequisite for trustworthy AI at enterprise scale.\n\nPart 2 — Expanding Lyft to Europe with Cursor and Claude\nArshiya Sayyed, Engineering\n\nA continent-scale Lyft + FreeNow integration should have taken a year of ramp-up. It didn't. Arshiya's team is building Roaming—letting Lyft riders hail rides across Europe—and she'll share how Cursor powered by Claude transformed how they plan, write, and review code.\n\nWe'll close with a panel discussion, connecting data foundations to developer velocity and exploring what it really takes to ship AI-powered systems faster in production. We'll share our perspectives on transforming Lyft's engineering towards AI-first development.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech.\nTorontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/ss-ttw-uoft-2026",
+      "slug": "ss-ttw-uoft-2026",
+      "title": "Desjardins Speaker Series: How to Build a $100B Company, Brick by Brick",
+      "description": "University of Toronto's Desjardins Speaker Series joins Toronto Tech Week's citywide lineup celebrating and connecting builders across Toronto!\nJoin Reynold Xin, co-founder of Databricks, a San Francsico-based data & AI infrastructure startup valued at over $130B and one of the fastest growing tech startups in history. Reynold, a proud U of T alumnus (BASc in Engineering Science), in conversation with award-winning business journalist Amanda Lang, will share his story of a founding team that turned a research project into a business with a global footprint, over 8,000 employees and thousands of enterprise customers.\nTopics covered include:\nOrigin story of the company and advice for young founders\nHow to effectively commercialize research and what has changed since 2013 when Databricks was founded\nTrends, opportunities, and threats in the field of big data and artificial intelligence\nLessons learned from a life spent in Silicon Valley\nWhat Canadian business leaders, innovators, investors, and government need to do to compete\nThis event is open to:\nFounders and entrepreneurs in tech\nCorporate innovation leaders and investors\nTech researchers and practitioners\nStudents and professionals interested in tech innovation\nIndustry partners seeking tech collaboration opportunities\nRegistration is required due to limited capacity. If you can't make it in person, register for the livestream. There is also a viewing party on the U of T St. George campus at the Schwartz Reisman Innovation Campus. Register here.\nThis event is presented by:\n\nCelebrating Toronto Tech Week:\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/3429l8ir",
+      "slug": "3429l8ir",
+      "title": "The RAG Blueprint: Hands-On Retrieval-Augmented Generation (RAG) Lab",
+      "description": "Most AI tutorials teach you how to call an API.\nThey don’t teach you how to build systems that return reliable answers from your own data.\nThis workshop is different.\nWe’ll go beyond “chat with your docs” demos and build a production-grade Retrieval-Augmented Generation (RAG) system—one you can actually debug, evaluate, and improve.\nThis is a hands-on, high-intensity session for developers and architects who want to understand how these systems really work.\n\n🛠 What You’ll Learn (and Build)\nWe’ll break down RAG into the core components that actually matter:\nEnd-to-End Architecture\nFrom ingestion → chunking → retrieval → generation → evaluation\nSmart Chunking\nWhy naive chunking fails—and how to structure data for better retrieval\nAdvanced Retrieval Strategies\nMove beyond “top-k similarity” to get relevant, grounded answers\nEvaluation That Isn’t Guesswork\nHow to measure answer quality instead of relying on vibes\nObservability & Debugging\nHow to see where your pipeline breaks—and fix it\nHands-On Implementation\nBuild a working RAG pipeline step-by-step\n\n🎯 Who This Is For\nFrustrated Builders\nYour RAG app works… sometimes\nEngineers & Developers\nYou know Python/JS and LLM basics, but want real systems thinking\nSolution Architects\nYou need to evaluate trade-offs across vector DBs, embeddings, and retrieval\nCareer Pivoters\nMove from prompt engineering → building full AI pipelines\n\n📦 What You’ll Walk Away With\nA working RAG boilerplate you can reuse\nA reference architecture you can explain and defend\nA mental model for debugging poor outputs\nA framework for improving answer quality and performance\n\nBring your laptop.\nLet’s stop “chatting” with AI—and start building systems that actually work.\n\n“Toronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com”"
+    }
+  ]
+}

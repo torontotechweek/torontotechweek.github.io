@@ -1,0 +1,2781 @@
+{
+  "lastName": "Bryan",
+  "personalWebsites": [
+    {
+      "typeDisplayName": "Department",
+      "label": "Rotman School of Management",
+      "url": "https://www.rotman.utoronto.ca/"
+    },
+    {
+      "typeDisplayName": "Personal",
+      "label": "Personal Website",
+      "url": "http://www.kevinbryanecon.com/"
+    },
+    {
+      "typeDisplayName": "X (Twitter)",
+      "label": "Twitter",
+      "url": "https://twitter.com/Afinetheorem"
+    },
+    {
+      "typeDisplayName": "LinkedIn",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/kevin-bryan-1458a6150/"
+    },
+    {
+      "typeDisplayName": "Google Scholar",
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=sqE9cmAAAAAJ&hl=en&oi=ao"
+    }
+  ],
+  "tabSummaryAbout": {
+    "value": "Kevin Bryan is an Associate Professor, Strategic Management Area.  His work primarily consists of applied theoretical and empirical analyses of innovation and entrepreneurship. Among other questions, he has investigated why firms may do R&amp;D on socially inefficient research projects (including during the Covid-19 pandemic), how startups find early employees and decide where to locate, when and why acquisitions of high-growth startups may be worrying for antitrust, how artificial intelligence can profitably used alongside human workers, what types of science are most useful for inventors in industry, and how rideshare networks function when they compete with each other.  His work has been published in the Journal of Economic Theory, the Review of Economics and Statistics, Research Policy, and the University of Chicago Law Review. He maintains a side interest in studying history of thought, the history of the Industrial Revolution, and social scientific methodology.  Details of his research can be found at http://www.kevinbryanecon.com/research.html.<br /><br />In addition to academic research, Professor Bryan does extensive public writing about economic theory and policy.  He writes the research weblog A Fine Theorem (http://afinetheorem.wordpress.com) devoted to discussions of new economics and strategy research; the site has been visited over 750,000 times and has been discussed by The Economist, Slate, Reuters, Forbes, and Bloomberg, among others.  <br /><br />Since arriving at Rotman in 2014, he has also served as Lab Economist and moderator for the Creative Destruction Lab, the world's largest science-based entrepreneurship program, taught as a visiting professor at Duke Fuqua in Durham, North Carolina and at Université Cheikh Anta Diop in Dakar, Senegal, and served as Associate Editor for Management Science.",
+    "htmlStripped": "Kevin Bryan is an Associate Professor, Strategic Management Area.  His work primarily consists of applied theoretical and empirical analyses of innovation and entrepreneurship. Among other questions, he has investigated why firms may do R&amp;D on socially inefficient research projects (including during the Covid-19 pandemic), how startups find early employees and decide where to locate, when and why acquisitions of high-growth startups may be worrying for antitrust, how artificial intelligence can profitably used alongside human workers, what types of science are most useful for inventors in industry, and how rideshare networks function when they compete with each other.  His work has been published in the Journal of Economic Theory, the Review of Economics and Statistics, Research Policy, and the University of Chicago Law Review. He maintains a side interest in studying history of thought, the history of the Industrial Revolution, and social scientific methodology.  Details of his research can be found at http://www.kevinbryanecon.com/research.html.In addition to academic research, Professor Bryan does extensive public writing about economic theory and policy.  He writes the research weblog A Fine Theorem (http://afinetheorem.wordpress.com) devoted to discussions of new economics and strategy research; the site has been visited over 750,000 times and has been discussed by The Economist, Slate, Reuters, Forbes, and Bloomberg, among others.  Since arriving at Rotman in 2014, he has also served as Lab Economist and moderator for the Creative Destruction Lab, the world's largest science-based entrepreneurship program, taught as a visiting professor at Duke Fuqua in Durham, North Carolina and at Université Cheikh Anta Diop in Dakar, Senegal, and served as Associate Editor for Management Science."
+  },
+  "languageCompetencies": [
+    {
+      "canPeerReview": false,
+      "canRead": false,
+      "canSpeak": false,
+      "canUnderstandSpoken": false,
+      "canWrite": false,
+      "code": "eng",
+      "displayName": "English"
+    },
+    {
+      "canPeerReview": false,
+      "canRead": false,
+      "canSpeak": false,
+      "canUnderstandSpoken": false,
+      "canWrite": false,
+      "code": "cmn",
+      "displayName": "Chinese (Mandarin)"
+    },
+    {
+      "canPeerReview": false,
+      "canRead": false,
+      "canSpeak": false,
+      "canUnderstandSpoken": false,
+      "canWrite": false,
+      "code": "fre",
+      "displayName": "French"
+    }
+  ],
+  "customFilterThree": [
+    "Industry Projects"
+  ],
+  "degrees": [
+    {
+      "fieldOfStudy": "International Relations and Economics",
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Boston University, Boston, United States",
+        "organisation": "Boston University",
+        "city": "Boston",
+        "country": "United States"
+      },
+      "name": "BA"
+    },
+    {
+      "fieldOfStudy": "Economics",
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Boston University, Boston, United States",
+        "organisation": "Boston University",
+        "city": "Boston",
+        "country": "United States"
+      },
+      "name": "MA"
+    },
+    {
+      "fieldOfStudy": "Mathematics",
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Virginia Commonwealth University, Richmond, United States",
+        "organisation": "Virginia Commonwealth University",
+        "city": "Richmond",
+        "country": "United States"
+      },
+      "name": "MS"
+    },
+    {
+      "fieldOfStudy": "Managerial Economics and Strategy",
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Northwestern University, Kellogg School of Management, Evanston, United States",
+        "organisation": "Northwestern University",
+        "subOrganisation": "Kellogg School of Management",
+        "city": "Evanston",
+        "country": "United States"
+      },
+      "name": "MS"
+    },
+    {
+      "fieldOfStudy": "Managerial Economics and Strategy",
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Northwestern University, Kellogg School of Management, Evanston, United States",
+        "organisation": "Northwestern University",
+        "subOrganisation": "Kellogg School of Management",
+        "city": "Evanston",
+        "country": "United States"
+      },
+      "name": "PhD"
+    }
+  ],
+  "academicAppointments": [
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Rotman School of Management, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "subOrganisation": "Rotman School of Management",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2021,
+        "dateTime": "2021-01-01T00:00:00-06:00"
+      },
+      "position": "Assistant Professor of Strategic Management",
+      "startDate": {
+        "year": 2014,
+        "dateTime": "2014-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Rotman School of Management, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "subOrganisation": "Rotman School of Management",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2021,
+        "dateTime": "2021-01-01T00:00:00-06:00"
+      },
+      "position": "Lab Economist, Creative Destruction Lab",
+      "startDate": {
+        "year": 2015,
+        "dateTime": "2015-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "SN",
+        "singleLineFormat": "Cheikh Anta Diop University, Dakar, Senegal",
+        "organisation": "Cheikh Anta Diop University",
+        "city": "Dakar",
+        "country": "Senegal"
+      },
+      "endDate": {
+        "year": 2021,
+        "dateTime": "2021-01-01T00:00:00-06:00"
+      },
+      "position": "Professeur Invité d’Entrepreneuriat",
+      "startDate": {
+        "year": 2021,
+        "dateTime": "2021-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Duke University, Fuqua School of Business, Durham, United States",
+        "organisation": "Duke University",
+        "subOrganisation": "Fuqua School of Business",
+        "city": "Durham",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 2016,
+        "dateTime": "2016-01-01T00:00:00-06:00"
+      },
+      "position": "Adjunct Professor of Strategy",
+      "startDate": {
+        "year": 2016,
+        "dateTime": "2016-01-01T00:00:00-06:00"
+      }
+    }
+  ],
+  "discoveryId": "15527",
+  "emailAddress": {
+    "address": "kevin.bryan@rotman.utoronto.ca"
+  },
+  "explicitGroupMemberships": [
+    81,
+    291
+  ],
+  "firstNameLastName": "Kevin Bryan",
+  "equipmentLinkTypes": [],
+  "objectId": 15527,
+  "updatedWhen": "2026-11-28T04:29:16.9510858-06:00",
+  "customFilterFour": [
+    "School of Cities"
+  ],
+  "tabSummaryGrants": {
+    "value": "Innovation, Applied Theory, Entrepreneurship, Economic History, Antitrust",
+    "htmlStripped": "Innovation, Applied Theory, Entrepreneurship, Economic History, Antitrust"
+  },
+  "elementsUserProfileUrl": "https://utoronto.elements.symplectic.org/userprofile.html?uid=15527",
+  "hasThumbnail": true,
+  "discoveryUrlId": "15527-kevin-bryan",
+  "initials": "K",
+  "customFilterTwo": [
+    "Competitiveness and innovation",
+    "Economic history and heterodox economics"
+  ],
+  "orcid": {
+    "value": "0000-0003-0585-223X",
+    "uri": "https://orcid.org/0000-0003-0585-223X"
+  },
+  "positions": [
+    {
+      "position": "Associate Professor",
+      "department": "Joseph L. Rotman School of Management",
+      "fromInstitutionalAppointment": false
+    }
+  ],
+  "groupLinkTypes": [],
+  "categoriesWithLinkedFavourites": {
+    "grants": false,
+    "professionalActivities": false,
+    "publications": false,
+    "teachingActivities": false,
+    "impact": false,
+    "projects": false,
+    "groups": false
+  },
+  "tags": [
+    "Economics of Innovation",
+    "Entrepreneurship and Startups",
+    "Industrial Organization",
+    "Strategic Management",
+    "Science and Technology Policy",
+    "Antitrust and Competition Policy",
+    "Health and Economic Policy"
+  ],
+  "labels": [
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Industry Projects"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Competitiveness and innovation"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Economic history and heterodox economics"
+    },
+    {
+      "schemeDisplayName": "Institutional Strategic Initiatives",
+      "value": "School of Cities"
+    }
+  ],
+  "firstName": "Kevin",
+  "groupMemberships": [
+    81,
+    291
+  ],
+  "showAISummarisationButton": true,
+  "hasCollaborationData": true,
+  "collaborators": [],
+  "publications": [
+    {
+      "abstract": "Abstract We track the movement of high-potential startups using cross-state business registrations and estimate the utility of cities to moving startups using a revealed preference approach. 6.6% of these startups move across state borders during their first five years. Startup hubs like Silicon Valley and Boston tend to lose startups to other cities. Our findings show that startups prefer traditional hubs when they move soon after being founded, but later prefer cities with lower taxes. This pattern is not due to vertical sorting or industrial specialization.",
+      "authors": [
+        {
+          "nameShortFormat": "Bryan KA",
+          "firstNameLastName": "K Bryan",
+          "fullName": "K A Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        },
+        {
+          "nameShortFormat": "Guzman J",
+          "firstNameLastName": "J Guzman",
+          "fullName": "J Guzman"
+        }
+      ],
+      "doi": "10.1162/rest_a_01381",
+      "issn": "0034-6535",
+      "issue": "2",
+      "journal": "Review of Economics and Statistics",
+      "pagination": "327-343",
+      "publicationDate": {
+        "year": 2026,
+        "month": 3,
+        "day": 1,
+        "dateTime": "2026-03-01T00:00:00-06:00"
+      },
+      "volume": "108",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2026,
+        "month": 3,
+        "day": 1,
+        "dateTime": "2026-03-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 575685,
+      "discoveryId": "575685",
+      "discoveryUrlId": "575685",
+      "linkedObjectIds": {
+        "users": [
+          15527
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        },
+        {
+          "value": "entrepreneurship"
+        },
+        {
+          "value": "migration"
+        },
+        {
+          "value": "location"
+        },
+        {
+          "value": "startup cartography"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:16:25.0914649-06:00",
+      "title": "Entrepreneurial Migration",
+      "openalex_related": {
+        "seed_id": "https://openalex.org/W4388190593",
+        "most_related": {
+          "id": "https://openalex.org/W4409128888",
+          "doi": "https://doi.org/10.1111/jofi.13451",
+          "title": "Venture Capital and Startup Agglomeration",
+          "publication_year": 2025,
+          "authors": [
+            "Jun Chen",
+            "Michael Ewens"
+          ],
+          "authors_count": 2,
+          "journal": "The Journal of Finance",
+          "volume": "80",
+          "issue": "4",
+          "first_page": "2153",
+          "last_page": "2198",
+          "oa_url": null,
+          "cited_by_count": 29,
+          "primary_topic": "Private Equity and Venture Capital",
+          "abstract": "This paper examines venture capital's (VC) role in the geographic clustering of high‐growth startups. We exploit a rule change that disproportionately impacted U.S. regions that historically lacked VC financing via a restriction of banks to invest in the asset class. A one‐standard‐deviation increase in VCs' exposure to the rule led to a 20% decline in fund size and a 10%…"
+        },
+        "foundational": {
+          "id": "https://openalex.org/W2013915050",
+          "doi": "https://doi.org/10.2307/1912606",
+          "title": "Selection and the Evolution of Industry",
+          "publication_year": 1982,
+          "authors": [
+            "Boyan Jovanovic"
+          ],
+          "authors_count": 1,
+          "journal": "Econometrica",
+          "volume": "50",
+          "issue": "3",
+          "first_page": "649",
+          "last_page": "649",
+          "oa_url": null,
+          "cited_by_count": 5915,
+          "primary_topic": "Firm Innovation and Growth",
+          "abstract": "Recent evidence shows that within an industry, smaller firms grow faster and are more likely to fail than large firms. This paper provides a theory of selection with incomplete information that is consistent with these and other findings. Firms learn about their efficiency as they operate in the industry. The efficient grow and survive; the inefficient decline and fail. A…"
+        },
+        "new_in_field": {
+          "id": "https://openalex.org/W4416534777",
+          "doi": "https://doi.org/10.18356/9789211576788",
+          "title": "World Urbanization Prospects 2025: Summary of Results",
+          "publication_year": 2025,
+          "authors": [
+            "United Nations Department of Economic and Social Affairs"
+          ],
+          "authors_count": 1,
+          "journal": "Statistical papers - United Nations. Series A, Population and vital statistics report",
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null,
+          "oa_url": null,
+          "cited_by_count": 380,
+          "primary_topic": "Urban and Rural Development Challenges",
+          "abstract": "Urbanization is reshaping the global landscape. Since 1950, the share of people living in urban areas has surged—and is projected to continue rising through 2050. This report presents highlights from the 2025 Revision of the World Urbanization Prospects, offering a concise overview of global, regional, and country-level trends from 1950 to 2050. At the center of this edition is the…"
+        }
+      }
+    },
+    {
+      "abstract": "This essay reviews seven books from the past dozen years by social scientists examining the economic impact of artificial intelligence (AI). These works offer valuable insights—AI as cheap prediction, architectural barriers to adoption, data as an economic asset, implementation challenges. However, they offer little guidance when it comes to the transformative scenarios considered plausible by many AI researchers. Economists have made great progress in explaining how to use AI within existing production functions, who benefits, and why; what remains needed is rigorous advice to policymakers concerned about rapid increases in labor churn, scientific development, labor–capital shifts, or existential risk. (JEL C45, C80, D83, O31, O36)",
+      "authors": [
+        {
+          "nameShortFormat": "Bryan KA",
+          "firstNameLastName": "Kevin Bryan",
+          "fullName": "Kevin A Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        }
+      ],
+      "doi": "10.1257/jel.20251799",
+      "issn": "0022-0515",
+      "issue": "1",
+      "journal": "Journal of Economic Literature",
+      "pagination": "281-300",
+      "publicationDate": {
+        "year": 2026,
+        "month": 3,
+        "day": 1,
+        "dateTime": "2026-03-01T00:00:00-06:00"
+      },
+      "publisher": "American Economic Association",
+      "volume": "64",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2026,
+        "month": 3,
+        "day": 1,
+        "dateTime": "2026-03-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 2255143,
+      "discoveryId": "2255143",
+      "discoveryUrlId": "2255143",
+      "linkedObjectIds": {
+        "users": [
+          15527
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Data Science"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Machine Learning and Artificial Intelligence"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economic theory"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-12-02T06:06:59.7186606-06:00",
+      "title": "The Economic Impacts of Artificial Intelligence: A Multidisciplinary, Multi-book Review",
+      "openalex_related": {
+        "seed_id": "https://openalex.org/W7131634625",
+        "most_related": {
+          "id": "https://openalex.org/W7204197923",
+          "doi": "https://doi.org/10.3386/w35684",
+          "title": "Canaries in the Gold Mine: Early Productivity Gains from Artificial Intelligence Creating Organization Capital",
+          "publication_year": 2026,
+          "authors": [
+            "Tania Babina",
+            "Alex Xi He",
+            "Renhao Jiang"
+          ],
+          "authors_count": 3,
+          "journal": "National Bureau of Economic Research",
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null,
+          "oa_url": "https://doi.org/10.3386/w35684",
+          "cited_by_count": 13,
+          "primary_topic": "Economic Growth and Productivity",
+          "abstract": "Using a new firm-level measure of AI investment based on AI-skilled employment-spanning machine learning through generative and agentic AI-we show that AI investments are associated with productivity growth in recent years, but not over the previous decade. We trace the productivity gains to the accumulation of organization capital that AI helps create: durable firmspecific knowledge acquired through learning-by-doing that enables…"
+        },
+        "foundational": {
+          "id": "https://openalex.org/W2919115771",
+          "doi": "https://doi.org/10.1038/nature14539",
+          "title": "Deep learning",
+          "publication_year": 2015,
+          "authors": [
+            "Yann LeCun",
+            "Yoshua Bengio",
+            "Geoffrey E. Hinton"
+          ],
+          "authors_count": 3,
+          "journal": "Nature",
+          "volume": "521",
+          "issue": "7553",
+          "first_page": "436",
+          "last_page": "444",
+          "oa_url": "https://hal.science/hal-04206682",
+          "cited_by_count": 112685,
+          "primary_topic": "Neural Networks and Applications",
+          "abstract": null
+        },
+        "new_in_field": {
+          "id": "https://openalex.org/W7135096569",
+          "doi": "https://doi.org/10.1287/orsc.2025.21838",
+          "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality",
+          "publication_year": 2026,
+          "authors": [
+            "Fabrizio Dell’Acqua",
+            "Edward McFowland",
+            "Ethan Mollick",
+            "Hila Lifshitz‐Assaf",
+            "Katherine C. Kellogg"
+          ],
+          "authors_count": 9,
+          "journal": "Organization Science",
+          "volume": "37",
+          "issue": "2",
+          "first_page": "403",
+          "last_page": "423",
+          "oa_url": "https://doi.org/10.2139/ssrn.4573321",
+          "cited_by_count": 1721,
+          "primary_topic": "Artificial Intelligence Applications",
+          "abstract": "We introduce and study the concept of a “jagged technology frontier” to describe the uneven impact of artificial intelligence (AI) capabilities, where AI assistance improves performance for some tasks but worsens it for others, even within the same knowledge workflow and with a seemingly similar level of difficulty. In collaboration with the global management consulting firm Boston Consulting Group, we…"
+        }
+      }
+    },
+    {
+      "abstract": "Would workers apply to better firms if they were more informed about firm quality? Collaborating with 26 science-based start-ups, we create a custom job board and invite business school alumni to apply. The job board randomizes across applicants to show coarse expert ratings of all start-ups' science and/or business model quality. Making ratings visible strongly reallocates applications toward higher-rated firms. This reallocation holds, restricting to high-quality workers. Treatments operate in part by shifting worker beliefs about firms' right-tail outcomes. Despite these benefits, workers make posttreatment bets indicating highly overoptimistic beliefs about start-up success, suggesting a problem of broader informational deficits. (JEL D22, D83, J22, J23, J24, M13, M51)",
+      "authors": [
+        {
+          "nameShortFormat": "Bryan KA",
+          "firstNameLastName": "K Bryan",
+          "fullName": "K A Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        },
+        {
+          "nameShortFormat": "Hoffman M",
+          "firstNameLastName": "M Hoffman",
+          "fullName": "M Hoffman"
+        },
+        {
+          "nameShortFormat": "Sariri A",
+          "firstNameLastName": "A Sariri",
+          "fullName": "A Sariri"
+        }
+      ],
+      "doi": "10.1257/APP.20240722",
+      "issn": "1945-7782",
+      "issue": "2",
+      "journal": "American Economic Journal Applied Economics",
+      "pagination": "369-406",
+      "publicationDate": {
+        "year": 2026,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2026-01-01T00:00:00-06:00"
+      },
+      "volume": "18",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2026,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2026-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 794927,
+      "discoveryId": "794927",
+      "discoveryUrlId": "794927",
+      "linkedObjectIds": {
+        "users": [
+          15527
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:27:50.2671644-06:00",
+      "title": "Information Frictions and Employee Sorting between Start-ups†",
+      "openalex_related": {
+        "seed_id": "https://openalex.org/W7141024130",
+        "most_related": {
+          "id": "https://openalex.org/W3188257205",
+          "doi": "https://doi.org/10.1073/pnas.2533147123",
+          "title": "Nondisclosure agreements and externalities from silence",
+          "publication_year": 2026,
+          "authors": [
+            "Jason Sockin",
+            "Aaron Sojourner",
+            "Evan Penniman Starr"
+          ],
+          "authors_count": 3,
+          "journal": "Proceedings of the National Academy of Sciences",
+          "volume": "123",
+          "issue": "23",
+          "first_page": "e2533147123",
+          "last_page": "e2533147123",
+          "oa_url": "https://doi.org/10.1073/pnas.2533147123",
+          "cited_by_count": 22,
+          "primary_topic": "Legal and Labor Studies",
+          "abstract": "How do contractual restrictions on worker voice affect information flows about employers? We develop a framework in which the legal risk from violating a nondisclosure agreement (NDA) reduces the willingness of workers to share negative information, making it more difficult for high-road employers to differentiate themselves to workers. Empirical support for these ideas comes from studying the relationship between NDA…"
+        },
+        "foundational": {
+          "id": "https://openalex.org/W2899672395",
+          "doi": "https://doi.org/10.1162/qjec.2007.122.4.1351",
+          "title": "Measuring and Explaining Management Practices Across Firms and Countries",
+          "publication_year": 2007,
+          "authors": [
+            "Nicholas Bloom",
+            "John Michael Van Reenen"
+          ],
+          "authors_count": 2,
+          "journal": "The Quarterly Journal of Economics",
+          "volume": "122",
+          "issue": "4",
+          "first_page": "1351",
+          "last_page": "1408",
+          "oa_url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=922368",
+          "cited_by_count": 4052,
+          "primary_topic": "Corporate Finance and Governance",
+          "abstract": "We use an innovative survey tool to collect management practice data from 732 medium-sized firms in the United States, France, Germany, and the United Kingdom. These measures of managerial practice are strongly associated with firm-level productivity, profitability, Tobin's Q, and survival rates. Management practices also display significant cross-country differences, with U.S. firms on average better managed than European firms, and…"
+        },
+        "new_in_field": {
+          "id": "https://openalex.org/W4402747641",
+          "doi": "https://doi.org/10.1145/3696457",
+          "title": "Fairness and Bias in Algorithmic Hiring: A Multidisciplinary Survey",
+          "publication_year": 2025,
+          "authors": [
+            "Alessandro Fabris",
+            "Nina Baranowska",
+            "Matthew Dennis",
+            "David Graus",
+            "Philipp Hacker"
+          ],
+          "authors_count": 8,
+          "journal": "ACM Transactions on Intelligent Systems and Technology",
+          "volume": "16",
+          "issue": "1",
+          "first_page": "1",
+          "last_page": "54",
+          "oa_url": "https://doi.org/10.1145/3696457",
+          "cited_by_count": 347,
+          "primary_topic": "Ethics and Social Impacts of AI",
+          "abstract": "Employers are adopting algorithmic hiring technology throughout the recruitment pipeline. Algorithmic fairness is especially applicable in this domain due to its high stakes and structural inequalities. Unfortunately, most work in this space provides partial treatment, often constrained by two competing narratives, optimistically focused on replacing biased recruiter decisions or pessimistically pointing to the automation of discrimination. Whether, and more importantly…"
+        }
+      }
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Bryan KA",
+          "firstNameLastName": "K Bryan",
+          "fullName": "K A Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        }
+      ],
+      "doi": "10.4337/9781802200546.00015",
+      "pagination": "57-62",
+      "parentTitle": "Elgar Encyclopedia on the Economics of Competition Regulation and Antitrust",
+      "publicationDate": {
+        "year": 2024,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2024-01-01T00:00:00-06:00"
+      },
+      "publicUrl": "http://bioline.utsc.utoronto.ca/archive/00001855/01/IndianJournalofSurgery_2004_66_2_69_12451.pdf",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2024,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2024-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 844730,
+      "discoveryId": "844730",
+      "discoveryUrlId": "844730",
+      "linkedObjectIds": {
+        "users": [
+          15527
+        ]
+      },
+      "labels": [
+        {
+          "value": "Surgery"
+        },
+        {
+          "value": "is04016"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:30:58.8071062-06:00",
+      "title": "Innovation"
+    },
+    {
+      "abstract": "A large theoretical literature on value capture uses cooperative games under complete information to study how and why firms earn supernormal profits. However, firms often have different information, beliefs, or creative foresight. We extend value capture theory to incomplete information (“known unknowns”) or unawareness (“unknown unknowns”) and illustrate some conceptual issues with that extension. Using the case study of Cirque du Soleil, we show how an entrepreneurial firm can profit even when it does not contribute materially to value creation. In a case study of Apple iTunes, we show how value capture depends quantitatively on the beliefs of other firms.",
+      "authors": [
+        {
+          "nameShortFormat": "Bryan KA",
+          "firstNameLastName": "K Bryan",
+          "fullName": "K A Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        },
+        {
+          "nameShortFormat": "Ryall MD",
+          "firstNameLastName": "M Ryall",
+          "fullName": "M D Ryall"
+        },
+        {
+          "nameShortFormat": "Schipper BC",
+          "firstNameLastName": "B Schipper",
+          "fullName": "B C Schipper"
+        }
+      ],
+      "doi": "10.1287/stsc.2021.0126",
+      "issn": "2333-2050",
+      "issue": "3",
+      "journal": "Strategy Science",
+      "pagination": "157-189",
+      "publicationDate": {
+        "year": 2022,
+        "month": 9,
+        "day": 1,
+        "dateTime": "2022-09-01T00:00:00-05:00"
+      },
+      "publicUrl": "http://hdl.handle.net/1807/137894",
+      "volume": "7",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2022,
+        "month": 9,
+        "day": 1,
+        "dateTime": "2022-09-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 443573,
+      "discoveryId": "443573",
+      "discoveryUrlId": "443573",
+      "linkedObjectIds": {
+        "users": [
+          15527
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Strategy, management and organisational behaviour"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Management"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "unawareness"
+        },
+        {
+          "value": "incomplete information"
+        },
+        {
+          "value": "cooperative games"
+        },
+        {
+          "value": "coarse core"
+        },
+        {
+          "value": "mental models"
+        },
+        {
+          "value": "blue ocean"
+        },
+        {
+          "value": "entrepreneurial subjectivism"
+        },
+        {
+          "value": "business strategy"
+        },
+        {
+          "value": "innovation"
+        },
+        {
+          "value": "EQUILIBRIUM"
+        },
+        {
+          "value": "APPROPRIATION"
+        },
+        {
+          "value": "INFORMATION"
+        },
+        {
+          "value": "COMPETITION"
+        },
+        {
+          "value": "INCENTIVES"
+        },
+        {
+          "value": "BOUNDARIES"
+        },
+        {
+          "value": "EFFICIENCY"
+        },
+        {
+          "value": "AMBIGUITY"
+        },
+        {
+          "value": "CONTRACTS"
+        },
+        {
+          "value": "Value-capture theory"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-12-01T13:50:49.5090612-06:00",
+      "title": "Value Capture in the Face of Known and Unknown Unknowns"
+    },
+    {
+      "abstract": "We propose a model to show that when innovation in a given field becomes more lucrative, its direction can be distorted even though its rate rises. Higher payoffs attract innovators, making the R&D supply side more competitive. This competition endogenously shifts effort toward less promising but quicker-to-invent projects. We empirically quantify the magnitude of this distortion, in the context of pharmaceutical innovation during the Covid-19 pandemic. In the social planner solution, 74 percent more firms would have worked on vaccines and 17 percent more on novel compounds. Policy remedies include advance purchase commitments based on ex-ante value, targeted research subsidies, and antitrust exemptions for joint research ventures.",
+      "authors": [
+        {
+          "nameShortFormat": "Bryan KA",
+          "firstNameLastName": "K Bryan",
+          "fullName": "K A Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        },
+        {
+          "nameShortFormat": "Lemus J",
+          "firstNameLastName": "J Lemus",
+          "fullName": "J Lemus"
+        },
+        {
+          "nameShortFormat": "Marshall G",
+          "firstNameLastName": "G Marshall",
+          "fullName": "G Marshall"
+        }
+      ],
+      "doi": "10.1016/j.ijindorg.2022.102841",
+      "issn": "0167-7187",
+      "journal": "International Journal of Industrial Organization",
+      "publicationDate": {
+        "year": 2022,
+        "month": 5,
+        "day": 1,
+        "dateTime": "2022-05-01T00:00:00-05:00"
+      },
+      "volume": "82",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2022,
+        "month": 5,
+        "day": 1,
+        "dateTime": "2022-05-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 604656,
+      "discoveryId": "604656",
+      "discoveryUrlId": "604656",
+      "linkedObjectIds": {
+        "users": [
+          15527
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Strategy, management and organisational behaviour"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Coronaviruses"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economic Theory"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economic theory"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T06:32:07.5870211-06:00",
+      "title": "R&D competition and the direction of innovation"
+    },
+    {
+      "abstract": "Objectives\nThe Canadian workforce has experienced significant employment losses during the COVID-19 pandemic, in part as a result of non-pharmaceutical interventions to slow COVID-19 transmission. Health consequences are likely to result from these job losses, but without historical precedent for the current economic shutdown they are challenging to plan for. Our study aimed to use population risk models to quantify potential downstream health impacts of the COVID-19 pandemic and inform public health planning to minimize future health burden.MethodsThe impact of COVID-19 job losses on future premature mortality and high-resource health care utilization (HRU) was estimated using an economic model of Canadian COVID-19 lockdowns and validated population risk models. Five-year excess premature mortality and HRU were estimated by age and sex to describe employment-related health consequences of COVID-19 lockdowns in the Canadian population.ResultsWith federal income supplementation like the Canadian Emergency Response Benefit, we estimate that each month of economic lockdown will result in 5.6 new high-resource health care system users (HRUs), and 4.1 excess premature deaths, per 100,000, over the next 5 years. These effects were concentrated in ages 45–64, and among males 18–34. Without income supplementation, the health consequences were approximately twice as great in terms of both HRUs and premature deaths.ConclusionEmployment losses associated with COVID-19 countermeasures may have downstream implications for health. Public health responses should consider financially vulnerable populations at high risk of downstream health outcomes.",
+      "authors": [
+        {
+          "nameShortFormat": "Buajitti E",
+          "firstNameLastName": "E Buajitti",
+          "fullName": "E Buajitti"
+        },
+        {
+          "nameShortFormat": "Rosella LC",
+          "firstNameLastName": "L Rosella",
+          "fullName": "L C Rosella",
+          "resolvedUser": {
+            "objectId": 11131,
+            "discoveryId": "11131",
+            "discoveryUrlId": "11131-laura-rosella"
+          }
+        },
+        {
+          "nameShortFormat": "Bryan K",
+          "firstNameLastName": "K Bryan",
+          "fullName": "K Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        },
+        {
+          "nameShortFormat": "Giesinger I",
+          "firstNameLastName": "I Giesinger",
+          "fullName": "I Giesinger"
+        },
+        {
+          "nameShortFormat": "Goel V",
+          "firstNameLastName": "V Goel",
+          "fullName": "V Goel"
+        }
+      ],
+      "doi": "10.17269/s41997-021-00588-3",
+      "issn": "0008-4263",
+      "issue": "1",
+      "journal": "Canadian Journal of Public Health",
+      "pagination": "135-146",
+      "publicationDate": {
+        "year": 2022,
+        "month": 2,
+        "day": 1,
+        "dateTime": "2022-02-01T00:00:00-06:00"
+      },
+      "volume": "113",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2022,
+        "month": 2,
+        "day": 1,
+        "dateTime": "2022-02-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 575098,
+      "discoveryId": "575098",
+      "discoveryUrlId": "575098",
+      "linkedObjectIds": {
+        "users": [
+          11131,
+          15527
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Public health"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Health Sciences"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Coronaviruses Disparities and At-Risk Populations"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Social Determinants of Health"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Coronaviruses"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Infectious Diseases"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Emerging Infectious Diseases"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Health Services"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Clinical Research"
+        },
+        {
+          "schemeDisplayName": "UK Health Research Classification System Health Category",
+          "value": "Generic health relevance"
+        },
+        {
+          "schemeDisplayName": "UN Sustainable Development Goals",
+          "value": "3 Good Health and Well Being"
+        },
+        {
+          "schemeDisplayName": "MeSH",
+          "value": "COVID-19"
+        },
+        {
+          "schemeDisplayName": "MeSH",
+          "value": "Canada"
+        },
+        {
+          "schemeDisplayName": "MeSH",
+          "value": "Communicable Disease Control"
+        },
+        {
+          "schemeDisplayName": "MeSH",
+          "value": "Employment"
+        },
+        {
+          "schemeDisplayName": "MeSH",
+          "value": "Humans"
+        },
+        {
+          "schemeDisplayName": "MeSH",
+          "value": "Male"
+        },
+        {
+          "schemeDisplayName": "MeSH",
+          "value": "Middle Aged"
+        },
+        {
+          "schemeDisplayName": "MeSH",
+          "value": "Pandemics"
+        },
+        {
+          "schemeDisplayName": "MeSH",
+          "value": "SARS-CoV-2"
+        },
+        {
+          "schemeDisplayName": "MeSH",
+          "value": "United States"
+        },
+        {
+          "value": "Science & Technology"
+        },
+        {
+          "value": "Life Sciences & Biomedicine"
+        },
+        {
+          "value": "Public, Environmental & Occupational Health"
+        },
+        {
+          "value": "COVID-19"
+        },
+        {
+          "value": "Public health"
+        },
+        {
+          "value": "Health policy"
+        },
+        {
+          "value": "Employment"
+        },
+        {
+          "value": "ECONOMIC CRISES"
+        },
+        {
+          "value": "COST"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Public Health and Health Services"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Curriculum and Pedagogy"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Public Health"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Epidemiology"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T02:27:35.6309480-06:00",
+      "title": "Downstream health impacts of employment losses during the COVID-19 pandemic"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Bryan KA",
+          "firstNameLastName": "K Bryan",
+          "fullName": "K A Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        }
+      ],
+      "doi": "10.12927/hcpap.2022.26790",
+      "issn": "1488-917X",
+      "issue": "2",
+      "journal": "Healthcare Papers",
+      "pagination": "25-29",
+      "publicationDate": {
+        "year": 2022,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2022-01-01T00:00:00-06:00"
+      },
+      "volume": "20",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2022,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2022-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 980870,
+      "discoveryId": "980870",
+      "discoveryUrlId": "980870",
+      "linkedObjectIds": {
+        "users": [
+          15527
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Health Policy & Services"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:36:09.0539000-06:00",
+      "title": "How Can a Population Health Approach Be Both Useful and Credible?"
+    },
+    {
+      "abstract": "Abstract\n                  How do barriers to the diffusion of academic research affect innovation? In 2008, the National Institutes of Health (NIH) mandated free online availability of funded research. This policy caused a 50 percentage point increase in free access to funded articles. We introduce a novel measure, in-text patent citations, to study how this mandate affected industry use of academic science. After 2008, patents cite NIH-funded research 12% to 27% more often. Nonfunded research, funded research in journals unaffected by the mandate, and academic citations see no change. These estimates are consistent with a model of search for useful knowledge. Inefficiency caused by academic publishing may be substantial.",
+      "authors": [
+        {
+          "nameShortFormat": "Bryan KA",
+          "firstNameLastName": "K Bryan",
+          "fullName": "K A Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        },
+        {
+          "nameShortFormat": "Ozcan Y",
+          "firstNameLastName": "Y Ozcan",
+          "fullName": "Y Ozcan"
+        }
+      ],
+      "doi": "10.1162/rest_a_00926",
+      "issn": "0034-6535",
+      "issue": "5",
+      "journal": "Review of Economics and Statistics",
+      "pagination": "954-967",
+      "publicationDate": {
+        "year": 2021,
+        "month": 12,
+        "day": 2,
+        "dateTime": "2021-12-02T00:00:00-06:00"
+      },
+      "volume": "103",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2021,
+        "month": 12,
+        "day": 2,
+        "dateTime": "2021-12-02T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 534171,
+      "discoveryId": "534171",
+      "discoveryUrlId": "534171",
+      "linkedObjectIds": {
+        "users": [
+          15527
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Social Sciences, Mathematical Methods"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Mathematical Methods In Social Sciences"
+        },
+        {
+          "value": "PATENT CITATIONS"
+        },
+        {
+          "value": "KNOWLEDGE"
+        },
+        {
+          "value": "INNOVATION"
+        },
+        {
+          "value": "SCIENCE"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:12:51.0657887-06:00",
+      "title": "The impact of open access mandates on invention"
+    },
+    {
+      "abstract": "To prevent exponential spread of COVID-19, many governments restricted economic activity through lockdowns. We model these restrictions as shocks to productivity by sector and trace total equilibrium effects across the economy using techniques from production network economics. We combine this economic model with an epidemiological model of income shocks to long-term health. On both long-run health and economic grounds, it is better to keep upstream sectors such as transportation, manufacturing, and wholesale open than consumer-facing sectors such as retail and restaurants.",
+      "authors": [
+        {
+          "nameShortFormat": "Bryan KA",
+          "firstNameLastName": "K Bryan",
+          "fullName": "K A Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        },
+        {
+          "nameShortFormat": "Buajitti E",
+          "firstNameLastName": "E Buajitti",
+          "fullName": "E Buajitti"
+        },
+        {
+          "nameShortFormat": "Rosella LC",
+          "firstNameLastName": "L Rosella",
+          "fullName": "L C Rosella",
+          "resolvedUser": {
+            "objectId": 11131,
+            "discoveryId": "11131",
+            "discoveryUrlId": "11131-laura-rosella"
+          }
+        },
+        {
+          "nameShortFormat": "Goel V",
+          "firstNameLastName": "V Goel",
+          "fullName": "V Goel"
+        }
+      ],
+      "doi": "10.3138/CPP.2020-134",
+      "issn": "0317-0861",
+      "journal": "Canadian Public Policy",
+      "publicationDate": {
+        "year": 2021,
+        "month": 3,
+        "day": 1,
+        "dateTime": "2021-03-01T00:00:00-06:00"
+      },
+      "volume": "COVID-19",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2021,
+        "month": 3,
+        "day": 1,
+        "dateTime": "2021-03-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 471536,
+      "discoveryId": "471536",
+      "discoveryUrlId": "471536",
+      "linkedObjectIds": {
+        "users": [
+          15527,
+          11131
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Policy and administration"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Human Society"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Coronaviruses Disparities and At-Risk Populations"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Coronaviruses"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Emerging Infectious Diseases"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Infectious Diseases"
+        },
+        {
+          "schemeDisplayName": "UK Health Research Classification System Research Activity Code",
+          "value": "8.2 Health and welfare economics"
+        },
+        {
+          "schemeDisplayName": "UK Health Research Classification System Health Category",
+          "value": "Generic health relevance"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Public Administration"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "COVID-19"
+        },
+        {
+          "value": "lockdowns"
+        },
+        {
+          "value": "long-term health"
+        },
+        {
+          "value": "production networks"
+        },
+        {
+          "value": "HIGH-COST USERS"
+        },
+        {
+          "value": "ORIGINS"
+        },
+        {
+          "value": "SHOCKS"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Policy and Administration"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:07:28.1169459-06:00",
+      "title": "The economic and long-term health consequences of Canadian covid lockdowns"
+    },
+    {
+      "abstract": "Innovation is central to long-run economic growth. This chapter summarizes the state of the literature on the economics of innovation, highlighting open policy questions. We first articulate the key market failures in markets for innovation, and then discuss how both scientific norms and market-oriented policies help overcome those market failures. We close by discussing recent work on the diffusion of inventions as well as on the links between innovation and inequality.",
+      "authors": [
+        {
+          "nameShortFormat": "Bryan KA",
+          "firstNameLastName": "Kevin Bryan",
+          "fullName": "Kevin A Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        },
+        {
+          "nameShortFormat": "Williams HL",
+          "firstNameLastName": "Heidi Williams",
+          "fullName": "Heidi L Williams"
+        }
+      ],
+      "doi": "10.1016/bs.hesind.2021.11.013",
+      "issn": "1573-448X",
+      "issue": "1",
+      "journal": "Handbook of Industrial Organization",
+      "pagination": "281-388",
+      "parentTitle": "Handbook of Industrial Organization, Volume 5",
+      "publicationDate": {
+        "year": 2021,
+        "dateTime": "2021-01-01T00:00:00-06:00"
+      },
+      "publisher": "Elsevier",
+      "volume": "5",
+      "objectTypeDisplayName": "Chapter",
+      "objectTypeSortIndex": 4,
+      "date1": {
+        "year": 2021,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2021-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 753439,
+      "discoveryId": "753439",
+      "discoveryUrlId": "753439",
+      "linkedObjectIds": {
+        "users": [
+          15527
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Econometrics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-29T20:25:00.8592743-06:00",
+      "title": "Chapter 13 Innovation: market failures and public policies ☆ ☆ We are grateful to many colleagues for constructive comments and suggestions, including Pierre Azoulay, Yongmin Chen, Florian Ederer, Nancy Gallini, Patrick Gaule, Danny Goroff, Dan Gross, Ryan Hill, Erik Hovenkamp, Michi Igami, Adam Jaffe, Ben Jones, Alice Kuegler, Lisa Larrimore Ouellette, Enrico Moretti, Jacob Moscona, Kyle Myers, Kartik Shastry, Tim Simcoe, Carolyn Stein, and Scott Stern. We are also grateful to many of our students for helping to improve this chapter, including Ryan Broll, Dante Domenella, Maya Durvasula, Helen Kissel, Tamri Matiashvili, Gideon Moore, Helena Roy, Maya Roy, and Ralph Skinner. Finally, we are very grateful to Adam Jaffe and Mark Steinmeyer for their encouragement to write this chapter."
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Bryan KA",
+          "firstNameLastName": "K Bryan",
+          "fullName": "K A Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        },
+        {
+          "nameShortFormat": "Williams HL",
+          "firstNameLastName": "H Williams",
+          "fullName": "H L Williams"
+        }
+      ],
+      "doi": "10.1016/bs.hesind.2021.11.013",
+      "issn": "1573-448X",
+      "issue": "1",
+      "journal": "Handbook of Industrial Organization",
+      "pagination": "281-388",
+      "publicationDate": {
+        "year": 2021,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2021-01-01T00:00:00-06:00"
+      },
+      "volume": "5",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2021,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2021-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 551035,
+      "discoveryId": "551035",
+      "discoveryUrlId": "551035",
+      "linkedObjectIds": {
+        "users": [
+          15527
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:14:17.0498711-06:00",
+      "title": "Innovation: market failures and public policies"
+    },
+    {
+      "abstract": "Should there be limits on startup acquisitions by dominant firms? Efficiency requires that startups sell their technology to the right incumbents, that they develop the right technology, and that they invest the right amount in R&D. In a model of differentiated oligopoly, we show distortions along all three margins if there are no limits on startup acquisition. Leading incumbents make acquisitions partially to keep lagging incumbents from catching up technologically. When startups can choose what kind of technology they invent, they are biased toward inventions that improve the leader’s technology rather than those that help the laggard incumbent catch up. Further, upon obtaining a pure monopoly, the leading incumbent’s marginal willingness to pay for new technologies falls abruptly, which diminishes private returns on future innovations. We consider antitrust measures that could mitigate these problems.",
+      "authors": [
+        {
+          "nameShortFormat": "Bryan KA",
+          "firstNameLastName": "K Bryan",
+          "fullName": "K A Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        },
+        {
+          "nameShortFormat": "Hovenkamp E",
+          "firstNameLastName": "E Hovenkamp",
+          "fullName": "E Hovenkamp"
+        }
+      ],
+      "doi": "10.1007/s11151-020-09751-5",
+      "issn": "0889-938X",
+      "issue": "4",
+      "journal": "Review of Industrial Organization",
+      "pagination": "615-636",
+      "publicationDate": {
+        "year": 2020,
+        "month": 6,
+        "day": 1,
+        "dateTime": "2020-06-01T00:00:00-05:00"
+      },
+      "publicUrl": "http://hdl.handle.net/1807/137990",
+      "volume": "56",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2020,
+        "month": 6,
+        "day": 1,
+        "dateTime": "2020-06-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 202028,
+      "discoveryId": "202028",
+      "discoveryUrlId": "202028",
+      "linkedObjectIds": {
+        "users": [
+          15527
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Bioengineering"
+        },
+        {
+          "schemeDisplayName": "UN Sustainable Development Goals",
+          "value": "9 Industry, Innovation and Infrastructure"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Management"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Antitrust"
+        },
+        {
+          "value": "Startups"
+        },
+        {
+          "value": "IO theory"
+        },
+        {
+          "value": "COORDINATION"
+        },
+        {
+          "value": "COMPETITION"
+        },
+        {
+          "value": "startup"
+        },
+        {
+          "value": "startup acquisitions"
+        },
+        {
+          "value": "innovation"
+        },
+        {
+          "value": "competition policy"
+        },
+        {
+          "value": "vertical mergers"
+        },
+        {
+          "value": "licensing"
+        },
+        {
+          "value": "compulsory licensing"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:36:46.7642234-06:00",
+      "title": "Antitrust Limits on Startup Acquisitions"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Bryan K",
+          "firstNameLastName": "Kevin Bryan",
+          "fullName": "Kevin Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        },
+        {
+          "nameShortFormat": "Lemus J",
+          "firstNameLastName": "Jorge Lemus",
+          "fullName": "Jorge Lemus"
+        },
+        {
+          "nameShortFormat": "Marshall G",
+          "firstNameLastName": "Guillermo Marshall",
+          "fullName": "Guillermo Marshall"
+        }
+      ],
+      "publicationDate": {
+        "year": 2020,
+        "month": 5,
+        "day": 4,
+        "dateTime": "2020-05-04T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2020,
+        "month": 5,
+        "day": 4,
+        "dateTime": "2020-05-04T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 443572,
+      "discoveryId": "443572",
+      "discoveryUrlId": "443572",
+      "linkedObjectIds": {
+        "users": [
+          15527
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:05:19.0340428-06:00",
+      "title": "Crises and the Direction of Innovation"
+    },
+    {
+      "abstract": "We introduce, validate, and make publicly available a new data source for innovation research: scientific references in patent specifications. These references are common and algorithmically extractable. Critically, they are very different from the “front page” prior art commonly used to proxy for inventor knowledge. Only 24% of front page citations to academic articles are in the patent text, and 31% of in-text citations are on the front page. We explain these differences by describing the legal rules and practice governing citation. Empirical validations suggest that in-text citations are qualitatively different. Further, there is suggestive evidence that they more accurately proxy for knowledge flows, consistent with their legal role.",
+      "authors": [
+        {
+          "nameShortFormat": "Bryan KA",
+          "firstNameLastName": "K Bryan",
+          "fullName": "K A Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        },
+        {
+          "nameShortFormat": "Ozcan Y",
+          "firstNameLastName": "Y Ozcan",
+          "fullName": "Y Ozcan"
+        },
+        {
+          "nameShortFormat": "Sampat B",
+          "firstNameLastName": "B Sampat",
+          "fullName": "B Sampat"
+        }
+      ],
+      "doi": "10.1016/j.respol.2020.103946",
+      "issn": "0048-7333",
+      "issue": "4",
+      "journal": "Research Policy",
+      "publicationDate": {
+        "year": 2020,
+        "month": 5,
+        "day": 1,
+        "dateTime": "2020-05-01T00:00:00-05:00"
+      },
+      "volume": "49",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2020,
+        "month": 5,
+        "day": 1,
+        "dateTime": "2020-05-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 202029,
+      "discoveryId": "202029",
+      "discoveryUrlId": "202029",
+      "linkedObjectIds": {
+        "users": [
+          15527
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Strategy, management and organisational behaviour"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Management"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "SCIENTIFIC-KNOWLEDGE"
+        },
+        {
+          "value": "SCIENCE"
+        },
+        {
+          "value": "TECHNOLOGY"
+        },
+        {
+          "value": "DEPENDENCE"
+        },
+        {
+          "value": "INNOVATION"
+        },
+        {
+          "value": "INDUSTRY"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Business and Management"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Marketing"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Science Studies"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:36:46.7642234-06:00",
+      "title": "In-text patent citations: A user's guide"
+    },
+    {
+      "abstract": "The allocation of decision authority by a principal to either a human agent or an artificial intelligence (AI) is examined. The principal trades off an AI's more aligned choice with the need to motivate the human agent to expend effort in learning choice payoffs. When agent effort is desired, it is shown that the principal is more likely to give that agent decision authority, reduce investment in AI reliability, and adopt an AI that may be biased. Organizational design considerations are likely to have an impact on how AIs are trained.",
+      "authors": [
+        {
+          "nameShortFormat": "Athey SC",
+          "firstNameLastName": "Susan Athey",
+          "fullName": "Susan C Athey"
+        },
+        {
+          "nameShortFormat": "Bryan KA",
+          "firstNameLastName": "Kevin Bryan",
+          "fullName": "Kevin A Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        },
+        {
+          "nameShortFormat": "Gans JS",
+          "firstNameLastName": "Joshua Gans",
+          "fullName": "Joshua S Gans",
+          "resolvedUser": {
+            "objectId": 23808,
+            "discoveryId": "23808",
+            "discoveryUrlId": "23808-joshua-gans"
+          }
+        }
+      ],
+      "doi": "10.1257/pandp.20201034",
+      "issn": "2574-0768",
+      "journal": "AEA Papers and Proceedings",
+      "pagination": "80-84",
+      "publicationDate": {
+        "year": 2020,
+        "month": 5,
+        "day": 1,
+        "dateTime": "2020-05-01T00:00:00-05:00"
+      },
+      "publisher": "American Economic Association",
+      "volume": "110",
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2020,
+        "month": 5,
+        "day": 1,
+        "dateTime": "2020-05-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 410537,
+      "discoveryId": "410537",
+      "discoveryUrlId": "410537",
+      "linkedObjectIds": {
+        "users": [
+          15527,
+          23808
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Machine Learning and Artificial Intelligence"
+        },
+        {
+          "schemeDisplayName": "Research, Condition and Disease Categorization",
+          "value": "Networking and Information Technology R&D (NITRD)"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T10:42:33.7214445-06:00",
+      "title": "The Allocation of Decision Authority to Human and Artificial Intelligence"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Bryan KA",
+          "firstNameLastName": "K Bryan",
+          "fullName": "K A Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        },
+        {
+          "nameShortFormat": "Hovenkamp E",
+          "firstNameLastName": "E Hovenkamp",
+          "fullName": "E Hovenkamp"
+        }
+      ],
+      "issn": "0041-9494",
+      "issue": "2",
+      "journal": "University of Chicago Law Review",
+      "pagination": "331-356",
+      "publicationDate": {
+        "year": 2020,
+        "month": 3,
+        "day": 1,
+        "dateTime": "2020-03-01T00:00:00-06:00"
+      },
+      "publicUrl": "https://hdl.handle.net/1807/142747",
+      "volume": "87",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2020,
+        "month": 3,
+        "day": 1,
+        "dateTime": "2020-03-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 202027,
+      "discoveryId": "202027",
+      "discoveryUrlId": "202027",
+      "linkedObjectIds": {
+        "users": [
+          15527
+        ]
+      },
+      "labels": [
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Law"
+        },
+        {
+          "value": "Government & Law"
+        },
+        {
+          "value": "ENTRY DETERRENCE"
+        },
+        {
+          "value": "MARKET POWER"
+        },
+        {
+          "value": "MERGERS"
+        },
+        {
+          "value": "COMPETITION"
+        },
+        {
+          "value": "INNOVATION"
+        },
+        {
+          "value": "CONTEXT"
+        },
+        {
+          "value": "FIRMS"
+        },
+        {
+          "value": "antitrust"
+        },
+        {
+          "value": "startup"
+        },
+        {
+          "value": "start-up"
+        },
+        {
+          "value": "acquisitions"
+        },
+        {
+          "value": "error costs"
+        },
+        {
+          "value": "vertical mergers"
+        },
+        {
+          "value": "compulsory licensing"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Law"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Law"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Law and legal studies"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:36:46.7642234-06:00",
+      "title": "Startup acquisitions, error costs, and antitrust policy"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Bryan K",
+          "firstNameLastName": "Kevin Bryan",
+          "fullName": "Kevin Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        },
+        {
+          "nameShortFormat": "Tilcsik A",
+          "firstNameLastName": "András Tilcsik",
+          "fullName": "András Tilcsik"
+        }
+      ],
+      "doi": "10.32617/435-5dd3fea61b5cd",
+      "journal": "Entrepreneur and Innovation Exchange",
+      "publicationDate": {
+        "year": 2019,
+        "month": 11,
+        "day": 19,
+        "dateTime": "2019-11-19T00:00:00-06:00"
+      },
+      "publisher": "Entrepreneur and Innovation Exchange (EIX.org)",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2019,
+        "month": 11,
+        "day": 19,
+        "dateTime": "2019-11-19T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 531147,
+      "discoveryId": "531147",
+      "discoveryUrlId": "531147",
+      "linkedObjectIds": {
+        "users": [
+          15527
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:12:22.8093115-06:00",
+      "title": "Do Coachable Entrepreneurs Build More Successful Startups?"
+    },
+    {
+      "abstract": "We construct a data set of job flyouts for junior economists between 2013 and 2018 to investigate three aspects of the market for “stars.” First, what is the background of students who become stars? Second, what type of research does the top of the market demand? Third, where do these students take jobs? Among other results, we show that stars are more likely to be international and male than PhDs overall, that theoretical and semi‐theoretical approaches remain dominant, that American programs both produce the most stars and hire even more, that almost none are hired by the private sector, and that there is a strong shift toward having pre‐PhD full‐time academic research jobs. ( JEL A11, A12, A23, J24)",
+      "authors": [
+        {
+          "nameShortFormat": "Bryan KA",
+          "firstNameLastName": "K Bryan",
+          "fullName": "K A Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        }
+      ],
+      "doi": "10.1111/ecin.12762",
+      "issn": "0095-2583",
+      "issue": "3",
+      "journal": "Economic Inquiry",
+      "pagination": "1392-1407",
+      "publicationDate": {
+        "year": 2019,
+        "month": 7,
+        "day": 1,
+        "dateTime": "2019-07-01T00:00:00-05:00"
+      },
+      "volume": "57",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2019,
+        "month": 7,
+        "day": 1,
+        "dateTime": "2019-07-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 202030,
+      "discoveryId": "202030",
+      "discoveryUrlId": "202030",
+      "linkedObjectIds": {
+        "users": [
+          15527
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "JOB MARKET"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Econometrics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economic theory"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T16:56:47.4377426-06:00",
+      "title": "YOUNG “STARS” IN ECONOMICS: WHAT THEY DO AND WHERE THEY GO"
+    },
+    {
+      "abstract": "Abstract We examine competition among ridesharing platforms, where firms compete on both price and the wait time induced with idled drivers. We show that when consumers are the only agents who multihome, idleness is lower in duopoly than when consumers face a monopoly ridesharing platform. When drivers and consumers multihome, idleness further falls to zero as it involves costs for each platform that are appropriated, in part, by their rival. Interestingly, socially superior outcomes may involve monopoly or competition under various multihoming regimes, depending on the density of the city, and the relative costs of idleness versus consumer disutility of waiting.",
+      "authors": [
+        {
+          "nameShortFormat": "Bryan KA",
+          "firstNameLastName": "K Bryan",
+          "fullName": "K A Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        },
+        {
+          "nameShortFormat": "Gans JS",
+          "firstNameLastName": "J Gans",
+          "fullName": "J S Gans",
+          "resolvedUser": {
+            "objectId": 23808,
+            "discoveryId": "23808",
+            "discoveryUrlId": "23808-joshua-gans"
+          }
+        }
+      ],
+      "doi": "10.1111/jems.12306",
+      "issn": "1058-6407",
+      "issue": "1",
+      "journal": "Journal of Economics and Management Strategy",
+      "pagination": "89-96",
+      "publicationDate": {
+        "year": 2019,
+        "month": 3,
+        "day": 1,
+        "dateTime": "2019-03-01T00:00:00-06:00"
+      },
+      "volume": "28",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2019,
+        "month": 3,
+        "day": 1,
+        "dateTime": "2019-03-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 202031,
+      "discoveryId": "202031",
+      "discoveryUrlId": "202031",
+      "linkedObjectIds": {
+        "users": [
+          15527,
+          23808
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economic Theory"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Management"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "Hotelling"
+        },
+        {
+          "value": "idleness"
+        },
+        {
+          "value": "platform"
+        },
+        {
+          "value": "ridesharing"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:36:46.7642234-06:00",
+      "title": "A theory of multihoming in rideshare competition"
+    },
+    {
+      "abstract": "How do innovation policies affect the direction of research? Is market-based innovation too radical or too incremental? We construct a novel and tractable model of the direction of innovation. Firms pursue inefficient research directions because they race to discover easy yet less valuable projects and because they work on difficult inventions where they can appropriate a larger portion of the social value. Fixing these inefficiencies requires policy to condition on properties of inventions that could have been discovered but were not. Policies which do not do so, like patents and prizes, may fail to encourage firms to research in the efficient direction, even if they obtain the optimal quantity of R&D.",
+      "authors": [
+        {
+          "nameShortFormat": "Bryan KA",
+          "firstNameLastName": "K Bryan",
+          "fullName": "K A Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        },
+        {
+          "nameShortFormat": "Lemus J",
+          "firstNameLastName": "J Lemus",
+          "fullName": "J Lemus"
+        }
+      ],
+      "doi": "10.1016/j.jet.2017.09.005",
+      "issn": "0022-0531",
+      "journal": "Journal of Economic Theory",
+      "pagination": "247-272",
+      "publicationDate": {
+        "year": 2017,
+        "month": 11,
+        "day": 1,
+        "dateTime": "2017-11-01T00:00:00-05:00"
+      },
+      "volume": "172",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2017,
+        "month": 11,
+        "day": 1,
+        "dateTime": "2017-11-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 202032,
+      "discoveryId": "202032",
+      "discoveryUrlId": "202032",
+      "linkedObjectIds": {
+        "users": [
+          15527
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economic theory"
+        },
+        {
+          "schemeDisplayName": "UN Sustainable Development Goals",
+          "value": "9 Industry, Innovation and Infrastructure"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "value": "R&D incentives"
+        },
+        {
+          "value": "Externalities"
+        },
+        {
+          "value": "Innovation"
+        },
+        {
+          "value": "Innovation policy"
+        },
+        {
+          "value": "RESEARCH-AND-DEVELOPMENT"
+        },
+        {
+          "value": "SIMPLE ECONOMICS"
+        },
+        {
+          "value": "GOVERNMENT"
+        },
+        {
+          "value": "SEARCH"
+        },
+        {
+          "value": "IMPACT"
+        },
+        {
+          "value": "Direction"
+        },
+        {
+          "value": "Intellectual property"
+        },
+        {
+          "value": "R&D"
+        },
+        {
+          "value": "competition"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economic Theory"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Other Economics"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economic Theory"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T16:55:45.5802385-06:00",
+      "title": "The direction of innovation"
+    },
+    {
+      "abstract": "Is coachability a usable concept for startups? Using a dataset on high-growth startups in a prominent university incubator, we show that firm characteristics do predict which firms are likely to follow advice but that these “coachable” firms are not more likely to achieve positive outcomes. The reason is that advice may be rejected either because the firm is stubborn and uncoachable, or because the firm possesses capabilities related to the advice which is hard for outsiders to observe.",
+      "authors": [
+        {
+          "nameShortFormat": "Bryan KA",
+          "firstNameLastName": "K Bryan",
+          "fullName": "K A Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        },
+        {
+          "nameShortFormat": "Tilcsik A",
+          "firstNameLastName": "A Tilcsik",
+          "fullName": "A Tilcsik",
+          "resolvedUser": {
+            "objectId": 15150,
+            "discoveryId": "15150",
+            "discoveryUrlId": "15150-andrás-tilcsik"
+          }
+        },
+        {
+          "nameShortFormat": "Zhu B",
+          "firstNameLastName": "B Zhu",
+          "fullName": "B Zhu"
+        }
+      ],
+      "doi": "10.1257/aer.p20171010",
+      "issn": "0002-8282",
+      "issue": "5",
+      "journal": "American Economic Review",
+      "pagination": "312-316",
+      "publicationDate": {
+        "year": 2017,
+        "month": 5,
+        "day": 1,
+        "dateTime": "2017-05-01T00:00:00-05:00"
+      },
+      "volume": "107",
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2017,
+        "month": 5,
+        "day": 1,
+        "dateTime": "2017-05-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 200032,
+      "discoveryId": "200032",
+      "discoveryUrlId": "200032",
+      "linkedObjectIds": {
+        "users": [
+          15150,
+          15527
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, management, tourism and services"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Strategy, Management and Organisational Behaviour"
+        },
+        {
+          "value": "Social Sciences"
+        },
+        {
+          "value": "Economics"
+        },
+        {
+          "value": "Business & Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-30T18:16:24.5722003-06:00",
+      "title": "Which entrepreneurs are coachable and why?"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Bryan K",
+          "firstNameLastName": "Kevin Bryan",
+          "fullName": "Kevin Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        },
+        {
+          "nameShortFormat": "Hovenkamp E",
+          "firstNameLastName": "Erik Hovenkamp",
+          "fullName": "Erik Hovenkamp"
+        }
+      ],
+      "publicationDate": {
+        "year": 2016,
+        "month": 5,
+        "day": 13,
+        "dateTime": "2016-05-13T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2016,
+        "month": 5,
+        "day": 13,
+        "dateTime": "2016-05-13T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 443574,
+      "discoveryId": "443574",
+      "discoveryUrlId": "443574",
+      "linkedObjectIds": {
+        "users": [
+          15527
+        ]
+      },
+      "labels": [
+        {
+          "value": "Double marginalization"
+        },
+        {
+          "value": "double markups"
+        },
+        {
+          "value": "royalty stacking"
+        },
+        {
+          "value": "antitrust"
+        },
+        {
+          "value": "vertical integration"
+        },
+        {
+          "value": "theory of the firm"
+        },
+        {
+          "value": "pricing"
+        },
+        {
+          "value": "vertical restraints"
+        },
+        {
+          "value": "delegation"
+        },
+        {
+          "value": "conjectural variation"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:05:19.0340428-06:00",
+      "title": "Profitable Double Marginalization"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Bryan K",
+          "firstNameLastName": "Kevin Bryan",
+          "fullName": "Kevin Bryan",
+          "resolvedUser": {
+            "objectId": 15527,
+            "discoveryId": "15527",
+            "discoveryUrlId": "15527-kevin-bryan"
+          }
+        },
+        {
+          "nameShortFormat": "Ding WW",
+          "firstNameLastName": "Waverly Ding",
+          "fullName": "Waverly W Ding"
+        },
+        {
+          "nameShortFormat": "Li D",
+          "firstNameLastName": "Danielle Li",
+          "fullName": "Danielle Li"
+        },
+        {
+          "nameShortFormat": "Liu CC",
+          "firstNameLastName": "Christopher Liu",
+          "fullName": "Christopher C Liu"
+        },
+        {
+          "nameShortFormat": "Oettl A",
+          "firstNameLastName": "Alexander Oettl",
+          "fullName": "Alexander Oettl"
+        }
+      ],
+      "doi": "10.5465/ambpp.2016.13895symposium",
+      "issn": "0065-0668",
+      "issue": "1",
+      "journal": "Academy of Management Proceedings",
+      "pagination": "13895",
+      "publicationDate": {
+        "year": 2016,
+        "month": 1,
+        "dateTime": "2016-01-01T00:00:00-06:00"
+      },
+      "publisher": "Academy of Management",
+      "volume": "2016",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2016,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2016-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 492653,
+      "discoveryId": "492653",
+      "discoveryUrlId": "492653",
+      "linkedObjectIds": {
+        "users": [
+          15527
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:08:52.7783369-06:00",
+      "title": "The Organization of Science: A Multi-Disciplinary Approach"
+    }
+  ],
+  "related_ttw_events": [
+    {
+      "url": "https://luma.com/tq1ljkn8",
+      "slug": "tq1ljkn8",
+      "title": "Is Your Startup One Announcement Away From Irrelevant?",
+      "description": "OpenAI ships. Anthropic ships. Google ships. And sometimes — they ship your product.\nThis event is for anyone building with AI who's asked themselves: is what I'm building defensible, or am I one changelog away from being obsolete?\nWe'll give you a framework to answer it honestly — and together.\nWhat we'll cover:\nThe difference between a feature and a company — and how to tell which one you're building\nHow to identify your actual moat: is it your data, your workflow, or your trust?\nWhat \"platform risk\" really means and how to stress-test your idea against it\nHow to build for a world where the floor keeps moving\nWhat to expect:\nA practical framework you can apply to your own product or idea\nOpen discussion with founders, builders, and operators who are wrestling with the same questions\nNetworking with the community that's actually building\nAdmission: $10 Contribution\nAs a non-profit, your ticket purchase directly supports our mission to provide equitable access to AI education and resources for the entire community.\nPresented by: NovaForge AI Venture Lab — an Ontario non-profit organization building and shaping a world-class incubator/accelerator and AI/Tech Hub within a 50,000-sq-ft building. NovaFoge is actively building and advancing efforts to shape a globally focused, Canadian Innovation Hub & Co-working Centre, that will ultimately pair mentorship, capital access, and deep resources that turn bold ideas into enduring businesses. https://novaforge.ca\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/MaRSTTW-ComputeCostsAI",
+      "slug": "MaRSTTW-ComputeCostsAI",
+      "title": "Compute costs: Accounting for AI’s hidden energy bill",
+      "description": "This panel explores how energy prices, data centres and infrastructure constraints are reshaping AI economics and how innovators are tackling AI’s energy issues. We will look at how the industry is responding and what innovations are emerging to address these challenges.\n\nAgenda\n9:00 a.m. - Registration\n9:15 a.m. - Opening remarks\n9:20 a.m. - Panel discussion\n10:00 a.m. - Networking\n\nPanelists (more speakers to be announced):\nJohn D. Malcolm, Chief Technical Product Officer, Multiverse Computing\nHemant Agrawal, Director of Product, TELUS AI Factory\nShannon Bell, Executive Vice President, Chief Digital Officer and Chief Information Officer, OpenText\nMurad Hemmadi, AI Reporter, The Logic (moderator)\n\nAttend MaRS Mornings during Toronto Tech Week for networking and insights from tech and innovation leaders. Whether you are scaling a startup, managing a fund, or seeking new opportunities this is your \"daily stand-up\" with the innovation community.\nAttendees include:\nFounders from pre-seed to IPO.\nInvestors scouting the next signal in the noise.\nPolicy-makers shaping the regulatory landscape.\nCorporate partners seeking innovation.\nTech media telling the stories of the ecosystem.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/betakit-mostambitious",
+      "slug": "betakit-mostambitious",
+      "title": "BetaKit Most Ambitious: Town Hall",
+      "description": "BetaKit Most Ambitious: Town Hall is the marquee opening event of Toronto Tech Week 2026.\nHosted at the iconic TIFF Lightbox, BetaKit Most Ambitious: Town Hall will bring together over 500 leaders from across Canada’s tech and innovation ecosystem for meaningful conversations about strengthening the nation’s autonomy, security, and prosperity.\n\nFeatured Speakers\nCameron Bailey - TIFF CEO\nKatheron Intson - Co-founder and CEO of Sentinel R&D\nEliot Pence - Founder and CEO of Dominion Dynamics\nChristian Weedbrook - Founder and CEO of Xanadu\nEvan Solomon - Minister of Artificial Intelligence and Digital Innovation\nOlivia Chow - Toronto Mayor\nVass Bednar - Managing Director of the Canadian Shield Institute\nRaquel Urtasun - Founder and CEO of Waabi\nMelanie Woodin - President of the University of Toronto\nJim Balsillie - Chair of the Council of Canadian Innovators\nThis special event will mark the release of the 2026 BetaKit Most Ambitious issue, presented by Uber, DMZ, and National Bank, telling stories of bold ambition in Canadian tech.\nAll attendees will receive a limited-run print edition of BetaKit Most Ambitious.\n\n\nBetaKit Most Ambitious is supported by our partners across Canada’s innovation ecosystem.\nPresenting Partners: \n• Uber  \n• DMZ\n• National Bank of Canada\nPremier Sponsors\n• Borden Ladner Gervais LLP\n• City of Toronto\n• CPA Ontario\n• Heidi Health\n• NACO\n• Small Ideas\n• Startup TNT\n• Toronto Pearson\n• University of Toronto\n• University of Waterloo\n\nProgram Sponsors\n• Bonsai\n• Fasken Emerging Tech\n• Garage Capital\n• IDEA Mississauga\n• Invest Ottawa\n• IP Ontario\n• Lemon\n• MaRS Discovery District\n• Nomad.io\n• OVHcloud\n• ventureLAB\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech."
+    },
+    {
+      "url": "https://luma.com/6ikrrqk9",
+      "slug": "6ikrrqk9",
+      "title": "Backing Breakthroughs: Building and Investing in Deep Tech Companies",
+      "description": "Overview\nDeep tech investing requires more than capital. It demands conviction in science, sharp judgment on timing, and the ability to navigate uncertainty long before markets are obvious.\nPresented by Torys LLP and the Schwartz Reisman Innovation Campus Ecosystem team, this investor lunch and fireside chat bring together leading voices across the deep tech investment spectrum—from formation-stage company builders to institutional Seed and Series A investors.\nThrough a candid fireside conversation, we’ll unpack how investors evaluate breakthrough technologies, where risk truly sits, and what it takes to turn scientific potential into venture-scale outcomes. This session is designed to surface how decisions are made before traction is visible—and what signals matter most along the way.\n\nWho Should Attend\nFounders building or exploring deep tech ventures\nResearchers and scientists interested in commercialization\nOperators working within technical or R&D-driven companies\nInvestors looking to better understand early-stage deep tech dynamics\n\nKey Takeaways\nYou’ll leave with:\nA clearer understanding of how investors assess technical risk vs. market risk\nInsight into when to build a company vs. invest in one\nA breakdown of what differentiates deep tech from traditional venture\nPerspective on how formation rounds compare to institutional Series A\nClarity on the signals that matter most at different stages of company building\nWhen a company should stay in university vs when it is ready to spin out\nHow to show customer traction when the tech isn’t ready for prime-time\nThe session includes a live panel and Q&A, followed by networking over lunch.\n\nSpeakers\nInnovobot (IRV Fund): Neha Khera, Managing Partner\nNeha Khera is the Managing Partner of IRV, Innovobot's deep tech fund, with over a decade of experience backing global success stories like ApplyBoard and Mejuri. A former co-founder of 500 Startups Canada and Partner at 2048 Ventures, she has a proven track record of scaling high-impact startups across North America. Beyond investing, Neha is a dedicated mentor and advocate for diversity in tech, holding engineering and MBA degrees from the University of Waterloo and Richard Ivey Business School.\nWittington Ventures: Zeeshan Ali, Partner\nZeeshan is a Partner at Wittington Ventures, where he leads the Innovation Fund, backing early-stage deep tech startups in healthcare and climate. Previously, he was Managing Director of the MaRS Investment Accelerator Fund (IAF), one of Canada’s most active seed-stage funds. At IAF, he led investments across enterprise software, healthcare, climate, and deep tech — working closely with founders to scale their companies, sharpen go-to-market strategies, and bring breakthrough technologies to market.\nCelesta VC: Charles Lesperance, Investor\nCharles Lespérance is a deep tech investor with more than 15 years of experience spanning venture capital, private equity, structured finance, and strategy. Before joining Celesta, he co-founded BDC’s $200 million Deep Tech Venture Fund, backing early-stage companies in quantum, AI, semiconductors, and robotics, with prior experience at PSP Investments and McKinsey & Company. He holds an MBA from Harvard and a mechanical engineering degree from McGill.\nMultiverse Computing: Samuel Mugel, Chief Technology Officer (Moderator)\nExpert in quantum computing and quantum machine learning. PhD jointly awarded by ICFO (Spain) and the University of Southampton (UK). Formerly Computational physicist at Cortirio (UK), Technical Director at The Quantum Revolution Fund, and Founder and CTO at Groundstate Consulting. Advisor for the McKinsey Tech Council and the Forbes Tech Council, and Mentor at the Creative Destruction Lab\n\nEvent Details\nDate: May 25, 2026 \nTime: 12:30 PM – 3:00 PM\nLocation: Schwartz Reisman Innovation Campus\nAgenda: \n12:30 PM – 1:30 PM: Registration and networking lunch \n1:30 PM – 1:35 PM: Welcome remarks \n1:35 PM – 2:30 PM: Panel + Q&A \n2:30 PM – 3:00 PM: Networking\n\nRegister\nDeep tech opportunities are shaped long before they’re obvious.\nJoin us for an inside look at how investors think, decide, and act at the earliest stages, and what it means for how you build or back the next generation of companies.\nSpots are limited. Register now.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/j4ykgnkm",
+      "slug": "j4ykgnkm",
+      "title": "Prompting Better Policy: AI & the Future of Government",
+      "description": "AI is reshaping how governments regulate, legislate, and deliver services — but the policy conversation is just getting started. Join Crestview Strategy during Toronto Tech Week for drinks, debate, and a look at what happens when artificial intelligence meets public policy.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    }
+  ]
+}

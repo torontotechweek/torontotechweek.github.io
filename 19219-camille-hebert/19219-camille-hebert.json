@@ -1,0 +1,955 @@
+{
+  "lastName": "Hebert",
+  "addresses": [
+    {
+      "countryCode": "CA",
+      "singleLineFormat": "University of Toronto, 3359 Mississauga Road, Mississauga, ON, L5L 1C6, Canada",
+      "organisation": "University of Toronto",
+      "streetAddress": "3359 Mississauga Road",
+      "city": "Mississauga",
+      "state": "ON",
+      "zipCode": "L5L 1C6",
+      "country": "Canada"
+    },
+    {
+      "countryCode": "CA",
+      "singleLineFormat": "Rotman School of Management, 105 St George St, Toronto, ON, M5S 2E8, Canada",
+      "organisation": "Rotman School of Management",
+      "streetAddress": "105 St George St",
+      "city": "Toronto",
+      "state": "ON",
+      "zipCode": "M5S 2E8",
+      "country": "Canada"
+    }
+  ],
+  "personalWebsites": [
+    {
+      "typeDisplayName": "Personal",
+      "label": "My Website",
+      "url": "https://sites.google.com/site/camhebert/"
+    },
+    {
+      "typeDisplayName": "LinkedIn",
+      "label": "My LinkedIn",
+      "url": "https://ca.linkedin.com/in/camille-g-hebert-/en?trk=people-guest_people_search-card"
+    }
+  ],
+  "tabSummaryAbout": {
+    "value": "<p>Camille Hebert is an Assistant Professor of Finance at the University of Toronto. She is appointed in the Department of Management at UTM and cross-appointed at the Rotman School of Management. Her research combines insights from finance, labor economics, and behavioral economics to identify frictions that impede the growth of young and private firms.</p>",
+    "htmlStripped": "Camille Hebert is an Assistant Professor of Finance at the University of Toronto. She is appointed in the Department of Management at UTM and cross-appointed at the Rotman School of Management. Her research combines insights from finance, labor economics, and behavioral economics to identify frictions that impede the growth of young and private firms."
+  },
+  "languageCompetencies": [
+    {
+      "canPeerReview": true,
+      "canRead": true,
+      "canSpeak": true,
+      "canUnderstandSpoken": true,
+      "canWrite": true,
+      "code": "fre",
+      "displayName": "French"
+    },
+    {
+      "canPeerReview": true,
+      "canRead": true,
+      "canSpeak": true,
+      "canUnderstandSpoken": true,
+      "canWrite": true,
+      "code": "eng",
+      "displayName": "English"
+    }
+  ],
+  "customFilterThree": [
+    "Media enquiries",
+    "Masters Research or PhD student supervision"
+  ],
+  "degrees": [
+    {
+      "institution": {
+        "countryCode": "NL",
+        "singleLineFormat": "Tilburg University, Tilburg, Netherlands",
+        "organisation": "Tilburg University",
+        "city": "Tilburg",
+        "country": "Netherlands"
+      },
+      "name": "PhD"
+    },
+    {
+      "institution": {
+        "countryCode": "FR",
+        "singleLineFormat": "Paris Dauphine University, Paris, France",
+        "organisation": "Paris Dauphine University",
+        "city": "Paris",
+        "country": "France"
+      },
+      "name": "MSc"
+    }
+  ],
+  "phoneNumbers": [
+    {
+      "typeDisplayName": "Work",
+      "number": "905-569-5802"
+    }
+  ],
+  "academicAppointments": [
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "position": "Assistant Professor",
+      "startDate": {
+        "year": 2019,
+        "month": 7,
+        "day": 1,
+        "dateTime": "2019-07-01T00:00:00-05:00"
+      }
+    }
+  ],
+  "discoveryId": "19219",
+  "emailAddress": {
+    "address": "cam.hebert@utoronto.ca"
+  },
+  "explicitGroupMemberships": [
+    133,
+    138
+  ],
+  "firstNameLastName": "Camille Hebert",
+  "equipmentLinkTypes": [],
+  "objectId": 19219,
+  "updatedWhen": "2026-11-28T04:29:38.6030597-06:00",
+  "tabSummaryGrants": {
+    "value": "<p>* Corporate finance</p>\n<p>* Entrepreneurial finance</p>\n<p>* Gender economics</p>",
+    "htmlStripped": "* Corporate finance\n* Entrepreneurial finance\n* Gender economics"
+  },
+  "elementsUserProfileUrl": "https://utoronto.elements.symplectic.org/userprofile.html?uid=19219",
+  "hasThumbnail": true,
+  "discoveryUrlId": "19219-camille-hebert",
+  "initials": "C",
+  "customFilterTwo": [
+    "Finance",
+    "Entrepreneurship",
+    "Gender studies"
+  ],
+  "orcid": {
+    "value": "0009-0006-3040-581X",
+    "uri": "https://orcid.org/0009-0006-3040-581X"
+  },
+  "positions": [
+    {
+      "position": "Assistant Professor",
+      "department": "University of Toronto Mississauga, Department of Management",
+      "fromInstitutionalAppointment": false
+    }
+  ],
+  "groupLinkTypes": [],
+  "otherEmailAddresses": [
+    {
+      "address": "camille.hebert@rotman.utoronto.ca",
+      "typeDisplayName": "Work"
+    }
+  ],
+  "categoriesWithLinkedFavourites": {
+    "grants": false,
+    "professionalActivities": false,
+    "publications": false,
+    "teachingActivities": false,
+    "impact": false,
+    "projects": false,
+    "groups": false
+  },
+  "tags": [
+    "Entrepreneurial Finance",
+    "Corporate Finance",
+    "Venture Capital",
+    "Corporate Diversification",
+    "Strategic Human Capital",
+    "Gender in Entrepreneurship"
+  ],
+  "labels": [
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Finance"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Entrepreneurship"
+    },
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Media enquiries"
+    },
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Masters Research or PhD student supervision"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Gender studies"
+    }
+  ],
+  "firstName": "Camille",
+  "tabSummaryTeachingActivities": {
+    "value": "<p>Teaching: Entrepreneurial Finance</p>",
+    "htmlStripped": "Teaching: Entrepreneurial Finance"
+  },
+  "groupMemberships": [
+    133,
+    138
+  ],
+  "showAISummarisationButton": true,
+  "hasCollaborationData": false,
+  "collaborators": [],
+  "publications": [
+    {
+      "abstract": "Abstract I document a significant gender gap in entrepreneurs’ access to early-stage equity financing. Using unique administrative data on French startups, I show that this gap is particularly pronounced in male-dominated sectors. Controlling for a comprehensive set of entrepreneur and startup characteristics—including demographics, backgrounds, and motivations—accounts for 42% of the average gender gap. However, in male-dominated sectors, 80% of the gap remains unexplained. Growth-oriented female entrepreneurs rely more heavily on bank loans, substituting equity with debt. Finally, VC-backed female-founded startups outperform their male counterparts in male-dominated sectors. These findings suggest that context-dependent stereotypes influence equity financing decisions.",
+      "authors": [
+        {
+          "nameShortFormat": "Hebert C",
+          "firstNameLastName": "C Hebert",
+          "fullName": "C Hebert",
+          "resolvedUser": {
+            "objectId": 19219,
+            "discoveryId": "19219",
+            "discoveryUrlId": "19219-camille-hebert"
+          }
+        }
+      ],
+      "doi": "10.1093/rfs/hhaf049",
+      "issn": "0893-9454",
+      "issue": "7",
+      "journal": "Review of Financial Studies",
+      "pagination": "1970-2017",
+      "publicationDate": {
+        "year": 2026,
+        "month": 7,
+        "day": 1,
+        "dateTime": "2026-07-01T00:00:00-05:00"
+      },
+      "volume": "39",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2026,
+        "month": 7,
+        "day": 1,
+        "dateTime": "2026-07-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 1014413,
+      "discoveryId": "1014413",
+      "discoveryUrlId": "1014413",
+      "linkedObjectIds": {
+        "users": [
+          19219
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "schemeDisplayName": "UN Sustainable Development Goals",
+          "value": "5 Gender Equality"
+        },
+        {
+          "value": "Gender gap"
+        },
+        {
+          "value": "venture capital"
+        },
+        {
+          "value": "stereotypes"
+        },
+        {
+          "value": "Financing mix"
+        },
+        {
+          "value": "Startups"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economic Theory"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Banking, Finance and Investment"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Finance"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:38:43.3888989-06:00",
+      "title": "Gender Stereotypes and Entrepreneur Financing",
+      "openalex_related": {
+        "seed_id": "https://openalex.org/W4412489727",
+        "most_related": {
+          "id": "https://openalex.org/W4280633141",
+          "doi": "https://doi.org/10.1287/orsc.2022.1594",
+          "title": "Does Investor Gender Matter for the Success of Female Entrepreneurs? Gender Homophily and the Stigma of Incompetence in Entrepreneurial Finance",
+          "publication_year": 2022,
+          "authors": [
+            "Kaisa Snellman",
+            "Isabelle Solal"
+          ],
+          "authors_count": 2,
+          "journal": "Organization Science",
+          "volume": "34",
+          "issue": "2",
+          "first_page": "680",
+          "last_page": "699",
+          "oa_url": "https://doi.org/10.2139/ssrn.3720647",
+          "cited_by_count": 150,
+          "primary_topic": "Private Equity and Venture Capital",
+          "abstract": "Female support of other women has been put forth as a remedy to the gender gap across many domains. Yet the potential costs associated with gender homophily are not well understood. We propose that homophily aggravates negative gender bias in evaluation. Focusing on the context of entrepreneurship, we theorize that future investors will discount a female entrepreneur’s competence as the…"
+        },
+        "foundational": {
+          "id": "https://openalex.org/W1546523058",
+          "doi": "https://doi.org/10.7916/d8v12ft1",
+          "title": "Credit Rationing in Markets with Imperfect Information",
+          "publication_year": 1981,
+          "authors": [
+            "Joseph Eugène Stiglitz",
+            "Andrew Weiss"
+          ],
+          "authors_count": 2,
+          "journal": "American Economic Review",
+          "volume": "71",
+          "issue": "3",
+          "first_page": "393",
+          "last_page": "410",
+          "oa_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1505257",
+          "cited_by_count": 18511,
+          "primary_topic": "Banking stability, regulation, efficiency",
+          "abstract": "Stiglitz and Weiss explain credit rationing in markets with imperfect information."
+        },
+        "new_in_field": {
+          "id": "https://openalex.org/W4392751306",
+          "doi": "https://doi.org/10.1787/fa521246-en",
+          "title": "Financing SMEs and Entrepreneurs 2024: An OECD Scoreboard",
+          "publication_year": 2024,
+          "authors": [
+            "OECD"
+          ],
+          "authors_count": 1,
+          "journal": "Financing SMEs and entrepreneurs",
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null,
+          "oa_url": null,
+          "cited_by_count": 322,
+          "primary_topic": "Banking stability, regulation, efficiency",
+          "abstract": "Since 2020, a series of shocks to the global economy has had significant impacts on small and medium-sized enterprises (SMEs) and entrepreneurs and their access to finance. Most recently, significant inflationary pressures have led to tighter lending conditions, limiting the flow of finance to SMEs and acting as a barrier to investment. Financing SMEs and Entrepreneurs 2024: An OECD Scoreboard…"
+        }
+      }
+    },
+    {
+      "abstract": "Abstract Firms enter new sectors by either building on their resources or buying existing companies. Using French administrative data, we propose a measure of human capital distance between a firm and a sector of entry. Using a shift-share instrument, we show that firms build in close sectors and buy in distant sectors in terms of human capital distance. Firms build by hiring new workers, which becomes increasingly costly in distant sectors as it requires not only hiring more workers but also having more organizational capital to integrate these workers. Hence, firms buy in distant sectors to acquire already operational human capital.",
+      "authors": [
+        {
+          "nameShortFormat": "Beaumont P",
+          "firstNameLastName": "P Beaumont",
+          "fullName": "P Beaumont"
+        },
+        {
+          "nameShortFormat": "Hebert C",
+          "firstNameLastName": "C Hebert",
+          "fullName": "C Hebert",
+          "resolvedUser": {
+            "objectId": 19219,
+            "discoveryId": "19219",
+            "discoveryUrlId": "19219-camille-hebert"
+          }
+        },
+        {
+          "nameShortFormat": "Lyonnet V",
+          "firstNameLastName": "V Lyonnet",
+          "fullName": "V Lyonnet"
+        }
+      ],
+      "doi": "10.1093/rfs/hhaf004",
+      "issn": "0893-9454",
+      "issue": "5",
+      "journal": "Review of Financial Studies",
+      "pagination": "1333-1367",
+      "publicationDate": {
+        "year": 2025,
+        "month": 5,
+        "day": 1,
+        "dateTime": "2025-05-01T00:00:00-05:00"
+      },
+      "volume": "38",
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2025,
+        "month": 5,
+        "day": 1,
+        "dateTime": "2025-05-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 444008,
+      "discoveryId": "444008",
+      "discoveryUrlId": "444008",
+      "linkedObjectIds": {
+        "users": [
+          19219
+        ]
+      },
+      "labels": [
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Applied economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Commerce, Management, Tourism and Services"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Strategy, Management and Organisational Behaviour"
+        },
+        {
+          "value": "Diversification"
+        },
+        {
+          "value": "M&#x5c;&amp;As"
+        },
+        {
+          "value": "&#x28;In&#x29;organic growth"
+        },
+        {
+          "value": "Human capital"
+        },
+        {
+          "value": "Organizational Capital"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Economic Theory"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Applied Economics"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2008)",
+          "value": "Banking, Finance and Investment"
+        },
+        {
+          "schemeDisplayName": "Science-Metrix",
+          "value": "Finance"
+        },
+        {
+          "schemeDisplayName": "Fields of Research (2020)",
+          "value": "Banking, finance and investment"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:05:22.6007810-06:00",
+      "title": "Build or Buy? Human Capital and Corporate Diversification",
+      "openalex_related": {
+        "seed_id": "https://openalex.org/W4406634541",
+        "most_related": {
+          "id": "https://openalex.org/W3124524466",
+          "doi": "https://doi.org/10.1093/rfs/hhaf116",
+          "title": "The Intangibles Song in Takeover Announcements: Good Tempo, Hollow Tune",
+          "publication_year": 2025,
+          "authors": [
+            "Zoran M Filipović",
+            "Alexander F. Wagner"
+          ],
+          "authors_count": 2,
+          "journal": "Review of Financial Studies",
+          "volume": "39",
+          "issue": "7",
+          "first_page": "2261",
+          "last_page": "2315",
+          "oa_url": "https://doi.org/10.1093/rfs/hhaf116",
+          "cited_by_count": 9,
+          "primary_topic": "Corporate Finance and Governance",
+          "abstract": "Mergers and acquisitions are often motivated by an intention to create value from intangible assets. We develop a word list of intangibles and apply it to takeover announcements. One standard deviation more in intangible-related language (“intangibles talk”) lowers announcement returns for the acquirer by 0.53 percentage points and predicts worse operating performance. Bidder managers appear to believe in the deals…"
+        },
+        "foundational": {
+          "id": "https://openalex.org/W2792018968",
+          "doi": "https://doi.org/10.1257/aer.20181047",
+          "title": "Bartik Instruments: What, When, Why, and How",
+          "publication_year": 2020,
+          "authors": [
+            "Paul S. Goldsmith-Pinkham",
+            "Isaac Sorkin",
+            "Henry Swift"
+          ],
+          "authors_count": 3,
+          "journal": "American Economic Review",
+          "volume": "110",
+          "issue": "8",
+          "first_page": "2586",
+          "last_page": "2624",
+          "oa_url": "https://www.nber.org/papers/w24408.pdf",
+          "cited_by_count": 3164,
+          "primary_topic": "Advanced Causal Inference Techniques",
+          "abstract": "The Bartik instrument is formed by interacting local industry shares and national industry growth rates. We show that the typical use of a Bartik instrument assumes a pooled exposure research design, where the shares measure differential exposure to common shocks, and identification is based on exogeneity of the shares. Next, we show how the Bartik instrument weights each of the…"
+        },
+        "new_in_field": {
+          "id": "https://openalex.org/W3187415122",
+          "doi": "https://doi.org/10.1111/1475-679x.12548",
+          "title": "The Effects of Mandatory ESG Disclosure Around the World",
+          "publication_year": 2024,
+          "authors": [
+            "Philipp Krueger",
+            "Zacharias Sautner",
+            "Dragon Yongjun Tang",
+            "Rui Zhong"
+          ],
+          "authors_count": 4,
+          "journal": "Journal of Accounting Research",
+          "volume": "62",
+          "issue": "5",
+          "first_page": "1795",
+          "last_page": "1847",
+          "oa_url": "https://doi.org/10.1111/1475-679x.12548",
+          "cited_by_count": 1102,
+          "primary_topic": "Corporate Social Responsibility Reporting",
+          "abstract": "We compile a novel data set on mandatory environmental, social, and governance (ESG) disclosure around the world to analyze the stock liquidity effects of such disclosure mandates. We document a positive effect of ESG disclosure mandates on firm‐level stock liquidity. The effects are strongest if the disclosure requirements are implemented by government institutions, not on a comply‐or‐explain basis, and coupled…"
+        }
+      }
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Beaumont P",
+          "firstNameLastName": "Paul Beaumont",
+          "fullName": "Paul Beaumont"
+        },
+        {
+          "nameShortFormat": "Hebert C",
+          "firstNameLastName": "Camille Hebert",
+          "fullName": "Camille Hebert",
+          "resolvedUser": {
+            "objectId": 19219,
+            "discoveryId": "19219",
+            "discoveryUrlId": "19219-camille-hebert"
+          }
+        },
+        {
+          "nameShortFormat": "Lyonnet V",
+          "firstNameLastName": "Victor Lyonnet",
+          "fullName": "Victor Lyonnet"
+        }
+      ],
+      "issue": "2019",
+      "journal": "Charles A. Dice Working Paper",
+      "publicationDate": {
+        "year": 2024,
+        "month": 5,
+        "day": 9,
+        "dateTime": "2024-05-09T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2024,
+        "month": 5,
+        "day": 9,
+        "dateTime": "2024-05-09T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 444009,
+      "discoveryId": "444009",
+      "discoveryUrlId": "444009",
+      "linkedObjectIds": {
+        "users": [
+          19219
+        ]
+      },
+      "labels": [
+        {
+          "value": "Diversification"
+        },
+        {
+          "value": "M&amp;As"
+        },
+        {
+          "value": "&#x28;In&#x29;organic growth"
+        },
+        {
+          "value": "Human capital"
+        },
+        {
+          "value": "Organizational capital."
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:05:22.6007810-06:00",
+      "title": "Build or Buy? Human Capital and Corporate Diversification",
+      "openalex_related": {
+        "seed_id": "https://openalex.org/W4406634541",
+        "most_related": {
+          "id": "https://openalex.org/W3124524466",
+          "doi": "https://doi.org/10.1093/rfs/hhaf116",
+          "title": "The Intangibles Song in Takeover Announcements: Good Tempo, Hollow Tune",
+          "publication_year": 2025,
+          "authors": [
+            "Zoran M Filipović",
+            "Alexander F. Wagner"
+          ],
+          "authors_count": 2,
+          "journal": "Review of Financial Studies",
+          "volume": "39",
+          "issue": "7",
+          "first_page": "2261",
+          "last_page": "2315",
+          "oa_url": "https://doi.org/10.1093/rfs/hhaf116",
+          "cited_by_count": 9,
+          "primary_topic": "Corporate Finance and Governance",
+          "abstract": "Mergers and acquisitions are often motivated by an intention to create value from intangible assets. We develop a word list of intangibles and apply it to takeover announcements. One standard deviation more in intangible-related language (“intangibles talk”) lowers announcement returns for the acquirer by 0.53 percentage points and predicts worse operating performance. Bidder managers appear to believe in the deals…"
+        },
+        "foundational": {
+          "id": "https://openalex.org/W2792018968",
+          "doi": "https://doi.org/10.1257/aer.20181047",
+          "title": "Bartik Instruments: What, When, Why, and How",
+          "publication_year": 2020,
+          "authors": [
+            "Paul S. Goldsmith-Pinkham",
+            "Isaac Sorkin",
+            "Henry Swift"
+          ],
+          "authors_count": 3,
+          "journal": "American Economic Review",
+          "volume": "110",
+          "issue": "8",
+          "first_page": "2586",
+          "last_page": "2624",
+          "oa_url": "https://www.nber.org/papers/w24408.pdf",
+          "cited_by_count": 3164,
+          "primary_topic": "Advanced Causal Inference Techniques",
+          "abstract": "The Bartik instrument is formed by interacting local industry shares and national industry growth rates. We show that the typical use of a Bartik instrument assumes a pooled exposure research design, where the shares measure differential exposure to common shocks, and identification is based on exogeneity of the shares. Next, we show how the Bartik instrument weights each of the…"
+        },
+        "new_in_field": {
+          "id": "https://openalex.org/W3187415122",
+          "doi": "https://doi.org/10.1111/1475-679x.12548",
+          "title": "The Effects of Mandatory ESG Disclosure Around the World",
+          "publication_year": 2024,
+          "authors": [
+            "Philipp Krueger",
+            "Zacharias Sautner",
+            "Dragon Yongjun Tang",
+            "Rui Zhong"
+          ],
+          "authors_count": 4,
+          "journal": "Journal of Accounting Research",
+          "volume": "62",
+          "issue": "5",
+          "first_page": "1795",
+          "last_page": "1847",
+          "oa_url": "https://doi.org/10.1111/1475-679x.12548",
+          "cited_by_count": 1102,
+          "primary_topic": "Corporate Social Responsibility Reporting",
+          "abstract": "We compile a novel data set on mandatory environmental, social, and governance (ESG) disclosure around the world to analyze the stock liquidity effects of such disclosure mandates. We document a positive effect of ESG disclosure mandates on firm‐level stock liquidity. The effects are strongest if the disclosure requirements are implemented by government institutions, not on a comply‐or‐explain basis, and coupled…"
+        }
+      }
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Hebert C",
+          "firstNameLastName": "Camille Hebert",
+          "fullName": "Camille Hebert",
+          "resolvedUser": {
+            "objectId": 19219,
+            "discoveryId": "19219",
+            "discoveryUrlId": "19219-camille-hebert"
+          }
+        },
+        {
+          "nameShortFormat": "Tookes H",
+          "firstNameLastName": "Heather Tookes",
+          "fullName": "Heather Tookes"
+        },
+        {
+          "nameShortFormat": "Yimfor E",
+          "firstNameLastName": "Emmanuel Yimfor",
+          "fullName": "Emmanuel Yimfor"
+        }
+      ],
+      "publicationDate": {
+        "year": 2024,
+        "month": 3,
+        "day": 15,
+        "dateTime": "2024-03-15T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2024,
+        "month": 3,
+        "day": 15,
+        "dateTime": "2024-03-15T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 1108434,
+      "discoveryId": "1108434",
+      "discoveryUrlId": "1108434",
+      "linkedObjectIds": {
+        "users": [
+          19219
+        ]
+      },
+      "labels": [
+        {
+          "value": "Serial entrepreneurship"
+        },
+        {
+          "value": "gender gap"
+        },
+        {
+          "value": "venture capital-backed startups"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:43:36.6190741-06:00",
+      "title": "Financing The Next VC-Backed Startup: The Role of Gender"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Hebert C",
+          "firstNameLastName": "Camille Hebert",
+          "fullName": "Camille Hebert",
+          "resolvedUser": {
+            "objectId": 19219,
+            "discoveryId": "19219",
+            "discoveryUrlId": "19219-camille-hebert"
+          }
+        }
+      ],
+      "publicationDate": {
+        "year": 2021,
+        "month": 10,
+        "day": 21,
+        "dateTime": "2021-10-21T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2021,
+        "month": 10,
+        "day": 21,
+        "dateTime": "2021-10-21T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 574622,
+      "discoveryId": "574622",
+      "discoveryUrlId": "574622",
+      "linkedObjectIds": {
+        "users": [
+          19219
+        ]
+      },
+      "labels": [
+        {
+          "value": "Entrepreneurs"
+        },
+        {
+          "value": "Optimism"
+        },
+        {
+          "value": "Learning"
+        },
+        {
+          "value": "Experimentation"
+        },
+        {
+          "value": "Business Plan"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:16:18.9046192-06:00",
+      "title": "Learning from Errors in Entrepreneurship"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Beaumont P",
+          "firstNameLastName": "Paul Beaumont",
+          "fullName": "Paul Beaumont"
+        },
+        {
+          "nameShortFormat": "Hebert C",
+          "firstNameLastName": "Camille Hebert",
+          "fullName": "Camille Hebert",
+          "resolvedUser": {
+            "objectId": 19219,
+            "discoveryId": "19219",
+            "discoveryUrlId": "19219-camille-hebert"
+          }
+        },
+        {
+          "nameShortFormat": "Lyonnet V",
+          "firstNameLastName": "Victor Lyonnet",
+          "fullName": "Victor Lyonnet"
+        }
+      ],
+      "publicationDate": {
+        "year": 2019,
+        "month": 5,
+        "day": 1,
+        "dateTime": "2019-05-01T00:00:00-05:00"
+      },
+      "objectTypeDisplayName": "Journal article",
+      "objectTypeSortIndex": 15,
+      "date1": {
+        "year": 2019,
+        "month": 5,
+        "day": 1,
+        "dateTime": "2019-05-01T00:00:00-05:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 767369,
+      "discoveryId": "767369",
+      "discoveryUrlId": "767369",
+      "linkedObjectIds": {
+        "users": [
+          19219
+        ]
+      },
+      "labels": [
+        {
+          "value": "Mergers and Acquisitions"
+        },
+        {
+          "value": "Corporate diversification"
+        },
+        {
+          "value": "Product market entry"
+        },
+        {
+          "value": "Occupational human capital"
+        },
+        {
+          "value": "Tight labor market"
+        }
+      ],
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T03:26:29.5760749-06:00",
+      "title": "Build or Buy? Human Capital and Corporate Diversification"
+    },
+    {
+      "authors": [
+        {
+          "nameShortFormat": "Hebert C",
+          "firstNameLastName": "C Hebert",
+          "fullName": "C Hebert",
+          "resolvedUser": {
+            "objectId": 19219,
+            "discoveryId": "19219",
+            "discoveryUrlId": "19219-camille-hebert"
+          }
+        },
+        {
+          "nameShortFormat": "Veglio E",
+          "firstNameLastName": "E Veglio",
+          "fullName": "E Veglio"
+        },
+        {
+          "nameShortFormat": "Liu S",
+          "firstNameLastName": "S Liu",
+          "fullName": "S Liu"
+        },
+        {
+          "nameShortFormat": "Sun L",
+          "firstNameLastName": "L Sun",
+          "fullName": "L Sun"
+        },
+        {
+          "nameShortFormat": "Milkereit B",
+          "firstNameLastName": "B Milkereit",
+          "fullName": "B Milkereit"
+        }
+      ],
+      "doi": "10.3997/2214-4609.201802698",
+      "journal": "2nd Conference on Geophysics for Mineral Exploration and Mining",
+      "publicationDate": {
+        "year": 2018,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2018-01-01T00:00:00-06:00"
+      },
+      "objectTypeDisplayName": "Conference",
+      "objectTypeSortIndex": 8,
+      "date1": {
+        "year": 2018,
+        "month": 1,
+        "day": 1,
+        "dateTime": "2018-01-01T00:00:00-06:00"
+      },
+      "favouritedByUserIds": [],
+      "objectId": 90889,
+      "discoveryId": "90889",
+      "discoveryUrlId": "90889",
+      "linkedObjectIds": {
+        "users": [
+          19219
+        ]
+      },
+      "hasThumbnail": false,
+      "updatedWhen": "2026-11-28T02:17:07.8833015-06:00",
+      "title": "Multi-parameter visualization of petrophysical and geochemical data for base metal exploration"
+    }
+  ],
+  "related_ttw_events": [
+    {
+      "url": "https://luma.com/clnick63",
+      "slug": "clnick63",
+      "title": "Unscripted: How Bias Shapes Investor Decisions — and How We Change It (Panel discussion)",
+      "description": "Women and Gender-Diverse founders are asked different questions — and it costs them millions in lost investment.\nJoin the Canadian Women's Chamber of Commerce for an unfiltered and deeply needed conversation during Toronto Tech Week as we bring together investors, founders, and ecosystem leaders to examine one of the most persistent barriers in entrepreneurship: bias in investment decision‑making.\nDespite the innovation, resilience, and economic impact of women and gender‑diverse founders, funding gaps remain staggering. This panel goes beyond the statistics to explore the real dynamics at play — the assumptions, narratives, and unconscious biases that shape who gets funded, who gets overlooked, and what we can collectively do to change the system.\nUnscripted means exactly that: an honest, unapologetic dialogue about the structural and cultural forces that influence investor behaviour. Our panelists will share their lived experiences navigating the investment landscape, from pitching to gatekeepers to challenging outdated norms about what a “successful entrepreneur” looks like. Investors will also speak candidly about the pressures, blind spots, and decision‑making patterns that shape their choices — and how the industry can evolve toward more equitable, evidence‑based practices.\nTogether, we’ll explore:\nHow bias shows up in pitch rooms, due diligence, and portfolio strategy\nThe myths and stereotypes that continue to shape investor perceptions\nWhat founders can do — and shouldn’t have to do — to navigate biased systems\nHow investors can adopt more inclusive frameworks and accountability measures\nWhat collective action across the ecosystem could look like\nDesigned for founders, investors, ecosystem partners, and anyone committed to building a more equitable and inclusive entrepreneurial economy, the conversation will be bold, practical, and grounded in real‑world experience, with space for meaningful connection, reflection, and action.\nThis event is part of Canadian Women's Chamber of Commerce’s Flip the Script Investment Readiness Program a self‑paced online learning experience that helps women‑identified and non‑binary entrepreneurs master a communication style proven to secure up to 60% more funding from investors through a licensed CanWCC AI‑powered training simulation.\nFor more visit : www.canwcc.ca /ttps://fts.canwcc.ca/\nModerator: Nancy Wilson , CPA, CGA, CEO & FOUNDER at CANWCC\n\nNancy is a Chartered Professional Accountant with over a decade of accounting and finance experience in the private sector working with start-ups, small businesses, and multinational corporations.  Nancy launched the Canadian Women’s Chamber of Commerce in January 2018. She has been working ever since to build a powerful national network and drive the policy changes needed to create lasting gender and economic equity in Canada. Nancy is also a monthly columnist withrabble.ca, where she writes about feminism, economic justice, and public policy\nMEET OUR  PANELISTS\nDiane Wolfenden, General Partner with Phoenix Fire https://www.archangelnetwork.ca/\n\nDiane Wolfenden is an active angel investor. Since 2009, she’s been a charter member of the Golden Triangle Angel Network (GTAN) and has twice been on its board. In 2016, she received GTAN’s David Borges Community Builder of the Year Award. Formerly an investor advisor with RBC Dominion Securities, she also gives back as a community volunteer. She sits on the board of Stratford Summer Music, and chairs the Community Aid Fund for the Kitchener Conestoga Rotary Club. She’s a former chair of Equation Angels, the board of Governors of the Grand River Hospital Foundation and the Greater Kitchener-Waterloo Chamber of Commerce.\n\nLaura Venier, Founder & CEO of Arche Biotechnologies www.archebiotech.ca (2026 Winter Cohort FTS Participant)\n\nLaura Venier holds an Honours Bachelor of Health Science and a Master of Biomedical Innovation from McMaster University. She is Founder & CEO of Arche Biotechnologies, a medical device startup focused on improving clinical monitoring in acute care, where she has raised over $250k in dilutive investment and won over $100k in nondilutive grants. She is an author on multiple peer-reviewed publications and patents, including multiple filings where she is the sole inventor. Laura has successfully pitched at several competitive venues, including the McMaster Student Seed Fund, the American Urological Association Innovation Nexus Bootcamp, and the OBIO Investment Summit, and brings experience at the intersection of clinical research, technology development, early-stage venture creation, and fundraising.\n\nFaith Oloruntoba, Founder/CEO, Cotriply (2026 Winter Cohort FTS Participant)\n\nFaith Oloruntoba is a serial entrepreneur and travel industry expert with a global background spanning multiple markets. She is the Founder of Cotriply, an AI-powered platform transforming how organizations plan and coordinate group travel. Built from her experience managing complex group trips globally, Cotriply replaces the fragmented process of emails, spreadsheets, and manual coordination with a single AI system that brings structure, visibility, and efficiency to every stage of the group travel experience.\n\nJanice Byrne, Associate Professor in Entrepreneurship at the Ivey Business School.\n\nJanice is an educator, a researcher and scholar-activist. She has studied gender & entrepreneurship for the last 20 years – in a variety of different geographical locations (France, New Zealand, Canada) and contexts (family business; incubators and accelerators, the media).\nHer work has been published in numerous international, peer reviewed journals. Her recent work has focused on gender dynamics in the entrepreneurial finance space – with a specific focus on women investors and investor support for women-led firms.   She is bi-lingual (English and French) and an ardent feminist.  Janice is the current holder of the Corus Entertainment Chair in Women in Management at Ivey Business School\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/vc38m612",
+      "slug": "vc38m612",
+      "title": "Who Decides Who Gets Funded",
+      "description": "FOUNDER & FUNDER LOUNGE — APPLICATIONS NOW OPEN\nA small, pre-event curated session  bringing:\n20 high-potential founders preparing to raise\n10 funders actively deploying capital\nDesigned to create direct, aligned introductions and shorten the path to capital.\n4:00 PM\nMNP, 1 Adelaide St E, Toronto\nApplication Deadline: May 14\nNote for founders:\nFounders registered for the event will receive an application link to the Founder & Funder Lounge through the InclusifAI platform.\nPANEL EVENT & NETWORKING\nAI is already influencing how companies are evaluated, how risk is interpreted, and how capital moves.\nBut when funding decisions continue to rely on familiar networks, repeat signals, and incomplete data, strong founders get missed. AI can make that problem faster, not fairer.\nThis session brings founders, investors, and ecosystem leaders into a focused room to examine how funding decisions are made, where bias enters the process, and what it takes to assess companies more accurately.\n\nWHO THIS IS FOR\n• Founders actively preparing to raise or currently in-market\n• Investors and capital allocators actively deploying and reviewing deals\n• Operators directly influencing funding decisions or pipeline development\n\nWHAT YOU LEAVE WITH\nFor founders\nClarity on how you are being evaluated and where you are likely being filtered out before a decision is ever communicated.\nFor funders\nA sharper lens on how decisions are being made today, where standard approaches create blind spots, and how to assess more accurately without lowering rigor.\nABOUT INCLUSIFAI\nInclusifAI is a funding intelligence platform that helps founders get funding-ready and helps investors make better funding decisions.\nWe bring structure to how founders are evaluated and how capital is allocated.\nABOUT TTW\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/b4d5fl1y",
+      "slug": "b4d5fl1y",
+      "title": "What Kills Startups (Every Time)",
+      "description": "Success is overhyped. Failure is patterned—and preventable.\nEveryone teaches how to win. Almost no one studies how startups actually die.\nAnd they don’t die randomly.\nMost failures follow the same patterns—long before the market, product, or team gets blamed. This session breaks down what actually kills startups—and how to avoid it.\nHear from Albert Lin, Managing Partner, and a US venture capital GP, sharing lessons from the trenches on what separates companies that survive from those that don’t.\n🎯 What you’ll walk away with\nThe most common (and preventable) startup failure patterns\nHow capital structure quietly determines outcomes\nWhere governance breaks—and how to fix it early\nWhat experienced investors look for beyond upside\nIf you’re building or investing in a startup, this is the part no one teaches—and the part that matters most when things go wrong.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/x3101f26",
+      "slug": "x3101f26",
+      "title": "Toronto Tech Week 2026: Venture Financing & Term Sheets Masterclass",
+      "description": "Join Startup Grind Toronto and Goodmans LLP during Toronto Tech Week 2026 for a focused discussion on the components of a venture financing term sheet, from a company, investor and legal perspective.\nKathleen Chan (Founder and CEO at Calico AI) and Jonah Midanik (Managing Partner at Forum Ventures) will join Goodmans Partner, Danielle Levesque, to discuss their own experiences of raising capital as a founder, investor, and lawyer to growing technology companies.\n*** This session is curated specifically for Series Seed+ founders and active venture investors looking to navigate their next funding round.\n🎟️ Registration is FREE, but spots are limited.\nPlease register via the official Startup Grind event page:\nhttps://www.startupgrind.com/events/details/startup-grind-toronto-presents-breakfast-masterclass-goodmans-llp-venture-financing-and-term-sheets/\n❗ Important: Your spot is only confirmed once you complete registration through the official Startup Grind website.\nThis event is part of Toronto Tech Week 2026 - a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.\nWe’re honoured to host this session at Goodmans LLP, one of Canada’s leading law firms supporting the innovation ecosystem.\nExpect practical insights, meaningful connections, and real conversations with people actively shaping venture deals.\nWe look forward to welcoming you! ⭐️"
+    },
+    {
+      "url": "https://luma.com/MaRSTTW-HypeVSReality",
+      "slug": "MaRSTTW-HypeVSReality",
+      "title": "Hype versus reality: Valuation in the age of AI",
+      "description": "The investment decisions VCs make today are influencing the technologies of tomorrow. But how are investors assessing early-stage AI companies and their solutions? Hear from several seasoned AI investors as they share their decision-making strategies and how AI is changing the concept of risk in the venture capital space.\n\nAgenda\n9:00 a.m. - Registration\n9:15 a.m. - Opening remarks\n9:20 a.m. - Panel discussion\n10:00 a.m. - Networking\n\nSpeakers:\nBrandon Zhao, Partner, Two Small Fish Ventures\nParinaz Sobhani, Head of AI, Sagard Holdings\nRobbie Marks, Director of Investments, MaRS IAF\nJeanne Lam, SVP Growth & Global Marketing, Propel Holdings (moderator)\n\nAttend MaRS Mornings during Toronto Tech Week for networking and insights from tech and innovation leaders. Whether you are scaling a startup, managing a fund or seeking new opportunities this is your \"daily stand-up\" with the innovation community.\nAttendees include:\nFounders\nInvestors\nPolicy-makers\nCorporate partners\nTech media\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    }
+  ]
+}

@@ -15,7 +15,7 @@
   ],
   "personalWebsites": [
     {
-      "typeDisplayName": "Blog",
+      "typeDisplayName": "Personal",
       "label": "Dr. Sonia Kang's Blog",
       "url": "https://www.sonia-kang.com/"
     },
@@ -32,12 +32,12 @@
     {
       "typeDisplayName": "Other",
       "label": "View CV",
-      "url": "https://apps.rotman.utoronto.ca/rDrive/?CVkangsoni"
+      "url": "https://www.sonia-kang.com/pdfs/Sonia Kang CV Sept 21 2026.pdf"
     }
   ],
   "tabSummaryAbout": {
-    "value": "Sonia Kang is an Associate Professor of Organizational Behaviour and Human Resource Management in the Department of Management at the University of Toronto Mississauga, and holds a cross-appointment to the Organizational Behaviour and HR Management area at Rotman. Her research explores the challenges and opportunities of diversity, including strategies for mitigating the far-reaching effects of stigma and harnessing the power of diversity for society and organizations alike. Sonia’s research has been published in journals including the Journal of Personality and Social Psychology, Psychological Science, Administrative Science Quarterly, and the Journal of Experimental Social Psychology, and has been featured in media outlets such as The Globe and Mail and The Atlantic.<br /><br />Media availability: TV, Radio, Print/Online",
-    "htmlStripped": "Sonia Kang is an Associate Professor of Organizational Behaviour and Human Resource Management in the Department of Management at the University of Toronto Mississauga, and holds a cross-appointment to the Organizational Behaviour and HR Management area at Rotman. Her research explores the challenges and opportunities of diversity, including strategies for mitigating the far-reaching effects of stigma and harnessing the power of diversity for society and organizations alike. Sonia’s research has been published in journals including the Journal of Personality and Social Psychology, Psychological Science, Administrative Science Quarterly, and the Journal of Experimental Social Psychology, and has been featured in media outlets such as The Globe and Mail and The Atlantic.Media availability: TV, Radio, Print/Online"
+    "value": "<p>Dr. Sonia Kang holds the Canada Research Chair in Identity, Diversity, and Inclusion, and is a Professor of Organizational Behaviour and Human Resource Management at the University of Toronto, where she is also Academic Director at the Rotman School of Management's Institute for Gender and the Economy (GATE). Sonia earned a PhD in Social Psychology from the University of Toronto and completed a SSHRC Post-Doctoral Fellowship at Northwestern University. She was the host of the popular podcast, For the Love of Work, a playbook for the modern employee experience, and currently co-hosts GATE's podcast series, Busted, which teams up with leading experts to bust prominent myths about gender and the economy. You can find them both anywhere you usually get your podcasts.<br /><br />Media availability: TV, Radio, Print/Online</p>",
+    "htmlStripped": "Dr. Sonia Kang holds the Canada Research Chair in Identity, Diversity, and Inclusion, and is a Professor of Organizational Behaviour and Human Resource Management at the University of Toronto, where she is also Academic Director at the Rotman School of Management's Institute for Gender and the Economy (GATE). Sonia earned a PhD in Social Psychology from the University of Toronto and completed a SSHRC Post-Doctoral Fellowship at Northwestern University. She was the host of the popular podcast, For the Love of Work, a playbook for the modern employee experience, and currently co-hosts GATE's podcast series, Busted, which teams up with leading experts to bust prominent myths about gender and the economy. You can find them both anywhere you usually get your podcasts.Media availability: TV, Radio, Print/Online"
   },
   "customFilterThree": [
     "Media enquiries"
@@ -58,7 +58,7 @@
         "organisation": "University of Alberta",
         "country": "Canada"
       },
-      "name": "B.Sc"
+      "name": "B.Sc. (Honours)"
     },
     {
       "endDate": {
@@ -77,39 +77,37 @@
         "country": "Canada"
       },
       "name": "M.A"
-    }
-  ],
-  "phoneNumbers": [
+    },
     {
-      "typeDisplayName": "Work",
-      "number": "905-569-4712"
+      "endDate": {
+        "year": 2010,
+        "dateTime": "2010-01-01T00:00:00-06:00"
+      },
+      "startDate": {
+        "year": 2006,
+        "dateTime": "2006-01-01T00:00:00-06:00"
+      },
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Canada",
+        "organisation": "University of Toronto",
+        "country": "Canada"
+      },
+      "name": "PhD"
     }
   ],
   "academicAppointments": [
     {
       "institution": {
         "countryCode": "CA",
-        "singleLineFormat": "Institute of gender and economy, Canada",
-        "organisation": "Institute of gender and economy",
+        "singleLineFormat": "Institute for Gender and the Economy, Canada",
+        "organisation": "Institute for Gender and the Economy",
         "country": "Canada"
       },
-      "position": "Faculty Research Fellow",
+      "position": "Academic Director",
       "startDate": {
-        "year": 2016,
-        "dateTime": "2016-01-01T00:00:00-06:00"
-      }
-    },
-    {
-      "institution": {
-        "countryCode": "CA",
-        "singleLineFormat": "BEAR - Behavioural Economics in Action at Rotman, Canada",
-        "organisation": "BEAR - Behavioural Economics in Action at Rotman",
-        "country": "Canada"
-      },
-      "position": "Chief Scientist",
-      "startDate": {
-        "year": 2016,
-        "dateTime": "2016-01-01T00:00:00-06:00"
+        "year": 2023,
+        "dateTime": "2023-01-01T00:00:00-06:00"
       }
     },
     {
@@ -120,10 +118,23 @@
         "city": "Toronto",
         "country": "Canada"
       },
-      "position": "Assistant Professor",
+      "position": "Professor of Organizational Behaviour and Human Resource Management",
       "startDate": {
-        "year": 2011,
-        "dateTime": "2011-01-01T00:00:00-06:00"
+        "year": 2023,
+        "dateTime": "2023-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Canada",
+        "organisation": "University of Toronto",
+        "country": "Canada"
+      },
+      "position": "Canada Research Chair in Identity, Diversity, and Inclusion",
+      "startDate": {
+        "year": 2020,
+        "dateTime": "2020-01-01T00:00:00-06:00"
       }
     }
   ],
@@ -139,23 +150,25 @@
   "firstNameLastName": "Sonia Kang",
   "equipmentLinkTypes": [],
   "objectId": 3195,
-  "updatedWhen": "2026-11-07T09:49:31.6815577-06:00",
+  "updatedWhen": "2026-12-02T10:33:53.5210211-06:00",
   "customFilterFour": [
     "Data Sciences Institute (DSI)"
   ],
   "tabSummaryGrants": {
-    "value": "* Identity<br />* Diversity<br />* Inclusion<br />* Organizational Behavior<br />* Social Psychology<br /><br />Sonia’s research explores the challenges and opportunities of identity, diversity, and inclusion. She takes a novel approach by harnessing the power of behavioral insights and organizational design to disrupt systems, processes, and structures that block the path toward diversity and inclusion for individuals, organizations, and society.<br /><br />Some recent themes investigated in her research include diversity and inclusion in STEM and medicine; using choice architecture to eliminate the gender gap in competition; disclosure of designated group status under the Canadian Employment Equity Act; the effects of high and low power on performance; the interpretation of equality rights under the Canadian Constitution; the effectiveness of pro-diversity statements; and the decision to reveal or conceal race and gender cues when navigating the labour market. Sonia’s research on “resume whitening” won two best paper awards and was recently ranked #3 on Financial Times’ global top 100 list of “business school research with social impact” (!).<br /><br />Sonia’s research has been published widely in top-tier academic journals including Proceedings of the National Academy of Sciences, Administrative Science Quarterly, Academy of Management Journal, The Lancet, the Journal of Personality and Social Psychology, Psychological Science, and Annual Review of Psychology, and is frequently featured in media outlets such as The Harvard Business Review, The Financial Times, Forbes, The Globe and Mail, The Guardian, The Atlantic, and on CBC Radio. As well, Sonia is the host of the popular podcast, For the Love of Work, in which she explores important organizational issues through the lens of the employee experience. Sonia was recently named as one of 50 “Changemakers” in Canada by Report on Business Magazine.",
-    "htmlStripped": "* Identity* Diversity* Inclusion* Organizational Behavior* Social PsychologySonia’s research explores the challenges and opportunities of identity, diversity, and inclusion. She takes a novel approach by harnessing the power of behavioral insights and organizational design to disrupt systems, processes, and structures that block the path toward diversity and inclusion for individuals, organizations, and society.Some recent themes investigated in her research include diversity and inclusion in STEM and medicine; using choice architecture to eliminate the gender gap in competition; disclosure of designated group status under the Canadian Employment Equity Act; the effects of high and low power on performance; the interpretation of equality rights under the Canadian Constitution; the effectiveness of pro-diversity statements; and the decision to reveal or conceal race and gender cues when navigating the labour market. Sonia’s research on “resume whitening” won two best paper awards and was recently ranked #3 on Financial Times’ global top 100 list of “business school research with social impact” (!).Sonia’s research has been published widely in top-tier academic journals including Proceedings of the National Academy of Sciences, Administrative Science Quarterly, Academy of Management Journal, The Lancet, the Journal of Personality and Social Psychology, Psychological Science, and Annual Review of Psychology, and is frequently featured in media outlets such as The Harvard Business Review, The Financial Times, Forbes, The Globe and Mail, The Guardian, The Atlantic, and on CBC Radio. As well, Sonia is the host of the popular podcast, For the Love of Work, in which she explores important organizational issues through the lens of the employee experience. Sonia was recently named as one of 50 “Changemakers” in Canada by Report on Business Magazine."
+    "value": "<p>* Identity<br />* Diversity<br />* Inclusion<br />* Organizational Behavior<br />* Social Psychology<br /><br /></p>\n<p><strong>Sonia's research explores the challenges and opportunities of identity, diversity, and inclusion. She takes a novel approach by harnessing the power of behavioral insights and organizational design to disrupt systems, processes, and structures that block the path toward diversity and inclusion for individuals, organizations, and society.<br /><br /></strong></p>\n<p>Some recent themes investigated in her research include diversity and inclusion in STEM and medicine; using choice architecture to eliminate the gender gap in competition; disclosure of designated group status under the Canadian Employment Equity Act; the effects of high and low power on performance; the interpretation of equality rights under the Canadian Constitution; the effectiveness of pro-diversity statements; and the decision to reveal or conceal race and gender cues when navigating the labor market. Sonia's research on \"resume whitening\" won two best paper awards and was recently ranked #3 on Financial Times' global top 100 list of \"business school research with social impact.\"</p>\n<p>Sonia's research has been published widely in top-tier academic journals including Administrative Science Quarterly, Academy of Management Journal, The Lancet, the Journal of Personality and Social Psychology, Psychological Science, and Annual Review of Psychology, and is frequently featured in media outlets such as The Harvard Business Review, The Financial Times, Forbes, The Globe and Mail, The Guardian, The Atlantic, and on CBC Radio.<br /><br /></p>\n<p>Sonia is a sought-after speaker, consultant, and expert commentator with a unique ability to translate complex research findings into actionable and impactful insights. She is the host of For the Love of Work, a podcast that explores practical solutions to today's workplace challenges, touching on important and timely topics including resilience, values, diversity and inclusion, and psychological safety. Sonia was recently honored for her work with a 2021 Report on Business Changemakers Award.</p>",
+    "htmlStripped": "* Identity* Diversity* Inclusion* Organizational Behavior* Social Psychology\nSonia's research explores the challenges and opportunities of identity, diversity, and inclusion. She takes a novel approach by harnessing the power of behavioral insights and organizational design to disrupt systems, processes, and structures that block the path toward diversity and inclusion for individuals, organizations, and society.\nSome recent themes investigated in her research include diversity and inclusion in STEM and medicine; using choice architecture to eliminate the gender gap in competition; disclosure of designated group status under the Canadian Employment Equity Act; the effects of high and low power on performance; the interpretation of equality rights under the Canadian Constitution; the effectiveness of pro-diversity statements; and the decision to reveal or conceal race and gender cues when navigating the labor market. Sonia's research on \"resume whitening\" won two best paper awards and was recently ranked #3 on Financial Times' global top 100 list of \"business school research with social impact.\"\nSonia's research has been published widely in top-tier academic journals including Administrative Science Quarterly, Academy of Management Journal, The Lancet, the Journal of Personality and Social Psychology, Psychological Science, and Annual Review of Psychology, and is frequently featured in media outlets such as The Harvard Business Review, The Financial Times, Forbes, The Globe and Mail, The Guardian, The Atlantic, and on CBC Radio.\nSonia is a sought-after speaker, consultant, and expert commentator with a unique ability to translate complex research findings into actionable and impactful insights. She is the host of For the Love of Work, a podcast that explores practical solutions to today's workplace challenges, touching on important and timely topics including resilience, values, diversity and inclusion, and psychological safety. Sonia was recently honored for her work with a 2021 Report on Business Changemakers Award."
   },
   "elementsUserProfileUrl": "https://utoronto.elements.symplectic.org/userprofile.html?uid=3195",
   "hasThumbnail": true,
   "discoveryUrlId": "3195-sonia-kang",
   "initials": "S",
   "customFilterTwo": [
-    "Aging process",
-    "Business, commercial and corporate law",
-    "Gender psychology",
-    "Race and ethnic relations"
+    "Organizational behaviour",
+    "Social psychology",
+    "Human resources management",
+    "Gender studies",
+    "Social cognition",
+    "Judgement and decision making"
   ],
   "positions": [
     {
@@ -180,78 +193,54 @@
     "projects": false,
     "groups": false
   },
-  "tags": {
-    "explicit": [
-      {
-        "value": "Aging process"
-      },
-      {
-        "value": "Business, commercial and corporate law"
-      },
-      {
-        "value": "Gender psychology"
-      },
-      {
-        "value": "Race and ethnic relations"
-      }
-    ],
-    "implicit": [
-      "Aging process",
-      "Business, commercial and corporate law",
-      "Gender psychology",
-      "Race and ethnic relations"
-    ]
-  },
+  "tags": [
+    "Organizational Behavior",
+    "Social Psychology",
+    "Diversity and Inclusion",
+    "Human Resource Management",
+    "Gender Studies",
+    "Social Cognition",
+    "Judgment and Decision Making",
+    "Bias and Discrimination"
+  ],
   "labels": [
     {
       "schemeDisplayName": "Availability",
       "value": "Media enquiries"
     },
     {
-      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
-      "value": "Aging process"
-    },
-    {
-      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
-      "value": "Business, commercial and corporate law"
-    },
-    {
-      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
-      "value": "Gender psychology"
-    },
-    {
-      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
-      "value": "Race and ethnic relations"
-    },
-    {
       "schemeDisplayName": "Institutional Strategic Initiatives",
       "value": "Data Sciences Institute (DSI)"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Organizational behaviour"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Social psychology"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Human resources management"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Gender studies"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Social cognition"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Judgement and decision making"
     }
   ],
   "firstName": "Sonia",
-  "postgraduateTraining": [
-    {
-      "endDate": {
-        "year": 2010,
-        "dateTime": "2010-01-01T00:00:00-06:00"
-      },
-      "institution": {
-        "countryCode": "CA",
-        "singleLineFormat": "University of Toronto, Toronto, Canada",
-        "organisation": "University of Toronto",
-        "city": "Toronto",
-        "country": "Canada"
-      },
-      "startDate": {
-        "year": 2006,
-        "dateTime": "2006-01-01T00:00:00-06:00"
-      },
-      "title": "PhD"
-    }
-  ],
   "tabSummaryTeachingActivities": {
-    "value": "Dr. Sonia Kang holds the Canada Research Chair in Identity, Diversity, and Inclusion, and is an Associate Professor of Organizational Behavior and Human Resource Management at the University of Toronto, where she is also a Faculty Research Fellow at the Rotman School of Management’s Institute for Gender and the Economy (GATE) and Chief Scientist, Organizations in the Behavioural Economics in Action Research Centre at Rotman (BEAR). Sonia is also Special Advisor on Anti-Racism &amp; Equity at the University of Toronto Mississauga.",
-    "htmlStripped": "Dr. Sonia Kang holds the Canada Research Chair in Identity, Diversity, and Inclusion, and is an Associate Professor of Organizational Behavior and Human Resource Management at the University of Toronto, where she is also a Faculty Research Fellow at the Rotman School of Management’s Institute for Gender and the Economy (GATE) and Chief Scientist, Organizations in the Behavioural Economics in Action Research Centre at Rotman (BEAR). Sonia is also Special Advisor on Anti-Racism &amp; Equity at the University of Toronto Mississauga."
+    "value": "<p>My teaching helps students connect research on organizational behaviour, human resource management, labour relations, and negotiation to their lives and future careers. I teach undergraduate, master’s, and doctoral students, creating welcoming, inclusive classrooms where students learn through participation, practice, and reflection. My courses combine negotiation simulations, case discussions, current events, guest speakers, and projects that apply research to organizational challenges. In negotiation courses, students practise increasingly complex scenarios, receive detailed feedback, and work through difficult conversations from their own lives. I use brief reflections and ongoing student feedback to adapt my teaching throughout the term. My teaching leadership includes redesigning internship and labour relations courses, expanding the MMI negotiations course, and contributing to program development. Beyond the classroom, I mentor emerging researchers through each stage of the research process. Across these activities, my goal is to develop students’ critical thinking, communication, confidence, intellectual curiosity, and capacity to act with integrity.</p>",
+    "htmlStripped": "My teaching helps students connect research on organizational behaviour, human resource management, labour relations, and negotiation to their lives and future careers. I teach undergraduate, master’s, and doctoral students, creating welcoming, inclusive classrooms where students learn through participation, practice, and reflection. My courses combine negotiation simulations, case discussions, current events, guest speakers, and projects that apply research to organizational challenges. In negotiation courses, students practise increasingly complex scenarios, receive detailed feedback, and work through difficult conversations from their own lives. I use brief reflections and ongoing student feedback to adapt my teaching throughout the term. My teaching leadership includes redesigning internship and labour relations courses, expanding the MMI negotiations course, and contributing to program development. Beyond the classroom, I mentor emerging researchers through each stage of the research process. Across these activities, my goal is to develop students’ critical thinking, communication, confidence, intellectual curiosity, and capacity to act with integrity."
   },
   "groupMemberships": [
     133,
@@ -277,21 +266,7 @@
     }
   ],
   "hasCollaborationData": true,
-  "_rotmanSlug": "-kang-sonia",
-  "_rotmanUrl": "https://www.rotman.utoronto.ca/the-rotman-experience/our-community/people/-kang-sonia/",
-  "thumbnailPath": "data/uoft/rotman/-kang-sonia/-kang-sonia.png",
-  "collaborators": [
-    "Sonia Kang",
-    "Soo Min Toh",
-    "Katherine DeCelles",
-    "Jason Plaks",
-    "Sarah Kaplan",
-    "András Tilcsik",
-    "Jacob Hirsh",
-    "Robert Macgregor",
-    "Alison Chasteen",
-    "Michael Inzlicht"
-  ],
+  "collaborators": [],
   "publications": [
     {
       "abstract": "Ethnic minority populations, such as the Chinese and other racial minority communities, have traditionally been the targets of physical and social harassment. The onset of the Coronavirus (COVID-19) pandemic has reignited the racism, violence, and xenophobia faced by individuals of Chinese descent across North America. As a result, there is now a spotlight on the Chinese immigrant experience and the capacity for these individuals to authentically communicate and present their identities, specifically through the use of self-labels. In a mixed-methods investigation, we assessed the preferred self-labels among a sample of the Chinese population in Canada and sought to uncover the meanings imbued in the labels they use to describe themselves across different contexts. In addition, the relationships between label preferences and measures of ethnic identity and language were examined. Although bicultural labels (e.g., Chinese Canadian, Canadian Chinese, Hong Kong Canadian, etc.) were the most preferred, there was a variety of labels used, suggesting a more complex meaning in the choice of self-labels. Implications for identity and self-categorization are discussed.",
@@ -388,8 +363,75 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-11T00:55:16.9360305-06:00",
-      "title": "One Label Doesn’t Fit All: Self-Labeling Practices Within the Chinese Immigrant Community in Canada"
+      "updatedWhen": "2026-11-30T03:41:39.2299148-06:00",
+      "title": "One Label Doesn’t Fit All: Self-Labeling Practices Within the Chinese Immigrant Community in Canada",
+      "openalex_related": {
+        "seed_id": "https://openalex.org/W4392591733",
+        "most_related": {
+          "id": "https://openalex.org/W4392138005",
+          "doi": "https://doi.org/10.1177/00027642241231317",
+          "title": "Critical Issues Facing Asian Americans and Pacific Islanders in Organizations and Society",
+          "publication_year": 2024,
+          "authors": [
+            "Eddy S. Ng",
+            "Winny Shen",
+            "Alexander Lewis",
+            "Robert Lee Bonner"
+          ],
+          "authors_count": 4,
+          "journal": "American Behavioral Scientist",
+          "volume": "70",
+          "issue": "4",
+          "first_page": "367",
+          "last_page": "381",
+          "oa_url": "https://journals.sagepub.com/doi/pdf/10.1177/00027642241231317",
+          "cited_by_count": 3,
+          "primary_topic": "Asian American and Pacific Histories",
+          "abstract": "The discussion of Asian Americans and Pacific Islanders (AAPIs) in the context of the West is uniquely complex. AAPIs are often held up as “model minorities,” resulting in exclusion from many equity conversations. The lack of attention focusing on the experiences of AAPI communities in organizations and society suggests a need for us to remedy this. In this special issue,…"
+        },
+        "foundational": {
+          "id": "https://openalex.org/W2781284548",
+          "doi": null,
+          "title": "The Presentation of Self in Everyday Life. Harmondsworth (Penguin) 1959.",
+          "publication_year": 1959,
+          "authors": [
+            "Erving Goffman"
+          ],
+          "authors_count": 1,
+          "journal": null,
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null,
+          "oa_url": null,
+          "cited_by_count": 22347,
+          "primary_topic": "Contemporary Sociological Theory and Practice",
+          "abstract": null
+        },
+        "new_in_field": {
+          "id": "https://openalex.org/W4402800994",
+          "doi": "https://doi.org/10.1093/abm/kaae056",
+          "title": "Increases in Psychological Stress Are Associated With Higher Fasting Glucose in US Chinese Immigrants",
+          "publication_year": 2024,
+          "authors": [
+            "Carolyn Y. Fang",
+            "Ajay Dhanwada Rao",
+            "Elizabeth A. Handorf",
+            "Mengying Deng",
+            "Peter Cheung"
+          ],
+          "authors_count": 6,
+          "journal": "Annals of Behavioral Medicine",
+          "volume": "58",
+          "issue": "12",
+          "first_page": "799",
+          "last_page": "808",
+          "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12399042/pdf/nihms-2105802.pdf",
+          "cited_by_count": 184,
+          "primary_topic": "Migration, Health and Trauma",
+          "abstract": "BACKGROUND: The majority of Chinese Americans is foreign-born, and it is well-documented that immigration to the United States (US) leads to increased risk for chronic diseases including type 2 diabetes. Increased disease risk has been attributed to changes in lifestyle behaviors following immigration, but few studies have considered the psychosocial impact of immigration upon biomarkers of disease risk. PURPOSE: To…"
+        }
+      }
     },
     {
       "abstract": "For decades, researchers, leaders and policymakers have worked to develop and implement interventions to increase the organizational representation of historically under-represented and marginalized groups, such as women in STEM and Black students attending prestigious universities. Despite substantial investments of time and resources, progress has stalled — and, worryingly, these efforts are facing growing backlash. In this Review, we examine diversity initiatives and policies grounded in psychological theory, particularly social cognition and person perception. We begin by outlining common organizational diversity strategies, identifying their psychological foundations and assessing their effectiveness. Although these approaches address an essential dimension of under-representation, they have limited effectiveness when applied alone because they primarily target individuals and intrapersonal processes (for example, stereotypes, prejudice and discrimination) while leaving systems that perpetuate inequality intact. We then consider adjacent literatures of choice architecture and judgement and decision-making, which offer complementary tools for advancing diversity by addressing both the systems in which people operate and the processes that shape individual behaviour. When combined with psychologically informed initiatives, these approaches offer a promising and sustainable path towards meaningful progress in organizational diversity.",
@@ -474,8 +516,68 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T03:44:17.9648359-06:00",
-      "title": "Bridging individual-level and system-level approaches to advance psychology-based diversity initiatives"
+      "updatedWhen": "2026-11-28T03:57:46.4536313-06:00",
+      "title": "Bridging individual-level and system-level approaches to advance psychology-based diversity initiatives",
+      "openalex_related": {
+        "seed_id": "https://openalex.org/W4414750058",
+        "most_related": {
+          "id": "https://openalex.org/W4416408934",
+          "doi": "https://doi.org/10.1016/j.riob.2025.100228",
+          "title": "A theory of stereotype negotiation",
+          "publication_year": 2025,
+          "authors": [
+            "Cydney H. Dupree"
+          ],
+          "authors_count": 1,
+          "journal": "Research in Organizational Behavior",
+          "volume": "45",
+          "issue": null,
+          "first_page": "100228",
+          "last_page": "100228",
+          "oa_url": "https://doi.org/10.1016/j.riob.2025.100228",
+          "cited_by_count": 4,
+          "primary_topic": "Social and Intergroup Psychology",
+          "abstract": "Inequality is pervasive, challenging people and organizations. Yet we lack a clear picture of how people navigate inequality in everyday social and organizational life. I propose a theory of stereotype negotiation—whereby people use voice (linguistic expression), body (nonverbal expression), and culture (expressed preferences) to counter stereotypes applied to their own social identity group and comply with stereotypes applied to their…"
+        },
+        "foundational": {
+          "id": "https://openalex.org/W1982210139",
+          "doi": "https://doi.org/10.1037/0003-066x.37.2.122",
+          "title": "Self-efficacy mechanism in human agency.",
+          "publication_year": 1982,
+          "authors": [
+            "Albert Bandura"
+          ],
+          "authors_count": 1,
+          "journal": "American Psychologist",
+          "volume": "37",
+          "issue": "2",
+          "first_page": "122",
+          "last_page": "147",
+          "oa_url": null,
+          "cited_by_count": 23693,
+          "primary_topic": "Education, Achievement, and Giftedness",
+          "abstract": "This article addresses the centrality of the self-efficacy mechanism in human agency. Self-percepts of efficacy influence thought patterns, actions, and emotional arousal. In causal tests the higher the level of induced self-efficacy, the higher the performance accomplishments and the lower the emotional arousal. Different lines of research are reviewed, showing that the self-efficacy mechanism may have wide explanatory power. Perceived…"
+        },
+        "new_in_field": {
+          "id": "https://openalex.org/W4392159830",
+          "doi": "https://doi.org/10.4324/9781032633275-4",
+          "title": "Principles of Categorization",
+          "publication_year": 2024,
+          "authors": [
+            "Eleanor H. Rosch"
+          ],
+          "authors_count": 1,
+          "journal": "Routledge eBooks",
+          "volume": null,
+          "issue": null,
+          "first_page": "27",
+          "last_page": "48",
+          "oa_url": "https://escholarship.org/content/qt0sz9c8qh/qt0sz9c8qh.pdf",
+          "cited_by_count": 3374,
+          "primary_topic": "Categorization, perception, and language",
+          "abstract": null
+        }
+      }
     },
     {
       "abstract": "Job advertisements for jobs in male-dominated fields tend to contain more masculine language, and a commonly proposed intervention to increase gender diversity in applicant pools is to remove this language. In our research, we offer predictions about the broader impact of such interventions on individuals who may not \"fit\" with traditional masculine identity. Across four multimethod studies (<i>N</i> = 37,920) spanning both field and lab settings, we demonstrate that a gender debiasing intervention that replaces masculine language in job postings with synonymous gender-neutral language increases application rates among women and men whose self-identities are less aligned with masculinity. Our research highlights that conceptualizing identity incongruence along a continuum can help explain when and why gender diversity initiatives foster the inclusion of a broader group of individuals than initially anticipated.",
@@ -594,8 +696,75 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-11T13:14:39.9762009-06:00",
-      "title": "Debiasing job ads by replacing masculine language increases gender diversity of applicant pools"
+      "updatedWhen": "2026-11-28T03:52:49.5572098-06:00",
+      "title": "Debiasing job ads by replacing masculine language increases gender diversity of applicant pools",
+      "openalex_related": {
+        "seed_id": "https://openalex.org/W4407305297",
+        "most_related": {
+          "id": "https://openalex.org/W4375816910",
+          "doi": "https://doi.org/10.2139/ssrn.4422726",
+          "title": "Does Mandating Women on Corporate Boards Backfire?",
+          "publication_year": 2023,
+          "authors": [
+            "Bo Bian",
+            "Jingjing Li",
+            "Kai Li"
+          ],
+          "authors_count": 3,
+          "journal": "SSRN Electronic Journal",
+          "volume": null,
+          "issue": null,
+          "first_page": null,
+          "last_page": null,
+          "oa_url": "https://doi.org/10.2139/ssrn.4422726",
+          "cited_by_count": 18,
+          "primary_topic": "Gender Diversity and Inequality",
+          "abstract": null
+        },
+        "foundational": {
+          "id": "https://openalex.org/W2081155210",
+          "doi": "https://doi.org/10.1037/0033-2909.117.3.497",
+          "title": "The need to belong: Desire for interpersonal attachments as a fundamental human motivation.",
+          "publication_year": 1995,
+          "authors": [
+            "Roy Frederick Baumeister",
+            "Mark R. Leary"
+          ],
+          "authors_count": 2,
+          "journal": "Psychological Bulletin",
+          "volume": "117",
+          "issue": "3",
+          "first_page": "497",
+          "last_page": "529",
+          "oa_url": null,
+          "cited_by_count": 31302,
+          "primary_topic": "Attachment and Relationship Dynamics",
+          "abstract": "A hypothesized need to form and maintain strong, stable interpersonal relationships is evaluated in light of the empirical literature. The need is for frequent, nonaversive interactions within an ongoing relational bond. Consistent with the belongingness hypothesis, people form social attachments readily under most conditions and resist the dissolution of existing bonds. Belongingness appears to have multiple and strong effects on…"
+        },
+        "new_in_field": {
+          "id": "https://openalex.org/W4391823781",
+          "doi": "https://doi.org/10.1038/s41586-024-07068-x",
+          "title": "Online images amplify gender bias",
+          "publication_year": 2024,
+          "authors": [
+            "Douglas Guilbeault",
+            "Solène Delecourt",
+            "Tasker Hull",
+            "Bhargav Srinivasa Desikan",
+            "Mark Chu"
+          ],
+          "authors_count": 6,
+          "journal": "Nature",
+          "volume": "626",
+          "issue": "8001",
+          "first_page": "1049",
+          "last_page": "1055",
+          "oa_url": "https://www.nature.com/articles/s41586-024-07068-x.pdf",
+          "cited_by_count": 125,
+          "primary_topic": "Media, Gender, and Advertising",
+          "abstract": "Each year, people spend less time reading and more time viewing images1, which are proliferating online2-4. Images from platforms such as Google and Wikipedia are downloaded by millions every day2,5,6, and millions more are interacting through social media, such as Instagram and TikTok, that primarily consist of exchanging visual content. In parallel, news agencies and digital advertisers are increasingly capturing…"
+        }
+      }
     },
     {
       "abstract": "Meaningful and long-lasting progress in equity, diversity, and inclusion (EDI) continue to elude academics, practitioners, and policymakers. Extending Chater & Loewenstein's arguments to the EDI space, we argue that, despite conventional focus on individual-level solutions (i-frame), increasing EDI also requires a systemic focus (s-frame). We thus call for the design, testing, and implementation of multipronged s-frame interventions.",
@@ -702,7 +871,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T03:29:04.8457889-06:00",
+      "updatedWhen": "2026-11-30T02:39:44.5902626-06:00",
       "title": "Moving from i-frame to s-frame focus in equity, diversity, and inclusion research, practice, and policy"
     },
     {
@@ -785,11 +954,11 @@
         },
         {
           "schemeDisplayName": "Research, Condition and Disease Categorization",
-          "value": "Behavioral and Social Science"
+          "value": "Clinical Research"
         },
         {
           "schemeDisplayName": "Research, Condition and Disease Categorization",
-          "value": "Clinical Research"
+          "value": "Basic Behavioral and Social Science"
         },
         {
           "schemeDisplayName": "Research, Condition and Disease Categorization",
@@ -797,7 +966,7 @@
         },
         {
           "schemeDisplayName": "Research, Condition and Disease Categorization",
-          "value": "Basic Behavioral and Social Science"
+          "value": "Behavioral and Social Science"
         },
         {
           "schemeDisplayName": "UN Sustainable Development Goals",
@@ -852,7 +1021,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-10T00:42:10.9257340-06:00",
+      "updatedWhen": "2026-11-28T03:27:20.5544584-06:00",
       "title": "Understanding the Leaders of Tomorrow: The Need to Study Leadership in Adolescence"
     },
     {
@@ -1042,7 +1211,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T03:18:53.8188404-06:00",
+      "updatedWhen": "2026-12-01T11:38:07.6296439-06:00",
       "title": "Blood-declustering excretable metal clusters assembled in DNA matrix"
     },
     {
@@ -1159,7 +1328,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T03:16:42.9435853-06:00",
+      "updatedWhen": "2026-11-28T03:23:12.6586603-06:00",
       "title": "We need to make sure telecommuting does not exacerbate gender disparity"
     },
     {
@@ -1307,7 +1476,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-09T05:48:07.6945003-06:00",
+      "updatedWhen": "2026-11-28T03:14:50.9119544-06:00",
       "title": "Opt-out choice framing attenuates gender differences in the decision to compete in the laboratory and in the field"
     },
     {
@@ -1425,7 +1594,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-09T09:26:24.0869734-06:00",
+      "updatedWhen": "2026-11-28T03:04:50.7611657-06:00",
       "title": "Covering in cover letters: Gender and self-presentation in job applications"
     },
     {
@@ -1468,7 +1637,7 @@
         ]
       },
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T03:46:57.6501249-06:00",
+      "updatedWhen": "2026-11-28T04:01:05.7235875-06:00",
       "title": "IDENTITY, DIVERSITY, AND INCLUSION: My Personal and Academic Path"
     },
     {
@@ -1626,7 +1795,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:00.5221798-06:00",
+      "updatedWhen": "2026-11-30T18:46:02.8669862-06:00",
       "title": "Stereotypes at work: Occupational stereotypes predict race and gender segregation in the workforce"
     },
     {
@@ -1788,7 +1957,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:00.5221798-06:00",
+      "updatedWhen": "2026-11-28T02:03:25.4601375-06:00",
       "title": "Working toward gender diversity and inclusion in medicine: myths and solutions"
     },
     {
@@ -1836,7 +2005,7 @@
         ]
       },
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-11T13:11:36.0812869-06:00",
+      "updatedWhen": "2026-11-28T03:07:59.5367034-06:00",
       "title": "Covering in cover letters: Gender and self-presentation in job applications"
     },
     {
@@ -1982,7 +2151,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:00.5221798-06:00",
+      "updatedWhen": "2026-11-28T02:03:25.4601375-06:00",
       "title": "From ignorance to intolerance: Perceived intentionality of racial discrimination shapes preferences for colorblindness versus multiculturalism"
     },
     {
@@ -2159,7 +2328,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:00.5221798-06:00",
+      "updatedWhen": "2026-11-30T18:45:01.7588819-06:00",
       "title": "Whitened Résumés: Race and Self-Presentation in the Labor Market"
     },
     {
@@ -2336,7 +2505,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:00.5221798-06:00",
+      "updatedWhen": "2026-11-30T18:45:01.7588819-06:00",
       "title": "Mechanisms of Identity Conflict: Uncertainty, Anxiety, and the Behavioral Inhibition System"
     },
     {
@@ -2499,7 +2668,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:00.5221798-06:00",
+      "updatedWhen": "2026-11-28T02:03:25.4601375-06:00",
       "title": "Power Affects Performance When the Pressure Is On: Evidence for Low-Power Threat and High-Power Lift"
     },
     {
@@ -2555,8 +2724,8 @@
       "discoveryUrlId": "66210",
       "linkedObjectIds": {
         "users": [
-          14520,
-          3195
+          3195,
+          14520
         ]
       },
       "labels": [
@@ -2644,7 +2813,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:00.5221798-06:00",
+      "updatedWhen": "2026-11-30T18:45:00.8597977-06:00",
       "title": "Folk beliefs about genetic variation predict avoidance of biracial individuals"
     },
     {
@@ -2791,7 +2960,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:00.5221798-06:00",
+      "updatedWhen": "2026-11-30T18:45:01.7588819-06:00",
       "title": "Multiple identities in social perception and interaction: Challenges and opportunities"
     },
     {
@@ -3040,7 +3209,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:00.5221798-06:00",
+      "updatedWhen": "2026-11-28T02:03:28.0361275-06:00",
       "title": "Comparing young and older adults' perceptions of conflicting stereotypes and multiply-categorizable individuals"
     },
     {
@@ -3142,7 +3311,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:00.5221798-06:00",
+      "updatedWhen": "2026-11-28T02:03:25.4757602-06:00",
       "title": "Stereotype threat spillover: Why stereotype threat is more useful for organizations than it seems"
     },
     {
@@ -3348,7 +3517,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:00.5378002-06:00",
+      "updatedWhen": "2026-11-28T02:03:28.0361275-06:00",
       "title": "Stigma Building Blocks: How Instruction and Experience Teach Children About Rejection by Outgroups"
     },
     {
@@ -3401,12 +3570,12 @@
       "discoveryUrlId": "66211",
       "linkedObjectIds": {
         "users": [
-          20243,
-          3195
+          3195,
+          20243
         ]
       },
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:00.5221798-06:00",
+      "updatedWhen": "2026-11-28T02:03:25.4757602-06:00",
       "title": "Aging and Stereotype Threat: Development, Process, and Interventions"
     },
     {
@@ -3557,7 +3726,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:00.5378002-06:00",
+      "updatedWhen": "2026-11-30T18:46:02.8827379-06:00",
       "title": "Personalized Persuasion: Tailoring Persuasive Appeals to Recipients' Personality Traits"
     },
     {
@@ -3610,7 +3779,7 @@
         ]
       },
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:00.5378002-06:00",
+      "updatedWhen": "2026-11-28T02:03:28.0361275-06:00",
       "title": "Social categorization and the perception of social groups"
     },
     {
@@ -3746,7 +3915,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:00.5378002-06:00",
+      "updatedWhen": "2026-11-28T02:03:28.0361275-06:00",
       "title": "Lingering Effects: Stereotype Threat Hurts More than You Think"
     },
     {
@@ -3922,7 +4091,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:01.4901488-06:00",
+      "updatedWhen": "2026-11-28T02:03:28.0517414-06:00",
       "title": "Facing social identity change: Interactive effects of current and projected collective identification on expectations regarding future self-esteem and psychological well-being"
     },
     {
@@ -4073,7 +4242,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:01.4745283-06:00",
+      "updatedWhen": "2026-11-28T02:03:28.0517414-06:00",
       "title": "Social Neuroscience and Public Policy on Intergroup Relations: A Hegelian Analysis"
     },
     {
@@ -4311,7 +4480,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:01.4901488-06:00",
+      "updatedWhen": "2026-11-30T18:45:00.8597977-06:00",
       "title": "Stereotype threat spillover: how coping with threats to social identity affects aggression, eating, decision making, and attention."
     },
     {
@@ -4463,7 +4632,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:01.4901488-06:00",
+      "updatedWhen": "2026-11-28T02:03:28.0517414-06:00",
       "title": "Your mistakes are mine: Self-other overlap predicts neural response to observed errors"
     },
     {
@@ -4516,8 +4685,8 @@
       "discoveryUrlId": "66219",
       "linkedObjectIds": {
         "users": [
-          20243,
-          3195
+          3195,
+          20243
         ]
       },
       "labels": [
@@ -4584,7 +4753,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:00.5378002-06:00",
+      "updatedWhen": "2026-11-28T02:03:28.0517414-06:00",
       "title": "Beyond the double-jeopardy hypothesis: Assessing emotion on the faces of multiply-categorizable targets of prejudice"
     },
     {
@@ -4637,8 +4806,8 @@
       "discoveryUrlId": "66218",
       "linkedObjectIds": {
         "users": [
-          20243,
-          3195
+          3195,
+          20243
         ]
       },
       "labels": [
@@ -4795,7 +4964,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:00.5378002-06:00",
+      "updatedWhen": "2026-11-28T02:03:28.0361275-06:00",
       "title": "The development and validation of the age-based rejection sensitivity questionnaire"
     },
     {
@@ -4989,7 +5158,7 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:01.4901488-06:00",
+      "updatedWhen": "2026-11-30T18:45:00.8597977-06:00",
       "title": "The moderating role of age-group identification and perceived threat on stereotype threat among older adults"
     },
     {
@@ -5078,11 +5247,11 @@
         },
         {
           "schemeDisplayName": "UK Health Research Classification System Health Category",
-          "value": "Neurological"
+          "value": "Mental health"
         },
         {
           "schemeDisplayName": "UK Health Research Classification System Health Category",
-          "value": "Mental health"
+          "value": "Neurological"
         },
         {
           "value": "Social Sciences"
@@ -5165,436 +5334,40 @@
         }
       ],
       "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T02:03:01.4901488-06:00",
+      "updatedWhen": "2026-11-28T02:03:28.0517414-06:00",
       "title": "The neuroscience of stigma and stereotype threat"
     }
   ],
-  "grants": [
+  "related_ttw_events": [
     {
-      "funderName": "Alberta Innovates-Health Solutions (University of Alberta)",
-      "objectTypeDisplayName": "Sponsored Research Agreement",
-      "objectTypeSortIndex": 1,
-      "date1": {
-        "year": 2024,
-        "month": 10,
-        "day": 1,
-        "dateTime": "2024-10-01T00:00:00-05:00"
-      },
-      "date2": {
-        "year": 2026,
-        "month": 3,
-        "day": 31,
-        "dateTime": "2026-03-31T00:00:00-05:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 1703275,
-      "discoveryId": "1703275",
-      "discoveryUrlId": "1703275",
-      "linkedObjectIds": {
-        "users": [
-          3195
-        ]
-      },
-      "labels": [
-        {
-          "value": "2SLGBTQIA+"
-        },
-        {
-          "value": "entrepreneurship"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T04:02:11.6126283-06:00",
-      "title": "2SLGBTQI+ Entrepreneurship Knowledge Hub"
+      "url": "https://luma.com/clnick63",
+      "slug": "clnick63",
+      "title": "Unscripted: How Bias Shapes Investor Decisions — and How We Change It (Panel discussion)",
+      "description": "Women and Gender-Diverse founders are asked different questions — and it costs them millions in lost investment.\nJoin the Canadian Women's Chamber of Commerce for an unfiltered and deeply needed conversation during Toronto Tech Week as we bring together investors, founders, and ecosystem leaders to examine one of the most persistent barriers in entrepreneurship: bias in investment decision‑making.\nDespite the innovation, resilience, and economic impact of women and gender‑diverse founders, funding gaps remain staggering. This panel goes beyond the statistics to explore the real dynamics at play — the assumptions, narratives, and unconscious biases that shape who gets funded, who gets overlooked, and what we can collectively do to change the system.\nUnscripted means exactly that: an honest, unapologetic dialogue about the structural and cultural forces that influence investor behaviour. Our panelists will share their lived experiences navigating the investment landscape, from pitching to gatekeepers to challenging outdated norms about what a “successful entrepreneur” looks like. Investors will also speak candidly about the pressures, blind spots, and decision‑making patterns that shape their choices — and how the industry can evolve toward more equitable, evidence‑based practices.\nTogether, we’ll explore:\nHow bias shows up in pitch rooms, due diligence, and portfolio strategy\nThe myths and stereotypes that continue to shape investor perceptions\nWhat founders can do — and shouldn’t have to do — to navigate biased systems\nHow investors can adopt more inclusive frameworks and accountability measures\nWhat collective action across the ecosystem could look like\nDesigned for founders, investors, ecosystem partners, and anyone committed to building a more equitable and inclusive entrepreneurial economy, the conversation will be bold, practical, and grounded in real‑world experience, with space for meaningful connection, reflection, and action.\nThis event is part of Canadian Women's Chamber of Commerce’s Flip the Script Investment Readiness Program a self‑paced online learning experience that helps women‑identified and non‑binary entrepreneurs master a communication style proven to secure up to 60% more funding from investors through a licensed CanWCC AI‑powered training simulation.\nFor more visit : www.canwcc.ca /ttps://fts.canwcc.ca/\nModerator: Nancy Wilson , CPA, CGA, CEO & FOUNDER at CANWCC\n\nNancy is a Chartered Professional Accountant with over a decade of accounting and finance experience in the private sector working with start-ups, small businesses, and multinational corporations.  Nancy launched the Canadian Women’s Chamber of Commerce in January 2018. She has been working ever since to build a powerful national network and drive the policy changes needed to create lasting gender and economic equity in Canada. Nancy is also a monthly columnist withrabble.ca, where she writes about feminism, economic justice, and public policy\nMEET OUR  PANELISTS\nDiane Wolfenden, General Partner with Phoenix Fire https://www.archangelnetwork.ca/\n\nDiane Wolfenden is an active angel investor. Since 2009, she’s been a charter member of the Golden Triangle Angel Network (GTAN) and has twice been on its board. In 2016, she received GTAN’s David Borges Community Builder of the Year Award. Formerly an investor advisor with RBC Dominion Securities, she also gives back as a community volunteer. She sits on the board of Stratford Summer Music, and chairs the Community Aid Fund for the Kitchener Conestoga Rotary Club. She’s a former chair of Equation Angels, the board of Governors of the Grand River Hospital Foundation and the Greater Kitchener-Waterloo Chamber of Commerce.\n\nLaura Venier, Founder & CEO of Arche Biotechnologies www.archebiotech.ca (2026 Winter Cohort FTS Participant)\n\nLaura Venier holds an Honours Bachelor of Health Science and a Master of Biomedical Innovation from McMaster University. She is Founder & CEO of Arche Biotechnologies, a medical device startup focused on improving clinical monitoring in acute care, where she has raised over $250k in dilutive investment and won over $100k in nondilutive grants. She is an author on multiple peer-reviewed publications and patents, including multiple filings where she is the sole inventor. Laura has successfully pitched at several competitive venues, including the McMaster Student Seed Fund, the American Urological Association Innovation Nexus Bootcamp, and the OBIO Investment Summit, and brings experience at the intersection of clinical research, technology development, early-stage venture creation, and fundraising.\n\nFaith Oloruntoba, Founder/CEO, Cotriply (2026 Winter Cohort FTS Participant)\n\nFaith Oloruntoba is a serial entrepreneur and travel industry expert with a global background spanning multiple markets. She is the Founder of Cotriply, an AI-powered platform transforming how organizations plan and coordinate group travel. Built from her experience managing complex group trips globally, Cotriply replaces the fragmented process of emails, spreadsheets, and manual coordination with a single AI system that brings structure, visibility, and efficiency to every stage of the group travel experience.\n\nJanice Byrne, Associate Professor in Entrepreneurship at the Ivey Business School.\n\nJanice is an educator, a researcher and scholar-activist. She has studied gender & entrepreneurship for the last 20 years – in a variety of different geographical locations (France, New Zealand, Canada) and contexts (family business; incubators and accelerators, the media).\nHer work has been published in numerous international, peer reviewed journals. Her recent work has focused on gender dynamics in the entrepreneurial finance space – with a specific focus on women investors and investor support for women-led firms.   She is bi-lingual (English and French) and an ardent feminist.  Janice is the current holder of the Corus Entertainment Chair in Women in Management at Ivey Business School\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
-      "funderName": "MITACS(Mathematics of Info Tech &",
-      "objectTypeDisplayName": "Sponsored Research Agreement",
-      "objectTypeSortIndex": 1,
-      "date1": {
-        "year": 2022,
-        "month": 2,
-        "day": 28,
-        "dateTime": "2022-02-28T00:00:00-06:00"
-      },
-      "date2": {
-        "year": 2024,
-        "month": 4,
-        "day": 27,
-        "dateTime": "2024-04-27T00:00:00-05:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 727638,
-      "discoveryId": "727638",
-      "discoveryUrlId": "727638",
-      "linkedObjectIds": {
-        "users": [
-          3195
-        ]
-      },
-      "labels": [
-        {
-          "value": "equity, diversity, inclusion"
-        },
-        {
-          "value": "meaning-making"
-        },
-        {
-          "value": "organizational behaviour"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T04:00:28.6304038-06:00",
-      "title": "Dialogic Pedagogy in Equity, Diversity, and Inclusion (EDI) Learning"
+      "url": "https://luma.com/vc38m612",
+      "slug": "vc38m612",
+      "title": "Who Decides Who Gets Funded",
+      "description": "FOUNDER & FUNDER LOUNGE — APPLICATIONS NOW OPEN\nA small, pre-event curated session  bringing:\n20 high-potential founders preparing to raise\n10 funders actively deploying capital\nDesigned to create direct, aligned introductions and shorten the path to capital.\n4:00 PM\nMNP, 1 Adelaide St E, Toronto\nApplication Deadline: May 14\nNote for founders:\nFounders registered for the event will receive an application link to the Founder & Funder Lounge through the InclusifAI platform.\nPANEL EVENT & NETWORKING\nAI is already influencing how companies are evaluated, how risk is interpreted, and how capital moves.\nBut when funding decisions continue to rely on familiar networks, repeat signals, and incomplete data, strong founders get missed. AI can make that problem faster, not fairer.\nThis session brings founders, investors, and ecosystem leaders into a focused room to examine how funding decisions are made, where bias enters the process, and what it takes to assess companies more accurately.\n\nWHO THIS IS FOR\n• Founders actively preparing to raise or currently in-market\n• Investors and capital allocators actively deploying and reviewing deals\n• Operators directly influencing funding decisions or pipeline development\n\nWHAT YOU LEAVE WITH\nFor founders\nClarity on how you are being evaluated and where you are likely being filtered out before a decision is ever communicated.\nFor funders\nA sharper lens on how decisions are being made today, where standard approaches create blind spots, and how to assess more accurately without lowering rigor.\nABOUT INCLUSIFAI\nInclusifAI is a funding intelligence platform that helps founders get funding-ready and helps investors make better funding decisions.\nWe bring structure to how founders are evaluated and how capital is allocated.\nABOUT TTW\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
-      "funderName": "CRC - SSHRC",
-      "objectTypeDisplayName": "Sponsored Research Agreement",
-      "objectTypeSortIndex": 1,
-      "date1": {
-        "year": 2019,
-        "month": 10,
-        "day": 1,
-        "dateTime": "2019-10-01T00:00:00-05:00"
-      },
-      "date2": {
-        "year": 2024,
-        "month": 9,
-        "day": 30,
-        "dateTime": "2024-09-30T00:00:00-05:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 717362,
-      "discoveryId": "717362",
-      "discoveryUrlId": "717362",
-      "linkedObjectIds": {
-        "users": [
-          3195
-        ]
-      },
-      "labels": [
-        {
-          "value": "DIVERSITY"
-        },
-        {
-          "value": "IDENTITY"
-        },
-        {
-          "value": "INCLUSION"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T03:59:32.0045975-06:00",
-      "title": "Identify, Diversity and Inclusion"
+      "url": "https://luma.com/2fp5uqbl",
+      "slug": "2fp5uqbl",
+      "title": "Building Our Future in AI: Power, Inclusion, and What Comes Next",
+      "description": "Artificial intelligence is rapidly transforming how we work, learn, create, and participate in society. But many communities are still being asked to adapt to systems they did not help design.\nBuilding Our Future in AI: Power, Inclusion, and What Comes Next is an Alianza Latina event during Toronto Tech Week 2026 that brings together community members, technologists, founders, students, researchers, nonprofit leaders, and ecosystem builders for an evening focused on inclusion, responsible AI, and community empowerment.\nThis event is rooted in a simple but urgent question: how do we ensure the future of AI is not shaped without us?\n\nThrough dialogue, reflection, and project visibility, we will explore both how AI is already affecting our lives through shifts in work, access, power, and inequality, and how our communities can become more active participants in shaping what comes next.\nThe evening will also build on Alianza Latina’s recent momentum in AI community-building by creating space to spotlight projects and ideas emerging from earlier community activations and hackathon efforts. Rather than treating inclusion as a side conversation, this event places representation, belonging, and community power at the center of the future of AI.\nWhat to expect\nA featured conversation or panel on responsible AI, inclusion, and the future of technology\nReflections on how AI is affecting communities, work, and opportunity\nA curated showcase of community-rooted projects and ideas\nNetworking with leaders across tech, civil society, education, and community spaces\nSpace to connect around mentorship, collaboration, and future possibilities\nThemes\nResponsible AI and public understanding\nInclusion, access, and belonging\nThe future of work and social impact\nCommunity-built innovation\nFrom visibility to opportunity\nWho should attend\nThis event is for:\nLatino professionals, students, founders, and community members interested in AI and tech\nAllies and cross-sector partners\nCivil society and nonprofit leaders\nTechnologists and ecosystem builders\nResearchers, educators, and public-interest leaders\nMentors, funders, accelerators, and industry representatives interested in more inclusive innovation\nWhy this event matters\nToronto Tech Week is one of the city’s most important convening spaces for innovation, startups, investment, and emerging technology. This event creates space for a broader and more grounded conversation about who gets to participate in shaping the future of AI, whose realities are reflected in the systems being built, and what more inclusive pathways to innovation can look like in practice.\nAgenda\n6:00 PM — Registration & Networking\n6:30 PM — Welcome & Opening Remarks\n6:45 PM — Land Acknowledgement\n6:50 PM — Fireside Chat with Chenayi Mutambasere\n7:25 PM — Panel: Building Inclusive AI Futures\n8:10 PM — Community Project Showcase: Mini “Dragon’s Den”\n8:45 PM — Community Reflections & Connections\n8:55 PM — Closing Remarks & Group Photo\n9:00 PM — Event Close\nHosted by Alianza Latina\nAlianza Latina is a collaborative initiative working to build unity, visibility, and data power for Latino communities in Canada. Through community-centered programming, partnerships, and shared infrastructure, Alianza Latina is helping create stronger pathways for connection, representation, and collective action.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
-      "funderName": "Social Sciences & Humanities (SSHRC)",
-      "objectTypeDisplayName": "Sponsored Research Agreement",
-      "objectTypeSortIndex": 1,
-      "date1": {
-        "year": 2019,
-        "month": 4,
-        "day": 1,
-        "dateTime": "2019-04-01T00:00:00-05:00"
-      },
-      "date2": {
-        "year": 2023,
-        "month": 3,
-        "day": 31,
-        "dateTime": "2023-03-31T00:00:00-05:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 712952,
-      "discoveryId": "712952",
-      "discoveryUrlId": "712952",
-      "linkedObjectIds": {
-        "users": [
-          8685,
-          3195
-        ]
-      },
-      "labels": [
-        {
-          "value": "communication"
-        },
-        {
-          "value": "diversity"
-        },
-        {
-          "value": "identity"
-        },
-        {
-          "value": "immigration"
-        },
-        {
-          "value": "inclusion"
-        },
-        {
-          "value": "intergroup relations"
-        },
-        {
-          "value": "multiculturalism"
-        },
-        {
-          "value": "organizational behaviour"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T03:59:12.1382878-06:00",
-      "title": "“Whitening” Names in Academic, Personal, and Professional Life: Motivations, Consequences, and a Fluency-Based Intervention"
+      "url": "https://luma.com/bd29yyh6",
+      "slug": "bd29yyh6",
+      "title": "Women in STEM Leadership Accelerator Lab (Toronto Tech Week Event)",
+      "description": "Women in STEM Leadership Accelerator Lab\nConnect, Accelerate & Thrive\n\nWhy you want to join us?\n\nYou got the IT expertise and project management experience. You might even have the manager title✅.\n\nYet You are not recognized as a leader. You are spoken over at meetings. You are overlooked for a promotion...more than once. \n\nOr you are unsure what your next career step should be.\nIf you want to advance your career and influence in the male-dominated industries/ sectors but not sure what it takes?\n\nWe can help.\n\nUnderstand your unique leadership voice, building visibility, and navigating complex workplace dynamics are critical.\nJoin Amy Au (Innovate You) and Hilda Gan (People Bright Consulting), experts in People Leadership and Confidence development, for an empowering Leadership Accelerator Lab during Toronto Tech Week 2026 designed specifically for Women in STEM leaders, professionals.\n\n(All ticket price already include HST and processing fees.)\n*******************************************************\nWhat is a Lab?\nA Lab is practical, interactive, and applied.\nYou will learn, explore, practice, and apply. And leave with clear, strategic actions you can use immediately.\n\nWe offer two half-day accelerator sessions, each focused on practical leadership development and real-world application.\nIn the Morning Accelerator Lab ( 9:00am - 12:00pm), participants will be introduced to the Fascinate® System, a research-based framework that helps individuals identify their unique communication style and strengths. Through guided exercises in real-world scenarios, participants will learn how to communicate with greater confidence, clarity, and influence. \nPre-requisite: None\nThe Afternoon Accelerator Lab (1:30pm - 4:30pm) focuses on applying Fascinate Advantage on career navigation, advancement and leadership visibility.\nThrough interactive exercises, participants will explore how to navigate career pathways, amplify their leadership voices in real-world scenarios, build strong relationships with demanding stakeholders, bosses, and overcome challenges often faced in male-dominated industries/ sectors.\nParticipants who sign up for only the afternoon session are expected to have already learned about the Fascinate Advantage® System.\nParticipants may attend one or both sessions depending on their interests and needs.\nBetween sessions, attendees are invited to join a complimentary guided tour (12:00–1:00 PM) of an exhibition in the building.\nCome ready to connect with other trailblazing women, accelerate your leadership growth, and thrive in your career.\n\nAll participants are invited to join Amy and Hilda for an optional social networking time after 4:30pm at a nearby restaurant. \n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com\nWe are proud to be one of the events hosts during this week!"
     },
     {
-      "funderName": "SSHRC (University of British Columbia)",
-      "objectTypeDisplayName": "Sponsored Research Agreement",
-      "objectTypeSortIndex": 1,
-      "date1": {
-        "year": 2017,
-        "month": 3,
-        "day": 15,
-        "dateTime": "2017-03-15T00:00:00-05:00"
-      },
-      "date2": {
-        "year": 2025,
-        "month": 3,
-        "day": 31,
-        "dateTime": "2025-03-31T00:00:00-05:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 702452,
-      "discoveryId": "702452",
-      "discoveryUrlId": "702452",
-      "linkedObjectIds": {
-        "users": [
-          14065,
-          3195
-        ]
-      },
-      "labels": [
-        {
-          "value": "Engineering"
-        },
-        {
-          "value": "Gender Bias"
-        },
-        {
-          "value": "Implicit Bias"
-        },
-        {
-          "value": "Intergroup Contact"
-        },
-        {
-          "value": "STEM"
-        },
-        {
-          "value": "Social Identity Threat"
-        },
-        {
-          "value": "Women"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T03:58:11.8339902-06:00",
-      "title": "Engendering Success in STEM: A Research Consortium for Gender Equality in Science and Technology"
-    },
-    {
-      "funderName": "Connaught Fund",
-      "objectTypeDisplayName": "Sponsored Research Agreement",
-      "objectTypeSortIndex": 1,
-      "date1": {
-        "year": 2015,
-        "month": 4,
-        "day": 1,
-        "dateTime": "2015-04-01T00:00:00-05:00"
-      },
-      "date2": {
-        "year": 2018,
-        "month": 3,
-        "day": 31,
-        "dateTime": "2018-03-31T00:00:00-05:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 696215,
-      "discoveryId": "696215",
-      "discoveryUrlId": "696215",
-      "linkedObjectIds": {
-        "users": [
-          3195
-        ]
-      },
-      "labels": [
-        {
-          "value": "business"
-        },
-        {
-          "value": "depression"
-        },
-        {
-          "value": "discrimination"
-        },
-        {
-          "value": "hiring"
-        },
-        {
-          "value": "management"
-        },
-        {
-          "value": "mental health"
-        },
-        {
-          "value": "stigma"
-        },
-        {
-          "value": "workplace"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T03:57:29.4123895-06:00",
-      "title": "Mental Health Stigma in the Workplace"
-    },
-    {
-      "funderName": "Social Sciences & Humanities (SSHRC)",
-      "objectTypeDisplayName": "Sponsored Research Agreement",
-      "objectTypeSortIndex": 1,
-      "date1": {
-        "year": 2014,
-        "month": 4,
-        "day": 1,
-        "dateTime": "2014-04-01T00:00:00-05:00"
-      },
-      "date2": {
-        "year": 2015,
-        "month": 3,
-        "day": 31,
-        "dateTime": "2015-03-31T00:00:00-05:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 696569,
-      "discoveryId": "696569",
-      "discoveryUrlId": "696569",
-      "linkedObjectIds": {
-        "users": [
-          3195
-        ]
-      },
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T03:57:32.5519040-06:00",
-      "title": "Mental Health Stigma in the Workplace"
-    },
-    {
-      "funderName": "Social Sciences & Humanities (SSHRC)",
-      "objectTypeDisplayName": "Sponsored Research Agreement",
-      "objectTypeSortIndex": 1,
-      "date1": {
-        "year": 2013,
-        "month": 6,
-        "day": 1,
-        "dateTime": "2013-06-01T00:00:00-05:00"
-      },
-      "date2": {
-        "year": 2015,
-        "month": 5,
-        "day": 31,
-        "dateTime": "2015-05-31T00:00:00-05:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 688422,
-      "discoveryId": "688422",
-      "discoveryUrlId": "688422",
-      "linkedObjectIds": {
-        "users": [
-          3195
-        ]
-      },
-      "labels": [
-        {
-          "value": "CAREER ASPIRATIONS"
-        },
-        {
-          "value": "CAREER CHOICES"
-        },
-        {
-          "value": "DIVERSITY"
-        },
-        {
-          "value": "MENTORING"
-        },
-        {
-          "value": "PROFESSIONAL IDENTITIES"
-        },
-        {
-          "value": "SOCIAL SCIENCES"
-        },
-        {
-          "value": "STEREOTYPES"
-        },
-        {
-          "value": "STIGMA"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T03:56:47.6155786-06:00",
-      "title": "Eliminating barriers to universal prosperity in the Canadian workforce: Strenthening professional identities of women, visible minorities and Aboriginals"
-    },
-    {
-      "funderName": "Social Sciences & Humanities (SSHRC)",
-      "objectTypeDisplayName": "Sponsored Research Agreement",
-      "objectTypeSortIndex": 1,
-      "date1": {
-        "year": 2012,
-        "month": 4,
-        "day": 1,
-        "dateTime": "2012-04-01T00:00:00-05:00"
-      },
-      "date2": {
-        "year": 2014,
-        "month": 3,
-        "day": 31,
-        "dateTime": "2014-03-31T00:00:00-05:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 688166,
-      "discoveryId": "688166",
-      "discoveryUrlId": "688166",
-      "linkedObjectIds": {
-        "users": [
-          3195
-        ]
-      },
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T03:56:45.3196512-06:00",
-      "title": "Comparing young and older adults’ perceptions of multiply-categorizable individuals"
-    }
-  ],
-  "professionalActivities": [
-    {
-      "objectTypeDisplayName": "Honour / Award / Distinction",
-      "objectTypeSortIndex": 9,
-      "date1": {
-        "year": 2019,
-        "month": 10,
-        "day": 1,
-        "dateTime": "2019-10-01T00:00:00-05:00"
-      },
-      "date2": {
-        "year": 2024,
-        "month": 9,
-        "day": 30,
-        "dateTime": "2024-09-30T00:00:00-05:00"
-      },
-      "additionalInformation": "Canada Research Chairs",
-      "keyUrl": "https://www.chairs-chaires.gc.ca/home-accueil-eng.aspx",
-      "favouritedByUserIds": [],
-      "objectId": 1043550,
-      "discoveryId": "1043550",
-      "discoveryUrlId": "1043550",
-      "linkedObjectIds": {
-        "users": [
-          3195
-        ]
-      },
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-07T04:06:19.8514644-06:00",
-      "title": "Canada Research Chair in Identity, Diversity, and Inclusion"
+      "url": "https://luma.com/bxr725s8",
+      "slug": "bxr725s8",
+      "title": "How Great Teams Win in the Age of AI",
+      "description": "AI is accelerating but team performance is not.\nAs organizations adopt new tools and technologies, many are running into the same challenges: unclear ownership, slower decision-making, and growing disconnects between strategy and execution.\nThis session brings together experienced leaders to unpack what it actually takes for teams to perform in the age of AI.  This is not a passive panel, it is a guided, interactive conversation.\nIn this session, we will explore:  Why teams still matter in an AI-driven world The core attributes of high-performing teams The most common breakdowns teams experience today How leaders can improve decision-making, alignment, and trust.  The discussion will go beyond surface-level insights.\nPanelists will challenge assumptions, share real experiences, and work through practical scenarios that leaders are facing today.\nAttendees will leave with clearer thinking, sharper questions, and a better understanding of how to strengthen their teams in an AI-driven environment.  \n\nPart of the “How Great Teams Win in the Age of AI” Roadshow\nThis session is one stop in a multi-city experience bringing together leaders across North America to rethink how teams perform in an AI-driven world.\nJoin us in a format that works best for you:\nBoston (Virtual): May 28 at 2:00 PM\nNew York City (In-Person): June 3\nSF: TBA\nLA: TBA\nEach session offers a slightly different experience, but all are grounded in the same core idea:  The next competitive advantage isn’t AI alone,  it’s how your team performs with it.\nWe’d love to see you at one (or more) of the stops.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     }
   ]
 }
