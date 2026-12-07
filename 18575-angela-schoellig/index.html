@@ -255,26 +255,15 @@
         .record-footer {
             display: flex;
             align-items: center;
-            justify-content: space-between;
+            justify-content: flex-end;
             gap: 0.5rem;
             margin-top: 0.05rem;
-        }
-
-        .record-footer.end {
-            justify-content: flex-end;
         }
 
         .record-links {
             display: flex;
             align-items: center;
             gap: 0.65rem;
-        }
-
-        .record-tag {
-            font-size: var(--text-sm);
-            font-weight: 700;
-            color: var(--ink-ochre);
-            letter-spacing: 0.03em;
         }
 
         .action-link {
@@ -435,15 +424,13 @@
 
                     <!-- Pane: Research Areas -->
                     <div class="tui-pane">
-                        <span class="pane-title">RESEARCH_AREAS</span>
+                        <span class="pane-title">TOPICS</span>
                         <div class="tag-grid">
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Aerial Robotics</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Model Predictive Control</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Robot Learning</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Robotic Manipulation</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Safe Robot Control</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Autonomous Navigation</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Robotic Perception</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Reinforcement Learning in Robotics</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Advanced Control Systems Optimization</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Adaptive Control of Nonlinear Systems</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Robotics and Sensor-Based Localization</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Robot Manipulation and Learning</span></span>
                         </div>
                     </div>
 
@@ -494,7 +481,7 @@
                             <article class="record-item">
                                 <span class="record-title">Toronto Robotics Community Event</span>
                                 <p class="record-body">Join us at our inaugural Robotics Networking &amp; Innovation Event in Toronto! Worldwide Robotics Hub (WWRH) invites you to an exclusive evening of insight,…</p>
-                                <div class="record-footer end">
+                                <div class="record-footer">
                                     <a class="action-link" href="https://luma.com/tron5yd9" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
@@ -502,24 +489,16 @@
                             <article class="record-item">
                                 <span class="record-title">The Business Case for Safe Autonomy: Efficiency, Accountability, and Remote Oversight</span>
                                 <p class="record-body">Autonomy can deliver real efficiency , lower operating costs, better utilization, and more consistent service , but only when deployments are designed with clear…</p>
-                                <div class="record-footer end">
+                                <div class="record-footer">
                                     <a class="action-link" href="https://luma.com/jxj32nm2" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">Grand Opening: Canada&#x27;s First and Largest Neighbourhood Built with Onsite Robotics</span>
-                                <p class="record-body">Start your afternoon with a community BBQ and open house at Horizon Legacy’s Gananoque project site — home to Canada’s first and largest neighbourhood…</p>
-                                <div class="record-footer end">
-                                    <a class="action-link" href="https://luma.com/x233b8ez" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
-                                <span class="record-title">Tested in Toronto: TTC Partnerships Driving Transit Innovation</span>
-                                <p class="record-body">The TTC is forging new partnerships with Toronto’s brightest innovators – start‑ups, academic institutions, and industry trailblazers. This collaboration model is a win‑win for…</p>
-                                <div class="record-footer end">
-                                    <a class="action-link" href="https://luma.com/v907d7rc" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                <span class="record-title">Mapping the Pulse of the Grid: Space, Time, and Physics. ⚡🌍</span>
+                                <p class="record-body">Mapping the Pulse of the Grid: Space, Time, and Physics. ⚡🌍 Join Kraftgene AI for a Toronto Tech Week deep-dive into the &quot;Big Three&quot;…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/wiupfm5m" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                         </div>
@@ -548,52 +527,52 @@
 
                 <div class="tui-canvas">
 
-                    <!-- Pane: Recent Publications -->
+                    <!-- Pane: Top Cited Publications -->
                     <div class="tui-pane">
-                        <span class="pane-title">RECENT_PUBLICATIONS</span>
+                        <span class="pane-title">TOP_PUBLICATIONS</span>
                         <div id="recent-pub" class="record-list spacious">
                             <article class="record-item">
-                                <h2 class="record-title">CLARE: Continual Learning for Vision-Language-Action Models via Autonomous Adapter Routing and Expansion</h2>
-                                <div class="record-meta">Romer, R. et al. (2026). <em>IEEE Robotics and Automation Letters</em>, <em>11</em>(7), 8331–8338.</div>
-                                <p class="record-body">To teach robots complex manipulation tasks, it is now common practice to fine-tune a pre-trained vision-language-action model (VLA) on task-specific data. However, since this recipe updates existing representations, it is unsuitable for long-term operation in the…</p>
-                                <div class="record-footer end">
-                                    <a class="action-link" href="https://doi.org/10.1109/LRA.2026.3693992" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                <h2 class="record-title">Safe Learning in Robotics: From Learning-Based Control to Safe Reinforcement Learning</h2>
+                                <div class="record-meta">Brunke, L. et al. (2022). <em>Annual Review of Control Robotics and Autonomous Systems</em>, <em>5</em>(1), 411–444.</div>
+                                <p class="record-body">The last half decade has seen a steep rise in the number of contributions on safe learning methods for real-world robotic deployments from both the control and reinforcement learning communities. This article provides a concise but…</p>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                    <a class="action-link" href="https://www.annualreviews.org/doi/pdf/10.1146/annurev-control-042920-020211" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                        <a class="action-link" href="https://doi.org/10.1146/annurev-control-042920-020211" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
                                 </div>
                                 <div class="sub-section" aria-label="Related OpenAlex papers">
                                     <div class="sub-label">RELATED</div>
                                     <div class="record-list compact">
                                     <div class="record-item">
-                                        <div class="record-title sub">PhyAgentOS: A Self-Evolving Operating System for Embodied Agents with Decoupled Cognitive Planning and Physical Execution</div>
-                                        <div class="record-meta">Liu, Y. et al. (2026). <em>arXiv</em>.</div>
+                                        <div class="record-title sub">Assuring Safe Operation of Robotic Systems under Uncertainty: Control and Learning Methods</div>
+                                        <div class="record-meta">Li, C. et al. (2025). <em>CRC Press eBooks</em>.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">MOST_RELATED</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://arxiv.org/pdf/2607.16636" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.48550/arxiv.2607.16636" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1201/9781003683650" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">Learning Transferable Visual Models From Natural Language Supervision</div>
-                                        <div class="record-meta">Radford, A. et al. (2021). <em>International Conference on Machine Learning</em>.</div>
+                                        <div class="record-title sub">Reinforcement Learning in Robotics: Foundations, Advances, and Emerging Directions</div>
+                                        <div class="record-meta">Rather, A. (2025). <em>SSRN Electronic Journal</em>.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">FOUNDATIONAL</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://proceedings.mlr.press/v139/radford21a/radford21a.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.48550/arxiv.2103.00020" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.2139/ssrn.5587352" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.2139/ssrn.5587352" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">DINOv2: Learning Robust Visual Features without Supervision</div>
-                                        <div class="record-meta">Oquab, M. et al. (2024). <em>Transactions on machine learning research</em>.</div>
+                                        <div class="record-title sub">Survey on safe robot control via learning</div>
+                                        <div class="record-meta">Mabsout, B. E. (2025). <em>arXiv</em>.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">NEW_IN_FIELD</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://openreview.net/pdf?id=a68SUt6zFt" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.48550/arxiv.2304.07193" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://arxiv.org/pdf/2501.01432" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.48550/arxiv.2501.01432" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
@@ -602,47 +581,47 @@
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <h2 class="record-title">SplatXtRact: Tractable Gaussian Splatting via Open World Region-of-Interest Extraction and Refinement</h2>
-                                <div class="record-meta">Schieber, H. et al. (2026). <em>IEEE Robotics and Automation Letters</em>, <em>11</em>(7), 8664–8671.</div>
-                                <p class="record-body">We present a task-conditioned refinement for 3D Gaussian Splatting (GS) that enables robots or human operators to selectively extract task-relevant regions of a learned scene. Given a pre-trained GS map, our approach supports local region-of-interest (ROI)…</p>
-                                <div class="record-footer end">
-                                    <a class="action-link" href="https://doi.org/10.1109/LRA.2026.3699257" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                <h2 class="record-title">Safe Model-based Reinforcement Learning with Stability Guarantees</h2>
+                                <div class="record-meta">Berkenkamp, F. et al. (2017). <em>neural information processing systems</em>, <em>30</em>, 908–918.</div>
+                                <p class="record-body">Reinforcement learning is a powerful paradigm for learning optimal policies from experimental data. However, to find optimal policies, most reinforcement learning algorithms explore all possible actions, which may be harmful for real-world systems. As a consequence,…</p>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                    <a class="action-link" href="https://proceedings.neurips.cc/paper_files/paper/2017/file/766ebcd59621e305170616ba3d3dac32-Paper.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                        <a class="action-link" href="https://doi.org/10.48550/arxiv.1705.08551" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
                                 </div>
                                 <div class="sub-section" aria-label="Related OpenAlex papers">
                                     <div class="sub-label">RELATED</div>
                                     <div class="record-list compact">
                                     <div class="record-item">
-                                        <div class="record-title sub">Efficient semantic segmentation for 3D Gaussian Splatting via confidence-based label assignment</div>
-                                        <div class="record-meta">Velasteguí, R. et al. (2026). <em>Computer Vision and Image Understanding</em>, <em>273</em>, 104943.</div>
+                                        <div class="record-title sub">Conditional neural processes for model-based reinforcement learning with stability guarantees</div>
+                                        <div class="record-meta">YANG, J. et al. (2023). <em>Scientia Sinica Technologica</em>, <em>54</em>(2), 265–274.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">MOST_RELATED</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://www.sciencedirect.com/science/article/pii/S1077314226003103/pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.1016/j.cviu.2026.104943" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://www.sciengine.com/doi/pdf/C030FCF962A542659F21BCE5BFC84742" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1360/sst-2022-0321" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">Segment Anything</div>
-                                        <div class="record-meta">Kirillov, A. et al. (2023). <em>IEEE/CVF International Conference on Computer Vision (ICCV)</em>, 3992–4003.</div>
+                                        <div class="record-title sub">Safe Deep Model-Based Reinforcement Learning with Lyapunov Functions</div>
+                                        <div class="record-meta">Zhang, H. (2024). <em>arXiv</em>.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">FOUNDATIONAL</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://arxiv.org/pdf/2304.02643" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.1109/iccv51070.2023.00371" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://arxiv.org/pdf/2405.16184" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.48550/arxiv.2405.16184" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">VGGT: Visual Geometry Grounded Transformer</div>
-                                        <div class="record-meta">Wang, J. et al. (2025). <em>IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings</em>, 5294–5306.</div>
+                                        <div class="record-title sub">Reinforcement Learning With Safety and Stability Guarantees During Exploration For Linear Systems</div>
+                                        <div class="record-meta">Marvi, Z. &amp; Kiumarsi, B. (2022). <em>IEEE Open Journal of Control Systems</em>, <em>1</em>, 322–334.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">NEW_IN_FIELD</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://ora.ox.ac.uk/objects/uuid:a38ecc32-6a07-4b16-a2cc-dae6c01713b7/files/smg74qp468" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.1109/cvpr52734.2025.00499" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1109/ojcsys.2022.3209945" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1109/ojcsys.2022.3209945" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
@@ -651,47 +630,47 @@
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <h2 class="record-title">From Demonstrations to Safe Deployment: Path-Consistent Safety Filtering for Diffusion Policies</h2>
-                                <div class="record-meta">Römer, R. et al. (2026). Conference.</div>
-                                <p class="record-body">Diffusion policies (DPs) achieve state-of-the-art performance on complex manipulation tasks by learning from large-scale demonstration datasets, often spanning multiple embodiments and environments. However, they cannot guarantee safe behavior, requiring external safety mechanisms. These, however, alter actions…</p>
-                                <div class="record-footer end">
-                                    <a class="action-link" href="https://doi.org/10.1109/icra57385.2026.11695773" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                <h2 class="record-title">Bayesian optimization with safety constraints: safe and automatic parameter tuning in robotics</h2>
+                                <div class="record-meta">Berkenkamp, F., Krause, A., &amp; Schoellig, A. P. (2021). <em>Machine Learning</em>, <em>112</em>(10), 3713–3747.</div>
+                                <p class="record-body">Selecting the right tuning parameters for algorithms is a pravelent problem in machine learning that can significantly affect the performance of algorithms. Data-efficient optimization algorithms, such as Bayesian optimization, have been used to automate this process.…</p>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                    <a class="action-link" href="https://link.springer.com/content/pdf/10.1007/s10994-021-06019-1.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                        <a class="action-link" href="https://doi.org/10.1007/s10994-021-06019-1" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
                                 </div>
                                 <div class="sub-section" aria-label="Related OpenAlex papers">
                                     <div class="sub-label">RELATED</div>
                                     <div class="record-list compact">
                                     <div class="record-item">
-                                        <div class="record-title sub">How to Train Your Latent Control Barrier Function: Smooth Safety Filtering Under Hard-to-Model Constraints</div>
-                                        <div class="record-meta">Kensuke, N. et al. (2026). <em>Learning for Dynamics and Control</em>.</div>
+                                        <div class="record-title sub">Online Adaptation of Control Parameters with Safe Exploration by Control Barrier Function</div>
+                                        <div class="record-meta">Kim, S. &amp; Son, H. (2022). <em>The Journal of Korea Robotics Society</em>, <em>17</em>(1), 76–85.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">MOST_RELATED</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://raw.githubusercontent.com/mlresearch/v331/main/assets/nakamura26a/nakamura26a.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.48550/arxiv.2511.18606" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://www.dynsyslab.org/wp-content/papercite-data/pdf/berkenkamp-icra16.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.7746/jkros.2022.17.1.076" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">Denoising Diffusion Probabilistic Models</div>
-                                        <div class="record-meta">Ho, J., Jain, A., &amp; Abbeel, P. (2020). <em>arXiv</em>.</div>
+                                        <div class="record-title sub">Safety in safe Bayesian optimization and its ramifications for control</div>
+                                        <div class="record-meta">Fiedler, C., Menn, J., &amp; Trimpe, S. (2025). <em>RWTH Publications (RWTH Aachen)</em>.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">FOUNDATIONAL</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://arxiv.org/pdf/2006.11239" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.48550/arxiv.2006.11239" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://arxiv.org/pdf/2501.13697" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.48550/arxiv.2501.13697" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">OpenVLA: An Open-Source Vision-Language-Action Model</div>
-                                        <div class="record-meta">Kim, M. J. et al. (2025). <em>Conference on Robot Learning</em>.</div>
+                                        <div class="record-title sub">Safe controller optimization for quadrotors with Gaussian processes</div>
+                                        <div class="record-meta">Berkenkamp, F., Schoellig, A. P., &amp; Krause, A. (2016). <em>Proceedings - IEEE International Conference on Robotics and Automation/Proceedings</em>, 491–496.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">NEW_IN_FIELD</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://raw.githubusercontent.com/mlresearch/v270/main/assets/kim25c/kim25c.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.48550/arxiv.2406.09246" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://arxiv.org/pdf/1509.01066" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1109/icra.2016.7487170" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>

@@ -255,26 +255,15 @@
         .record-footer {
             display: flex;
             align-items: center;
-            justify-content: space-between;
+            justify-content: flex-end;
             gap: 0.5rem;
             margin-top: 0.05rem;
-        }
-
-        .record-footer.end {
-            justify-content: flex-end;
         }
 
         .record-links {
             display: flex;
             align-items: center;
             gap: 0.65rem;
-        }
-
-        .record-tag {
-            font-size: var(--text-sm);
-            font-weight: 700;
-            color: var(--ink-ochre);
-            letter-spacing: 0.03em;
         }
 
         .action-link {
@@ -435,15 +424,13 @@
 
                     <!-- Pane: Research Areas -->
                     <div class="tui-pane">
-                        <span class="pane-title">RESEARCH_AREAS</span>
+                        <span class="pane-title">TOPICS</span>
                         <div class="tag-grid">
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Database Management Systems</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Probabilistic Data Structures</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Algorithms and Data Structures</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Memory and Storage Systems</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Key-Value Storage Systems</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Data Stream Processing</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Approximate Query Processing</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Advanced Database Systems and Queries</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Advanced Data Storage Technologies</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Algorithms and Data Compression</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Data Management and Algorithms</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Parallel Computing and Optimization Techniques</span></span>
                         </div>
                     </div>
 
@@ -479,42 +466,26 @@
                         <span class="pane-title">RELATED_TTW_EVENTS</span>
                         <div class="record-list">
                             <article class="record-item">
-                                <span class="record-title">Carta: Engineering the Future of Private Markets (Tech Talk and Happy Hour)</span>
-                                <p class="record-body">Join us at our brand-new Toronto office for an evening of deep-tech discussions, tactical AI applications, and a first look at how Carta is…</p>
-                                <div class="record-footer end">
-                                    <a class="action-link" href="https://luma.com/pxxqxcfy" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                <span class="record-title">commonsku x Rootly AI: Scaling Engineering After Product-Market Fit</span>
+                                <p class="record-body">Join commonsku and Rootly AI for a look at how we navigated the next stage of growth - what we kept, what we scrapped,…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/07kl9jqe" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">PagerDuty User Group Toronto</span>
+                                <p class="record-body">Calling out all real-time ops enthusiasts in the Toronto area! Join this PagerDuty User Group and connect with PagerDuty users, share your experiences, and…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/8dadw5ek" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
                                 <span class="record-title">Bits &amp; Bikes: Scaling Infrastructure in the Cloud and on the Streets</span>
                                 <p class="record-body">The Digital: Josh and Gabe will cover the evolution of a massive-scale metrics platform and the migration strategies used to modernize the stack. This…</p>
-                                <div class="record-footer end">
+                                <div class="record-footer">
                                     <a class="action-link" href="https://luma.com/8fdz95s0" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
-                                <span class="record-title">AI at Lyft: From Data Foundations to Shipping Faster</span>
-                                <p class="record-body">Join Lyft Engineering during Toronto Tech Week 2026! AI only works when the foundation does. In this fast-paced lightning session, two Lyft practitioners cover…</p>
-                                <div class="record-footer end">
-                                    <a class="action-link" href="https://luma.com/m7xed1iw" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
-                                <span class="record-title">Desjardins Speaker Series: How to Build a $100B Company, Brick by Brick</span>
-                                <p class="record-body">University of Toronto&#x27;s Desjardins Speaker Series joins Toronto Tech Week&#x27;s citywide lineup celebrating and connecting builders across Toronto! Join Reynold Xin, co-founder of Databricks,…</p>
-                                <div class="record-footer end">
-                                    <a class="action-link" href="https://luma.com/ss-ttw-uoft-2026" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
-                                <span class="record-title">The RAG Blueprint: Hands-On Retrieval-Augmented Generation (RAG) Lab</span>
-                                <p class="record-body">Most AI tutorials teach you how to call an API. They don’t teach you how to build systems that return reliable answers from your…</p>
-                                <div class="record-footer end">
-                                    <a class="action-link" href="https://luma.com/3429l8ir" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                         </div>
@@ -543,52 +514,51 @@
 
                 <div class="tui-canvas">
 
-                    <!-- Pane: Recent Publications -->
+                    <!-- Pane: Top Cited Publications -->
                     <div class="tui-pane">
-                        <span class="pane-title">RECENT_PUBLICATIONS</span>
+                        <span class="pane-title">TOP_PUBLICATIONS</span>
                         <div id="recent-pub" class="record-list spacious">
                             <article class="record-item">
-                                <h2 class="record-title">Sublime: Sublinear Error &amp; Space for Unbounded Skewed Streams</h2>
-                                <div class="record-meta">Eslami, N. et al. (2026). <em>Proceedings of the ACM on Management of Data</em>, <em>4</em>(3 (SIGMOD)), 1–29.</div>
-                                <p class="record-body">Modern stream processing systems often need to track the frequency of distinct keys in a data stream in real-time. Since maintaining exact counts can require a prohibitive amount of memory, many applications rely on compact, probabilistic…</p>
-                                <div class="record-footer end">
-                                    <a class="action-link" href="https://doi.org/10.1145/3802116" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                <h2 class="record-title">Monkey: Optimal Navigable Key-Value Store</h2>
+                                <div class="record-meta">Dayan, N., Athanassoulis, M., &amp; Idreos, S. (2017). <em>ACM SIGMOD International Conference on Management of Data (SIGMOD)</em>, 79–94.</div>
+                                <p class="record-body">In this paper, we show that key-value stores backed by an LSM-tree exhibit an intrinsic trade-off between lookup cost, update cost, and main memory footprint, yet all existing designs expose a suboptimal and difficult to tune…</p>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                        <a class="action-link" href="https://doi.org/10.1145/3035918.3064054" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
                                 </div>
                                 <div class="sub-section" aria-label="Related OpenAlex papers">
                                     <div class="sub-label">RELATED</div>
                                     <div class="record-list compact">
                                     <div class="record-item">
-                                        <div class="record-title sub">TurboProm: Low Cost and High Performance Metrics Observability at Scale</div>
-                                        <div class="record-meta">Srivastava, M. et al. (2026). <em>arXiv</em>.</div>
+                                        <div class="record-title sub">Optimal Bloom Filters and Adaptive Merging for LSM-Trees</div>
+                                        <div class="record-meta">Dayan, N., Athanassoulis, M., &amp; Idreos, S. (2018). <em>ACM Transactions on Database Systems</em>, <em>43</em>(4), 1–48.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">MOST_RELATED</span>
-                                            <div class="record-links">
-                                                <a class="action-link" href="https://arxiv.org/pdf/2610.14483" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.48550/arxiv.2610.14483" target="_blank" rel="noopener noreferrer">Read ↗</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <hr class="record-sep">
-                                    <div class="record-item">
-                                        <div class="record-title sub">An improved data stream summary: the count-min sketch and its applications</div>
-                                        <div class="record-meta">Cormode, G. &amp; Muthukrishnan, S. (2004). <em>Journal of Algorithms</em>, <em>55</em>(1), 58–75.</div>
-                                        <div class="record-footer">
-                                            <span class="record-tag">FOUNDATIONAL</span>
                                             <div class="record-links">
                                                 
-                                                <a class="action-link" href="https://doi.org/10.1016/j.jalgor.2003.12.001" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1145/3276980" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">The Faiss Library</div>
-                                        <div class="record-meta">Douze, M. et al. (2025). <em>IEEE Transactions on Big Data</em>, <em>12</em>(2), 346–361.</div>
+                                        <div class="record-title sub">Dostoevsky: Better Space-Time Trade-Offs for LSM-Tree Based Key-Value Stores via Adaptive Removal of Superfluous Merging</div>
+                                        <div class="record-meta">Dayan, N. &amp; Idreos, S. (2018). <em>ACM SIGMOD International Conference on Management of Data (SIGMOD)</em>, 505–520.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">NEW_IN_FIELD</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://doi.org/10.1109/tbdata.2025.3618474" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.1109/tbdata.2025.3618474" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://dl.acm.org/doi/pdf/10.1145/3183713.3196927" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1145/3183713.3196927" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">A Performance Optimization Method for Key-Value Store Based on LSM-tree</div>
+                                        <div class="record-meta">Wang, H. et al. (2019). <em>Journal of Computer Research and Development</em>, <em>56</em>(8), 1792.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.7544/issn1000-1239.2019.20190110" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
@@ -597,47 +567,47 @@
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <h2 class="record-title">Zeno Filter: To Infinity in Tiny Steps</h2>
-                                <div class="record-meta">Kim, H. M., Eslami, N., &amp; Dayan, N. (2026). <em>Proceedings of the ACM on Management of Data</em>, <em>4</em>(3 (SIGMOD)), 1–26.</div>
-                                <p class="record-body">Filters are compact probabilistic data structures that answer &#x27;&#x27;have I seen this before?&#x27;&#x27; without storing everything they have seen so far. Databases rely on them to skip unnecessary storage lookups and save time. In many applications,…</p>
-                                <div class="record-footer end">
-                                    <a class="action-link" href="https://doi.org/10.1145/3802128" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                <h2 class="record-title">Dostoevsky: Better Space-Time Trade-Offs for LSM-Tree Based Key-Value Stores via Adaptive Removal of Superfluous Merging</h2>
+                                <div class="record-meta">Dayan, N. &amp; Idreos, S. (2018). <em>ACM SIGMOD International Conference on Management of Data (SIGMOD)</em>, 505–520.</div>
+                                <p class="record-body">In this paper, we show that all mainstream LSM-tree based key-value stores in the literature and in industry are suboptimal with respect to how they trade off among the I/O costs of updates, point lookups, range…</p>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                    <a class="action-link" href="https://dl.acm.org/doi/pdf/10.1145/3183713.3196927" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                        <a class="action-link" href="https://doi.org/10.1145/3183713.3196927" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
                                 </div>
                                 <div class="sub-section" aria-label="Related OpenAlex papers">
                                     <div class="sub-label">RELATED</div>
                                     <div class="record-list compact">
                                     <div class="record-item">
-                                        <div class="record-title sub">Sublime: Sublinear Error &amp; Space for Unbounded Skewed Streams</div>
-                                        <div class="record-meta">Eslami, N. et al. (2026). <em>Proceedings of the ACM on Management of Data</em>, <em>4</em>(3), 1–29.</div>
+                                        <div class="record-title sub">Monkey: Optimal Navigable Key-Value Store</div>
+                                        <div class="record-meta">Dayan, N., Athanassoulis, M., &amp; Idreos, S. (2017). <em>ACM SIGMOD International Conference on Management of Data (SIGMOD)</em>, 79–94.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">MOST_RELATED</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://doi.org/10.1145/3802116" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.1145/3802116" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1145/3035918.3064054" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">Space/time trade-offs in hash coding with allowable errors</div>
-                                        <div class="record-meta">Bloom, B. H. (1970). <em>Communications of the ACM</em>, <em>13</em>(7), 422–426.</div>
+                                        <div class="record-title sub">Optimal Bloom Filters and Adaptive Merging for LSM-Trees</div>
+                                        <div class="record-meta">Dayan, N., Athanassoulis, M., &amp; Idreos, S. (2018). <em>ACM Transactions on Database Systems</em>, <em>43</em>(4), 1–48.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">FOUNDATIONAL</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://dl.acm.org/doi/pdf/10.1145/362686.362692" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.1145/362686.362692" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1145/3276980" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">Language Modeling Is Compression</div>
-                                        <div class="record-meta">Delétang, G. et al. (2024). <em>International Conference on Learning Representations</em>.</div>
+                                        <div class="record-title sub">Splaying Log-Structured Merge-Trees</div>
+                                        <div class="record-meta">Lively, T., Schroeder, L., &amp; Mendizábal, C. E. (2018). <em>ACM SIGMOD International Conference on Management of Data (SIGMOD)</em>, 1839–1841.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">NEW_IN_FIELD</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.48550/arxiv.2309.10668" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1145/3183713.3183723" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
@@ -646,47 +616,46 @@
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <h2 class="record-title">Aeris Filter: A Strongly and Monotonically Adaptive Range Filter</h2>
-                                <div class="record-meta">Chesetti, Y. et al. (2026). <em>Proceedings of the ACM on Management of Data</em>, <em>4</em>(1 (SIGMOD)), 1–26.</div>
-                                <p class="record-body">Range filters are probabilistic data structures used to efficiently perform range emptiness queries, with applications in databases, big data analytics, and key-value stores. Modern range filters are compact and can guarantee a bounded false positive rate…</p>
-                                <div class="record-footer end">
-                                    <a class="action-link" href="https://doi.org/10.1145/3786621" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                <h2 class="record-title">Rosetta: A Robust Space-Time Optimized Range Filter for Key-Value Stores</h2>
+                                <div class="record-meta">Luo, S. et al. (2020). <em>ACM SIGMOD International Conference on Management of Data (SIGMOD)</em>, 2071–2086.</div>
+                                <p class="record-body">We introduce Rosetta, a probabilistic range filter designed specifically for LSM-tree based key-value stores. The core intuition is that we can sacrifice filter probe time because it is not visible in end-to-end key-value store performance, which…</p>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                        <a class="action-link" href="https://doi.org/10.1145/3318464.3389731" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
                                 </div>
                                 <div class="sub-section" aria-label="Related OpenAlex papers">
                                     <div class="sub-label">RELATED</div>
                                     <div class="record-list compact">
                                     <div class="record-item">
-                                        <div class="record-title sub">Zeno Filter: To Infinity in Tiny Steps</div>
-                                        <div class="record-meta">Kim, H. M., Eslami, N., &amp; Dayan, N. (2026). <em>Proceedings of the ACM on Management of Data</em>, <em>4</em>(3), 1–26.</div>
+                                        <div class="record-title sub">GRF: A Global Range Filter for LSM-Trees with Shape Encoding</div>
+                                        <div class="record-meta">Wang, H. et al. (2024). <em>Proceedings of the ACM on Management of Data</em>, <em>2</em>(3), 1–27.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">MOST_RELATED</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://doi.org/10.1145/3802128" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.1145/3802128" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1145/3654944" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">Space/time trade-offs in hash coding with allowable errors</div>
-                                        <div class="record-meta">Bloom, B. H. (1970). <em>Communications of the ACM</em>, <em>13</em>(7), 422–426.</div>
+                                        <div class="record-title sub">Oasis: An Optimal Disjoint Segmented Learned Range Filter</div>
+                                        <div class="record-meta">Chen, G. et al. (2024). <em>Proceedings of the VLDB Endowment</em>, <em>17</em>(8), 1911–1924.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">FOUNDATIONAL</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://dl.acm.org/doi/pdf/10.1145/362686.362692" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.1145/362686.362692" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                
+                                                <a class="action-link" href="https://doi.org/10.14778/3659437.3659447" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">The Faiss Library</div>
-                                        <div class="record-meta">Douze, M. et al. (2025). <em>IEEE Transactions on Big Data</em>, <em>12</em>(2), 346–361.</div>
+                                        <div class="record-title sub">RoBF: An Auto-Tuning Bloom Filter for Mixed Queries on LSM-Tree</div>
+                                        <div class="record-meta">Liu, R. (2021). <em>Proceedings/Proceedings of the ... International Conference on Software Engineering and Knowledge Engineering</em>, <em>2021</em>, 616–621.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">NEW_IN_FIELD</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://doi.org/10.1109/tbdata.2025.3618474" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.1109/tbdata.2025.3618474" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.18293/seke2021-142" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.18293/seke2021-142" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>

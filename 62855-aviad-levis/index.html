@@ -255,26 +255,15 @@
         .record-footer {
             display: flex;
             align-items: center;
-            justify-content: space-between;
+            justify-content: flex-end;
             gap: 0.5rem;
             margin-top: 0.05rem;
-        }
-
-        .record-footer.end {
-            justify-content: flex-end;
         }
 
         .record-links {
             display: flex;
             align-items: center;
             gap: 0.65rem;
-        }
-
-        .record-tag {
-            font-size: var(--text-sm);
-            font-weight: 700;
-            color: var(--ink-ochre);
-            letter-spacing: 0.03em;
         }
 
         .action-link {
@@ -435,15 +424,13 @@
 
                     <!-- Pane: Research Areas -->
                     <div class="tui-pane">
-                        <span class="pane-title">RESEARCH_AREAS</span>
+                        <span class="pane-title">TOPICS</span>
                         <div class="tag-grid">
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Computational Imaging</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Computational Astrophysics</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Atmospheric Remote Sensing</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Radio Interferometry</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Inverse Problems</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Machine Learning</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Computational Photography</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Astrophysical Phenomena and Observations</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Pulsars and Gravitational Waves Research</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Astrophysics and Cosmic Phenomena</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Atmospheric aerosols and clouds</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Radio Astronomy Observations and Technology</span></span>
                         </div>
                     </div>
 
@@ -487,7 +474,13 @@
                     <div class="tui-pane">
                         <span class="pane-title">RELATED_TTW_EVENTS</span>
                         <div class="record-list">
-                            <p class="empty-state">No related TTW events matched.</p>
+                            <article class="record-item">
+                                <span class="record-title">Commercializing quantum: Early insights for builders, users, and investors</span>
+                                <p class="record-body">On May 26th, join us 26 floors above Toronto for cocktails, light bites and sharp conversation. This is Quantum 201 — a lively, practical…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/xr6wk30c" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
                         </div>
                     </div>
 
@@ -514,28 +507,30 @@
 
                 <div class="tui-canvas">
 
-                    <!-- Pane: Recent Publications -->
+                    <!-- Pane: Top Cited Publications -->
                     <div class="tui-pane">
-                        <span class="pane-title">RECENT_PUBLICATIONS</span>
+                        <span class="pane-title">TOP_PUBLICATIONS</span>
                         <div id="recent-pub" class="record-list spacious">
                             <article class="record-item">
-                                <h2 class="record-title">A First-look Image of M87* from the 2026 EHT Monitoring Campaign</h2>
-                                <div class="record-meta">Collaboration, T. E. H. T. et al. (2026). <em>Research Notes of the AAS</em>, <em>10</em>(11), 324.</div>
-                                <p class="record-body">In 2026, the Event Horizon Telescope (EHT) carried out the first time-lapse monitoring campaign comprising a series of 18 observations of the 6.16−0.57+0.71×109M⊙ black hole at the center of M87 with a cadence of approximately twice…</p>
-                                <div class="record-footer end">
-                                    <a class="action-link" href="https://doi.org/10.3847/2515-5172/aebd91" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                <h2 class="record-title">First Sagittarius A* Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole in the Center of the Milky Way</h2>
+                                <div class="record-meta">Akiyama, K. et al. (2022). <em>The Astrophysical Journal Letters</em>, <em>930</em>(2), L12.</div>
+                                <p class="record-body">We present the first Event Horizon Telescope (EHT) observations of Sagittarius A (Sgr A), the Galactic center source associated with a supermassive black hole. These observations were conducted in 2017 using a global interferometric array of…</p>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                    <a class="action-link" href="https://iopscience.iop.org/article/10.3847/2041-8213/ac6674/pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                        <a class="action-link" href="https://doi.org/10.3847/2041-8213/ac6674" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
                                 </div>
                                 <div class="sub-section" aria-label="Related OpenAlex papers">
                                     <div class="sub-label">RELATED</div>
                                     <div class="record-list compact">
                                     <div class="record-item">
-                                        <div class="record-title sub">First M87 Event Horizon Telescope Results. IV. Imaging the Central Supermassive Black Hole</div>
-                                        <div class="record-meta">Akiyama, K. et al. (2019). <em>The Astrophysical Journal Letters</em>, <em>875</em>(1), L4.</div>
+                                        <div class="record-title sub">First Sagittarius A* Event Horizon Telescope Results. III. Imaging of the Galactic Center Supermassive Black Hole</div>
+                                        <div class="record-meta">Akiyama, K. et al. (2022). <em>The Astrophysical Journal Letters</em>, <em>930</em>(2), L14.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">MOST_RELATED</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://doi.org/10.3847/2041-8213/ab0e85" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.3847/2041-8213/ab0e85" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://iopscience.iop.org/article/10.3847/2041-8213/ac6429/pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.3847/2041-8213/ac6429" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
@@ -544,7 +539,6 @@
                                         <div class="record-title sub">First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole</div>
                                         <div class="record-meta">Akiyama, K. et al. (2019). <em>The Astrophysical Journal Letters</em>, <em>875</em>(1), L1.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">FOUNDATIONAL</span>
                                             <div class="record-links">
                                                 <a class="action-link" href="https://doi.org/10.3847/2041-8213/ab0ec7" target="_blank" rel="noopener noreferrer">PDF ↗</a>
                                                 <a class="action-link" href="https://doi.org/10.3847/2041-8213/ab0ec7" target="_blank" rel="noopener noreferrer">Read ↗</a>
@@ -553,13 +547,12 @@
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">GWTC-2.1: Deep extended catalog of compact binary coalescences observed by LIGO and Virgo during the first half of the third observing run</div>
-                                        <div class="record-meta">Abbott, R. et al. (2024). <em>Physical review. D/Physical review. D.</em>, <em>109</em>(2), 022001.</div>
+                                        <div class="record-title sub">Modelling the shadow of Sgr A* through an eclipsing black hole</div>
+                                        <div class="record-meta">Santibañez-Armenta, M. J. et al. (2025). <em>Monthly Notices of the Royal Astronomical Society Letters</em>, <em>540</em>(1), L54–L57.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">NEW_IN_FIELD</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://link.aps.org/pdf/10.1103/PhysRevD.109.022001" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.1103/physrevd.109.022001" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://academic.oup.com/mnrasl/advance-article-pdf/doi/10.1093/mnrasl/slaf033/62900557/slaf033.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1093/mnrasl/slaf033" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
@@ -568,47 +561,47 @@
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <h2 class="record-title">Video reconstruction of variable VLBI observations with neural fields</h2>
-                                <div class="record-meta">Foschi, M. et al. (2026). <em>Nature</em>, <em>657</em>(8133), 900–905.</div>
-                                <p class="record-body">Supermassive black hole accretion and the ejection of collimated, relativistic jets of plasma are intrinsically dynamic processes shaped by large-scale magnetic fields1, 2, 3–4. Various algorithms have been developed to image these objects at different scales…</p>
-                                <div class="record-footer end">
-                                    <a class="action-link" href="https://doi.org/10.1038/s41586-026-10988-5" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                <h2 class="record-title">First Sagittarius A* Event Horizon Telescope Results. VI. Testing the Black Hole Metric</h2>
+                                <div class="record-meta">Akiyama, K. et al. (2022). <em>The Astrophysical Journal Letters</em>, <em>930</em>(2), L17.</div>
+                                <p class="record-body">Astrophysical black holes are expected to be described by the Kerr metric. This is the only stationary, vacuum, axisymmetric metric, without electromagnetic charge, that satisfies Einstein’s equations and does not have pathologies outside of the event…</p>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                    <a class="action-link" href="https://iopscience.iop.org/article/10.3847/2041-8213/ac6756/pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                        <a class="action-link" href="https://doi.org/10.3847/2041-8213/ac6756" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
                                 </div>
                                 <div class="sub-section" aria-label="Related OpenAlex papers">
                                     <div class="sub-label">RELATED</div>
                                     <div class="record-list compact">
                                     <div class="record-item">
-                                        <div class="record-title sub">Plasma-jet movie is astronomy’s summer blockbuster</div>
-                                        <div class="record-meta">Mizuno, Y. (2026). <em>Nature</em>, <em>657</em>(8133), 882–883.</div>
+                                        <div class="record-title sub">Testing Rotating Regular Metrics with EHT Results of Sgr A*</div>
+                                        <div class="record-meta">Kumar, R., Ghosh, S. G., &amp; Maharaj, S. D. (2022). <em>The Astrophysical Journal</em>, <em>939</em>(2), 77.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">MOST_RELATED</span>
                                             <div class="record-links">
-                                                
-                                                <a class="action-link" href="https://doi.org/10.1038/d41586-026-02522-4" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://iopscience.iop.org/article/10.3847/1538-4357/ac9623/pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.3847/1538-4357/ac9623" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">Deep Residual Learning for Image Recognition</div>
-                                        <div class="record-meta">He, K. et al. (2016). <em>IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings</em>, <em>2016</em>, 770–778.</div>
+                                        <div class="record-title sub">TESTING THE NO-HAIR THEOREM WITH EVENT HORIZON TELESCOPE OBSERVATIONS OF SAGITTARIUS A*</div>
+                                        <div class="record-meta">Broderick, A. E. et al. (2014). <em>The Astrophysical Journal</em>, <em>784</em>(1), 7.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">FOUNDATIONAL</span>
                                             <div class="record-links">
-                                                
-                                                <a class="action-link" href="https://doi.org/10.1109/cvpr.2016.90" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://iopscience.iop.org/article/10.1088/0004-637X/784/1/7/pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1088/0004-637x/784/1/7" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">Comparing Recent Pulsar Timing Array Results on the Nanohertz Stochastic Gravitational-wave Background</div>
-                                        <div class="record-meta">Agazie, G. et al. (2024). <em>The Astrophysical Journal</em>, <em>966</em>(1), 105.</div>
+                                        <div class="record-title sub">Testing black hole mimickers with the Event Horizon Telescope image of Sagittarius A*</div>
+                                        <div class="record-meta">Shaikh, R. (2023). <em>Monthly Notices of the Royal Astronomical Society</em>, <em>523</em>(1), 375–384.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">NEW_IN_FIELD</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://iopscience.iop.org/article/10.3847/1538-4357/ad36be/pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.3847/1538-4357/ad36be" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://academic.oup.com/mnras/article-pdf/523/1/375/50448077/stad1383.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1093/mnras/stad1383" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
@@ -617,47 +610,47 @@
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <h2 class="record-title">Dynamics and geometry of the inner sub-parsec-scale jet in 3C 279 observed with the Event Horizon Telescope</h2>
-                                <div class="record-meta">Müller, H. et al. (2026). <em>Astronomy &amp; Astrophysics</em>, <em>713</em>, a274.</div>
-                                <p class="record-body">The 2021 Event Horizon Telescope observations resolve the innermost jet region of the blazar 3C 279 with unprecedented detail. The reconstructed images consistently reveal a compact core elongated nearly orthogonal to the large-scale jet axis. This…</p>
-                                <div class="record-footer end">
-                                    <a class="action-link" href="https://doi.org/10.1051/0004-6361/202660360" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                <h2 class="record-title">First M87 Event Horizon Telescope Results. VIII. Magnetic Field Structure near The Event Horizon</h2>
+                                <div class="record-meta">Akiyama, K. et al. (2021). <em>The Astrophysical Journal Letters</em>, <em>910</em>(1), L13.</div>
+                                <p class="record-body">Event Horizon Telescope (EHT) observations at 230 GHz have now imaged polarized emission around the supermassive black hole in M87 on event-horizon scales. This polarized synchrotron radiation probes the structure of magnetic fields and the plasma…</p>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                    <a class="action-link" href="https://iopscience.iop.org/article/10.3847/2041-8213/abe4de/pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                        <a class="action-link" href="https://doi.org/10.3847/2041-8213/abe4de" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
                                 </div>
                                 <div class="sub-section" aria-label="Related OpenAlex papers">
                                     <div class="sub-label">RELATED</div>
                                     <div class="record-list compact">
                                     <div class="record-item">
-                                        <div class="record-title sub">Studying the Near-horizon Jet of M87 using Millimeter Balloon-borne VLBI stations</div>
-                                        <div class="record-meta">Thiel, F. M. et al. (2026). <em>arXiv</em>.</div>
+                                        <div class="record-title sub">First M87 Event Horizon Telescope Results. IX. Detection of Near-horizon Circular Polarization</div>
+                                        <div class="record-meta">Akiyama, K. et al. (2023). <em>The Astrophysical Journal Letters</em>, <em>957</em>(2), L20.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">MOST_RELATED</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://arxiv.org/pdf/2610.19204" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.48550/arxiv.2610.19204" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://iopscience.iop.org/article/10.3847/2041-8213/acff70/pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.3847/2041-8213/acff70" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">Unified Schemes for Radio-Loud Active Galactic Nuclei</div>
-                                        <div class="record-meta">Urry, C. M. &amp; Padovani, P. (1995). <em>Publications of the Astronomical Society of the Pacific</em>, <em>107</em>, 803.</div>
+                                        <div class="record-title sub">First M87 Event Horizon Telescope Results. VII. Polarization of the Ring</div>
+                                        <div class="record-meta">Akiyama, K. et al. (2021). <em>The Astrophysical Journal Letters</em>, <em>910</em>(1), L12.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">FOUNDATIONAL</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://iopscience.iop.org/article/10.1086/133630/pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.1086/133630" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://iopscience.iop.org/article/10.3847/2041-8213/abe71d/pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.3847/2041-8213/abe71d" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">GWTC-2.1: Deep extended catalog of compact binary coalescences observed by LIGO and Virgo during the first half of the third observing run</div>
-                                        <div class="record-meta">Abbott, R. et al. (2024). <em>Physical review. D/Physical review. D.</em>, <em>109</em>(2), 022001.</div>
+                                        <div class="record-title sub">Polarization imaging of M 87 jets by general relativistic radiative transfer calculation based on GRMHD simulations</div>
+                                        <div class="record-meta">Tsunetoe, Y. et al. (2020). <em>Publications of the Astronomical Society of Japan</em>, <em>72</em>(2), 32.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">NEW_IN_FIELD</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://link.aps.org/pdf/10.1103/PhysRevD.109.022001" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.1103/physrevd.109.022001" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://academic.oup.com/pasj/article-pdf/72/2/32/33122822/psaa008.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1093/pasj/psaa008" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>

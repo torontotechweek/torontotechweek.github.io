@@ -255,26 +255,15 @@
         .record-footer {
             display: flex;
             align-items: center;
-            justify-content: space-between;
+            justify-content: flex-end;
             gap: 0.5rem;
             margin-top: 0.05rem;
-        }
-
-        .record-footer.end {
-            justify-content: flex-end;
         }
 
         .record-links {
             display: flex;
             align-items: center;
             gap: 0.65rem;
-        }
-
-        .record-tag {
-            font-size: var(--text-sm);
-            font-weight: 700;
-            color: var(--ink-ochre);
-            letter-spacing: 0.03em;
         }
 
         .action-link {
@@ -435,15 +424,13 @@
 
                     <!-- Pane: Research Areas -->
                     <div class="tui-pane">
-                        <span class="pane-title">RESEARCH_AREAS</span>
+                        <span class="pane-title">TOPICS</span>
                         <div class="tag-grid">
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Autonomous Driving</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Robotic Perception</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Computer Vision</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Space Robotics</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Aerial Robotics</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Motion Planning and Control</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Autonomous Systems</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Advanced Neural Network Applications</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Autonomous Vehicle Technology and Safety</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Advanced Vision and Imaging</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Robotics and Sensor-Based Localization</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>3D Surveying and Cultural Heritage</span></span>
                         </div>
                     </div>
 
@@ -490,15 +477,23 @@
                             <article class="record-item">
                                 <span class="record-title">Toronto Robotics Community Event</span>
                                 <p class="record-body">Join us at our inaugural Robotics Networking &amp; Innovation Event in Toronto! Worldwide Robotics Hub (WWRH) invites you to an exclusive evening of insight,…</p>
-                                <div class="record-footer end">
+                                <div class="record-footer">
                                     <a class="action-link" href="https://luma.com/tron5yd9" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Grand Opening: Canada&#x27;s First and Largest Neighbourhood Built with Onsite Robotics</span>
+                                <p class="record-body">Start your afternoon with a community BBQ and open house at Horizon Legacy’s Gananoque project site — home to Canada’s first and largest neighbourhood…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/x233b8ez" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
                                 <span class="record-title">The Business Case for Safe Autonomy: Efficiency, Accountability, and Remote Oversight</span>
                                 <p class="record-body">Autonomy can deliver real efficiency , lower operating costs, better utilization, and more consistent service , but only when deployments are designed with clear…</p>
-                                <div class="record-footer end">
+                                <div class="record-footer">
                                     <a class="action-link" href="https://luma.com/jxj32nm2" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
@@ -506,7 +501,7 @@
                             <article class="record-item">
                                 <span class="record-title">Tested in Toronto: TTC Partnerships Driving Transit Innovation</span>
                                 <p class="record-body">The TTC is forging new partnerships with Toronto’s brightest innovators – start‑ups, academic institutions, and industry trailblazers. This collaboration model is a win‑win for…</p>
-                                <div class="record-footer end">
+                                <div class="record-footer">
                                     <a class="action-link" href="https://luma.com/v907d7rc" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
@@ -536,52 +531,52 @@
 
                 <div class="tui-canvas">
 
-                    <!-- Pane: Recent Publications -->
+                    <!-- Pane: Top Cited Publications -->
                     <div class="tui-pane">
-                        <span class="pane-title">RECENT_PUBLICATIONS</span>
+                        <span class="pane-title">TOP_PUBLICATIONS</span>
                         <div id="recent-pub" class="record-list spacious">
                             <article class="record-item">
-                                <h2 class="record-title">Active 6D pose estimation for textureless objects using multi-view RGB frames</h2>
-                                <div class="record-meta">Yang, J. et al. (2026). <em>International Journal of Robotics Research</em>, <em>45</em>(12), 1896–1922.</div>
-                                <p class="record-body">Estimating the 6D pose of textureless objects from RGB images is an important problem in robotics. Due to appearance ambiguities, rotational symmetries, and severe occlusions, single-view based 6D pose estimators are still unable to handle a…</p>
-                                <div class="record-footer end">
-                                    <a class="action-link" href="https://doi.org/10.1177/02783649251411922" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                <h2 class="record-title">Joint 3D Proposal Generation and Object Detection from View Aggregation</h2>
+                                <div class="record-meta">Ku, J. et al. (2018). <em>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</em>, 1–8.</div>
+                                <p class="record-body">We present AVOD, an Aggregate View Object Detection network for autonomous driving scenarios. The proposed neural network architecture uses LIDAR point clouds and RGB images to generate features that are shared by two subnetworks: a region…</p>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                    <a class="action-link" href="https://arxiv.org/pdf/1712.02294" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                        <a class="action-link" href="https://doi.org/10.1109/iros.2018.8594049" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
                                 </div>
                                 <div class="sub-section" aria-label="Related OpenAlex papers">
                                     <div class="sub-label">RELATED</div>
                                     <div class="record-list compact">
                                     <div class="record-item">
-                                        <div class="record-title sub">SDT-6D: Fully Sparse Depth-Transformer for Staged End-to-End 6D Pose Estimation in Industrial Multi-View Bin Picking</div>
-                                        <div class="record-meta">Leuze, N. et al. (2026). <em>IEEE Winter Conference on Applications of Computer Vision</em>, 8406–8415.</div>
+                                        <div class="record-title sub">Real-time 3D Object Detection for Autonomous Driving</div>
+                                        <div class="record-meta">Mozifian, M. (2018). <em>UWSpace (University of Waterloo)</em>.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">MOST_RELATED</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://arxiv.org/pdf/2512.08430" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.1109/wacv61042.2026.00811" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://uwspace.uwaterloo.ca/bitstreams/cd8153eb-183f-4e49-8567-c9bf2b9a6559/download" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://openalex.org/W2802396747" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">Deep Residual Learning for Image Recognition</div>
-                                        <div class="record-meta">He, K. et al. (2016). <em>IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings</em>, <em>2016</em>, 770–778.</div>
+                                        <div class="record-title sub">Multi-view 3D Object Detection Network for Autonomous Driving</div>
+                                        <div class="record-meta">Chen, X. et al. (2017). <em>IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings</em>, 6526–6534.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">FOUNDATIONAL</span>
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://arxiv.org/pdf/1611.07759" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1109/cvpr.2017.691" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">3D object detection based on image and LIDAR fusion for autonomous driving</div>
+                                        <div class="record-meta">Mao, Z., Yi, H., &amp; Chen, G. (2023). <em>International Journal of Vehicle Information and Communication Systems</em>, <em>8</em>(3), 237–251.</div>
+                                        <div class="record-footer">
                                             <div class="record-links">
                                                 
-                                                <a class="action-link" href="https://doi.org/10.1109/cvpr.2016.90" target="_blank" rel="noopener noreferrer">Read ↗</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <hr class="record-sep">
-                                    <div class="record-item">
-                                        <div class="record-title sub">OpenVLA: An Open-Source Vision-Language-Action Model</div>
-                                        <div class="record-meta">Kim, M. J. et al. (2025). <em>Conference on Robot Learning</em>.</div>
-                                        <div class="record-footer">
-                                            <span class="record-tag">NEW_IN_FIELD</span>
-                                            <div class="record-links">
-                                                <a class="action-link" href="https://raw.githubusercontent.com/mlresearch/v270/main/assets/kim25c/kim25c.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.48550/arxiv.2406.09246" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1504/ijvics.2023.132927" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
@@ -590,47 +585,46 @@
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <h2 class="record-title">DCReg: Decoupled characterization for efficient degenerate LiDAR registration</h2>
-                                <div class="record-meta">Hu, X. et al. (2026). <em>The International Journal of Robotics Research</em>.</div>
-                                <p class="record-body">LiDAR point cloud registration is fundamental to robotic perception and navigation. However, in geometrically degenerate or narrow environments (e.g., corridors), registration problems become ill-conditioned: certain motion directions are weakly constrained, leading to unstable solutions and degraded…</p>
-                                <div class="record-footer end">
-                                    <a class="action-link" href="https://doi.org/10.1177/02783649261465040" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                <h2 class="record-title">Quadrotor Helicopter Flight Dynamics and Control: Theory and Experiment</h2>
+                                <div class="record-meta">Hoffmann, G. M. et al. (2007). <em>AIAA Guidance, Navigation, and Control Conference and Exhibit</em>.</div>
+                                <p class="record-body">Quadrotor helicopters are emerging as a popular platform for unmanned aerial vehicle (UAV) research, due to the simplicity of their construction and maintenance, their ability to hover, and their vertical take off and landing (VTOL) capability.…</p>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                        <a class="action-link" href="https://doi.org/10.2514/6.2007-6461" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
                                 </div>
                                 <div class="sub-section" aria-label="Related OpenAlex papers">
                                     <div class="sub-label">RELATED</div>
                                     <div class="record-list compact">
                                     <div class="record-item">
-                                        <div class="record-title sub">GrandTour: A legged robotics dataset in the wild for multi-modal perception and state estimation</div>
-                                        <div class="record-meta">Tuna, T. et al. (2026). <em>The International Journal of Robotics Research</em>.</div>
+                                        <div class="record-title sub">Aerodynamics and control of autonomous quadrotor helicopters in aggressive maneuvering</div>
+                                        <div class="record-meta">Huang, H. et al. (2009). <em>Proceedings - IEEE International Conference on Robotics and Automation/Proceedings</em>, 3277–3282.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">MOST_RELATED</span>
-                                            <div class="record-links">
-                                                <a class="action-link" href="https://arxiv.org/pdf/2602.18164" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.1177/02783649261480737" target="_blank" rel="noopener noreferrer">Read ↗</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <hr class="record-sep">
-                                    <div class="record-item">
-                                        <div class="record-title sub">Matrix Computations</div>
-                                        <div class="record-meta">Golub, G. H. (2012). <em>Johns Hopkins University Press eBooks</em>.</div>
-                                        <div class="record-footer">
-                                            <span class="record-tag">FOUNDATIONAL</span>
                                             <div class="record-links">
                                                 
-                                                <a class="action-link" href="https://doi.org/10.56021/9781421407944" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1109/robot.2009.5152561" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">Gaussian Splatting SLAM</div>
-                                        <div class="record-meta">Matsuki, H. et al. (2024). <em>IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings</em>, 18039–18048.</div>
+                                        <div class="record-title sub">Precision flight control for a multi-vehicle quadrotor helicopter testbed</div>
+                                        <div class="record-meta">Hoffmann, G. M. et al. (2011). <em>Control Engineering Practice</em>, <em>19</em>(9), 1023–1036.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">NEW_IN_FIELD</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://arxiv.org/pdf/2312.06741" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.1109/cvpr52733.2024.01708" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1016/j.conengprac.2011.04.005" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Control Platform Design and Experiment of A Quadrotor</div>
+                                        <div class="record-meta">姜军 et al. (2013). Monograph / Archive.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://openalex.org/W2415129557" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
@@ -639,47 +633,47 @@
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <h2 class="record-title">Fixed-Time Dynamic Landing of Quadrotors using Adaptive Unscented Kalman Filtering and Nonlinear Model Predictive Control</h2>
-                                <div class="record-meta">Izadi, M. et al. (2026). Conference.</div>
-                                <p class="record-body">Indexed within Control Engineering, Mechatronics and Robotics, this 2026 work examines core questions closely aligned with the faculty profile.</p>
-                                <div class="record-footer end">
-                                    <a class="action-link" href="https://doi.org/10.21428/d82e957c.2b2a57b1" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                <h2 class="record-title">Categorical Depth Distribution Network for Monocular 3D Object Detection</h2>
+                                <div class="record-meta">Reading, C. et al. (2021). <em>IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings</em>, 8551–8560.</div>
+                                <p class="record-body">Monocular 3D object detection is a key problem for autonomous vehicles, as it provides a solution with simple configuration compared to typical multi-sensor systems. The main challenge in monocular 3D detection lies in accurately predicting object…</p>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                    <a class="action-link" href="https://arxiv.org/pdf/2103.01100" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                        <a class="action-link" href="https://doi.org/10.1109/cvpr46437.2021.00845" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
                                 </div>
                                 <div class="sub-section" aria-label="Related OpenAlex papers">
                                     <div class="sub-label">RELATED</div>
                                     <div class="record-list compact">
                                     <div class="record-item">
-                                        <div class="record-title sub">Hybrid Physics Informed Learning with Adaptive Estimation for Robust Fault-Tolerant Quadrotor Control</div>
-                                        <div class="record-meta">Izadi, M. et al. (2026). <em>SSRN Electronic Journal</em>.</div>
+                                        <div class="record-title sub">A monocular three-dimensional object detection model based on uncertainty-guided depth combination for autonomous driving</div>
+                                        <div class="record-meta">Zhou, X. Y. &amp; Xu, X. (2024). <em>Computers &amp; Electrical Engineering</em>, <em>120</em>, 109864.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">MOST_RELATED</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://doi.org/10.2139/ssrn.7601373" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.2139/ssrn.7601373" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1016/j.compeleceng.2024.109864" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">acados—a modular open-source framework for fast embedded optimal control</div>
-                                        <div class="record-meta">Verschueren, R. et al. (2021). <em>Mathematical Programming Computation</em>, <em>14</em>(1), 147–183.</div>
+                                        <div class="record-title sub">MoPoSD: monocular 3D object detector with potential for specialized exploration in depth</div>
+                                        <div class="record-meta">Lin, J., Liu, S., &amp; Wang, Y. (2025). <em>International Conference on Graphics and Image Processing (ICGIP)</em>, 75.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">FOUNDATIONAL</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://arxiv.org/pdf/1910.13753" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.1007/s12532-021-00208-8" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1117/12.3057826" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">Autonomous Drone Racing: A Survey</div>
-                                        <div class="record-meta">Hanover, D. et al. (2024). <em>IEEE Transactions on Robotics</em>, <em>40</em>, 3044–3067.</div>
+                                        <div class="record-title sub">AuxDepthNet: Real-Time Monocular 3D Object Detection with Depth-Sensitive Features</div>
+                                        <div class="record-meta">Zhang, R. et al. (2025). <em>Applied Sciences</em>, <em>15</em>(13), 7538.</div>
                                         <div class="record-footer">
-                                            <span class="record-tag">NEW_IN_FIELD</span>
                                             <div class="record-links">
-                                                <a class="action-link" href="https://ieeexplore.ieee.org/ielx7/8860/4359257/10530312.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.1109/tro.2024.3400838" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://www.mdpi.com/2076-3417/15/13/7538/pdf?version=1751869980" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.3390/app15137538" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>

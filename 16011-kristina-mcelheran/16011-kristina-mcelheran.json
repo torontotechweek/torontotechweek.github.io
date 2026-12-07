@@ -267,7 +267,7 @@
   "firstNameLastName": "Kristina McElheran",
   "equipmentLinkTypes": [],
   "objectId": 16011,
-  "updatedWhen": "2026-11-28T04:29:22.9137374-06:00",
+  "updatedWhen": "2026-12-05T04:32:20.0635410-06:00",
   "customFilterFour": [
     "Schwartz Reisman Institute for Technology and Society (SRI)",
     "Acceleration Consortium"
@@ -345,2590 +345,1231 @@
     }
   ],
   "hasCollaborationData": false,
-  "collaborators": [],
+  "openalex_author_id": "A5040398895",
   "publications": [
     {
-      "abstract": "Software represents a major and fast-growing share of firms’ capital investment, impacting demand for labor and what workers do on their jobs. Using U.S. Census Bureau panel data that link firms and workers, this paper estimates the effect of firm software capital on the earnings of workers by age group. We extend the AKM framework to include job-spell fixed effects that account for potential correlation between the worker–firm match and employee age, as well as including time-varying firm effects that allow for a correlation between wage-enhancing productivity shocks and software investments. Within job-spell, capitalized software investment raises worker earnings. However, it does so at a rate that declines after the age of 50, to about zero beyond 65. Our data further show that software capital increases the earnings of high-wage workers relative to low-wage workers and earnings in high-wage firms relative to low-wage firms, thereby widening earnings inequality within and across firms.",
+      "id": "https://openalex.org/W2360467051",
+      "doi": "https://doi.org/10.1257/aer.p20161016",
+      "title": "The Rapid Adoption of Data-Driven Decision-Making",
+      "publication_year": 2016,
       "authors": [
-        {
-          "nameShortFormat": "Barth E",
-          "firstNameLastName": "E Barth",
-          "fullName": "E Barth"
-        },
-        {
-          "nameShortFormat": "Davis JC",
-          "firstNameLastName": "J Davis",
-          "fullName": "J C Davis"
-        },
-        {
-          "nameShortFormat": "Freeman RB",
-          "firstNameLastName": "R Freeman",
-          "fullName": "R B Freeman"
-        },
-        {
-          "nameShortFormat": "McElheran K",
-          "firstNameLastName": "K McElheran",
-          "fullName": "K McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
-        }
+        "Erik Brynjolfsson",
+        "Kristina McElheran"
       ],
-      "doi": "10.1016/j.jeconom.2021.12.003",
-      "issn": "0304-4076",
-      "issue": "2",
-      "journal": "Journal of Econometrics",
-      "pagination": "443-467",
-      "publicationDate": {
-        "year": 2023,
-        "month": 4,
-        "day": 1,
-        "dateTime": "2023-04-01T00:00:00-05:00"
-      },
-      "publicUrl": "http://hdl.handle.net/1807/131072",
-      "volume": "233",
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2023,
-        "month": 4,
-        "day": 1,
-        "dateTime": "2023-04-01T00:00:00-05:00"
-      },
-      "favouritedByUserIds": [
-        16011
-      ],
-      "objectId": 574527,
-      "discoveryId": "574527",
-      "discoveryUrlId": "574527",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "labels": [
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Economics"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Econometrics"
-        },
-        {
-          "schemeDisplayName": "UN Sustainable Development Goals",
-          "value": "8 Decent Work and Economic Growth"
-        },
-        {
-          "value": "Social Sciences"
-        },
-        {
-          "value": "Science & Technology"
-        },
-        {
-          "value": "Physical Sciences"
-        },
-        {
-          "value": "Economics"
-        },
-        {
-          "value": "Mathematics, Interdisciplinary Applications"
-        },
-        {
-          "value": "Social Sciences, Mathematical Methods"
-        },
-        {
-          "value": "Business & Economics"
-        },
-        {
-          "value": "Mathematics"
-        },
-        {
-          "value": "Mathematical Methods In Social Sciences"
-        },
-        {
-          "value": "Software investments"
-        },
-        {
-          "value": "Earnings equations"
-        },
-        {
-          "value": "The AKM model"
-        },
-        {
-          "value": "Age -biased technical change"
-        },
-        {
-          "value": "Digitization"
-        },
-        {
-          "value": "INFORMATION-TECHNOLOGY"
-        },
-        {
-          "value": "SKILL CONTENT"
-        },
-        {
-          "value": "LABOR"
-        },
-        {
-          "value": "PRODUCTIVITY"
-        },
-        {
-          "value": "COMPUTERS"
-        },
-        {
-          "value": "AGE"
-        },
-        {
-          "value": "GROWTH"
-        },
-        {
-          "value": "ORGANIZATION"
-        },
-        {
-          "value": "INEQUALITY"
-        },
-        {
-          "value": "EARNINGS"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2008)",
-          "value": "Statistics"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2008)",
-          "value": "Applied Economics"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2008)",
-          "value": "Econometrics"
-        },
-        {
-          "schemeDisplayName": "Science-Metrix",
-          "value": "Econometrics"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Applied economics"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Statistics"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-30T06:27:01.4534027-06:00",
-      "title": "Twisting the demand curve: Digitalization and the older workforce",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W3159074549",
-        "most_related": {
-          "id": "https://openalex.org/W4391170963",
-          "doi": "https://doi.org/10.1111/jems.12576",
-          "title": "AI adoption in America: Who, what, and where",
-          "publication_year": 2024,
-          "authors": [
-            "Kristina McElheran",
-            "J. Frank Li",
-            "Erik Brynjolfsson",
-            "Zachary Kroff",
-            "Emin Dinlersoz"
-          ],
-          "authors_count": 7,
-          "journal": "Journal of Economics & Management Strategy",
-          "volume": "33",
-          "issue": "2",
-          "first_page": "375",
-          "last_page": "415",
-          "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jems.12576",
-          "cited_by_count": 396,
-          "primary_topic": "Firm Innovation and Growth",
-          "abstract": "We study the early adoption and diffusion of five artificial intelligence (AI)‐related technologies (automated‐guided vehicles, machine learning, machine vision, natural language processing, and voice recognition) as documented in the 2018 Annual Business Survey of 850,000 firms across the United States. We find that fewer than 6% of firms used any of the AI‐related technologies we measure, though most very large…"
-        },
-        "foundational": {
-          "id": "https://openalex.org/W2892380133",
-          "doi": "https://doi.org/10.1162/003355303322552801",
-          "title": "The Skill Content of Recent Technological Change: An Empirical Exploration",
-          "publication_year": 2003,
-          "authors": [
-            "David Autor",
-            "Frank S. Levy",
-            "Richard J. Murnane"
-          ],
-          "authors_count": 3,
-          "journal": "The Quarterly Journal of Economics",
-          "volume": "118",
-          "issue": "4",
-          "first_page": "1279",
-          "last_page": "1333",
-          "oa_url": "https://dspace.mit.edu/bitstream/1721.1/64306/1/skillcontentofre00auto.pdf",
-          "cited_by_count": 10238,
-          "primary_topic": "Labor market dynamics and wage inequality",
-          "abstract": "We apply an understanding of what computers do to study how computerization alters job skill demands. We argue that computer capital (1) substitutes for workers in performing cognitive and manual tasks that can be accomplished by following explicit rules; and (2) complements workers in performing nonroutine problem-solving and complex communications tasks. Provided that these tasks are imperfect substitutes, our model…"
-        },
-        "new_in_field": {
-          "id": "https://openalex.org/W4407142724",
-          "doi": "https://doi.org/10.1093/qje/qjae044",
-          "title": "Generative AI at Work",
-          "publication_year": 2025,
-          "authors": [
-            "Erik Brynjolfsson",
-            "Danielle Li",
-            "Lindsey Raymond"
-          ],
-          "authors_count": 3,
-          "journal": "The Quarterly Journal of Economics",
-          "volume": "140",
-          "issue": "2",
-          "first_page": "889",
-          "last_page": "942",
-          "oa_url": "https://doi.org/10.1093/qje/qjae044",
-          "cited_by_count": 2751,
-          "primary_topic": "Labor market dynamics and wage inequality",
-          "abstract": "We study the staggered introduction of a generative AI–based conversational assistant using data from 5,172 customer-support agents. Access to AI assistance increases worker productivity, as measured by issues resolved per hour, by 15% on average, with substantial heterogeneity across workers. The effects vary significantly across different agents. Less experienced and lower-skilled workers improve both the speed and quality of their…"
-        }
-      }
-    },
-    {
-      "abstract": "Anecdotes abound suggesting that the use of predictive analytics boosts firm performance. However, large-scale representative data on this phenomenon have been lacking. Working with the Census Bureau, we surveyed over 30,000 American manufacturing establishments on their use of predictive analytics and detailed workplace characteristics. We find that productivity is significantly higher among plants that use predictive analytics—up to $918,000 higher sales compared to similar competitors. Furthermore, both instrumental variables estimates and the timing of gains suggest a causal relationship. However, we find that the productivity pay-off only occurs when predictive analytics are combined with at least one of three workplace complements: significant accumulation of IT capital, educated workers, or workplaces designed for high flow-efficiency production. Our findings support claims that predictive analytics can substantially boost performance, while also explaining why some firms see no benefits at all.",
-      "authors": [
-        {
-          "nameShortFormat": "Brynjolfsson E",
-          "firstNameLastName": "E Brynjolfsson",
-          "fullName": "E Brynjolfsson"
-        },
-        {
-          "nameShortFormat": "Jin W",
-          "firstNameLastName": "W Jin",
-          "fullName": "W Jin"
-        },
-        {
-          "nameShortFormat": "McElheran K",
-          "firstNameLastName": "K McElheran",
-          "fullName": "K McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
-        }
-      ],
-      "doi": "10.1057/s11369-021-00224-5",
-      "issn": "0007-666X",
-      "issue": "4",
-      "journal": "Business Economics",
-      "pagination": "217-239",
-      "publicationDate": {
-        "year": 2021,
-        "month": 10,
-        "day": 1,
-        "dateTime": "2021-10-01T00:00:00-05:00"
-      },
-      "publicUrl": "http://hdl.handle.net/1807/131058",
-      "volume": "56",
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2021,
-        "month": 10,
-        "day": 1,
-        "dateTime": "2021-10-01T00:00:00-05:00"
-      },
-      "favouritedByUserIds": [
-        16011
-      ],
-      "objectId": 533249,
-      "discoveryId": "533249",
-      "discoveryUrlId": "533249",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "labels": [
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Economics"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Applied economics"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Commerce, Management, Tourism and Services"
-        },
-        {
-          "schemeDisplayName": "UN Sustainable Development Goals",
-          "value": "8 Decent Work and Economic Growth"
-        },
-        {
-          "value": "digitization"
-        },
-        {
-          "value": "data"
-        },
-        {
-          "value": "predictive analytics"
-        },
-        {
-          "value": "productivity"
-        },
-        {
-          "value": "complementarities"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2008)",
-          "value": "Applied Economics"
-        },
-        {
-          "schemeDisplayName": "Science-Metrix",
-          "value": "Economics"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Banking, finance and investment"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-12-01T18:07:17.5611986-06:00",
-      "title": "The power of prediction: predictive analytics, workplace complements, and business performance",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W3199841521",
-        "most_related": {
-          "id": "https://openalex.org/W7135096569",
-          "doi": "https://doi.org/10.1287/orsc.2025.21838",
-          "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality",
-          "publication_year": 2026,
-          "authors": [
-            "Fabrizio Dell’Acqua",
-            "Edward McFowland",
-            "Ethan Mollick",
-            "Hila Lifshitz‐Assaf",
-            "Katherine C. Kellogg"
-          ],
-          "authors_count": 9,
-          "journal": "Organization Science",
-          "volume": "37",
-          "issue": "2",
-          "first_page": "403",
-          "last_page": "423",
-          "oa_url": "https://doi.org/10.2139/ssrn.4573321",
-          "cited_by_count": 1721,
-          "primary_topic": "Artificial Intelligence Applications",
-          "abstract": "We introduce and study the concept of a “jagged technology frontier” to describe the uneven impact of artificial intelligence (AI) capabilities, where AI assistance improves performance for some tasks but worsens it for others, even within the same knowledge workflow and with a seemingly similar level of difficulty. In collaboration with the global management consulting firm Boston Consulting Group, we…"
-        },
-        "foundational": {
-          "id": "https://openalex.org/W2025610165",
-          "doi": "https://doi.org/10.2307/2297968",
-          "title": "Some Tests of Specification for Panel Data: Monte Carlo Evidence and an Application to Employment Equations",
-          "publication_year": 1991,
-          "authors": [
-            "Manuel Arellano",
-            "Stephen R. Bond"
-          ],
-          "authors_count": 2,
-          "journal": "The Review of Economic Studies",
-          "volume": "58",
-          "issue": "2",
-          "first_page": "277",
-          "last_page": "277",
-          "oa_url": null,
-          "cited_by_count": 40528,
-          "primary_topic": "Spatial and Panel Data Analysis",
-          "abstract": "This paper presents specification tests that are applicable after estimating a dynamic model from panel data by the generalized method of moments (GMM), and studies the practical performance of these procedures using both generated and real data. Our GMM estimator optimally exploits all the linear moment restrictions that follow from the assumption of no serial correlation in the errors, in…"
-        },
-        "new_in_field": {
-          "id": "https://openalex.org/W4396736831",
-          "doi": "https://doi.org/10.1007/s13132-024-02001-z",
-          "title": "AI-Driven Intelligent Data Analytics and Predictive Analysis in Industry 4.0: Transforming Knowledge, Innovation, and Efficiency",
-          "publication_year": 2024,
-          "authors": [
-            "Zhijuan Zong",
-            "Yu Guan"
-          ],
-          "authors_count": 2,
-          "journal": "Journal of the Knowledge Economy",
-          "volume": "16",
-          "issue": "1",
-          "first_page": "864",
-          "last_page": "903",
-          "oa_url": null,
-          "cited_by_count": 561,
-          "primary_topic": "Impact of AI and Big Data on Business and Society",
-          "abstract": null
-        }
-      }
-    },
-    {
-      "abstract": "Using a mandatory, purpose-designed Census Bureau survey of approximately 28,500 establishments, we provide new evidence on industrial AI adoption in US manufacturing. Despite widespread digitization, only 22.8 percent of plants report any AI use as of 2021; intensity-weighted adoption is far lower. Adoption correlates with more-recent digital infrastructure—cloud computing and predictive analytics—rather than legacy on-premises IT or descriptive analytics. Structured production-process management and size are significant predictors. Cost and lack of applicable use case are the most cited barriers, followed by expertise. Prior productivity does not predict use, pointing to organizational readiness as a key barrier to AI diffusion.",
-      "authors": [
-        {
-          "nameShortFormat": "McElheran K",
-          "firstNameLastName": "Kristina McElheran",
-          "fullName": "Kristina McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
-        },
-        {
-          "nameShortFormat": "Yang M-J",
-          "firstNameLastName": "Mu-Jeung Yang",
-          "fullName": "Mu-Jeung Yang"
-        },
-        {
-          "nameShortFormat": "Kroff Z",
-          "firstNameLastName": "Zachary Kroff",
-          "fullName": "Zachary Kroff"
-        },
-        {
-          "nameShortFormat": "Brynjolfsson E",
-          "firstNameLastName": "Erik Brynjolfsson",
-          "fullName": "Erik Brynjolfsson"
-        }
-      ],
-      "doi": "10.1257/pandp.20261033",
-      "issn": "2574-0768",
-      "journal": "AEA Papers and Proceedings",
-      "pagination": "20-25",
-      "publicationDate": {
-        "year": 2026,
-        "month": 5,
-        "day": 1,
-        "dateTime": "2026-05-01T00:00:00-05:00"
-      },
-      "publisher": "American Economic Association",
-      "volume": "116",
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2026,
-        "month": 5,
-        "day": 1,
-        "dateTime": "2026-05-01T00:00:00-05:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 2306970,
-      "discoveryId": "2306970",
-      "discoveryUrlId": "2306970",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "labels": [
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Economics"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Applied economics"
-        },
-        {
-          "schemeDisplayName": "Research, Condition and Disease Categorization",
-          "value": "Machine Learning and Artificial Intelligence"
-        },
-        {
-          "schemeDisplayName": "UK Health Research Classification System Health Category",
-          "value": "Generic health relevance"
-        },
-        {
-          "schemeDisplayName": "UN Sustainable Development Goals",
-          "value": "9 Industry, Innovation and Infrastructure"
-        },
-        {
-          "value": "Social Sciences"
-        },
-        {
-          "value": "Economics"
-        },
-        {
-          "value": "Business & Economics"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T04:03:36.1335932-06:00",
-      "title": "The Adoption of Industrial AI in America",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W7161162463",
-        "most_related": {
-          "id": "https://openalex.org/W4392787989",
-          "doi": "https://doi.org/10.3386/w32146",
-          "title": "Data, Privacy Laws and Firm Production: Evidence from the GDPR",
-          "publication_year": 2024,
-          "authors": [
-            "Mert Demirer",
-            "Diego Jiménez Hernández",
-            "Dean Li",
-            "Sida Peng"
-          ],
-          "authors_count": 4,
-          "journal": "National Bureau of Economic Research",
-          "volume": null,
-          "issue": null,
-          "first_page": null,
-          "last_page": null,
-          "oa_url": "https://doi.org/10.3386/w32146",
-          "cited_by_count": 38,
-          "primary_topic": "Privacy, Security, and Data Protection",
-          "abstract": "By regulating how firms collect and use data, privacy laws may alter firm demand for information technology inputs. We study how firms respond to privacy laws in the context of the EU's General Data Protection Regulation (GDPR) by using seven years of data from a global cloud-computing provider. Our difference-in-difference estimates indicate that, in response to the GDPR, EU firms…"
-        },
-        "foundational": {
-          "id": "https://openalex.org/W2151169308",
-          "doi": "https://doi.org/10.1257/jep.14.4.23",
-          "title": "Beyond Computation: Information Technology, Organizational Transformation and Business Performance",
-          "publication_year": 2000,
-          "authors": [
-            "Erik Brynjolfsson",
-            "Lorin M. Hitt"
-          ],
-          "authors_count": 2,
-          "journal": "The Journal of Economic Perspectives",
-          "volume": "14",
-          "issue": "4",
-          "first_page": "23",
-          "last_page": "48",
-          "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jep.14.4.23",
-          "cited_by_count": 4572,
-          "primary_topic": "Information Technology Governance and Strategy",
-          "abstract": "To understand the economic value of computers, one must broaden the traditional definition of both the technology and its effects. Case studies and firm-level econometric evidence suggest that: 1) organizational “investments” have a large influence on the value of IT investments; and 2) the benefits of IT investment are often intangible and disproportionately difficult to measure. Our analysis suggests that…"
-        },
-        "new_in_field": {
-          "id": "https://openalex.org/W7135096569",
-          "doi": "https://doi.org/10.1287/orsc.2025.21838",
-          "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality",
-          "publication_year": 2026,
-          "authors": [
-            "Fabrizio Dell’Acqua",
-            "Edward McFowland",
-            "Ethan Mollick",
-            "Hila Lifshitz‐Assaf",
-            "Katherine C. Kellogg"
-          ],
-          "authors_count": 9,
-          "journal": "Organization Science",
-          "volume": "37",
-          "issue": "2",
-          "first_page": "403",
-          "last_page": "423",
-          "oa_url": "https://doi.org/10.2139/ssrn.4573321",
-          "cited_by_count": 1721,
-          "primary_topic": "Artificial Intelligence Applications",
-          "abstract": "We introduce and study the concept of a “jagged technology frontier” to describe the uneven impact of artificial intelligence (AI) capabilities, where AI assistance improves performance for some tasks but worsens it for others, even within the same knowledge workflow and with a seemingly similar level of difficulty. In collaboration with the global management consulting firm Boston Consulting Group, we…"
-        }
-      }
-    },
-    {
-      "abstract": "We examine how dimensions of information technology (IT) strategy affect the performance of young businesses, as well as dynamics as they age. Drawing from lifecycle theory and firm boundary research, we derive the relationship between age-based performance differences and IT sourcing decisions. We highlight the dynamic tension between outsourcing’s support for accessing frontier inputs in the short term and ownership’s advantages for developing organization-specific resources and capabilities over time. Leveraging a large panel of Census Bureau microdata from 2006 to 2014, we provide the first systematic evidence that young manufacturing establishments (both startups and new units of existing firms) disproportionately benefit from modern IT outsourcing (ITO). The young also enjoy productivity benefits from owned IT capital (ITK), despite high uncertainty, smaller operational scale, and less complementary organizational capital. Although these returns appear commensurate with those of older producers, they are conditional on survival, which is improved by ITO but harmed by ITK accumulation. Combining flexibility-related gains from ITK with vintage-related advantages in early ITK investment, the young are revealed to have significantly greater IT productivity than older incumbents. A large battery of tests supports a causal interpretation, as well as mechanisms rooted in mitigating the effects of uncertainty (as opposed to size- or cost-related reasons). These findings illuminate an often-overlooked pattern of young-business dynamism relevant to economic trends and management practices in an increasingly digital age. This paper was accepted by DJ Wu, information systems. Funding: This work was supported by the Social Sciences and Humanities Research Council (SSHRC) of Canada, the National Bureau of Economic Research, and the Stanford Digital Economy Lab. Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2019.03116 .",
-      "authors": [
-        {
-          "nameShortFormat": "Jin W",
-          "firstNameLastName": "Wang Jin",
-          "fullName": "Wang Jin"
-        },
-        {
-          "nameShortFormat": "McElheran K",
-          "firstNameLastName": "Kristina McElheran",
-          "fullName": "Kristina McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
-        }
-      ],
-      "doi": "10.1287/mnsc.2019.03116",
-      "issn": "0025-1909",
-      "issue": "9",
-      "journal": "Management Science",
-      "pagination": "7449-7473",
-      "publicationDate": {
-        "year": 2025,
-        "month": 9,
-        "dateTime": "2025-09-01T00:00:00-05:00"
-      },
-      "publisher": "Institute for Operations Research and the Management Sciences (INFORMS)",
-      "volume": "71",
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2025,
-        "month": 9,
-        "day": 1,
-        "dateTime": "2025-09-01T00:00:00-05:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 1374695,
-      "discoveryId": "1374695",
-      "discoveryUrlId": "1374695",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "labels": [
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Economics"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Applied Economics"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Commerce, management, tourism and services"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Strategy, Management and Organisational Behaviour"
-        },
-        {
-          "schemeDisplayName": "UN Sustainable Development Goals",
-          "value": "8 Decent Work and Economic Growth"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2008)",
-          "value": "Information and Computing Sciences"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2008)",
-          "value": "Commerce, Management, Tourism and Services"
-        },
-        {
-          "schemeDisplayName": "Science-Metrix",
-          "value": "Operations Research"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Information and computing sciences"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T03:51:36.5629779-06:00",
-      "title": "Economies Before Scale: I.T. Strategy and Performance Dynamics of Young U.S. Businesses"
-    },
-    {
-      "authors": [
-        {
-          "nameShortFormat": "McElheran K",
-          "firstNameLastName": "Kristina McElheran",
-          "fullName": "Kristina McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
-        },
-        {
-          "nameShortFormat": "Yang M-J",
-          "firstNameLastName": "Mu-Jeung Yang",
-          "fullName": "Mu-Jeung Yang"
-        },
-        {
-          "nameShortFormat": "Brynjolfsson E",
-          "firstNameLastName": "Erik Brynjolfsson",
-          "fullName": "Erik Brynjolfsson"
-        },
-        {
-          "nameShortFormat": "Kroff Z",
-          "firstNameLastName": "Zachary Kroff",
-          "fullName": "Zachary Kroff"
-        }
-      ],
-      "publicationDate": {
-        "year": 2025,
-        "month": 4,
-        "day": 20,
-        "dateTime": "2025-04-20T00:00:00-05:00"
-      },
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2025,
-        "month": 4,
-        "day": 20,
-        "dateTime": "2025-04-20T00:00:00-05:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 1707968,
-      "discoveryId": "1707968",
-      "discoveryUrlId": "1707968",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "labels": [
-        {
-          "value": "JEL Classification: D24"
-        },
-        {
-          "value": "O33"
-        },
-        {
-          "value": "M11"
-        },
-        {
-          "value": "L60"
-        },
-        {
-          "value": "Artificial Intelligence"
-        },
-        {
-          "value": "General Purpose Technology"
-        },
-        {
-          "value": "Manufacturing"
-        },
-        {
-          "value": "Organizational Change"
-        },
-        {
-          "value": "Productivity"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T03:54:43.6487506-06:00",
-      "title": "The Rise of Industrial AI in America: Microfoundations of the Productivity J-curve(s)"
-    },
-    {
-      "authors": [
-        {
-          "nameShortFormat": "Forman C",
-          "firstNameLastName": "C Forman",
-          "fullName": "C Forman"
-        },
-        {
-          "nameShortFormat": "McElheran K",
-          "firstNameLastName": "K McElheran",
-          "fullName": "K McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
-        }
-      ],
-      "doi": "10.1287/mnsc.2019.01586",
-      "issn": "0025-1909",
-      "issue": "2",
-      "journal": "Management Science",
-      "pagination": "1027-1049",
-      "publicationDate": {
-        "year": 2025,
-        "month": 2,
-        "day": 1,
-        "dateTime": "2025-02-01T00:00:00-06:00"
-      },
-      "publicUrl": "https://hdl.handle.net/1807/152990",
-      "volume": "71",
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2025,
-        "month": 2,
-        "day": 1,
-        "dateTime": "2025-02-01T00:00:00-06:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 443647,
-      "discoveryId": "443647",
-      "discoveryUrlId": "443647",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "labels": [
-        {
-          "value": "Social Sciences"
-        },
-        {
-          "value": "Science & Technology"
-        },
-        {
-          "value": "Technology"
-        },
-        {
-          "value": "Management"
-        },
-        {
-          "value": "Operations Research & Management Science"
-        },
-        {
-          "value": "Business & Economics"
-        },
-        {
-          "value": "information technology"
-        },
-        {
-          "value": "plural governance"
-        },
-        {
-          "value": "vertical integration"
-        },
-        {
-          "value": "internet"
-        },
-        {
-          "value": "firm boundaries"
-        },
-        {
-          "value": "organizational design"
-        },
-        {
-          "value": "ASSET OWNERSHIP"
-        },
-        {
-          "value": "SUPPLY-CHAIN"
-        },
-        {
-          "value": "IMPACT"
-        },
-        {
-          "value": "INNOVATION"
-        },
-        {
-          "value": "BUY"
-        },
-        {
-          "value": "PERFORMANCE"
-        },
-        {
-          "value": "GOVERNANCE"
-        },
-        {
-          "value": "CAPABILITIES"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2008)",
-          "value": "Information and Computing Sciences"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2008)",
-          "value": "Commerce, Management, Tourism and Services"
-        },
-        {
-          "schemeDisplayName": "Science-Metrix",
-          "value": "Operations Research"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Commerce, management, tourism and services"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Economics"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Information and computing sciences"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T03:05:19.0340428-06:00",
-      "title": "Production Chain Organization in the Digital Age: Information Technology Use and Vertical Integration in U.S. Manufacturing"
-    },
-    {
-      "abstract": "Advances in information technology (IT) may affect the organizational design of production. Exploiting the rapid diffusion of the internet in the United States, we assess the sensitivity of production chain organization to this innovation in IT access and use. Extending theories of the firm that recognize the importance of downstream transfers (selling as opposed to sourcing) and plural governance in organizational design, we predict IT-driven shifts in downstream vertical integration. In a detailed panel of Census Bureau data for over 5,600 manufacturing plants, we observe the extent of a production unit’s downstream transactions within the firm alongside concurrent sales to external customers—a mix we refer to as plural selling. Our main finding is that the use of the internet for external coordination precipitated a significant decline in downstream vertical integration across the manufacturing sector. Instrumental variables estimation points to a causal relationship but also heterogeneous treatment effects. Key drivers of plural organization, such as complementarities and constraints across differently governed transactions, help explain such heterogeneity, as does concurrent use of internal production management IT. Our study is the first study to leverage a plural governance framework and large-scale microdata to understand how U.S. production chain organization shifted in response to this rapid and far-reaching technological change. This paper was accepted by David Simchi-Levi, information systems. Funding: This research was performed at the Atlanta, Boston, and Cornell (supported by the Cornell Center for the Social Sciences) Federal Statistical Research Data Centers [Project 1069 (CBDRB-FY22-279)]. Support for the Research Data Centers network from the National Science Foundation [Grant ITR-0427889] is gratefully acknowledged, as is support from the Social Sciences and Humanities Research Council of Canada. Supplemental Material: The online appendix is available at https://doi.org/10.1287/mnsc.2019.01586 .",
-      "authors": [
-        {
-          "nameShortFormat": "Forman C",
-          "firstNameLastName": "Chris Forman",
-          "fullName": "Chris Forman"
-        },
-        {
-          "nameShortFormat": "McElheran K",
-          "firstNameLastName": "Kristina McElheran",
-          "fullName": "Kristina McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
-        }
-      ],
-      "doi": "10.1287/mnsc.2019.01586",
-      "issn": "0025-1909",
-      "issue": "2",
-      "journal": "Management Science",
-      "pagination": "1027-1049",
-      "publicationDate": {
-        "year": 2025,
-        "month": 2,
-        "dateTime": "2025-02-01T00:00:00-06:00"
-      },
-      "publisher": "Institute for Operations Research and the Management Sciences (INFORMS)",
-      "volume": "71",
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2025,
-        "month": 2,
-        "day": 1,
-        "dateTime": "2025-02-01T00:00:00-06:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 1087121,
-      "discoveryId": "1087121",
-      "discoveryUrlId": "1087121",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "labels": [
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Information and computing sciences"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Information Systems"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Commerce, management, tourism and services"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Strategy, Management and Organisational Behaviour"
-        },
-        {
-          "schemeDisplayName": "UN Sustainable Development Goals",
-          "value": "9 Industry, Innovation and Infrastructure"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2008)",
-          "value": "Information and Computing Sciences"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2008)",
-          "value": "Commerce, Management, Tourism and Services"
-        },
-        {
-          "schemeDisplayName": "Science-Metrix",
-          "value": "Operations Research"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Economics"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T03:42:12.9954012-06:00",
-      "title": "Production Chain Organization in the Digital Age: Information Technology Use and Vertical Integration in U.S. Manufacturing"
-    },
-    {
-      "abstract": "Abstract We study the early adoption and diffusion of five artificial intelligence (AI)‐related technologies (automated‐guided vehicles, machine learning, machine vision, natural language processing, and voice recognition) as documented in the 2018 Annual Business Survey of 850,000 firms across the United States. We find that fewer than 6% of firms used any of the AI‐related technologies we measure, though most very large firms reported at least some AI use. Weighted by employment, average adoption was just over 18%. AI use in production, while varying considerably by industry, was found in every sector of the economy and clustered with emerging technologies, such as cloud computing and robotics. Among dynamic young firms, AI use was highest alongside more‐educated, more‐experienced, and younger owners, including owners motivated by bringing new ideas to market or helping the community. AI adoption was also more common in startups displaying indicators of high‐growth entrepreneurship, including venture capital funding, recent product and process innovation, and growth‐oriented business strategies. Early AI adoption was far from evenly distributed: a handful of “superstar” cities and emerging hubs led startups' adoption of AI. These patterns of early AI use foreshadow economic and social impacts far beyond this limited initial diffusion, with the possibility of a growing “AI divide” if early patterns persist.",
-      "authors": [
-        {
-          "nameShortFormat": "McElheran K",
-          "firstNameLastName": "K McElheran",
-          "fullName": "K McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
-        },
-        {
-          "nameShortFormat": "Li JF",
-          "firstNameLastName": "J Li",
-          "fullName": "J F Li"
-        },
-        {
-          "nameShortFormat": "Brynjolfsson E",
-          "firstNameLastName": "E Brynjolfsson",
-          "fullName": "E Brynjolfsson"
-        },
-        {
-          "nameShortFormat": "Kroff Z",
-          "firstNameLastName": "Z Kroff",
-          "fullName": "Z Kroff"
-        },
-        {
-          "nameShortFormat": "Dinlersoz E",
-          "firstNameLastName": "E Dinlersoz",
-          "fullName": "E Dinlersoz"
-        },
-        {
-          "nameShortFormat": "Foster L",
-          "firstNameLastName": "L Foster",
-          "fullName": "L Foster"
-        },
-        {
-          "nameShortFormat": "Zolas N",
-          "firstNameLastName": "N Zolas",
-          "fullName": "N Zolas"
-        }
-      ],
-      "doi": "10.1111/jems.12576",
-      "issn": "1058-6407",
-      "issue": "2",
-      "journal": "Journal of Economics and Management Strategy",
-      "pagination": "375-415",
-      "publicationDate": {
-        "year": 2024,
-        "month": 3,
-        "day": 1,
-        "dateTime": "2024-03-01T00:00:00-06:00"
-      },
-      "volume": "33",
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2024,
-        "month": 3,
-        "day": 1,
-        "dateTime": "2024-03-01T00:00:00-06:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 1049089,
-      "discoveryId": "1049089",
-      "discoveryUrlId": "1049089",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "labels": [
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Commerce, Management, Tourism and Services"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Strategy, Management and Organisational Behaviour"
-        },
-        {
-          "schemeDisplayName": "Research, Condition and Disease Categorization",
-          "value": "Machine Learning and Artificial Intelligence"
-        },
-        {
-          "schemeDisplayName": "Research, Condition and Disease Categorization",
-          "value": "Networking and Information Technology R&D (NITRD)"
-        },
-        {
-          "schemeDisplayName": "Research, Condition and Disease Categorization",
-          "value": "Bioengineering"
-        },
-        {
-          "schemeDisplayName": "Research, Condition and Disease Categorization",
-          "value": "Data Science"
-        },
-        {
-          "schemeDisplayName": "UN Sustainable Development Goals",
-          "value": "8 Decent Work and Economic Growth"
-        },
-        {
-          "schemeDisplayName": "UN Sustainable Development Goals",
-          "value": "9 Industry, Innovation and Infrastructure"
-        },
-        {
-          "value": "Social Sciences"
-        },
-        {
-          "value": "Economics"
-        },
-        {
-          "value": "Management"
-        },
-        {
-          "value": "Business & Economics"
-        },
-        {
-          "value": "INFORMATION TECHNOLOGY"
-        },
-        {
-          "value": "FIRM"
-        },
-        {
-          "value": "INNOVATION"
-        },
-        {
-          "value": "MOTIVATIONS"
-        },
-        {
-          "value": "ANALYTICS"
-        },
-        {
-          "value": "INVENTION"
-        },
-        {
-          "value": "INTERNET"
-        },
-        {
-          "value": "GROWTH"
-        },
-        {
-          "value": "LABOR"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2008)",
-          "value": "Applied Economics"
-        },
-        {
-          "schemeDisplayName": "Science-Metrix",
-          "value": "Economics"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Banking, finance and investment"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Applied economics"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T03:40:24.9209085-06:00",
-      "title": "AI adoption in America: Who, what, and where"
-    },
-    {
-      "doi": "10.1287/mnsc.2019.03116",
-      "issn": "0025-1909",
-      "issue": "9",
-      "journal": "Management Science",
-      "pagination": "7449-7473",
-      "publicationDate": {
-        "year": 2024,
-        "month": 1,
-        "day": 1,
-        "dateTime": "2024-01-01T00:00:00-06:00"
-      },
-      "publicUrl": "https://hdl.handle.net/1807/152989",
-      "volume": "71",
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2024,
-        "month": 1,
-        "day": 1,
-        "dateTime": "2024-01-01T00:00:00-06:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 443645,
-      "discoveryId": "443645",
-      "discoveryUrlId": "443645",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "labels": [
-        {
-          "value": "Social Sciences"
-        },
-        {
-          "value": "Science & Technology"
-        },
-        {
-          "value": "Technology"
-        },
-        {
-          "value": "Management"
-        },
-        {
-          "value": "Operations Research & Management Science"
-        },
-        {
-          "value": "Business & Economics"
-        },
-        {
-          "value": "business value of IT"
-        },
-        {
-          "value": "entrepreneurship"
-        },
-        {
-          "value": "information systems"
-        },
-        {
-          "value": "IT policy and management"
-        },
-        {
-          "value": "strategic management of IT outsourcing"
-        },
-        {
-          "value": "KNOWLEDGE-BASED THEORY"
-        },
-        {
-          "value": "RESOURCE-BASED VIEW"
-        },
-        {
-          "value": "INFORMATION-TECHNOLOGY"
-        },
-        {
-          "value": "TRANSACTION COST"
-        },
-        {
-          "value": "FIRM"
-        },
-        {
-          "value": "PRODUCTIVITY"
-        },
-        {
-          "value": "GROWTH"
-        },
-        {
-          "value": "ORGANIZATION"
-        },
-        {
-          "value": "CAPABILITY"
-        },
-        {
-          "value": "EVOLUTION"
-        },
-        {
-          "value": "cloud computing"
-        },
-        {
-          "value": "information technology"
-        },
-        {
-          "value": "IT outsourcing"
-        },
-        {
-          "value": "owned IT capital"
-        },
-        {
-          "value": "young firms"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2008)",
-          "value": "Information and Computing Sciences"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2008)",
-          "value": "Commerce, Management, Tourism and Services"
-        },
-        {
-          "schemeDisplayName": "Science-Metrix",
-          "value": "Operations Research"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Commerce, management, tourism and services"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Economics"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Information and computing sciences"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T03:05:19.0340428-06:00",
-      "title": "Economies Before Scale: I.T. Strategy and Performance Dynamics of Young U.S. Businesses"
-    },
-    {
-      "authors": [
-        {
-          "nameShortFormat": "McElheran K",
-          "firstNameLastName": "Kristina McElheran",
-          "fullName": "Kristina McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
-        },
-        {
-          "nameShortFormat": "Li JF",
-          "firstNameLastName": "J Li",
-          "fullName": "J Frank Li"
-        },
-        {
-          "nameShortFormat": "Brynjolfsson E",
-          "firstNameLastName": "Erik Brynjolfsson",
-          "fullName": "Erik Brynjolfsson"
-        },
-        {
-          "nameShortFormat": "Kroff Z",
-          "firstNameLastName": "Zachary Kroff",
-          "fullName": "Zachary Kroff"
-        },
-        {
-          "nameShortFormat": "Dinlersoz E",
-          "firstNameLastName": "Emin Dinlersoz",
-          "fullName": "Emin Dinlersoz"
-        },
-        {
-          "nameShortFormat": "Foster L",
-          "firstNameLastName": "Lucia Foster",
-          "fullName": "Lucia Foster"
-        },
-        {
-          "nameShortFormat": "Zolas NJ",
-          "firstNameLastName": "Nikolas Zolas",
-          "fullName": "Nikolas Jason Zolas"
-        }
-      ],
-      "publicationDate": {
-        "year": 2023,
-        "month": 12,
-        "day": 22,
-        "dateTime": "2023-12-22T00:00:00-06:00"
-      },
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2023,
-        "month": 12,
-        "day": 22,
-        "dateTime": "2023-12-22T00:00:00-06:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 1106288,
-      "discoveryId": "1106288",
-      "discoveryUrlId": "1106288",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "labels": [
-        {
-          "value": "Artificial Intelligence"
-        },
-        {
-          "value": "Machine Learning"
-        },
-        {
-          "value": "Adoption"
-        },
-        {
-          "value": "Diffusion"
-        },
-        {
-          "value": "Innovation"
-        },
-        {
-          "value": "Entrepreneurship"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T03:43:28.6341276-06:00",
-      "title": "A.I. Adoption in America: Who, What, and Where"
-    },
-    {
-      "authors": [
-        {
-          "nameShortFormat": "McElheran KS",
-          "firstNameLastName": "Kristina McElheran",
-          "fullName": "Kristina Steffenson McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
-        },
-        {
-          "nameShortFormat": "Bai J",
-          "firstNameLastName": "Jianqiu Bai",
-          "fullName": "Jianqiu Bai"
-        },
-        {
-          "nameShortFormat": "Jin W",
-          "firstNameLastName": "Wang Jin",
-          "fullName": "Wang Jin"
-        },
-        {
-          "nameShortFormat": "Williams R",
-          "firstNameLastName": "Ryan Williams",
-          "fullName": "Ryan Williams"
-        }
-      ],
-      "doi": "10.5465/amproc.2023.19351abstract",
-      "issn": "0065-0668",
-      "issue": "1",
-      "journal": "Academy of Management Proceedings",
-      "publicationDate": {
-        "year": 2023,
-        "month": 8,
-        "dateTime": "2023-08-01T00:00:00-05:00"
-      },
-      "publisher": "Academy of Management",
-      "volume": "2023",
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2023,
-        "month": 8,
-        "day": 1,
-        "dateTime": "2023-08-01T00:00:00-05:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 443646,
-      "discoveryId": "443646",
-      "discoveryUrlId": "443646",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "labels": [
-        {
-          "value": "Technology Adoption; Working Capital; Supply Chain; Peer Effects"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T03:05:19.0340428-06:00",
-      "title": "The Effects of Technology Adoption on Firms, Supply Chains, and Rivals"
-    },
-    {
-      "authors": [
-        {
-          "nameShortFormat": "Chen R",
-          "firstNameLastName": "Ruyu Chen",
-          "fullName": "Ruyu Chen"
-        },
-        {
-          "nameShortFormat": "Choudhury P",
-          "firstNameLastName": "Prithwiraj Choudhury",
-          "fullName": "Prithwiraj Choudhury"
-        },
-        {
-          "nameShortFormat": "McElheran KS",
-          "firstNameLastName": "Kristina McElheran",
-          "fullName": "Kristina Steffenson McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
-        },
-        {
-          "nameShortFormat": "Seamans RC",
-          "firstNameLastName": "Robert Seamans",
-          "fullName": "Robert Channing Seamans"
-        }
-      ],
-      "doi": "10.5465/ambpp.2021.13749symposium",
-      "issn": "0065-0668",
-      "issue": "1",
-      "journal": "Academy of Management Proceedings",
-      "pagination": "13749",
-      "publicationDate": {
-        "year": 2021,
-        "month": 8,
-        "dateTime": "2021-08-01T00:00:00-05:00"
-      },
-      "publisher": "Academy of Management",
-      "volume": "2021",
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2021,
-        "month": 8,
-        "day": 1,
-        "dateTime": "2021-08-01T00:00:00-05:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 580708,
-      "discoveryId": "580708",
-      "discoveryUrlId": "580708",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T03:16:56.0913564-06:00",
-      "title": "Machine Learning, Artificial Intelligence, and Strategy: Research on the Importance of Complements"
-    },
-    {
-      "authors": [
-        {
-          "nameShortFormat": "McElheran K",
-          "firstNameLastName": "Kristina McElheran",
-          "fullName": "Kristina McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
-        },
-        {
-          "nameShortFormat": "Jin W",
-          "firstNameLastName": "Wang Jin",
-          "fullName": "Wang Jin"
-        }
-      ],
-      "publicationDate": {
-        "year": 2020,
-        "month": 12,
-        "day": 29,
-        "dateTime": "2020-12-29T00:00:00-06:00"
-      },
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2020,
-        "month": 12,
-        "day": 29,
-        "dateTime": "2020-12-29T00:00:00-06:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 1106287,
-      "discoveryId": "1106287",
-      "discoveryUrlId": "1106287",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "labels": [
-        {
-          "value": "cloud computing"
-        },
-        {
-          "value": "IT outsourcing"
-        },
-        {
-          "value": "IT productivity"
-        },
-        {
-          "value": "business value of IT"
-        },
-        {
-          "value": "digital strategy"
-        },
-        {
-          "value": "contingency"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T03:43:28.6341276-06:00",
-      "title": "Digital Strategy in the Age of Cloud Computing"
-    },
-    {
-      "authors": [
-        {
-          "nameShortFormat": "Zolas NJ",
-          "firstNameLastName": "Nikolas Zolas",
-          "fullName": "Nikolas Jason Zolas"
-        },
-        {
-          "nameShortFormat": "Kroff Z",
-          "firstNameLastName": "Zachary Kroff",
-          "fullName": "Zachary Kroff"
-        },
-        {
-          "nameShortFormat": "Brynjolfsson E",
-          "firstNameLastName": "Erik Brynjolfsson",
-          "fullName": "Erik Brynjolfsson"
-        },
-        {
-          "nameShortFormat": "McElheran K",
-          "firstNameLastName": "Kristina McElheran",
-          "fullName": "Kristina McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
-        },
-        {
-          "nameShortFormat": "Beede D",
-          "firstNameLastName": "David Beede",
-          "fullName": "David Beede"
-        },
-        {
-          "nameShortFormat": "Buffington C",
-          "firstNameLastName": "Catherine Buffington",
-          "fullName": "Catherine Buffington"
-        },
-        {
-          "nameShortFormat": "Goldschlag N",
-          "firstNameLastName": "Nathan Goldschlag",
-          "fullName": "Nathan Goldschlag"
-        },
-        {
-          "nameShortFormat": "Foster L",
-          "firstNameLastName": "Lucia Foster",
-          "fullName": "Lucia Foster"
-        },
-        {
-          "nameShortFormat": "Dinlersoz E",
-          "firstNameLastName": "Emin Dinlersoz",
-          "fullName": "Emin Dinlersoz"
-        }
-      ],
-      "publicationDate": {
-        "year": 2020,
-        "month": 12,
-        "dateTime": "2020-12-01T00:00:00-06:00"
-      },
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2020,
-        "month": 12,
-        "day": 1,
-        "dateTime": "2020-12-01T00:00:00-06:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 533248,
-      "discoveryId": "533248",
-      "discoveryUrlId": "533248",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T03:12:46.4806796-06:00",
-      "title": "Advanced Technologies Adoption and Use by U.S. Firms: Evidence from the Annual Business Survey"
-    },
-    {
-      "authors": [
-        {
-          "nameShortFormat": "Brynjolfsson E",
-          "firstNameLastName": "Erik Brynjolfsson",
-          "fullName": "Erik Brynjolfsson"
-        },
-        {
-          "nameShortFormat": "McElheran K",
-          "firstNameLastName": "Kristina McElheran",
-          "fullName": "Kristina McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
-        }
-      ],
-      "issue": "3422397",
-      "journal": "Rotman School of Management Working Paper",
-      "publicationDate": {
-        "year": 2019,
-        "month": 7,
-        "day": 6,
-        "dateTime": "2019-07-06T00:00:00-05:00"
-      },
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2019,
-        "month": 7,
-        "day": 6,
-        "dateTime": "2019-07-06T00:00:00-05:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 443648,
-      "discoveryId": "443648",
-      "discoveryUrlId": "443648",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "labels": [
-        {
-          "value": "data"
-        },
-        {
-          "value": "analytics"
-        },
-        {
-          "value": "productivity"
-        },
-        {
-          "value": "management practices"
-        },
-        {
-          "value": "information technology"
-        },
-        {
-          "value": "data-driven decision making"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T03:05:19.0340428-06:00",
-      "title": "Data in Action: Data-Driven Decision Making and Predictive Analytics in U.S. Manufacturing"
-    },
-    {
-      "abstract": "This publication contains reprint articles for which IEEE does not hold copyright. Full text is not available on IEEE Xplore for these articles.",
-      "authors": [
-        {
-          "nameShortFormat": "Mcelheran K",
-          "firstNameLastName": "Kristina Mcelheran",
-          "fullName": "Kristina Mcelheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
-        },
-        {
-          "nameShortFormat": "Brynjolfsson E",
-          "firstNameLastName": "Erik Brynjolfsson",
-          "fullName": "Erik Brynjolfsson"
-        }
-      ],
-      "doi": "10.1109/emr.2017.8233302",
-      "issn": "0360-8581",
-      "issue": "4",
-      "journal": "IEEE Engineering Management Review",
-      "pagination": "103-105",
-      "publicationDate": {
-        "year": 2017,
-        "month": 12,
-        "day": 21,
-        "dateTime": "2017-12-21T00:00:00-06:00"
-      },
-      "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
-      "volume": "45",
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2017,
-        "month": 1,
-        "day": 1,
-        "dateTime": "2017-01-01T00:00:00-06:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 580712,
-      "discoveryId": "580712",
-      "discoveryUrlId": "580712",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "labels": [
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Commerce, Management, Tourism and Services"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Engineering"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Engineering practice and education"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Strategy, management and organisational behaviour"
-        },
-        {
-          "schemeDisplayName": "Science-Metrix",
-          "value": "Business & Management"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T03:16:56.0913564-06:00",
-      "title": "The rise of data-driven decision-making is real but uneven"
-    },
-    {
-      "abstract": "We provide a systematic empirical study of the diffusion and adoption patterns of data-driven decision making (DDD) in the U.S. Using data collected by the Census Bureau for a large representative sample of manufacturing plants, we find that DDD rates nearly tripled (11%-30%) between 2005 and 2010. This rapid diffusion, along with results from a companion paper, are consistent with case-based evidence that DDD tends to be productivity-enhancing. Yet certain plants are significantly more likely to adopt than others. Key correlates of adoption are size, presence of potential complements such as information technology and educated workers, and firm learning.",
-      "authors": [
-        {
-          "nameShortFormat": "Brynjolfsson E",
-          "firstNameLastName": "E Brynjolfsson",
-          "fullName": "E Brynjolfsson"
-        },
-        {
-          "nameShortFormat": "McElheran K",
-          "firstNameLastName": "K McElheran",
-          "fullName": "K McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
-        }
-      ],
-      "doi": "10.1257/aer.p20161016",
-      "issn": "0002-8282",
-      "issue": "5",
+      "authors_count": 2,
       "journal": "American Economic Review",
-      "pagination": "133-139",
-      "publicationDate": {
-        "year": 2016,
-        "month": 5,
-        "day": 1,
-        "dateTime": "2016-05-01T00:00:00-05:00"
-      },
       "volume": "106",
-      "objectTypeDisplayName": "Conference",
-      "objectTypeSortIndex": 8,
-      "date1": {
-        "year": 2016,
-        "month": 5,
-        "day": 1,
-        "dateTime": "2016-05-01T00:00:00-05:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 250923,
-      "discoveryId": "250923",
-      "discoveryUrlId": "250923",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "labels": [
+      "issue": "5",
+      "first_page": "133",
+      "last_page": "139",
+      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/aer.p20161016",
+      "cited_by_count": 1351,
+      "primary_topic": "Big Data and Business Intelligence",
+      "topics": [
         {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Commerce, management, tourism and services"
+          "id": "T11891",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Management Information Systems",
+          "topic": "Big Data and Business Intelligence"
         },
         {
-          "value": "Social Sciences"
+          "id": "T12851",
+          "domain": "Social Sciences",
+          "field": "Economics, Econometrics and Finance",
+          "subfield": "Economics and Econometrics",
+          "topic": "Firm Innovation and Growth"
         },
         {
-          "value": "Economics"
-        },
-        {
-          "value": "Business & Economics"
-        },
-        {
-          "value": "INFORMATION-TECHNOLOGY"
-        },
-        {
-          "value": "PRODUCTIVITY"
-        },
-        {
-          "value": "data-driven decision-making"
-        },
-        {
-          "value": "big data"
-        },
-        {
-          "value": "analytics"
-        },
-        {
-          "value": "technological change"
-        },
-        {
-          "value": "diffusion"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2008)",
-          "value": "Economics"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2008)",
-          "value": "Commerce, Management, Tourism and Services"
-        },
-        {
-          "schemeDisplayName": "Science-Metrix",
-          "value": "Economics"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Economics"
+          "id": "T12659",
+          "domain": "Social Sciences",
+          "field": "Decision Sciences",
+          "subfield": "Management Science and Operations Research",
+          "topic": "Innovation Diffusion and Forecasting"
         }
       ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T02:43:16.9373360-06:00",
-      "title": "The rapid adoption of data-driven decision-making"
+      "abstract": "We provide a systematic empirical study of the diffusion and adoption patterns of data-driven decision making (DDD) in the U.S. Using data collected by the Census Bureau for a large representative sample of manufacturing plants, we find that DDD rates nearly tripled (11%-30%) between 2005 and 2010. This rapid diffusion, along with results from a companion paper, are consistent with…",
+      "openalex_related": {
+        "seed_id": "https://openalex.org/W2360467051",
+        "most_related": [
+          {
+            "id": "https://openalex.org/W2257812978",
+            "doi": "https://doi.org/10.2139/ssrn.2722502",
+            "title": "Data in Action: Data-Driven Decision Making in U.S. Manufacturing",
+            "publication_year": 2016,
+            "authors": [
+              "Erik Brynjolfsson",
+              "Kristina McElheran"
+            ],
+            "authors_count": 2,
+            "journal": "SSRN Electronic Journal",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://www2.census.gov/ces/wp/2016/CES-WP-16-06.pdf",
+            "cited_by_count": 160,
+            "primary_topic": "Big Data and Business Intelligence",
+            "topics": [
+              {
+                "id": "T11891",
+                "domain": "Social Sciences",
+                "field": "Business, Management and Accounting",
+                "subfield": "Management Information Systems",
+                "topic": "Big Data and Business Intelligence"
+              },
+              {
+                "id": "T11572",
+                "domain": "Social Sciences",
+                "field": "Business, Management and Accounting",
+                "subfield": "Management Information Systems",
+                "topic": "Information Technology Governance and Strategy"
+              },
+              {
+                "id": "T14260",
+                "domain": "Social Sciences",
+                "field": "Decision Sciences",
+                "subfield": "Management Science and Operations Research",
+                "topic": "Impact of AI and Big Data on Business and Society"
+              }
+            ],
+            "abstract": null
+          },
+          {
+            "id": "https://openalex.org/W3034016765",
+            "doi": "https://doi.org/10.2139/ssrn.3422397",
+            "title": "Data in Action: Data-Driven Decision Making and Predictive Analytics in U.S. Manufacturing",
+            "publication_year": 2019,
+            "authors": [
+              "Erik Brynjolfsson",
+              "Kristina McElheran"
+            ],
+            "authors_count": 2,
+            "journal": "SSRN Electronic Journal",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://doi.org/10.2139/ssrn.3422397",
+            "cited_by_count": 116,
+            "primary_topic": "Big Data and Business Intelligence",
+            "topics": [
+              {
+                "id": "T11891",
+                "domain": "Social Sciences",
+                "field": "Business, Management and Accounting",
+                "subfield": "Management Information Systems",
+                "topic": "Big Data and Business Intelligence"
+              },
+              {
+                "id": "T14260",
+                "domain": "Social Sciences",
+                "field": "Decision Sciences",
+                "subfield": "Management Science and Operations Research",
+                "topic": "Impact of AI and Big Data on Business and Society"
+              },
+              {
+                "id": "T12851",
+                "domain": "Social Sciences",
+                "field": "Economics, Econometrics and Finance",
+                "subfield": "Economics and Econometrics",
+                "topic": "Firm Innovation and Growth"
+              }
+            ],
+            "abstract": null
+          },
+          {
+            "id": "https://openalex.org/W2301868358",
+            "doi": null,
+            "title": "Data Driven Decision Making as Innovation: Using Diffusion Theory to Better Understand Adoption",
+            "publication_year": 2011,
+            "authors": [
+              "John B. Nash",
+              "Steven Hopper"
+            ],
+            "authors_count": 2,
+            "journal": null,
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Big Data and Business Intelligence",
+            "topics": [
+              {
+                "id": "T11891",
+                "domain": "Social Sciences",
+                "field": "Business, Management and Accounting",
+                "subfield": "Management Information Systems",
+                "topic": "Big Data and Business Intelligence"
+              },
+              {
+                "id": "T12659",
+                "domain": "Social Sciences",
+                "field": "Decision Sciences",
+                "subfield": "Management Science and Operations Research",
+                "topic": "Innovation Diffusion and Forecasting"
+              },
+              {
+                "id": "T10068",
+                "domain": "Social Sciences",
+                "field": "Decision Sciences",
+                "subfield": "Information Systems and Management",
+                "topic": "Technology Adoption and User Behaviour"
+              }
+            ],
+            "abstract": null
+          }
+        ]
+      }
     },
     {
+      "id": "https://openalex.org/W4391170963",
+      "doi": "https://doi.org/10.1111/jems.12576",
+      "title": "AI adoption in America: Who, what, and where",
+      "publication_year": 2024,
       "authors": [
-        {
-          "nameShortFormat": "Brynjolfsson E",
-          "firstNameLastName": "Erik Brynjolfsson",
-          "fullName": "Erik Brynjolfsson"
-        },
-        {
-          "nameShortFormat": "McElheran K",
-          "firstNameLastName": "Kristina McElheran",
-          "fullName": "Kristina McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
-        }
+        "Kristina McElheran",
+        "J. Frank Li",
+        "Erik Brynjolfsson",
+        "Zachary Kroff",
+        "Emin Dinlersoz"
       ],
-      "publicationDate": {
-        "year": 2016,
-        "month": 1,
-        "day": 1,
-        "dateTime": "2016-01-01T00:00:00-06:00"
-      },
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2016,
-        "month": 1,
-        "day": 1,
-        "dateTime": "2016-01-01T00:00:00-06:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 443649,
-      "discoveryId": "443649",
-      "discoveryUrlId": "443649",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T03:05:19.8708963-06:00",
-      "title": "Data in Action: Data-Driven Decision Making in U.S. Manufacturing"
-    },
-    {
-      "authors": [
-        {
-          "nameShortFormat": "Forman C",
-          "firstNameLastName": "Chris Forman",
-          "fullName": "Chris Forman"
-        },
-        {
-          "nameShortFormat": "McElheran K",
-          "firstNameLastName": "Kristina McElheran",
-          "fullName": "Kristina McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
-        },
-        {
-          "nameShortFormat": "Nagaraj A",
-          "firstNameLastName": "Abhishek Nagaraj",
-          "fullName": "Abhishek Nagaraj"
-        },
-        {
-          "nameShortFormat": "Tambe P",
-          "firstNameLastName": "Prasanna Tambe",
-          "fullName": "Prasanna Tambe"
-        },
-        {
-          "nameShortFormat": "Thomas LDW",
-          "firstNameLastName": "Llewellyn Thomas",
-          "fullName": "Llewellyn D W Thomas"
-        }
-      ],
-      "doi": "10.5465/ambpp.2016.13426symposium",
-      "issn": "0065-0668",
-      "issue": "1",
-      "journal": "Academy of Management Proceedings",
-      "pagination": "13426",
-      "publicationDate": {
-        "year": 2016,
-        "month": 1,
-        "dateTime": "2016-01-01T00:00:00-06:00"
-      },
-      "publisher": "Academy of Management",
-      "volume": "2016",
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2016,
-        "month": 1,
-        "day": 1,
-        "dateTime": "2016-01-01T00:00:00-06:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 580713,
-      "discoveryId": "580713",
-      "discoveryUrlId": "580713",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T03:16:56.0913564-06:00",
-      "title": "Digitization and Strategy: Competitive Implications of Digital Technologies and Big Data"
-    },
-    {
-      "abstract": "Are market leaders more likely to be early adopters of business process innovations? Although they tend to enjoy economies of scale in adoption, leaders may find that adjustment costs also increase with scale. Prior work has focused on how misalignment of incumbents’ internal capabilities may affect their technology strategy. However, technology-capability misalignment may exist outside the firm boundary as well. In this paper, I build on mainstream product innovation concepts to predict when market leaders will adopt certain business process innovations. I then test these predictions in a large data set on early e-business adoption, leveraging its novel insight into focal firms, their markets, and their customers. I find market leaders were significantly more likely to embrace new information technology-enabled practices—except when customer adjustment costs were a significant concern. These findings highlight the strategic significance of external capabilities in the face of technological change.\n                  This paper was accepted by Bruno Cassiman, business strategy.",
-      "authors": [
-        {
-          "nameShortFormat": "McElheran K",
-          "firstNameLastName": "K McElheran",
-          "fullName": "K McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
-        }
-      ],
-      "doi": "10.1287/mnsc.2014.2020",
-      "issn": "0025-1909",
-      "issue": "6",
-      "journal": "Management Science",
-      "pagination": "1197-1216",
-      "publicationDate": {
-        "year": 2015,
-        "month": 6,
-        "day": 1,
-        "dateTime": "2015-06-01T00:00:00-05:00"
-      },
-      "publicUrl": "http://hdl.handle.net/1807/131060",
-      "volume": "61",
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2015,
-        "month": 6,
-        "day": 1,
-        "dateTime": "2015-06-01T00:00:00-05:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 250924,
-      "discoveryId": "250924",
-      "discoveryUrlId": "250924",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "labels": [
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Commerce, management, tourism and services"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Business Systems In Context"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Strategy, Management and Organisational Behaviour"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Information and computing sciences"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Information Systems"
-        },
-        {
-          "value": "Social Sciences"
-        },
-        {
-          "value": "Science & Technology"
-        },
-        {
-          "value": "Technology"
-        },
-        {
-          "value": "Management"
-        },
-        {
-          "value": "Operations Research & Management Science"
-        },
-        {
-          "value": "Business & Economics"
-        },
-        {
-          "value": "information technology"
-        },
-        {
-          "value": "innovation"
-        },
-        {
-          "value": "business processes"
-        },
-        {
-          "value": "electronic commerce"
-        },
-        {
-          "value": "firm capabilities"
-        },
-        {
-          "value": "technological change"
-        },
-        {
-          "value": "KNOWLEDGE-BASED THEORY"
-        },
-        {
-          "value": "RESOURCE-BASED VIEW"
-        },
-        {
-          "value": "FIRM"
-        },
-        {
-          "value": "PRODUCT"
-        },
-        {
-          "value": "INFORMATION"
-        },
-        {
-          "value": "IMPLEMENTATION"
-        },
-        {
-          "value": "CAPABILITIES"
-        },
-        {
-          "value": "ORGANIZATION"
-        },
-        {
-          "value": "INTEGRATION"
-        },
-        {
-          "value": "e-commerce"
-        },
-        {
-          "value": "e-business"
-        },
-        {
-          "value": "market leadership"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2008)",
-          "value": "Information and Computing Sciences"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2008)",
-          "value": "Commerce, Management, Tourism and Services"
-        },
-        {
-          "schemeDisplayName": "Science-Metrix",
-          "value": "Operations Research"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Economics"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T02:43:16.9373360-06:00",
-      "title": "Do market leaders lead in business process innovation? The case(s) of E-business adoption"
-    },
-    {
-      "abstract": "Recent contributions to a growing theory literature have focused on the tradeoff between adaptation and coordination in determining delegation within firms. Empirical evidence, however, is limited. Using establishment‐level data on decision rights over information technology investments, I find that a high net value of adaptation is strongly associated with delegation, as are local information advantages and firm‐wide diversification; in contrast, a high net value of within‐firm coordination is correlated with centralization. Variation across establishments within firms is widespread: most firms are neither fully centralized nor fully decentralized. Delegation patterns are largely consistent with standard team‐theory predictions; however, certain findings, such as a negative correlation between delegation and firm size, call for a consideration of agency costs as well.",
-      "authors": [
-        {
-          "nameShortFormat": "Mcelheran K",
-          "firstNameLastName": "K Mcelheran",
-          "fullName": "K Mcelheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
-        }
-      ],
-      "doi": "10.1111/jems.12054",
-      "issn": "1058-6407",
+      "authors_count": 7,
+      "journal": "Journal of Economics & Management Strategy",
+      "volume": "33",
       "issue": "2",
-      "journal": "Journal of Economics and Management Strategy",
-      "pagination": "225-258",
-      "publicationDate": {
-        "year": 2014,
-        "month": 1,
-        "day": 1,
-        "dateTime": "2014-01-01T00:00:00-06:00"
-      },
-      "publicUrl": "http://hdl.handle.net/1807/131073",
+      "first_page": "375",
+      "last_page": "415",
+      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jems.12576",
+      "cited_by_count": 401,
+      "primary_topic": "Firm Innovation and Growth",
+      "topics": [
+        {
+          "id": "T12851",
+          "domain": "Social Sciences",
+          "field": "Economics, Econometrics and Finance",
+          "subfield": "Economics and Econometrics",
+          "topic": "Firm Innovation and Growth"
+        },
+        {
+          "id": "T14260",
+          "domain": "Social Sciences",
+          "field": "Decision Sciences",
+          "subfield": "Management Science and Operations Research",
+          "topic": "Impact of AI and Big Data on Business and Society"
+        },
+        {
+          "id": "T13904",
+          "domain": "Physical Sciences",
+          "field": "Computer Science",
+          "subfield": "Artificial Intelligence",
+          "topic": "Artificial Intelligence Applications"
+        }
+      ],
+      "abstract": "We study the early adoption and diffusion of five artificial intelligence (AI)‐related technologies (automated‐guided vehicles, machine learning, machine vision, natural language processing, and voice recognition) as documented in the 2018 Annual Business Survey of 850,000 firms across the United States. We find that fewer than 6% of firms used any of the AI‐related technologies we measure, though most very large…",
+      "openalex_related": {
+        "seed_id": "https://openalex.org/W4391170963",
+        "most_related": [
+          {
+            "id": "https://openalex.org/W4415320250",
+            "doi": "https://doi.org/10.48550/arxiv.2505.14721",
+            "title": "The emerging AI 'revolution tranquille' in America",
+            "publication_year": 2025,
+            "authors": [
+              "Omar R. Malik"
+            ],
+            "authors_count": 1,
+            "journal": "RePEc: Research Papers in Economics",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://arxiv.org/pdf/2505.14721",
+            "cited_by_count": 6,
+            "primary_topic": "Impact of AI and Big Data on Business and Society",
+            "topics": [
+              {
+                "id": "T14260",
+                "domain": "Social Sciences",
+                "field": "Decision Sciences",
+                "subfield": "Management Science and Operations Research",
+                "topic": "Impact of AI and Big Data on Business and Society"
+              },
+              {
+                "id": "T13904",
+                "domain": "Physical Sciences",
+                "field": "Computer Science",
+                "subfield": "Artificial Intelligence",
+                "topic": "Artificial Intelligence Applications"
+              },
+              {
+                "id": "T12851",
+                "domain": "Social Sciences",
+                "field": "Economics, Econometrics and Finance",
+                "subfield": "Economics and Econometrics",
+                "topic": "Firm Innovation and Growth"
+              }
+            ],
+            "abstract": "Using data from the U.S. Census Bureaus Business Trends and Outlook Survey (BTOS), I examine the adoption of AI among US firms at national, state, industry, and firm size levels. I find that adoption remains overall low (only around 7% of firms currently use AI), but is on a steady upward trajectory with a rising share of firms planning to…"
+          },
+          {
+            "id": "https://openalex.org/W7154597511",
+            "doi": "https://doi.org/10.1080/10438599.2026.2646221",
+            "title": "Starting up AI",
+            "publication_year": 2026,
+            "authors": [
+              "Emin Dinlersoz",
+              "Can Dogan",
+              "Nikolas Jason Zolas"
+            ],
+            "authors_count": 3,
+            "journal": "Economics of Innovation and New Technology",
+            "volume": null,
+            "issue": null,
+            "first_page": "1",
+            "last_page": "30",
+            "oa_url": "https://www2.census.gov/library/working-papers/2024/adrm/ces/CES-WP-24-09R.pdf",
+            "cited_by_count": 3,
+            "primary_topic": "Firm Innovation and Growth",
+            "topics": [
+              {
+                "id": "T12851",
+                "domain": "Social Sciences",
+                "field": "Economics, Econometrics and Finance",
+                "subfield": "Economics and Econometrics",
+                "topic": "Firm Innovation and Growth"
+              },
+              {
+                "id": "T10058",
+                "domain": "Social Sciences",
+                "field": "Business, Management and Accounting",
+                "subfield": "Management of Technology and Innovation",
+                "topic": "Entrepreneurship Studies and Influences"
+              },
+              {
+                "id": "T13904",
+                "domain": "Physical Sciences",
+                "field": "Computer Science",
+                "subfield": "Artificial Intelligence",
+                "topic": "Artificial Intelligence Applications"
+              }
+            ],
+            "abstract": "Using novel comprehensive administrative micro data on business applications in the United States over the period 2004–2023, we examine the characteristics of business applications and resulting startups that aim to develop Artificial Intelligence (AI) technologies or use AI in providing goods and services. AI-related applications begin rising around 2012, accelerate after 2016, and surge in 2023, consistent with major advances…"
+          },
+          {
+            "id": "https://openalex.org/W7166591003",
+            "doi": "https://doi.org/10.6084/m9.figshare.32824166",
+            "title": "The geography of AI adoption: AI diffusion in Dutch municipalities 2012–2020",
+            "publication_year": 2026,
+            "authors": [
+              "Harm-Jan Rouwendal",
+              "Sierdjan Koster",
+              "Teresa Farinha"
+            ],
+            "authors_count": 3,
+            "journal": "Figshare",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://doi.org/10.6084/m9.figshare.32824166",
+            "cited_by_count": 0,
+            "primary_topic": "Agglomeration and Urban Systems",
+            "topics": [
+              {
+                "id": "T11014",
+                "domain": "Social Sciences",
+                "field": "Economics, Econometrics and Finance",
+                "subfield": "Economics and Econometrics",
+                "topic": "Agglomeration and Urban Systems"
+              },
+              {
+                "id": "T12851",
+                "domain": "Social Sciences",
+                "field": "Economics, Econometrics and Finance",
+                "subfield": "Economics and Econometrics",
+                "topic": "Firm Innovation and Growth"
+              },
+              {
+                "id": "T10208",
+                "domain": "Social Sciences",
+                "field": "Economics, Econometrics and Finance",
+                "subfield": "Economics and Econometrics",
+                "topic": "Labor market dynamics and wage inequality"
+              }
+            ],
+            "abstract": "Artificial intelligence is used in many workplaces today, yet the initial adoption process of this new general-purpose technology remains underexplored. This paper examines whether a head start in AI adoption determines the regional variation in adoption rates over time. Using AI-related job vacancies as a proxy for firm-level adoption, we study AI adoption across Dutch municipalities between 2012–2020. This period…"
+          }
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W3118910031",
+      "doi": "https://doi.org/10.3386/w28290",
+      "title": "Advanced Technologies Adoption and Use by U.S. Firms: Evidence from the Annual Business Survey",
+      "publication_year": 2020,
+      "authors": [
+        "Nikolas Jason Zolas",
+        "Zachary Kroff",
+        "Erik Brynjolfsson",
+        "Kristina McElheran",
+        "David N. Beede"
+      ],
+      "authors_count": 9,
+      "journal": "National Bureau of Economic Research",
+      "volume": null,
+      "issue": null,
+      "first_page": null,
+      "last_page": null,
+      "oa_url": "https://doi.org/10.3386/w28290",
+      "cited_by_count": 285,
+      "primary_topic": "Firm Innovation and Growth",
+      "topics": [
+        {
+          "id": "T12851",
+          "domain": "Social Sciences",
+          "field": "Economics, Econometrics and Finance",
+          "subfield": "Economics and Econometrics",
+          "topic": "Firm Innovation and Growth"
+        },
+        {
+          "id": "T12958",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Strategy and Management",
+          "topic": "Digital Economy and Transformation"
+        },
+        {
+          "id": "T14260",
+          "domain": "Social Sciences",
+          "field": "Decision Sciences",
+          "subfield": "Management Science and Operations Research",
+          "topic": "Impact of AI and Big Data on Business and Society"
+        }
+      ],
+      "abstract": "We introduce a new survey module intended to complement and expand research on the causes and consequences of advanced technology adoption. The 2018 Annual Business Survey (ABS), conducted by the Census Bureau in partnership with the National Center for Science and Engineering Statistics (NCSES), provides comprehensive and timely information on the diffusion among U.S. firms of advanced technologies including artificial…",
+      "openalex_related": {
+        "seed_id": "https://openalex.org/W3118910031",
+        "most_related": [
+          {
+            "id": "https://openalex.org/W4391170963",
+            "doi": "https://doi.org/10.1111/jems.12576",
+            "title": "AI adoption in America: Who, what, and where",
+            "publication_year": 2024,
+            "authors": [
+              "Kristina McElheran",
+              "J. Frank Li",
+              "Erik Brynjolfsson",
+              "Zachary Kroff",
+              "Emin Dinlersoz"
+            ],
+            "authors_count": 7,
+            "journal": "Journal of Economics & Management Strategy",
+            "volume": "33",
+            "issue": "2",
+            "first_page": "375",
+            "last_page": "415",
+            "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jems.12576",
+            "cited_by_count": 401,
+            "primary_topic": "Firm Innovation and Growth",
+            "topics": [
+              {
+                "id": "T12851",
+                "domain": "Social Sciences",
+                "field": "Economics, Econometrics and Finance",
+                "subfield": "Economics and Econometrics",
+                "topic": "Firm Innovation and Growth"
+              },
+              {
+                "id": "T14260",
+                "domain": "Social Sciences",
+                "field": "Decision Sciences",
+                "subfield": "Management Science and Operations Research",
+                "topic": "Impact of AI and Big Data on Business and Society"
+              },
+              {
+                "id": "T13904",
+                "domain": "Physical Sciences",
+                "field": "Computer Science",
+                "subfield": "Artificial Intelligence",
+                "topic": "Artificial Intelligence Applications"
+              }
+            ],
+            "abstract": "We study the early adoption and diffusion of five artificial intelligence (AI)‐related technologies (automated‐guided vehicles, machine learning, machine vision, natural language processing, and voice recognition) as documented in the 2018 Annual Business Survey of 850,000 firms across the United States. We find that fewer than 6% of firms used any of the AI‐related technologies we measure, though most very large…"
+          },
+          {
+            "id": "https://openalex.org/W4377832290",
+            "doi": "https://doi.org/10.1257/pandp.20231037",
+            "title": "Advanced Technology Adoption: Selection or Causal Effects?",
+            "publication_year": 2023,
+            "authors": [
+              "Daron Acemoğlu",
+              "Gary L. Anderson",
+              "David N. Beede",
+              "Catherine Buffington",
+              "Eric Childress"
+            ],
+            "authors_count": 12,
+            "journal": "AEA Papers and Proceedings",
+            "volume": "113",
+            "issue": null,
+            "first_page": "210",
+            "last_page": "214",
+            "oa_url": null,
+            "cited_by_count": 86,
+            "primary_topic": "Firm Innovation and Growth",
+            "topics": [
+              {
+                "id": "T12851",
+                "domain": "Social Sciences",
+                "field": "Economics, Econometrics and Finance",
+                "subfield": "Economics and Econometrics",
+                "topic": "Firm Innovation and Growth"
+              },
+              {
+                "id": "T10208",
+                "domain": "Social Sciences",
+                "field": "Economics, Econometrics and Finance",
+                "subfield": "Economics and Econometrics",
+                "topic": "Labor market dynamics and wage inequality"
+              },
+              {
+                "id": "T14260",
+                "domain": "Social Sciences",
+                "field": "Decision Sciences",
+                "subfield": "Management Science and Operations Research",
+                "topic": "Impact of AI and Big Data on Business and Society"
+              }
+            ],
+            "abstract": "This paper uses data from the 2019 Annual Business Survey to document that firms adopting advanced technologies are larger in terms of employment than other firms in their same industry and cohort. Using data from the Longitudinal Business Survey, we show that adopters were already large and growing faster before artificial intelligence, robotics, cloud computing, and specialized software systems became…"
+          },
+          {
+            "id": "https://openalex.org/W7112899681",
+            "doi": null,
+            "title": "Adoption of Advanced Digital Technologies and Platforms::Insights from a UK national survey",
+            "publication_year": 2025,
+            "authors": [
+              "Silvia Massini",
+              "Mabel Sánchez‐Barrioluengo",
+              "Xiaoxiao Yu",
+              "Kim, Myungun",
+              "Chen, Philip"
+            ],
+            "authors_count": 6,
+            "journal": "Research Explorer (The University of Manchester)",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://pure.manchester.ac.uk/ws/files/355132646/WP049-Adoption-of-Digital-Technologies-and-Platforms-January-2025.pdf",
+            "cited_by_count": 5,
+            "primary_topic": "Digital Economy and Transformation",
+            "topics": [
+              {
+                "id": "T12958",
+                "domain": "Social Sciences",
+                "field": "Business, Management and Accounting",
+                "subfield": "Strategy and Management",
+                "topic": "Digital Economy and Transformation"
+              },
+              {
+                "id": "T10763",
+                "domain": "Physical Sciences",
+                "field": "Engineering",
+                "subfield": "Industrial and Manufacturing Engineering",
+                "topic": "Digital Transformation in Industry"
+              },
+              {
+                "id": "T14260",
+                "domain": "Social Sciences",
+                "field": "Decision Sciences",
+                "subfield": "Management Science and Operations Research",
+                "topic": "Impact of AI and Big Data on Business and Society"
+              }
+            ],
+            "abstract": "Based on a national bespoke survey, this study provides an analysis of the adoption and impact of advanced digital technologies (ADTs), including AI, Big Data, Cloud Computing, 3D Printing, Internet of Things (IoT), and Robotics, as well as digital platforms in the UK. Through sectoral, regional, and organisational comparisons, this report sheds light on the widespread but varied adoption of…"
+          }
+        ]
+      }
+    },
+    {
+      "id": "https://openalex.org/W3199841521",
+      "doi": "https://doi.org/10.1057/s11369-021-00224-5",
+      "title": "The power of prediction: predictive analytics, workplace complements, and business performance",
+      "publication_year": 2021,
+      "authors": [
+        "Erik Brynjolfsson",
+        "Wang Jin",
+        "Kristina McElheran"
+      ],
+      "authors_count": 3,
+      "journal": "Business Economics",
+      "volume": "56",
+      "issue": "4",
+      "first_page": "217",
+      "last_page": "239",
+      "oa_url": "https://utoronto.scholaris.ca/bitstreams/6617705c-af10-4e85-87dd-7b59a471697b/download",
+      "cited_by_count": 215,
+      "primary_topic": "Big Data and Business Intelligence",
+      "topics": [
+        {
+          "id": "T11891",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Management Information Systems",
+          "topic": "Big Data and Business Intelligence"
+        },
+        {
+          "id": "T14260",
+          "domain": "Social Sciences",
+          "field": "Decision Sciences",
+          "subfield": "Management Science and Operations Research",
+          "topic": "Impact of AI and Big Data on Business and Society"
+        },
+        {
+          "id": "T13812",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Organizational Behavior and Human Resource Management",
+          "topic": "AI and HR Technologies"
+        }
+      ],
+      "abstract": null
+    },
+    {
+      "id": "https://openalex.org/W2257812978",
+      "doi": "https://doi.org/10.2139/ssrn.2722502",
+      "title": "Data in Action: Data-Driven Decision Making in U.S. Manufacturing",
+      "publication_year": 2016,
+      "authors": [
+        "Erik Brynjolfsson",
+        "Kristina McElheran"
+      ],
+      "authors_count": 2,
+      "journal": "SSRN Electronic Journal",
+      "volume": null,
+      "issue": null,
+      "first_page": null,
+      "last_page": null,
+      "oa_url": "https://www2.census.gov/ces/wp/2016/CES-WP-16-06.pdf",
+      "cited_by_count": 160,
+      "primary_topic": "Big Data and Business Intelligence",
+      "topics": [
+        {
+          "id": "T11891",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Management Information Systems",
+          "topic": "Big Data and Business Intelligence"
+        },
+        {
+          "id": "T11572",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Management Information Systems",
+          "topic": "Information Technology Governance and Strategy"
+        },
+        {
+          "id": "T14260",
+          "domain": "Social Sciences",
+          "field": "Decision Sciences",
+          "subfield": "Management Science and Operations Research",
+          "topic": "Impact of AI and Big Data on Business and Society"
+        }
+      ],
+      "abstract": null
+    },
+    {
+      "id": "https://openalex.org/W3125206803",
+      "doi": "https://doi.org/10.1287/mnsc.2014.2020",
+      "title": "Do Market Leaders Lead in Business Process Innovation? The Case(s) of E-business Adoption",
+      "publication_year": 2015,
+      "authors": [
+        "Kristina McElheran"
+      ],
+      "authors_count": 1,
+      "journal": "Management Science",
+      "volume": "61",
+      "issue": "6",
+      "first_page": "1197",
+      "last_page": "1216",
+      "oa_url": "https://utoronto.scholaris.ca/bitstreams/75e82838-0548-4287-890e-5c8100cca93f/download",
+      "cited_by_count": 119,
+      "primary_topic": "Innovation and Knowledge Management",
+      "topics": [
+        {
+          "id": "T10003",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Strategy and Management",
+          "topic": "Innovation and Knowledge Management"
+        },
+        {
+          "id": "T11437",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Strategy and Management",
+          "topic": "Digital Platforms and Economics"
+        },
+        {
+          "id": "T12659",
+          "domain": "Social Sciences",
+          "field": "Decision Sciences",
+          "subfield": "Management Science and Operations Research",
+          "topic": "Innovation Diffusion and Forecasting"
+        }
+      ],
+      "abstract": "Are market leaders more likely to be early adopters of business process innovations? Although they tend to enjoy economies of scale in adoption, leaders may find that adjustment costs also increase with scale. Prior work has focused on how misalignment of incumbents’ internal capabilities may affect their technology strategy. However, technology-capability misalignment may exist outside the firm boundary as well.…"
+    },
+    {
+      "id": "https://openalex.org/W3034016765",
+      "doi": "https://doi.org/10.2139/ssrn.3422397",
+      "title": "Data in Action: Data-Driven Decision Making and Predictive Analytics in U.S. Manufacturing",
+      "publication_year": 2019,
+      "authors": [
+        "Erik Brynjolfsson",
+        "Kristina McElheran"
+      ],
+      "authors_count": 2,
+      "journal": "SSRN Electronic Journal",
+      "volume": null,
+      "issue": null,
+      "first_page": null,
+      "last_page": null,
+      "oa_url": "https://doi.org/10.2139/ssrn.3422397",
+      "cited_by_count": 116,
+      "primary_topic": "Big Data and Business Intelligence",
+      "topics": [
+        {
+          "id": "T11891",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Management Information Systems",
+          "topic": "Big Data and Business Intelligence"
+        },
+        {
+          "id": "T14260",
+          "domain": "Social Sciences",
+          "field": "Decision Sciences",
+          "subfield": "Management Science and Operations Research",
+          "topic": "Impact of AI and Big Data on Business and Society"
+        },
+        {
+          "id": "T12851",
+          "domain": "Social Sciences",
+          "field": "Economics, Econometrics and Finance",
+          "subfield": "Economics and Econometrics",
+          "topic": "Firm Innovation and Growth"
+        }
+      ],
+      "abstract": null
+    },
+    {
+      "id": "https://openalex.org/W1891785038",
+      "doi": "https://doi.org/10.1111/jems.12054",
+      "title": "Delegation in Multi‐Establishment Firms: Evidence from I.T. Purchasing",
+      "publication_year": 2014,
+      "authors": [
+        "Kristina McElheran"
+      ],
+      "authors_count": 1,
+      "journal": "Journal of Economics & Management Strategy",
       "volume": "23",
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2014,
-        "month": 1,
-        "day": 1,
-        "dateTime": "2014-01-01T00:00:00-06:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 250925,
-      "discoveryId": "250925",
-      "discoveryUrlId": "250925",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "labels": [
+      "issue": "2",
+      "first_page": "225",
+      "last_page": "258",
+      "oa_url": "https://utoronto.scholaris.ca/bitstreams/ea3c4574-3df4-47e5-829d-bdf6b4912f2c/download",
+      "cited_by_count": 84,
+      "primary_topic": "Outsourcing and Supply Chain Management",
+      "topics": [
         {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Applied economics"
+          "id": "T11912",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Management Information Systems",
+          "topic": "Outsourcing and Supply Chain Management"
         },
         {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Commerce, Management, Tourism and Services"
+          "id": "T13963",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Management of Technology and Innovation",
+          "topic": "Organizational Management and Leadership"
         },
         {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Economics"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Banking, finance and investment"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Business Systems In Context"
-        },
-        {
-          "value": "Social Sciences"
-        },
-        {
-          "value": "Economics"
-        },
-        {
-          "value": "Management"
-        },
-        {
-          "value": "Business & Economics"
-        },
-        {
-          "value": "INFORMATION-TECHNOLOGY"
-        },
-        {
-          "value": "ASSET OWNERSHIP"
-        },
-        {
-          "value": "ORGANIZATION"
-        },
-        {
-          "value": "HIERARCHIES"
-        },
-        {
-          "value": "DECENTRALIZATION"
-        },
-        {
-          "value": "RESPONSIBILITY"
-        },
-        {
-          "value": "COMMUNICATION"
-        },
-        {
-          "value": "PRODUCTIVITY"
-        },
-        {
-          "value": "INCENTIVES"
-        },
-        {
-          "value": "GOVERNANCE"
-        },
-        {
-          "value": "delegation"
-        },
-        {
-          "value": "adaptation"
-        },
-        {
-          "value": "coordination"
-        },
-        {
-          "value": "information technology"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2008)",
-          "value": "Applied Economics"
-        },
-        {
-          "schemeDisplayName": "Science-Metrix",
-          "value": "Economics"
+          "id": "T10019",
+          "domain": "Social Sciences",
+          "field": "Economics, Econometrics and Finance",
+          "subfield": "Finance",
+          "topic": "Corporate Finance and Governance"
         }
       ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T02:43:16.9373360-06:00",
-      "title": "Delegation in multi-establishment firms: Evidence from I.T. purchasing"
+      "abstract": "Recent contributions to a growing theory literature have focused on the tradeoff between adaptation and coordination in determining delegation within firms. Empirical evidence, however, is limited. Using establishment‐level data on decision rights over information technology investments, I find that a high net value of adaptation is strongly associated with delegation, as are local information advantages and firm‐wide diversification; in contrast,…"
     },
     {
-      "abstract": "It's not as simple as you might think.",
+      "id": "https://openalex.org/W7113514999",
+      "doi": null,
+      "title": "The Rise of Industrial AI in America: Microfoundations of the Productivity J-curve(s)",
+      "publication_year": 2025,
       "authors": [
+        "Kristina McElheran",
+        "Mu-Jeung Yang",
+        "Zachary Kroff",
+        "Erik Brynjolfsson"
+      ],
+      "authors_count": 4,
+      "journal": "RePEc: Research Papers in Economics",
+      "volume": null,
+      "issue": null,
+      "first_page": null,
+      "last_page": null,
+      "oa_url": "https://www2.census.gov/library/working-papers/2025/adrm/ces/CES-WP-25-27.pdf",
+      "cited_by_count": 48,
+      "primary_topic": "Impact of AI and Big Data on Business and Society",
+      "topics": [
         {
-          "nameShortFormat": "McElheran K",
-          "firstNameLastName": "K McElheran",
-          "fullName": "K McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
+          "id": "T14260",
+          "domain": "Social Sciences",
+          "field": "Decision Sciences",
+          "subfield": "Management Science and Operations Research",
+          "topic": "Impact of AI and Big Data on Business and Society"
+        },
+        {
+          "id": "T10393",
+          "domain": "Social Sciences",
+          "field": "Economics, Econometrics and Finance",
+          "subfield": "Economics and Econometrics",
+          "topic": "Economic Growth and Productivity"
+        },
+        {
+          "id": "T12851",
+          "domain": "Social Sciences",
+          "field": "Economics, Econometrics and Finance",
+          "subfield": "Economics and Econometrics",
+          "topic": "Firm Innovation and Growth"
         }
       ],
-      "doi": "10.1145/2366316.2366326",
-      "issn": "0001-0782",
-      "issue": "11",
-      "journal": "Communications of the ACM",
-      "pagination": "28-30",
-      "publicationDate": {
-        "year": 2012,
-        "month": 11,
-        "day": 1,
-        "dateTime": "2012-11-01T00:00:00-05:00"
-      },
-      "volume": "55",
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2012,
-        "month": 11,
-        "day": 1,
-        "dateTime": "2012-11-01T00:00:00-05:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 250926,
-      "discoveryId": "250926",
-      "discoveryUrlId": "250926",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "labels": [
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Information and computing sciences"
-        },
-        {
-          "value": "Science & Technology"
-        },
-        {
-          "value": "Technology"
-        },
-        {
-          "value": "Computer Science, Hardware & Architecture"
-        },
-        {
-          "value": "Computer Science, Software Engineering"
-        },
-        {
-          "value": "Computer Science, Theory & Methods"
-        },
-        {
-          "value": "Computer Science"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2008)",
-          "value": "Information and Computing Sciences"
-        },
-        {
-          "schemeDisplayName": "Science-Metrix",
-          "value": "Information Systems"
-        }
-      ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T02:43:16.9373360-06:00",
-      "title": "Economic and business dimensions: Decentralization versus centralization in it governance"
+      "abstract": "We examine the prevalence and productivity dynamics of artificial intelligence (AI) in American manufacturing. Working with the Census Bureau to collect detailed large-scale data for 2017 and 2021, we focus on AI-related technologies with industrial applications. We find causal evidence of J-curve-shaped returns, where short-term performance losses precede longer-term gains. Consistent with costly adjustment taking place within core production processes,…"
     },
     {
+      "id": "https://openalex.org/W4396515071",
+      "doi": "https://doi.org/10.1287/mnsc.2019.01586",
+      "title": "Production Chain Organization in the Digital Age: Information Technology Use and Vertical Integration in U.S. Manufacturing",
+      "publication_year": 2024,
       "authors": [
+        "Chris Forman",
+        "Kristina McElheran"
+      ],
+      "authors_count": 2,
+      "journal": "Management Science",
+      "volume": "71",
+      "issue": "2",
+      "first_page": "1027",
+      "last_page": "1049",
+      "oa_url": "https://utoronto.scholaris.ca/bitstreams/12fe0f6b-807e-411e-b5d5-7680bd8a7b16/download",
+      "cited_by_count": 48,
+      "primary_topic": "Outsourcing and Supply Chain Management",
+      "topics": [
         {
-          "nameShortFormat": "McElheran K",
-          "firstNameLastName": "Kristina McElheran",
-          "fullName": "Kristina McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
+          "id": "T11912",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Management Information Systems",
+          "topic": "Outsourcing and Supply Chain Management"
         },
         {
-          "nameShortFormat": "Forman C",
-          "firstNameLastName": "Chris Forman",
-          "fullName": "Chris Forman"
+          "id": "T10128",
+          "domain": "Social Sciences",
+          "field": "Economics, Econometrics and Finance",
+          "subfield": "General Economics, Econometrics and Finance",
+          "topic": "Global trade and economics"
+        },
+        {
+          "id": "T11043",
+          "domain": "Social Sciences",
+          "field": "Economics, Econometrics and Finance",
+          "subfield": "Economics and Econometrics",
+          "topic": "Merger and Competition Analysis"
         }
       ],
-      "doi": "10.5465/ambpp.2012.17398abstract",
-      "issn": "0065-0668",
-      "issue": "1",
-      "journal": "Academy of Management Proceedings",
-      "pagination": "17398",
-      "publicationDate": {
-        "year": 2012,
-        "month": 7,
-        "dateTime": "2012-07-01T00:00:00-05:00"
-      },
-      "publisher": "Academy of Management",
-      "volume": "2012",
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2012,
-        "month": 7,
-        "day": 1,
-        "dateTime": "2012-07-01T00:00:00-05:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 580709,
-      "discoveryId": "580709",
-      "discoveryUrlId": "580709",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T03:16:56.0913564-06:00",
-      "title": "Information Technology and Vertical Integration: Evidence from Plant-Level Data"
+      "abstract": "Advances in information technology (IT) may affect the organizational design of production. Exploiting the rapid diffusion of the internet in the United States, we assess the sensitivity of production chain organization to this innovation in IT access and use. Extending theories of the firm that recognize the importance of downstream transfers (selling as opposed to sourcing) and plural governance in…"
     },
     {
+      "id": "https://openalex.org/W4405640029",
+      "doi": "https://doi.org/10.1287/mnsc.2019.03116",
+      "title": "Economies Before Scale: I.T. Strategy and Performance Dynamics of Young U.S. Businesses",
+      "publication_year": 2024,
       "authors": [
+        "Wang Jin",
+        "Kristina McElheran"
+      ],
+      "authors_count": 2,
+      "journal": "Management Science",
+      "volume": "71",
+      "issue": "9",
+      "first_page": "7449",
+      "last_page": "7473",
+      "oa_url": "https://utoronto.scholaris.ca/bitstreams/94be5195-23f4-41ab-b045-0d6ddb64a8f0/download",
+      "cited_by_count": 44,
+      "primary_topic": "Outsourcing and Supply Chain Management",
+      "topics": [
         {
-          "nameShortFormat": "Oldroyd JB",
-          "firstNameLastName": "J Oldroyd",
-          "fullName": "J B Oldroyd"
+          "id": "T11912",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Management Information Systems",
+          "topic": "Outsourcing and Supply Chain Management"
         },
         {
-          "nameShortFormat": "McElheran K",
-          "firstNameLastName": "K McElheran",
-          "fullName": "K McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
+          "id": "T11572",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Management Information Systems",
+          "topic": "Information Technology Governance and Strategy"
         },
         {
-          "nameShortFormat": "Elkington D",
-          "firstNameLastName": "D Elkington",
-          "fullName": "D Elkington"
+          "id": "T12851",
+          "domain": "Social Sciences",
+          "field": "Economics, Econometrics and Finance",
+          "subfield": "Economics and Econometrics",
+          "topic": "Firm Innovation and Growth"
         }
       ],
-      "issn": "0017-8012",
-      "issue": "3",
-      "journal": "Harvard Business Review",
-      "publicationDate": {
-        "year": 2011,
-        "month": 3,
-        "day": 1,
-        "dateTime": "2011-03-01T00:00:00-06:00"
-      },
+      "abstract": "We examine how dimensions of information technology (IT) strategy affect the performance of young businesses, as well as dynamics as they age. Drawing from lifecycle theory and firm boundary research, we derive the relationship between age-based performance differences and IT sourcing decisions. We highlight the dynamic tension between outsourcing’s support for accessing frontier inputs in the short term and ownership’s…"
+    },
+    {
+      "id": "https://openalex.org/W3159074549",
+      "doi": "https://doi.org/10.1016/j.jeconom.2021.12.003",
+      "title": "Twisting the Demand Curve: Digitalization and the Older Workforce",
+      "publication_year": 2020,
+      "authors": [
+        "Erling Barth",
+        "James C. Davis",
+        "Richard Barry Freeman",
+        "Kristina McElheran"
+      ],
+      "authors_count": 4,
+      "journal": "Journal of Econometrics",
+      "volume": "233",
+      "issue": "2",
+      "first_page": "443",
+      "last_page": "467",
+      "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0304407621003018",
+      "cited_by_count": 41,
+      "primary_topic": "Labor market dynamics and wage inequality",
+      "topics": [
+        {
+          "id": "T10208",
+          "domain": "Social Sciences",
+          "field": "Economics, Econometrics and Finance",
+          "subfield": "Economics and Econometrics",
+          "topic": "Labor market dynamics and wage inequality"
+        },
+        {
+          "id": "T12501",
+          "domain": "Social Sciences",
+          "field": "Social Sciences",
+          "subfield": "Sociology and Political Science",
+          "topic": "Digital Economy and Work Transformation"
+        },
+        {
+          "id": "T11631",
+          "domain": "Social Sciences",
+          "field": "Social Sciences",
+          "subfield": "Demography",
+          "topic": "Retirement, Disability, and Employment"
+        }
+      ],
+      "abstract": null
+    },
+    {
+      "id": "https://openalex.org/W108058537",
+      "doi": null,
+      "title": "The Short Life of Online Sales Leads",
+      "publication_year": 2011,
+      "authors": [
+        "James Ballard Oldroyd",
+        "Kristina McElheran",
+        "David Elkington"
+      ],
+      "authors_count": 3,
+      "journal": "ScholarsArchive  (Brigham Young University)",
       "volume": "89",
-      "objectTypeDisplayName": "Journal article",
-      "objectTypeSortIndex": 15,
-      "date1": {
-        "year": 2011,
-        "month": 3,
-        "day": 1,
-        "dateTime": "2011-03-01T00:00:00-06:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 250927,
-      "discoveryId": "250927",
-      "discoveryUrlId": "250927",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "labels": [
+      "issue": "3",
+      "first_page": "28",
+      "last_page": "28",
+      "oa_url": null,
+      "cited_by_count": 29,
+      "primary_topic": "Digital Marketing and Social Media",
+      "topics": [
         {
-          "value": "Social Sciences"
+          "id": "T10609",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Marketing",
+          "topic": "Digital Marketing and Social Media"
         },
         {
-          "value": "Business"
+          "id": "T10154",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Marketing",
+          "topic": "Customer Service Quality and Loyalty"
         },
         {
-          "value": "Management"
-        },
-        {
-          "value": "Business & Economics"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2008)",
-          "value": "Business and Management"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2008)",
-          "value": "Marketing"
-        },
-        {
-          "schemeDisplayName": "Fields of Research (2020)",
-          "value": "Strategy, management and organisational behaviour"
+          "id": "T13355",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Marketing",
+          "topic": "Marketing and Advertising Strategies"
         }
       ],
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T02:43:16.9373360-06:00",
-      "title": "The short life of online sales leads"
+      "abstract": "Are you confident that your company is effectively handling potential customers’ online queries? Think hard. Our research shows that most companies are not responding nearly fast enough."
     },
     {
+      "id": "https://openalex.org/W1963868025",
+      "doi": "https://doi.org/10.1145/2366316.2366326",
+      "title": "Decentralization versus centralization in IT governance",
+      "publication_year": 2012,
       "authors": [
+        "Kristina McElheran"
+      ],
+      "authors_count": 1,
+      "journal": "Communications of the ACM",
+      "volume": "55",
+      "issue": "11",
+      "first_page": "28",
+      "last_page": "30",
+      "oa_url": null,
+      "cited_by_count": 23,
+      "primary_topic": "Information Technology Governance and Strategy",
+      "topics": [
         {
-          "nameShortFormat": "McElheran KS",
-          "firstNameLastName": "K McElheran",
-          "fullName": "K S McElheran",
-          "resolvedUser": {
-            "objectId": 16011,
-            "discoveryId": "16011",
-            "discoveryUrlId": "16011-kristina-mcelheran"
-          }
+          "id": "T11572",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Management Information Systems",
+          "topic": "Information Technology Governance and Strategy"
+        },
+        {
+          "id": "T11912",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Management Information Systems",
+          "topic": "Outsourcing and Supply Chain Management"
+        },
+        {
+          "id": "T10734",
+          "domain": "Physical Sciences",
+          "field": "Computer Science",
+          "subfield": "Information Systems",
+          "topic": "Information and Cyber Security"
         }
       ],
-      "doi": "10.5465/ambpp.2008.33650028",
-      "issn": "0065-0668",
-      "journal": "Academy of Management Annual Meeting Proceedings",
-      "publicationDate": {
-        "year": 2008,
-        "month": 1,
-        "day": 1,
-        "dateTime": "2008-01-01T00:00:00-06:00"
-      },
-      "objectTypeDisplayName": "Conference",
-      "objectTypeSortIndex": 8,
-      "date1": {
-        "year": 2008,
-        "month": 1,
-        "day": 1,
-        "dateTime": "2008-01-01T00:00:00-06:00"
-      },
-      "favouritedByUserIds": [],
-      "objectId": 250913,
-      "discoveryId": "250913",
-      "discoveryUrlId": "250913",
-      "linkedObjectIds": {
-        "users": [
-          16011
-        ]
-      },
-      "hasThumbnail": false,
-      "updatedWhen": "2026-11-28T02:43:15.9889765-06:00",
-      "title": "Market leadership and strategic investments in innovation: The adoption of e-business capabilities"
+      "abstract": "It's not as simple as you might think."
+    },
+    {
+      "id": "https://openalex.org/W4406716298",
+      "doi": "https://doi.org/10.2139/ssrn.5036270",
+      "title": "The Rise of Industrial AI in America",
+      "publication_year": 2025,
+      "authors": [
+        "Kristina McElheran",
+        "Mu-Jeung Yang",
+        "Erik Brynjolfsson",
+        "Zachary Kroff"
+      ],
+      "authors_count": 4,
+      "journal": "SSRN Electronic Journal",
+      "volume": null,
+      "issue": null,
+      "first_page": null,
+      "last_page": null,
+      "oa_url": "https://doi.org/10.2139/ssrn.5036270",
+      "cited_by_count": 22,
+      "primary_topic": "Impact of AI and Big Data on Business and Society",
+      "topics": [
+        {
+          "id": "T14260",
+          "domain": "Social Sciences",
+          "field": "Decision Sciences",
+          "subfield": "Management Science and Operations Research",
+          "topic": "Impact of AI and Big Data on Business and Society"
+        },
+        {
+          "id": "T12851",
+          "domain": "Social Sciences",
+          "field": "Economics, Econometrics and Finance",
+          "subfield": "Economics and Econometrics",
+          "topic": "Firm Innovation and Growth"
+        },
+        {
+          "id": "T10393",
+          "domain": "Social Sciences",
+          "field": "Economics, Econometrics and Finance",
+          "subfield": "Economics and Econometrics",
+          "topic": "Economic Growth and Productivity"
+        }
+      ],
+      "abstract": null
+    }
+  ],
+  "openalex_topics": [
+    {
+      "id": "T12851",
+      "domain": "Social Sciences",
+      "field": "Economics, Econometrics and Finance",
+      "subfield": "Economics and Econometrics",
+      "topic": "Firm Innovation and Growth"
+    },
+    {
+      "id": "T14260",
+      "domain": "Social Sciences",
+      "field": "Decision Sciences",
+      "subfield": "Management Science and Operations Research",
+      "topic": "Impact of AI and Big Data on Business and Society"
+    },
+    {
+      "id": "T11912",
+      "domain": "Social Sciences",
+      "field": "Business, Management and Accounting",
+      "subfield": "Management Information Systems",
+      "topic": "Outsourcing and Supply Chain Management"
+    },
+    {
+      "id": "T11891",
+      "domain": "Social Sciences",
+      "field": "Business, Management and Accounting",
+      "subfield": "Management Information Systems",
+      "topic": "Big Data and Business Intelligence"
+    },
+    {
+      "id": "T11437",
+      "domain": "Social Sciences",
+      "field": "Business, Management and Accounting",
+      "subfield": "Strategy and Management",
+      "topic": "Digital Platforms and Economics"
     }
   ],
   "tags": [
-    "Artificial Intelligence Adoption",
-    "Information Technology Strategy",
-    "Predictive Analytics",
-    "Organizational Economics",
-    "Manufacturing Productivity",
-    "Labor Economics",
-    "Technology Diffusion"
+    "Firm Innovation and Growth",
+    "Impact of AI and Big Data on Business and Society",
+    "Outsourcing and Supply Chain Management",
+    "Big Data and Business Intelligence",
+    "Digital Platforms and Economics"
   ],
   "related_ttw_events": [
     {
-      "url": "https://luma.com/d23a9nwl",
-      "slug": "d23a9nwl",
-      "title": "AI Native: What It Actually Takes",
-      "description": "AI-Native: What It Actually Takes\nBrought to you by Proptech Collective and myAbode.\nNot a hype session. Not a demo. A real conversation about how AI is actually playing out inside companies right now.\nWhere teams are seeing genuine wins. Where structure and roles are evolving. Where things are breaking. And how expectations and workflows are shifting in ways that aren't always comfortable or clean.\nWe'll get into:\nWhere AI is genuinely changing how product gets built\nHow team structure is evolving — and where it's getting complicated\nThe tension between employee-led AI adoption and company guardrails\nWhat skills and habits matter more now\nWhat ambitious builders should be thinking about looking ahead\nMeet our panel\n\nAndrew McNamara, Director of Applied ML, Shopify\nAndrew Paliga, Head of Product, myAbode\nDiana McLachlan, Chief People Officer, Wealthsimple\nBronwyn Smith, CEO, myAbode (Moderator)\n35–40 minutes of moderated conversation with live audience polling throughout, followed by Q&A and open networking. Breakfast is on us.\nIf you're building, hiring, or navigating this shift inside your own company — this is the room to be in.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+      "url": "https://luma.com/1eact5rt",
+      "slug": "1eact5rt",
+      "title": "Bring One Thing, Automate It With Claude — A Live Hands-On Hour",
+      "description": "About the event\nAI tools have changed how work gets done — but most people are still using Claude like a smarter search bar. What does it look like to actually get leverage from it?\nThis interactive session brings together professionals, builders, and the AI-curious to learn how to use Claude effectively in real work. This is not a product pitch or a passive demo — it is a hands-on, task-driven hour focused on automating something you actually do.\nShow and Share\nThe session opens with a live walkthrough of the different ways to use Claude — conversational chat, projects, and Claude Code — and where each one earns its keep in real workflows.\nLearn by Doing\nParticipants will then work on their own task, with guidance, to explore:\nHow to break a real task into a prompt Claude can act on\nWhen to use chat vs. projects vs. agentic modes\nPrompting habits that separate \"neat trick\" from \"saves me three hours a week\"\nWhere Claude falls short and how to design around its limits\nEach participant brings one task from their real work — a recurring email, a messy spreadsheet, a research summary, a meeting prep ritual, anything you'd rather not do again — and automates it live with us in the room.\nThe session will conclude with a brief recap of patterns that worked across the group, followed by open networking for those who want to continue the conversation.\nWhat to bring: A laptop and one task you do every week that you wish you didn't.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.",
+      "openalex_topics": [
+        {
+          "id": "T10883",
+          "domain": "Physical Sciences",
+          "field": "Computer Science",
+          "subfield": "Artificial Intelligence",
+          "topic": "Ethics and Social Impacts of AI"
+        },
+        {
+          "id": "T10006",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Organizational Behavior and Human Resource Management",
+          "topic": "Job Satisfaction and Organizational Behavior"
+        }
+      ]
+    },
+    {
+      "url": "https://luma.com/4oig8vtj",
+      "slug": "4oig8vtj",
+      "title": "Mantle's AI Showcase: Fintech Agents",
+      "description": "Join us at Mantle HQ for an afternoon of deep-dive technical demos, networking, and a look into the future of AI in financial technology.\n\n🎙️ Featured Presentation: Cap Table Copilot\nTo kick things off, Jarrett Quan-Hin (co-founder of Mantle) will be showcasing Mantle's Cap Table Copilot. Mantle Copilot is an AI collaborator that encodes decades of operational equity expertise to help founders manage complex ownership scenarios without needing to be cap table experts.\n\n🚀 Call for Demos: Show Us What You’re Building\nAre you building something cool in the AI space? We want to see it! We are specifically looking for demos that touch on:\nAI in Fintech: Risk modeling, automated compliance, agentic workflows for finance, personalized banking, etc.\nInfrastructure: Unique ways you’re deploying, monitoring, or optimizing LLMs.\nDeveloper Tools: Utilities that make the AI dev experience better.\n\n👉 Submit your demo here\nOur team will review demo submissions on a rolling basis, and you'll be notified by May 15th to confirm your demo slot.\n\nAGENDA\n4:00 PM — Doors Open & Networking (pizza + drinks provided)\n4:30 PM — Welcome & Intros\n4:35 PM — Feature Presentation: Jarrett Quan-Hin\n5:00 PM — Community Lightning Demos\n6:00 PM — Post-Demo Mingling\n\nAn RSVP via Luma is required for entry. Capacity is limited to ensure a high-quality environment for builders.\n\nAbout Mantle\nMantle is a Toronto-based startup offering a modern, founder-friendly cap table management platform for startups and high-growth companies. The company is backed by a host of investors, including the Leaders Fund, Eniac Ventures, Craft Ventures, Sierra Ventures, and Vaynerfund.\nWe're giving away free cap table management to founders with our Mantle Starter plan.\nSign up for your free account or a demo at withmantle.com.\n\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
+      "openalex_topics": [
+        {
+          "id": "T10883",
+          "domain": "Physical Sciences",
+          "field": "Computer Science",
+          "subfield": "Artificial Intelligence",
+          "topic": "Ethics and Social Impacts of AI"
+        },
+        {
+          "id": "T13346",
+          "domain": "Social Sciences",
+          "field": "Economics, Econometrics and Finance",
+          "subfield": "General Economics, Econometrics and Finance",
+          "topic": "Digital Transformation in Financial Services"
+        }
+      ]
+    },
+    {
+      "url": "https://luma.com/3k9avfvk",
+      "slug": "3k9avfvk",
+      "title": "How Toronto startups cracked organic growth to get to $70M ARR (w/GPTZero, Stan, and Quantified Health)",
+      "description": "If you want to learn about how top product-led tech startups get to hypergrowth, join us for a down-to-earth panel this Toronto Techweek.\nAlex from GPTZero, Majed from Stan, and Jack from Quantified Health got to over $60M ARR collectively, building right here in Toronto.\nThey'll share how they cracked product-led growth (something that you rarely hear explained well in Toronto) and explain how other founders and teams can do it too.\nDrinks and food will be provided!\nVenue and refreshments generously sponsored by Workhaus.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.",
+      "openalex_topics": [
+        {
+          "id": "T10058",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Management of Technology and Innovation",
+          "topic": "Entrepreneurship Studies and Influences"
+        },
+        {
+          "id": "T14306",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Management of Technology and Innovation",
+          "topic": "Technology Assessment and Management"
+        }
+      ]
+    },
+    {
+      "url": "https://luma.com/53j2gbab",
+      "slug": "53j2gbab",
+      "title": "[In Person] AI Gatherings @ Toronto Tech Week",
+      "description": "AI Gatherings brings together top AI startups and developers, connecting them with the best of Google AI for in-person and livestream experiences. We’re creating an AI-first community of the best minds to explore the cutting edge of AI.\nThrough these events, you will:\nGain insights on the latest in AI from Google and other experts\nNetwork with top AI Startups and Developers\nBe inspired by AI success stories\nDiscover how to build with AI for your products\nContribute to the future of AI\nImportant: Due to limited in-person capacity, priority registration is reserved for technical founders and developers, while all other guests are encouraged to register for the livestream event.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech  torontotechweek.com.",
+      "openalex_topics": [
+        {
+          "id": "T10883",
+          "domain": "Physical Sciences",
+          "field": "Computer Science",
+          "subfield": "Artificial Intelligence",
+          "topic": "Ethics and Social Impacts of AI"
+        },
+        {
+          "id": "T10058",
+          "domain": "Social Sciences",
+          "field": "Business, Management and Accounting",
+          "subfield": "Management of Technology and Innovation",
+          "topic": "Entrepreneurship Studies and Influences"
+        }
+      ]
     },
     {
       "url": "https://luma.com/jyzp2z96",
       "slug": "jyzp2z96",
       "title": "The Agentic Boardroom: Canada's AI Leadership Conversation",
-      "description": "Most AI events are about tools.\nThis one is about leadership.\nThe question is no longer whether your team uses AI. They already do. The leadership question is whether your company has a clear operating model for AI: what it can access, where it can take action, who approves the work, and who owns the outcomes.\nThe Agentic Boardroom brings a curated group of CEOs, founders, operators, investors, and AI leaders together during Toronto Tech Week for one focused evening at Harbour Sixty.\nWe will open with a keynote from Aaqib Azeem, Global AI and ML Partner Lead at Google, on where enterprise AI is heading. From there, the conversation moves into practical leadership questions: adoption, governance, workflow ownership, risk, and the operating muscle required to turn AI from scattered experimentation into real company leverage.\nThen the room goes to work.\nGuests will be invited into the conversation through live Q&A, practitioner discussion, and facilitated boardroom roundtables.\nThis is a private working room for leaders being asked to shape:\n- Where AI can safely take action inside a real company\n- What should still require human judgment\n- Who owns AI when it moves from experiment to operating system\n- What a Chief Agent Officer, or equivalent AI owner, needs to control\n- What Canadian AI leadership should look like as agentic systems enter the business mainstream\nThe evening is designed to give guests a clearer map of the agentic shift, a sharper view of where their organization sits, and a seat inside a founding conversation that should continue beyond the room.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
-    },
-    {
-      "url": "https://luma.com/bxr725s8",
-      "slug": "bxr725s8",
-      "title": "How Great Teams Win in the Age of AI",
-      "description": "AI is accelerating but team performance is not.\nAs organizations adopt new tools and technologies, many are running into the same challenges: unclear ownership, slower decision-making, and growing disconnects between strategy and execution.\nThis session brings together experienced leaders to unpack what it actually takes for teams to perform in the age of AI.  This is not a passive panel, it is a guided, interactive conversation.\nIn this session, we will explore:  Why teams still matter in an AI-driven world The core attributes of high-performing teams The most common breakdowns teams experience today How leaders can improve decision-making, alignment, and trust.  The discussion will go beyond surface-level insights.\nPanelists will challenge assumptions, share real experiences, and work through practical scenarios that leaders are facing today.\nAttendees will leave with clearer thinking, sharper questions, and a better understanding of how to strengthen their teams in an AI-driven environment.  \n\nPart of the “How Great Teams Win in the Age of AI” Roadshow\nThis session is one stop in a multi-city experience bringing together leaders across North America to rethink how teams perform in an AI-driven world.\nJoin us in a format that works best for you:\nBoston (Virtual): May 28 at 2:00 PM\nNew York City (In-Person): June 3\nSF: TBA\nLA: TBA\nEach session offers a slightly different experience, but all are grounded in the same core idea:  The next competitive advantage isn’t AI alone,  it’s how your team performs with it.\nWe’d love to see you at one (or more) of the stops.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
-    },
-    {
-      "url": "https://luma.com/p6cicmzq",
-      "slug": "p6cicmzq",
-      "title": "KindLogic Presents: Shadow AI vs. The Secure Stack - Grounding the 98% Reality of Unsanctioned AI",
-      "description": "While leadership teams debate AI policy, their employees have already moved ahead. Recent data shows that 98% of organizations face \"Shadow AI\" which is unauthorized usage of public LLMs and unvetted tools that boost individual productivity but create massive governance, security, and data leakage risks. In this executive working session, Kind Logic’s co-facilitators Jordan Loewen-Colón, PhD (Queen's University) and Alonso Gutierrez (Systems Engineer, ex-Twitter/Huawei) strip away the theatrical jargon to address the reality of the modern workforce. What we will cover:  \n- The Signal in the Shadow: Why your team is bypassing IT and what those \"Shadow\" tools tell you about your organization’s actual needs.  \n- The Systems Reality: A technical look at how personal accounts and unvetted APIs interact with proprietary data, and why \"blocking\" is rarely the solution.  \n- Building the Secure Stack: Practical frameworks for transitioning from \"Ghost\" usage to an institutional AI infrastructure that is both empowering and governed. \n- Beyond the Vibe Check: How to replace vague AI principles with rigorous, programmatic assessments that hold up in a real institution.   \n\nThis is a practical session for leaders who need to manage the AI that is already inside their building today. Hosted by KindLogic AI Labs: Bringing practical signal to executive decision-making.\n\nhttps://kindlogic.ai/\n\n------\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
-    },
-    {
-      "url": "https://luma.com/fhp891nx",
-      "slug": "fhp891nx",
-      "title": "The Human Edge: A conversation on AI and the future of work",
-      "description": "Presented by Re-Work during Toronto Tech Week 2026\nAI is moving faster than most people are ready for.\nThe productivity gains are real. But so are the consequences of that productivity. Since the industrial revolution, we’ve used productivity as a measure of the value and worth of an individual, it’s no wonder that the looming evolutionary threat of AI feels so scary for many modern workers. How do we respond to a future of work where productivity is achieved through agentic AI instead of human effort.\nAs a career and work wellbeing organization, we have thoughts.\nIn this curated and honest conversation we’ll discuss where work is heading and what that means for the people doing it. And the ways we’ll need to shift our thinking around work and productivity.\nJoin us for a keynote and facilitated discussion exploring the intersection of AI, automation, and human well-being. We'll get into the big picture and bring it back to what leaders and individuals can do to navigate the AI revolution in work.\n\nAbout Re-Work\nRe-Work is a Community First\nWe're a professional (and personal) development community helping people redefine work, ambition, and success on their own terms. We want you to get to a healthier, less stress-filled place with the thing we spend most of our lives doing: working. Move beyond burnout toward work that is meaningful and fulfilling as your fullest self. Through a proven process and framework, we help you craft a more sustainable and values-aligned relationship with work. Through workshops, training, storytelling, coaching and community spaces, Re-Work invites you to explore a healthier, more sustainable way of working and living.\nLet’s build a future of work that works for you.\n\n\n\nAbout Toronto Tech Week\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.\n📧 contact@torontotechweek.com"
+      "description": "Most AI events are about tools.\nThis one is about leadership.\nThe question is no longer whether your team uses AI. They already do. The leadership question is whether your company has a clear operating model for AI: what it can access, where it can take action, who approves the work, and who owns the outcomes.\nThe Agentic Boardroom brings a curated group of CEOs, founders, operators, investors, and AI leaders together during Toronto Tech Week for one focused evening at Harbour Sixty.\nWe will open with a keynote from Aaqib Azeem, Global AI and ML Partner Lead at Google, on where enterprise AI is heading. From there, the conversation moves into practical leadership questions: adoption, governance, workflow ownership, risk, and the operating muscle required to turn AI from scattered experimentation into real company leverage.\nThen the room goes to work.\nGuests will be invited into the conversation through live Q&A, practitioner discussion, and facilitated boardroom roundtables.\nThis is a private working room for leaders being asked to shape:\n- Where AI can safely take action inside a real company\n- What should still require human judgment\n- Who owns AI when it moves from experiment to operating system\n- What a Chief Agent Officer, or equivalent AI owner, needs to control\n- What Canadian AI leadership should look like as agentic systems enter the business mainstream\nThe evening is designed to give guests a clearer map of the agentic shift, a sharper view of where their organization sits, and a seat inside a founding conversation that should continue beyond the room.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
+      "openalex_topics": [
+        {
+          "id": "T10883",
+          "domain": "Physical Sciences",
+          "field": "Computer Science",
+          "subfield": "Artificial Intelligence",
+          "topic": "Ethics and Social Impacts of AI"
+        },
+        {
+          "id": "T12328",
+          "domain": "Health Sciences",
+          "field": "Medicine",
+          "subfield": "Dermatology",
+          "topic": "Autoimmune and Inflammatory Disorders"
+        }
+      ]
     }
   ]
 }
