@@ -39,6 +39,58 @@
     "value": "<p>Dr. Sonia Kang holds the Canada Research Chair in Identity, Diversity, and Inclusion, and is a Professor of Organizational Behaviour and Human Resource Management at the University of Toronto, where she is also Academic Director at the Rotman School of Management's Institute for Gender and the Economy (GATE). Sonia earned a PhD in Social Psychology from the University of Toronto and completed a SSHRC Post-Doctoral Fellowship at Northwestern University. She was the host of the popular podcast, For the Love of Work, a playbook for the modern employee experience, and currently co-hosts GATE's podcast series, Busted, which teams up with leading experts to bust prominent myths about gender and the economy. You can find them both anywhere you usually get your podcasts.<br /><br />Media availability: TV, Radio, Print/Online</p>",
     "htmlStripped": "Dr. Sonia Kang holds the Canada Research Chair in Identity, Diversity, and Inclusion, and is a Professor of Organizational Behaviour and Human Resource Management at the University of Toronto, where she is also Academic Director at the Rotman School of Management's Institute for Gender and the Economy (GATE). Sonia earned a PhD in Social Psychology from the University of Toronto and completed a SSHRC Post-Doctoral Fellowship at Northwestern University. She was the host of the popular podcast, For the Love of Work, a playbook for the modern employee experience, and currently co-hosts GATE's podcast series, Busted, which teams up with leading experts to bust prominent myths about gender and the economy. You can find them both anywhere you usually get your podcasts.Media availability: TV, Radio, Print/Online"
   },
+  "linkedObjectIds": {
+    "publications": [
+      66203,
+      66204,
+      66205,
+      66206,
+      66207,
+      66208,
+      66209,
+      66210,
+      66211,
+      66212,
+      66213,
+      66214,
+      66215,
+      66216,
+      66217,
+      66218,
+      66219,
+      66220,
+      66221,
+      66222,
+      66223,
+      66224,
+      66225,
+      438634,
+      479260,
+      556025,
+      736832,
+      756993,
+      789875,
+      995076,
+      1067275,
+      1573271,
+      2109074,
+      2149227
+    ],
+    "grants": [
+      688166,
+      688422,
+      696215,
+      696569,
+      712952,
+      717362,
+      727638,
+      1703275,
+      702452
+    ],
+    "professionalActivities": [
+      1043550
+    ]
+  },
   "customFilterThree": [
     "Media enquiries"
   ],
@@ -150,7 +202,7 @@
   "firstNameLastName": "Sonia Kang",
   "equipmentLinkTypes": [],
   "objectId": 3195,
-  "updatedWhen": "2026-12-05T04:30:53.2859772-06:00",
+  "updatedWhen": "2026-12-06T14:18:44.4313637-06:00",
   "customFilterFour": [
     "Data Sciences Institute (DSI)"
   ],
@@ -193,13 +245,36 @@
     "projects": false,
     "groups": false
   },
-  "tags": [
-    "Social and Intergroup Psychology",
-    "Gender Diversity and Inequality",
-    "Career Development and Diversity",
-    "Racial and Ethnic Identity Research",
-    "Aging and Gerontology Research"
-  ],
+  "tags": {
+    "explicit": [
+      {
+        "value": "Organizational behaviour"
+      },
+      {
+        "value": "Social psychology"
+      },
+      {
+        "value": "Human resources management"
+      },
+      {
+        "value": "Gender studies"
+      },
+      {
+        "value": "Social cognition"
+      },
+      {
+        "value": "Judgement and decision making"
+      }
+    ],
+    "implicit": [
+      "Organizational behaviour",
+      "Social psychology",
+      "Human resources management",
+      "Gender studies",
+      "Social cognition",
+      "Judgement and decision making"
+    ]
+  },
   "labels": [
     {
       "schemeDisplayName": "Availability",
@@ -263,56 +338,46 @@
     }
   ],
   "hasCollaborationData": true,
-  "openalex_author_id": "A5038695899",
-  "publications": [
-    {
-      "id": "https://openalex.org/W2101422898",
-      "doi": "https://doi.org/10.1177/0956797611436349",
-      "title": "Personalized Persuasion: Tailoring Persuasive Appeals to Recipients’ Personality Traits",
-      "publication_year": 2012,
-      "authors": [
-        "Jacob B. Hirsh",
-        "Sonia K. Kang",
-        "Galen V. Bodenhausen"
-      ],
-      "authors_count": 3,
-      "journal": "Psychological Science",
-      "volume": "23",
-      "issue": "6",
-      "first_page": "578",
-      "last_page": "581",
-      "oa_url": null,
-      "cited_by_count": 665,
-      "primary_topic": "Psychology of Social Influence",
-      "topics": [
-        {
-          "id": "T13841",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Social Psychology",
-          "topic": "Psychology of Social Influence"
-        },
-        {
-          "id": "T12214",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Communication",
-          "topic": "Media Influence and Health"
-        },
-        {
-          "id": "T10315",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "General Decision Sciences",
-          "topic": "Decision-Making and Behavioral Economics"
-        }
-      ],
-      "abstract": "Persuasive messages are more effective when they are custom-tailored to reflect the interests and concerns of the intended audience. Much of the message-framing literature has focused on the advantages of using either gain or loss frames, depending on the motivational orientation of the target group. In the current study, we extended this research to examine whether a persuasive appeal's effectiveness…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2101422898",
-        "most_related": [
+  "slug": "3195-sonia-kang",
+  "profile_url": "https://discover.research.utoronto.ca/3195-sonia-kang",
+  "openalex": {
+    "id": "A5038695899",
+    "topics": [
+      "Social and Intergroup Psychology",
+      "Gender Diversity and Inequality",
+      "Career Development and Diversity",
+      "Racial and Ethnic Identity Research",
+      "Aging and Gerontology Research"
+    ],
+    "top_publications": [
+      {
+        "id": "W2101422898",
+        "doi": "https://doi.org/10.1177/0956797611436349",
+        "title": "Personalized Persuasion: Tailoring Persuasive Appeals to Recipients’ Personality Traits",
+        "publication_year": 2012,
+        "authors": [
+          "Jacob B. Hirsh",
+          "Sonia K. Kang",
+          "Galen V. Bodenhausen"
+        ],
+        "authors_count": 3,
+        "journal": "Psychological Science",
+        "volume": "23",
+        "issue": "6",
+        "first_page": "578",
+        "last_page": "581",
+        "oa_url": null,
+        "cited_by_count": 667,
+        "primary_topic": "Psychology of Social Influence",
+        "topics": [
+          "Psychology of Social Influence",
+          "Media Influence and Health",
+          "Decision-Making and Behavioral Economics"
+        ],
+        "abstract": "Persuasive messages are more effective when they are custom-tailored to reflect the interests and concerns of the intended audience. Much of the message-framing literature has focused on the advantages of using either gain or loss frames, depending on the motivational orientation of the target group. In the current study, we extended this research to examine whether a persuasive appeal's effectiveness…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W2196595967",
+            "id": "W2196595967",
             "doi": null,
             "title": "COMMUNICATION AND PERSONALITY. THE IMPORTANCE OF BUILDING MESSAGES ACCORDING TO PERSONALITY TRAITS",
             "publication_year": 2013,
@@ -330,32 +395,14 @@
             "cited_by_count": 3,
             "primary_topic": "Marketing and Advertising Strategies",
             "topics": [
-              {
-                "id": "T13355",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Marketing",
-                "topic": "Marketing and Advertising Strategies"
-              },
-              {
-                "id": "T11040",
-                "domain": "Social Sciences",
-                "field": "Psychology",
-                "subfield": "Clinical Psychology",
-                "topic": "Personality Traits and Psychology"
-              },
-              {
-                "id": "T12908",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Gender Studies",
-                "topic": "Media, Gender, and Advertising"
-              }
+              "Marketing and Advertising Strategies",
+              "Personality Traits and Psychology",
+              "Media, Gender, and Advertising"
             ],
             "abstract": "In most cases, the persuasive communication of the information contained in advertisements is carried out according to gender or age characteristics and to the target group’s interests. In this article we are analysing the idea according to which there is a connection between messages and the receiver’s personality profile (Hirsh, Kang and Bodenhausen, 2012). Therefore, we asked a research population…"
           },
           {
-            "id": "https://openalex.org/W2592161316",
+            "id": "W2592161316",
             "doi": "https://doi.org/10.1007/978-3-319-55134-0_10",
             "title": "Adapting Healthy Eating Messages to Personality",
             "publication_year": 2017,
@@ -374,32 +421,14 @@
             "cited_by_count": 68,
             "primary_topic": "Media Influence and Health",
             "topics": [
-              {
-                "id": "T12214",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Communication",
-                "topic": "Media Influence and Health"
-              },
-              {
-                "id": "T13841",
-                "domain": "Social Sciences",
-                "field": "Psychology",
-                "subfield": "Social Psychology",
-                "topic": "Psychology of Social Influence"
-              },
-              {
-                "id": "T11542",
-                "domain": "Social Sciences",
-                "field": "Psychology",
-                "subfield": "Applied Psychology",
-                "topic": "Behavioral Health and Interventions"
-              }
+              "Media Influence and Health",
+              "Psychology of Social Influence",
+              "Behavioral Health and Interventions"
             ],
             "abstract": null
           },
           {
-            "id": "https://openalex.org/W4406765663",
+            "id": "W4406765663",
             "doi": "https://doi.org/10.4324/9781003380511-2",
             "title": "An Introduction to Personalized Persuasion",
             "publication_year": 2025,
@@ -418,82 +447,43 @@
             "cited_by_count": 1,
             "primary_topic": "Psychology of Social Influence",
             "topics": [
-              {
-                "id": "T13841",
-                "domain": "Social Sciences",
-                "field": "Psychology",
-                "subfield": "Social Psychology",
-                "topic": "Psychology of Social Influence"
-              },
-              {
-                "id": "T12214",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Communication",
-                "topic": "Media Influence and Health"
-              },
-              {
-                "id": "T10314",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Sociology and Political Science",
-                "topic": "Social and Intergroup Psychology"
-              }
+              "Psychology of Social Influence",
+              "Media Influence and Health",
+              "Social and Intergroup Psychology"
             ],
             "abstract": "This chapter introduces the concept of personalized persuasion, an essential premise for understanding how attitudes, beliefs, and behaviors change in response to messages. Personalized persuasion, in brief, describes the alignment or “match” between a characteristic of the message recipient (e.g., their values or identity) and an aspect of the content, source, or context of the message. These alignments have garnered…"
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W2332088928",
-      "doi": "https://doi.org/10.1177/0001839216639577",
-      "title": "Whitened Résumés: Race and Self-Presentation in the Labor Market",
-      "publication_year": 2016,
-      "authors": [
-        "Sonia K. Kang",
-        "Katherine Ann DeCelles",
-        "András Tilcsik",
-        "Sora Jun"
-      ],
-      "authors_count": 4,
-      "journal": "Administrative Science Quarterly",
-      "volume": "61",
-      "issue": "3",
-      "first_page": "469",
-      "last_page": "502",
-      "oa_url": "https://utoronto.scholaris.ca/bitstreams/1ec00245-a97f-4ecb-ba47-5654dbbaadb3/download",
-      "cited_by_count": 621,
-      "primary_topic": "Names, Identity, and Discrimination Research",
-      "topics": [
-        {
-          "id": "T12970",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Names, Identity, and Discrimination Research"
-        },
-        {
-          "id": "T10726",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Applied Psychology",
-          "topic": "Career Development and Diversity"
-        },
-        {
-          "id": "T11047",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Gender Studies",
-          "topic": "Gender Diversity and Inequality"
-        }
-      ],
-      "abstract": "Using interviews, a laboratory experiment, and a résumé audit study, we examine racial minorities’ attempts to avoid anticipated discrimination in labor markets by concealing or downplaying racial cues in job applications, a practice known as “résumé whitening.” Interviews with racial minority university students reveal that while some minority job seekers reject this practice, others view it as essential and use…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2332088928",
-        "most_related": [
+      },
+      {
+        "id": "W2332088928",
+        "doi": "https://doi.org/10.1177/0001839216639577",
+        "title": "Whitened Résumés: Race and Self-Presentation in the Labor Market",
+        "publication_year": 2016,
+        "authors": [
+          "Sonia K. Kang",
+          "Katherine Ann DeCelles",
+          "András Tilcsik",
+          "Sora Jun"
+        ],
+        "authors_count": 4,
+        "journal": "Administrative Science Quarterly",
+        "volume": "61",
+        "issue": "3",
+        "first_page": "469",
+        "last_page": "502",
+        "oa_url": "https://utoronto.scholaris.ca/bitstreams/1ec00245-a97f-4ecb-ba47-5654dbbaadb3/download",
+        "cited_by_count": 619,
+        "primary_topic": "Names, Identity, and Discrimination Research",
+        "topics": [
+          "Names, Identity, and Discrimination Research",
+          "Career Development and Diversity",
+          "Gender Diversity and Inequality"
+        ],
+        "abstract": "Using interviews, a laboratory experiment, and a résumé audit study, we examine racial minorities’ attempts to avoid anticipated discrimination in labor markets by concealing or downplaying racial cues in job applications, a practice known as “résumé whitening.” Interviews with racial minority university students reveal that while some minority job seekers reject this practice, others view it as essential and use…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W2873639017",
+            "id": "W2873639017",
             "doi": "https://doi.org/10.5465/ambpp.2018.12274abstract",
             "title": "The Consequences of Becoming Anne and Brad: An Individual Perspective",
             "publication_year": 2018,
@@ -510,32 +500,14 @@
             "cited_by_count": 0,
             "primary_topic": "Names, Identity, and Discrimination Research",
             "topics": [
-              {
-                "id": "T12970",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Sociology and Political Science",
-                "topic": "Names, Identity, and Discrimination Research"
-              },
-              {
-                "id": "T10314",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Sociology and Political Science",
-                "topic": "Social and Intergroup Psychology"
-              },
-              {
-                "id": "T10652",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Sociology and Political Science",
-                "topic": "Racial and Ethnic Identity Research"
-              }
+              "Names, Identity, and Discrimination Research",
+              "Social and Intergroup Psychology",
+              "Racial and Ethnic Identity Research"
             ],
             "abstract": "Racial minority job applicants are inclined to develop various strategies to encounter the prevailing racial discrimination in the U.S labor market. Often these strategies pay off. However important costs are associated with these strategies. Yet, most of the studies paid little attention to the consequences of using such strategies. Resume whitening is one contemporary strategy used by the racial minorities…"
           },
           {
-            "id": "https://openalex.org/W4404630384",
+            "id": "W4404630384",
             "doi": "https://doi.org/10.1093/oxrep/grae032",
             "title": "Do ethnic minorities have incentives to omit photographs from résumés? Experimental evidence from Germany and the Netherlands",
             "publication_year": 2024,
@@ -553,32 +525,14 @@
             "cited_by_count": 2,
             "primary_topic": "Names, Identity, and Discrimination Research",
             "topics": [
-              {
-                "id": "T12970",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Sociology and Political Science",
-                "topic": "Names, Identity, and Discrimination Research"
-              },
-              {
-                "id": "T10646",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Experimental Behavioral Economics Studies"
-              },
-              {
-                "id": "T13989",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Gender Studies",
-                "topic": "Labour Market and Migration"
-              }
+              "Names, Identity, and Discrimination Research",
+              "Experimental Behavioral Economics Studies",
+              "Labour Market and Migration"
             ],
             "abstract": "Ethnic minority job-seekers may have incentives to include or omit photographs from résumés depending on the social norms regarding this practice and the extent to which their outward appearances diverge from the majority group. To investigate minorities’ incentives to engage in a specific type of résumé whitening––omitting photographs to avoid discrimination based on phenotypical traits or religious attire––we draw on…"
           },
           {
-            "id": "https://openalex.org/W3160360714",
+            "id": "W3160360714",
             "doi": "https://doi.org/10.7912/c2/1135",
             "title": "The Effect of Resume Whitening on African Americans Ingroup Members' Perceived Likability, Hireability, Future Encounters, and Emotional Reactions: The Role of Perceived Racial Identity",
             "publication_year": 2021,
@@ -595,80 +549,41 @@
             "cited_by_count": 1,
             "primary_topic": "Social and Intergroup Psychology",
             "topics": [
-              {
-                "id": "T10314",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Sociology and Political Science",
-                "topic": "Social and Intergroup Psychology"
-              },
-              {
-                "id": "T12970",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Sociology and Political Science",
-                "topic": "Names, Identity, and Discrimination Research"
-              },
-              {
-                "id": "T10652",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Sociology and Political Science",
-                "topic": "Racial and Ethnic Identity Research"
-              }
+              "Social and Intergroup Psychology",
+              "Names, Identity, and Discrimination Research",
+              "Racial and Ethnic Identity Research"
             ],
             "abstract": "Members of stigmatized racial groups who realize that they might face employment discrimination may engage in résumé whitening, whereby they downplay the role of their group identity in their résumés. Although it has been documented that this approach helps members of stigmatized groups, such as Black American and Asian American individuals, move forward in their pursuit of employment (Kang, DeCelles,…"
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W2100150667",
-      "doi": "https://doi.org/10.1146/annurev-psych-010814-015025",
-      "title": "Multiple Identities in Social Perception and Interaction: Challenges and Opportunities",
-      "publication_year": 2014,
-      "authors": [
-        "Sonia K. Kang",
-        "Galen V. Bodenhausen"
-      ],
-      "authors_count": 2,
-      "journal": "Annual Review of Psychology",
-      "volume": "66",
-      "issue": "1",
-      "first_page": "547",
-      "last_page": "574",
-      "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-psych-010814-015025",
-      "cited_by_count": 481,
-      "primary_topic": "Social and Intergroup Psychology",
-      "topics": [
-        {
-          "id": "T10314",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Social and Intergroup Psychology"
-        },
-        {
-          "id": "T10652",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Racial and Ethnic Identity Research"
-        },
-        {
-          "id": "T13788",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Cultural Studies",
-          "topic": "Cultural Identity and Representation"
-        }
-      ],
-      "abstract": "Categorization plays a fundamental role in organizing daily interactions with the social world. However, there is increasing recognition that social categorization is often complex, both because category membership can be ambiguous (e.g., multiracial or transgender identities) and because different categorical identities (e.g., race and gender) may interact to determine the meaning of category membership. These complex identities simultaneously impact social…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2100150667",
-        "most_related": [
+      },
+      {
+        "id": "W2100150667",
+        "doi": "https://doi.org/10.1146/annurev-psych-010814-015025",
+        "title": "Multiple Identities in Social Perception and Interaction: Challenges and Opportunities",
+        "publication_year": 2014,
+        "authors": [
+          "Sonia K. Kang",
+          "Galen V. Bodenhausen"
+        ],
+        "authors_count": 2,
+        "journal": "Annual Review of Psychology",
+        "volume": "66",
+        "issue": "1",
+        "first_page": "547",
+        "last_page": "574",
+        "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-psych-010814-015025",
+        "cited_by_count": 480,
+        "primary_topic": "Social and Intergroup Psychology",
+        "topics": [
+          "Social and Intergroup Psychology",
+          "Racial and Ethnic Identity Research",
+          "Cultural Identity and Representation"
+        ],
+        "abstract": "Categorization plays a fundamental role in organizing daily interactions with the social world. However, there is increasing recognition that social categorization is often complex, both because category membership can be ambiguous (e.g., multiracial or transgender identities) and because different categorical identities (e.g., race and gender) may interact to determine the meaning of category membership. These complex identities simultaneously impact social…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W2804725146",
+            "id": "W2804725146",
             "doi": "https://doi.org/10.1111/spc3.12392",
             "title": "A review of multiracial malleability: Identity, categorization, and shifting racial attitudes",
             "publication_year": 2018,
@@ -686,35 +601,17 @@
             "first_page": "e12392",
             "last_page": null,
             "oa_url": null,
-            "cited_by_count": 119,
+            "cited_by_count": 120,
             "primary_topic": "Racial and Ethnic Identity Research",
             "topics": [
-              {
-                "id": "T10652",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Sociology and Political Science",
-                "topic": "Racial and Ethnic Identity Research"
-              },
-              {
-                "id": "T10314",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Sociology and Political Science",
-                "topic": "Social and Intergroup Psychology"
-              },
-              {
-                "id": "T12694",
-                "domain": "Social Sciences",
-                "field": "Psychology",
-                "subfield": "Experimental and Cognitive Psychology",
-                "topic": "Categorization, perception, and language"
-              }
+              "Racial and Ethnic Identity Research",
+              "Social and Intergroup Psychology",
+              "Categorization, perception, and language"
             ],
             "abstract": "The majority of social perception research to date has focused on perceptually obvious and prototypical representations of social categories. However, not all people belong to social categories that are easily discernable. Within the past decade, there has been an upsurge of research demonstrating that multifaceted identities (both one's own and perceptions of others' identities) influence people to think about social…"
           },
           {
-            "id": "https://openalex.org/W2009965008",
+            "id": "W2009965008",
             "doi": "https://doi.org/10.1002/ejsp.647",
             "title": "Diversity in the person, diversity in the group: Challenges of identity complexity for social perception and social interaction",
             "publication_year": 2009,
@@ -728,35 +625,17 @@
             "first_page": "1",
             "last_page": "16",
             "oa_url": null,
-            "cited_by_count": 123,
+            "cited_by_count": 124,
             "primary_topic": "Social and Intergroup Psychology",
             "topics": [
-              {
-                "id": "T10314",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Sociology and Political Science",
-                "topic": "Social and Intergroup Psychology"
-              },
-              {
-                "id": "T13788",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Cultural Studies",
-                "topic": "Cultural Identity and Representation"
-              },
-              {
-                "id": "T11454",
-                "domain": "Social Sciences",
-                "field": "Psychology",
-                "subfield": "Social Psychology",
-                "topic": "Cultural Differences and Values"
-              }
+              "Social and Intergroup Psychology",
+              "Cultural Identity and Representation",
+              "Cultural Differences and Values"
             ],
             "abstract": "Social psychological research is increasingly coming to grips with the complexity of social identity within the individual, both from the perspective of perceivers trying to form impressions and make judgments about multiply categorizable targets, as well as from the perspective of actors using their different self‐aspects as a framework for guiding their interactions with the social world. I review several…"
           },
           {
-            "id": "https://openalex.org/W2242871285",
+            "id": "W2242871285",
             "doi": "https://doi.org/10.4135/9781446200919.n31",
             "title": "Prejudice and Perceiving Multiple Identities",
             "publication_year": 2010,
@@ -773,704 +652,54 @@
             "cited_by_count": 25,
             "primary_topic": "Social and Intergroup Psychology",
             "topics": [
-              {
-                "id": "T10314",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Sociology and Political Science",
-                "topic": "Social and Intergroup Psychology"
-              },
-              {
-                "id": "T10652",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Sociology and Political Science",
-                "topic": "Racial and Ethnic Identity Research"
-              },
-              {
-                "id": "T12892",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Sociology and Political Science",
-                "topic": "Social Power and Status Dynamics"
-              }
+              "Social and Intergroup Psychology",
+              "Racial and Ethnic Identity Research",
+              "Social Power and Status Dynamics"
             ],
             "abstract": "This chapter provides a review and integration of research into how the recognition and use of multiple identities in person perception can encourage reductions in prejudice, stereotyping, and intergroup discrimination. The chapter considers levels of increasing categorical complexity while weaving together these previously distinct strands into a coherent overall framework. Taking the common ingroup identity model as a starting point,…"
           }
         ]
       }
-    },
-    {
-      "id": "https://openalex.org/W2158790940",
-      "doi": "https://doi.org/10.1037/a0018951",
-      "title": "Stereotype threat spillover: How coping with threats to social identity affects aggression, eating, decision making, and attention.",
-      "publication_year": 2010,
-      "authors": [
-        "Michael Inzlicht",
-        "Sonia K. Kang"
-      ],
-      "authors_count": 2,
-      "journal": "Journal of Personality and Social Psychology",
-      "volume": "99",
-      "issue": "3",
-      "first_page": "467",
-      "last_page": "481",
-      "oa_url": null,
-      "cited_by_count": 437,
-      "primary_topic": "Social and Intergroup Psychology",
-      "topics": [
-        {
-          "id": "T10314",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Social and Intergroup Psychology"
-        },
-        {
-          "id": "T12521",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Social Psychology",
-          "topic": "Death Anxiety and Social Exclusion"
-        },
-        {
-          "id": "T10652",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Racial and Ethnic Identity Research"
-        }
-      ],
-      "abstract": "Stereotype threat spillover is a situational predicament in which coping with the stress of stereotype confirmation leaves one in a depleted volitional state and thus less likely to engage in effortful self-control in a variety of domains. We examined this phenomenon in 4 studies in which we had participants cope with stereotype and social identity threat and then measured their…"
-    },
-    {
-      "id": "https://openalex.org/W1573959190",
-      "doi": "https://doi.org/10.1177/1088868315589475",
-      "title": "Mechanisms of Identity Conflict: Uncertainty, Anxiety, and the Behavioral Inhibition System",
-      "publication_year": 2015,
-      "authors": [
-        "Jacob B. Hirsh",
-        "Sonia K. Kang"
-      ],
-      "authors_count": 2,
-      "journal": "Personality and Social Psychology Review",
-      "volume": "20",
-      "issue": "3",
-      "first_page": "223",
-      "last_page": "244",
-      "oa_url": null,
-      "cited_by_count": 313,
-      "primary_topic": "Social and Intergroup Psychology",
-      "topics": [
-        {
-          "id": "T10314",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Social and Intergroup Psychology"
-        },
-        {
-          "id": "T12892",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Social Power and Status Dynamics"
-        },
-        {
-          "id": "T11454",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Social Psychology",
-          "topic": "Cultural Differences and Values"
-        }
-      ],
-      "abstract": "Social identities are associated with normative standards for thought and action, profoundly influencing the behavioral choices of individual group members. These social norms provide frameworks for identifying the most appropriate actions in any situation. Given the increasing complexity of the social world, however, individuals are more and more likely to identify strongly with multiple social groups simultaneously. When these groups…"
-    },
-    {
-      "id": "https://openalex.org/W2912641884",
-      "doi": "https://doi.org/10.1016/s0140-6736(18)33138-6",
-      "title": "Working toward gender diversity and inclusion in medicine: myths and solutions",
-      "publication_year": 2019,
-      "authors": [
-        "Sonia K. Kang",
-        "Sarah Kaplan"
-      ],
-      "authors_count": 2,
-      "journal": "The Lancet",
-      "volume": "393",
-      "issue": "10171",
-      "first_page": "579",
-      "last_page": "586",
-      "oa_url": "https://www.thelancet.com/article/S0140673618331386/pdf",
-      "cited_by_count": 256,
-      "primary_topic": "Diversity and Career in Medicine",
-      "topics": [
-        {
-          "id": "T10843",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Gender Studies",
-          "topic": "Diversity and Career in Medicine"
-        },
-        {
-          "id": "T11047",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Gender Studies",
-          "topic": "Gender Diversity and Inequality"
-        },
-        {
-          "id": "T10726",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Applied Psychology",
-          "topic": "Career Development and Diversity"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W2036418579",
-      "doi": "https://doi.org/10.1016/j.jesp.2009.07.002",
-      "title": "Beyond the double-jeopardy hypothesis: Assessing emotion on the faces of multiply-categorizable targets of prejudice",
-      "publication_year": 2009,
-      "authors": [
-        "Sonia K. Kang",
-        "Alison L. Chasteen"
-      ],
-      "authors_count": 2,
-      "journal": "Journal of Experimental Social Psychology",
-      "volume": "45",
-      "issue": "6",
-      "first_page": "1281",
-      "last_page": "1285",
-      "oa_url": null,
-      "cited_by_count": 193,
-      "primary_topic": "Social and Intergroup Psychology",
-      "topics": [
-        {
-          "id": "T10314",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Social and Intergroup Psychology"
-        },
-        {
-          "id": "T11094",
-          "domain": "Life Sciences",
-          "field": "Neuroscience",
-          "subfield": "Cognitive Neuroscience",
-          "topic": "Face Recognition and Perception"
-        },
-        {
-          "id": "T11118",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Experimental and Cognitive Psychology",
-          "topic": "Evolutionary Psychology and Human Behavior"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W2501992178",
-      "doi": "https://doi.org/10.4135/9781446247631.n16",
-      "title": "Social Categorization and the Perception of Social Groups",
-      "publication_year": 2012,
-      "authors": [
-        "Galen V. Bodenhausen",
-        "Sonia K. Kang",
-        "Destiny Peery"
-      ],
-      "authors_count": 3,
-      "journal": "SAGE Publications Ltd eBooks",
-      "volume": null,
-      "issue": null,
-      "first_page": "311",
-      "last_page": "329",
-      "oa_url": null,
-      "cited_by_count": 180,
-      "primary_topic": "Social and Intergroup Psychology",
-      "topics": [
-        {
-          "id": "T10314",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Social and Intergroup Psychology"
-        },
-        {
-          "id": "T12694",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Experimental and Cognitive Psychology",
-          "topic": "Categorization, perception, and language"
-        },
-        {
-          "id": "T12892",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Social Power and Status Dynamics"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W2953007034",
-      "doi": "https://doi.org/10.1016/j.jvb.2019.103318",
-      "title": "Stereotypes at work: Occupational stereotypes predict race and gender segregation in the workforce",
-      "publication_year": 2019,
-      "authors": [
-        "Joyce C. He",
-        "Sonia K. Kang",
-        "Kaylie Tse",
-        "Soo Min Toh"
-      ],
-      "authors_count": 4,
-      "journal": "Journal of Vocational Behavior",
-      "volume": "115",
-      "issue": null,
-      "first_page": "103318",
-      "last_page": "103318",
-      "oa_url": "https://hdl.handle.net/20.500.11820/760f93ce-259f-4218-9d35-74c78e0b971d",
-      "cited_by_count": 177,
-      "primary_topic": "Social and Intergroup Psychology",
-      "topics": [
-        {
-          "id": "T10314",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Social and Intergroup Psychology"
-        },
-        {
-          "id": "T10726",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Applied Psychology",
-          "topic": "Career Development and Diversity"
-        },
-        {
-          "id": "T12970",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Names, Identity, and Discrimination Research"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W2071265731",
-      "doi": "https://doi.org/10.2190/ag.69.3.c",
-      "title": "The Moderating Role of Age-Group Identification and Perceived Threat on Stereotype Threat among Older Adults",
-      "publication_year": 2009,
-      "authors": [
-        "Sonia K. Kang",
-        "Alison L. Chasteen"
-      ],
-      "authors_count": 2,
-      "journal": "The International Journal of Aging and Human Development",
-      "volume": "69",
-      "issue": "3",
-      "first_page": "201",
-      "last_page": "220",
-      "oa_url": null,
-      "cited_by_count": 143,
-      "primary_topic": "Aging and Gerontology Research",
-      "topics": [
-        {
-          "id": "T11265",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Developmental and Educational Psychology",
-          "topic": "Aging and Gerontology Research"
-        },
-        {
-          "id": "T10314",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Social and Intergroup Psychology"
-        },
-        {
-          "id": "T12521",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Social Psychology",
-          "topic": "Death Anxiety and Social Exclusion"
-        }
-      ],
-      "abstract": "Although research has shown that older adults are negatively affected by aging stereotypes, relatively few studies have attempted to identify those older adults who may be especially susceptible to these effects. The current research takes steps toward identifying older adults most susceptible to the effects of stereotype threat and investigates the consequence of stereotype threat on the well-being of older…"
-    },
-    {
-      "id": "https://openalex.org/W2018582012",
-      "doi": "https://doi.org/10.1016/j.jesp.2009.09.012",
-      "title": "Your mistakes are mine: Self-other overlap predicts neural response to observed errors",
-      "publication_year": 2009,
-      "authors": [
-        "Sonia K. Kang",
-        "Jacob B. Hirsh",
-        "Alison L. Chasteen"
-      ],
-      "authors_count": 3,
-      "journal": "Journal of Experimental Social Psychology",
-      "volume": "46",
-      "issue": "1",
-      "first_page": "229",
-      "last_page": "232",
-      "oa_url": null,
-      "cited_by_count": 120,
-      "primary_topic": "Action Observation and Synchronization",
-      "topics": [
-        {
-          "id": "T11431",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Social Psychology",
-          "topic": "Action Observation and Synchronization"
-        },
-        {
-          "id": "T10042",
-          "domain": "Life Sciences",
-          "field": "Neuroscience",
-          "subfield": "Cognitive Neuroscience",
-          "topic": "Neural and Behavioral Psychology Studies"
-        },
-        {
-          "id": "T12313",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Social Psychology",
-          "topic": "Emotions and Moral Behavior"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W2035423358",
-      "doi": "https://doi.org/10.1177/1368430207088036",
-      "title": "The Neuroscience of Stigma and Stereotype Threat",
-      "publication_year": 2008,
-      "authors": [
-        "Belle Derks",
-        "Michael Inzlicht",
-        "Sonia K. Kang"
-      ],
-      "authors_count": 3,
-      "journal": "Group Processes & Intergroup Relations",
-      "volume": "11",
-      "issue": "2",
-      "first_page": "163",
-      "last_page": "181",
-      "oa_url": "https://hal.science/hal-00571682",
-      "cited_by_count": 106,
-      "primary_topic": "Social and Intergroup Psychology",
-      "topics": [
-        {
-          "id": "T10314",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Social and Intergroup Psychology"
-        },
-        {
-          "id": "T12521",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Social Psychology",
-          "topic": "Death Anxiety and Social Exclusion"
-        },
-        {
-          "id": "T12892",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Social Power and Status Dynamics"
-        }
-      ],
-      "abstract": "This article reviews social neuroscience research on the experience of stigma from the target's perspective. More specifically, we discuss several research programs that employ electroencephalography, event-related potentials, or functional magnetic resonance imaging methods to examine neural correlates of stereotype and social identity threat. We present neuroimaging studies that show brain activation related to the experience of being stereotyped and ERP…"
-    },
-    {
-      "id": "https://openalex.org/W2098247902",
-      "doi": "https://doi.org/10.1093/geront/gnp035",
-      "title": "The Development and Validation of the Age-Based Rejection Sensitivity Questionnaire",
-      "publication_year": 2009,
-      "authors": [
-        "Sonia K. Kang",
-        "Alison L. Chasteen"
-      ],
-      "authors_count": 2,
-      "journal": "The Gerontologist",
-      "volume": "49",
-      "issue": "3",
-      "first_page": "303",
-      "last_page": "316",
-      "oa_url": null,
-      "cited_by_count": 96,
-      "primary_topic": "Aging and Gerontology Research",
-      "topics": [
-        {
-          "id": "T11265",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Developmental and Educational Psychology",
-          "topic": "Aging and Gerontology Research"
-        },
-        {
-          "id": "T10314",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Social and Intergroup Psychology"
-        },
-        {
-          "id": "T11631",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Demography",
-          "topic": "Retirement, Disability, and Employment"
-        }
-      ],
-      "abstract": "PURPOSE: There is much evidence suggesting that older adults are often negatively affected by aging stereotypes; however, no method to identify individual differences in vulnerability to these effects has yet been developed. The purpose of this study was to develop a reliable and valid questionnaire to measure individual differences in the tendency to anxiously expect, readily perceive, and intensely react…"
-    },
-    {
-      "id": "https://openalex.org/W1533243501",
-      "doi": "https://doi.org/10.1111/j.1751-2409.2011.01031.x",
-      "title": "Lingering Effects: Stereotype Threat Hurts More than You Think",
-      "publication_year": 2011,
-      "authors": [
-        "Michael Inzlicht",
-        "Alexa Mary Tullett",
-        "Lisa Legault",
-        "Sonia K. Kang"
-      ],
-      "authors_count": 4,
-      "journal": "Social Issues and Policy Review",
-      "volume": "5",
-      "issue": "1",
-      "first_page": "227",
-      "last_page": "256",
-      "oa_url": null,
-      "cited_by_count": 81,
-      "primary_topic": "Social and Intergroup Psychology",
-      "topics": [
-        {
-          "id": "T10314",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Social and Intergroup Psychology"
-        },
-        {
-          "id": "T10652",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Racial and Ethnic Identity Research"
-        },
-        {
-          "id": "T12521",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Social Psychology",
-          "topic": "Death Anxiety and Social Exclusion"
-        }
-      ],
-      "abstract": "Starting with the first realization that negative stereotypes can cause people to underperform in the stereotyped domain, an impressive body of work has documented the robust and wide‐ranging nature of stereotype and social identity threat. In this article, we look beyond the stereotyped ability domain and present evidence that coping with stereotypes and prejudice can linger, affecting a broad range…"
-    },
-    {
-      "id": "https://openalex.org/W2965441463",
-      "doi": "https://doi.org/10.5465/amj.2018.1280",
-      "title": "Covering in Cover Letters: Gender and Self-Presentation in Job Applications",
-      "publication_year": 2020,
-      "authors": [
-        "Joyce C. He",
-        "Sonia K. Kang"
-      ],
-      "authors_count": 2,
-      "journal": "Academy of Management Journal",
-      "volume": "64",
-      "issue": "4",
-      "first_page": "1097",
-      "last_page": "1126",
-      "oa_url": null,
-      "cited_by_count": 80,
-      "primary_topic": "Gender Diversity and Inequality",
-      "topics": [
-        {
-          "id": "T11047",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Gender Studies",
-          "topic": "Gender Diversity and Inequality"
-        },
-        {
-          "id": "T12970",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Names, Identity, and Discrimination Research"
-        },
-        {
-          "id": "T10726",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Applied Psychology",
-          "topic": "Career Development and Diversity"
-        }
-      ],
-      "abstract": "Despite decades of research and intervention efforts, gender-based occupational segregation remains a significant problem. An emerging body of research has suggested that one way women overcome gen..."
-    }
+    ]
+  },
+  "research_interests": [
+    "Organizational behaviour",
+    "Social psychology",
+    "Human resources management",
+    "Gender studies",
+    "Social cognition",
+    "Judgement and decision making"
   ],
-  "openalex_topics": [
+  "ttw": [
     {
-      "id": "T10314",
-      "domain": "Social Sciences",
-      "field": "Social Sciences",
-      "subfield": "Sociology and Political Science",
-      "topic": "Social and Intergroup Psychology"
+      "url": "https://luma.com/bxr725s8",
+      "slug": "bxr725s8",
+      "title": "How Great Teams Win in the Age of AI",
+      "description": "AI is accelerating but team performance is not.\nAs organizations adopt new tools and technologies, many are running into the same challenges: unclear ownership, slower decision-making, and growing disconnects between strategy and execution.\nThis session brings together experienced leaders to unpack what it actually takes for teams to perform in the age of AI.  This is not a passive panel, it is a guided, interactive conversation.\nIn this session, we will explore:  Why teams still matter in an AI-driven world The core attributes of high-performing teams The most common breakdowns teams experience today How leaders can improve decision-making, alignment, and trust.  The discussion will go beyond surface-level insights.\nPanelists will challenge assumptions, share real experiences, and work through practical scenarios that leaders are facing today.\nAttendees will leave with clearer thinking, sharper questions, and a better understanding of how to strengthen their teams in an AI-driven environment.  \n\nPart of the “How Great Teams Win in the Age of AI” Roadshow\nThis session is one stop in a multi-city experience bringing together leaders across North America to rethink how teams perform in an AI-driven world.\nJoin us in a format that works best for you:\nBoston (Virtual): May 28 at 2:00 PM\nNew York City (In-Person): June 3\nSF: TBA\nLA: TBA\nEach session offers a slightly different experience, but all are grounded in the same core idea:  The next competitive advantage isn’t AI alone,  it’s how your team performs with it.\nWe’d love to see you at one (or more) of the stops.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
-      "id": "T11047",
-      "domain": "Social Sciences",
-      "field": "Social Sciences",
-      "subfield": "Gender Studies",
-      "topic": "Gender Diversity and Inequality"
+      "url": "https://luma.com/sqjb7cy0",
+      "slug": "sqjb7cy0",
+      "title": "Beyond the Baseline: Women's Health x AI",
+      "description": "About Event\n\nBeyond the Baseline: Women’s Health x AI\nA curated evening spotlighting women founders building at the intersection of health and AI as part of the Toronto Tech Week.\nThis session brings together founders working across biomedical AI, FemTech, and data-driven care to share how they are building solutions in Fertility, PCOS, and Menopause.\nFeaturing:\nSuze & Mindy — Sprout Family \nJulie — July Health\nMore speakers to come!\nIf you’ve ever thought,\n“Why does it feel like women’s health is an afterthought in innovation? What is being done about this?”\nThis room is for you.\n\nWhat You’ll Experience\n✨ A high-impact founder panel at the frontier of health + AI\n✨ Honest conversations on building in under-researched spaces\n✨ Interactive breakout activity\n✨ Live audience Q&A\n✨ Curated goodies + giveaway\n✨ A room full of builders, thinkers, and future shapers of care\n\n📘 What We’ll Explore\nAI in Women’s Health\nHow founders are applying AI to real-world challenges across fertility, PCOS, menopause, and beyond.\nBuilding Where Data is Missing\nWhat it actually takes to create in spaces that have been historically ignored.\nThe Next Wave of Innovation\nWhere capital, talent, and technology are moving, and what’s still being overlooked.\nFrom Conversation to Creation\nTurning insights into action through interactive group discussions.\n\n📖 Agenda\n6:30 – 7:00 PM — Guest Arrival + Mingle\nSettle in, grab a drink, and connect with others in the room.\n7:00 – 7:10 PM — Opening Remarks\n7:10 – 8:00 PM — Founder Panel\nA moderated conversation with Suze, Mindy, Julie, and other powerful builders on building at the edge of women's health + AI.\n8:00 – 8:10 PM — Audience Q&A\n8:10 – 8:30 PM — Interactive Case Study Session\nSmall-group case study where you get to:\nAddress one real gap our founders are working to solve in women’s health today\nShowcase, would you address this problem if constraints didn’t exist?\nPotentially win a prize as a team!\n8:30 – 8:40 PM — Group Sharebacks + Closing Reflections\nKey insights, final thoughts, and takeaways.\n8:40 – 9:30 PM — Networking + Giveaway\nStay, connect, and continue the conversation.\n\n✋ Format\nIn-person. Interactive. Thought-provoking.\n\n🎙️ About Your Host\nAkanksha Yeola is building at the intersection of women’s health, community, and commercialization. With a background in health tech and consumer growth, she is passionate about closing systemic gaps in care and bringing women’s health conversations into the spotlight.\n🔗 LinkedIn: https://www.linkedin.com/in/akankshayeola/\n📸 Instagram: https://www.instagram.com/akankshayeola/\n\n🤝 Co-hosted with Toronto Tech Week\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
     },
     {
-      "id": "T10726",
-      "domain": "Social Sciences",
-      "field": "Psychology",
-      "subfield": "Applied Psychology",
-      "topic": "Career Development and Diversity"
+      "url": "https://luma.com/ik7e50rf",
+      "slug": "ik7e50rf",
+      "title": "Built for Her: Women's Health, AI & the Future of Care",
+      "description": "89% of women feel dismissed by their healthcare providers. Half the population. Centuries of data gaps. One question: what happens when AI finally listens?\nJoin HerSay for an evening of bold conversation, community, and connection at the intersection of women's health and technology. Featuring a keynote from HerSay Founder & CEO Rebecca Lyons, a curated panel of femtech founders, clinicians, and investors, and an open networking hour with a live app demo — this is the room where the women building the future of health come together.\nThis is not a panel about women. It's a panel by them.\nDrinks, dialogue, and a demo. Come ready to connect.\n\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
-    {
-      "id": "T10652",
-      "domain": "Social Sciences",
-      "field": "Social Sciences",
-      "subfield": "Sociology and Political Science",
-      "topic": "Racial and Ethnic Identity Research"
-    },
-    {
-      "id": "T11265",
-      "domain": "Social Sciences",
-      "field": "Psychology",
-      "subfield": "Developmental and Educational Psychology",
-      "topic": "Aging and Gerontology Research"
-    }
-  ],
-  "related_ttw_events": [
     {
       "url": "https://luma.com/clnick63",
       "slug": "clnick63",
       "title": "Unscripted: How Bias Shapes Investor Decisions — and How We Change It (Panel discussion)",
-      "description": "Women and Gender-Diverse founders are asked different questions — and it costs them millions in lost investment.\nJoin the Canadian Women's Chamber of Commerce for an unfiltered and deeply needed conversation during Toronto Tech Week as we bring together investors, founders, and ecosystem leaders to examine one of the most persistent barriers in entrepreneurship: bias in investment decision‑making.\nDespite the innovation, resilience, and economic impact of women and gender‑diverse founders, funding gaps remain staggering. This panel goes beyond the statistics to explore the real dynamics at play — the assumptions, narratives, and unconscious biases that shape who gets funded, who gets overlooked, and what we can collectively do to change the system.\nUnscripted means exactly that: an honest, unapologetic dialogue about the structural and cultural forces that influence investor behaviour. Our panelists will share their lived experiences navigating the investment landscape, from pitching to gatekeepers to challenging outdated norms about what a “successful entrepreneur” looks like. Investors will also speak candidly about the pressures, blind spots, and decision‑making patterns that shape their choices — and how the industry can evolve toward more equitable, evidence‑based practices.\nTogether, we’ll explore:\nHow bias shows up in pitch rooms, due diligence, and portfolio strategy\nThe myths and stereotypes that continue to shape investor perceptions\nWhat founders can do — and shouldn’t have to do — to navigate biased systems\nHow investors can adopt more inclusive frameworks and accountability measures\nWhat collective action across the ecosystem could look like\nDesigned for founders, investors, ecosystem partners, and anyone committed to building a more equitable and inclusive entrepreneurial economy, the conversation will be bold, practical, and grounded in real‑world experience, with space for meaningful connection, reflection, and action.\nThis event is part of Canadian Women's Chamber of Commerce’s Flip the Script Investment Readiness Program a self‑paced online learning experience that helps women‑identified and non‑binary entrepreneurs master a communication style proven to secure up to 60% more funding from investors through a licensed CanWCC AI‑powered training simulation.\nFor more visit : www.canwcc.ca /ttps://fts.canwcc.ca/\nModerator: Nancy Wilson , CPA, CGA, CEO & FOUNDER at CANWCC\n\nNancy is a Chartered Professional Accountant with over a decade of accounting and finance experience in the private sector working with start-ups, small businesses, and multinational corporations.  Nancy launched the Canadian Women’s Chamber of Commerce in January 2018. She has been working ever since to build a powerful national network and drive the policy changes needed to create lasting gender and economic equity in Canada. Nancy is also a monthly columnist withrabble.ca, where she writes about feminism, economic justice, and public policy\nMEET OUR  PANELISTS\nDiane Wolfenden, General Partner with Phoenix Fire https://www.archangelnetwork.ca/\n\nDiane Wolfenden is an active angel investor. Since 2009, she’s been a charter member of the Golden Triangle Angel Network (GTAN) and has twice been on its board. In 2016, she received GTAN’s David Borges Community Builder of the Year Award. Formerly an investor advisor with RBC Dominion Securities, she also gives back as a community volunteer. She sits on the board of Stratford Summer Music, and chairs the Community Aid Fund for the Kitchener Conestoga Rotary Club. She’s a former chair of Equation Angels, the board of Governors of the Grand River Hospital Foundation and the Greater Kitchener-Waterloo Chamber of Commerce.\n\nLaura Venier, Founder & CEO of Arche Biotechnologies www.archebiotech.ca (2026 Winter Cohort FTS Participant)\n\nLaura Venier holds an Honours Bachelor of Health Science and a Master of Biomedical Innovation from McMaster University. She is Founder & CEO of Arche Biotechnologies, a medical device startup focused on improving clinical monitoring in acute care, where she has raised over $250k in dilutive investment and won over $100k in nondilutive grants. She is an author on multiple peer-reviewed publications and patents, including multiple filings where she is the sole inventor. Laura has successfully pitched at several competitive venues, including the McMaster Student Seed Fund, the American Urological Association Innovation Nexus Bootcamp, and the OBIO Investment Summit, and brings experience at the intersection of clinical research, technology development, early-stage venture creation, and fundraising.\n\nFaith Oloruntoba, Founder/CEO, Cotriply (2026 Winter Cohort FTS Participant)\n\nFaith Oloruntoba is a serial entrepreneur and travel industry expert with a global background spanning multiple markets. She is the Founder of Cotriply, an AI-powered platform transforming how organizations plan and coordinate group travel. Built from her experience managing complex group trips globally, Cotriply replaces the fragmented process of emails, spreadsheets, and manual coordination with a single AI system that brings structure, visibility, and efficiency to every stage of the group travel experience.\n\nJanice Byrne, Associate Professor in Entrepreneurship at the Ivey Business School.\n\nJanice is an educator, a researcher and scholar-activist. She has studied gender & entrepreneurship for the last 20 years – in a variety of different geographical locations (France, New Zealand, Canada) and contexts (family business; incubators and accelerators, the media).\nHer work has been published in numerous international, peer reviewed journals. Her recent work has focused on gender dynamics in the entrepreneurial finance space – with a specific focus on women investors and investor support for women-led firms.   She is bi-lingual (English and French) and an ardent feminist.  Janice is the current holder of the Corus Entertainment Chair in Women in Management at Ivey Business School\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T11285",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Developmental and Educational Psychology",
-          "topic": "Hearing Impairment and Communication"
-        },
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        }
-      ]
+      "description": "Women and Gender-Diverse founders are asked different questions — and it costs them millions in lost investment.\nJoin the Canadian Women's Chamber of Commerce for an unfiltered and deeply needed conversation during Toronto Tech Week as we bring together investors, founders, and ecosystem leaders to examine one of the most persistent barriers in entrepreneurship: bias in investment decision‑making.\nDespite the innovation, resilience, and economic impact of women and gender‑diverse founders, funding gaps remain staggering. This panel goes beyond the statistics to explore the real dynamics at play — the assumptions, narratives, and unconscious biases that shape who gets funded, who gets overlooked, and what we can collectively do to change the system.\nUnscripted means exactly that: an honest, unapologetic dialogue about the structural and cultural forces that influence investor behaviour. Our panelists will share their lived experiences navigating the investment landscape, from pitching to gatekeepers to challenging outdated norms about what a “successful entrepreneur” looks like. Investors will also speak candidly about the pressures, blind spots, and decision‑making patterns that shape their choices — and how the industry can evolve toward more equitable, evidence‑based practices.\nTogether, we’ll explore:\nHow bias shows up in pitch rooms, due diligence, and portfolio strategy\nThe myths and stereotypes that continue to shape investor perceptions\nWhat founders can do — and shouldn’t have to do — to navigate biased systems\nHow investors can adopt more inclusive frameworks and accountability measures\nWhat collective action across the ecosystem could look like\nDesigned for founders, investors, ecosystem partners, and anyone committed to building a more equitable and inclusive entrepreneurial economy, the conversation will be bold, practical, and grounded in real‑world experience, with space for meaningful connection, reflection, and action.\nThis event is part of Canadian Women's Chamber of Commerce’s Flip the Script Investment Readiness Program a self‑paced online learning experience that helps women‑identified and non‑binary entrepreneurs master a communication style proven to secure up to 60% more funding from investors through a licensed CanWCC AI‑powered training simulation.\nFor more visit : www.canwcc.ca /ttps://fts.canwcc.ca/\nModerator: Nancy Wilson , CPA, CGA, CEO & FOUNDER at CANWCC\n\nNancy is a Chartered Professional Accountant with over a decade of accounting and finance experience in the private sector working with start-ups, small businesses, and multinational corporations.  Nancy launched the Canadian Women’s Chamber of Commerce in January 2018. She has been working ever since to build a powerful national network and drive the policy changes needed to create lasting gender and economic equity in Canada. Nancy is also a monthly columnist withrabble.ca, where she writes about feminism, economic justice, and public policy\nMEET OUR  PANELISTS\nDiane Wolfenden, General Partner with Phoenix Fire https://www.archangelnetwork.ca/\n\nDiane Wolfenden is an active angel investor. Since 2009, she’s been a charter member of the Golden Triangle Angel Network (GTAN) and has twice been on its board. In 2016, she received GTAN’s David Borges Community Builder of the Year Award. Formerly an investor advisor with RBC Dominion Securities, she also gives back as a community volunteer. She sits on the board of Stratford Summer Music, and chairs the Community Aid Fund for the Kitchener Conestoga Rotary Club. She’s a former chair of Equation Angels, the board of Governors of the Grand River Hospital Foundation and the Greater Kitchener-Waterloo Chamber of Commerce.\n\nLaura Venier, Founder & CEO of Arche Biotechnologies www.archebiotech.ca (2026 Winter Cohort FTS Participant)\n\nLaura Venier holds an Honours Bachelor of Health Science and a Master of Biomedical Innovation from McMaster University. She is Founder & CEO of Arche Biotechnologies, a medical device startup focused on improving clinical monitoring in acute care, where she has raised over $250k in dilutive investment and won over $100k in nondilutive grants. She is an author on multiple peer-reviewed publications and patents, including multiple filings where she is the sole inventor. Laura has successfully pitched at several competitive venues, including the McMaster Student Seed Fund, the American Urological Association Innovation Nexus Bootcamp, and the OBIO Investment Summit, and brings experience at the intersection of clinical research, technology development, early-stage venture creation, and fundraising.\n\nFaith Oloruntoba, Founder/CEO, Cotriply (2026 Winter Cohort FTS Participant)\n\nFaith Oloruntoba is a serial entrepreneur and travel industry expert with a global background spanning multiple markets. She is the Founder of Cotriply, an AI-powered platform transforming how organizations plan and coordinate group travel. Built from her experience managing complex group trips globally, Cotriply replaces the fragmented process of emails, spreadsheets, and manual coordination with a single AI system that brings structure, visibility, and efficiency to every stage of the group travel experience.\n\nJanice Byrne, Associate Professor in Entrepreneurship at the Ivey Business School.\n\nJanice is an educator, a researcher and scholar-activist. She has studied gender & entrepreneurship for the last 20 years – in a variety of different geographical locations (France, New Zealand, Canada) and contexts (family business; incubators and accelerators, the media).\nHer work has been published in numerous international, peer reviewed journals. Her recent work has focused on gender dynamics in the entrepreneurial finance space – with a specific focus on women investors and investor support for women-led firms.   She is bi-lingual (English and French) and an ardent feminist.  Janice is the current holder of the Corus Entertainment Chair in Women in Management at Ivey Business School\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
-      "url": "https://luma.com/TorontoTechWomen",
-      "slug": "TorontoTechWomen",
-      "title": "Mastering Salary Negotiation: Offers & Raises",
-      "description": "🌟Strategic Salary & Promotion Negotiation Workshop for Women🌟\n\nThis hands-on workshop will teach you how to ask for more and get it confidently!\nBut when it’s time to talk about salary, promotion, or offers?\nSuddenly it feels… unclear.\nThis high-energy, hands-on workshop is built for all women who are ready to:\nNegotiate a new offer\nAsk for a raise\nPosition themselves for promotion\nTransition into higher-impact roles\nStop underpricing your skills\nIf you’ve ever thought,\n“I know I’m good at what I do… I just don’t know how to say it in a salary conversation.”\nThis room is for you.\n🔥 What You’ll Experience\n✨ A guided, hands-on negotiation simulation\n ✨ Real scripts you can actually use\n ✨ Breakout practice sessions (so you don’t just listen, you practice!)\n ✨ Live Q&A throughout the workshop\n ✨ Meal for purchase. Note: Food is not included in the ticket price, so feel free to order whatever you’d like from the menu. \n ✨ Swag bag\n\n📘 What We’ll Cover\nThe 10-Minute Raise Strategy\n How to structure a clear, compelling raise conversation.\nNegotiating in Tech\nBase salary, bonuses, equity, titles, and remote flexibility. What’s actually negotiable (and how to ask).\nLive Practice Rounds\nYou’ll rehearse the conversation, so when the real one happens, you’re ready.\n📖Agenda\n6:00–6:30 PM — Welcome + Mingle\n6:30–7:00 PM — Power Session Presentation \n7:00–7:15 PM — Breakout Session 1\n7:15–7:20 PM — Group Debrief + Q&A\n7:20–7:40 PM — Breakout Session 2\n7:40–8:00 PM — Group Debrief + Q&A\n8:05–8:30 PM — Final Remarks + Networking\nEvent Details\n📅Date: Wednesday, May 27, 2026\n⏰Time: 6:00 pm to 8:30 pm \n📍Venue: Oria On King\n220 King St W, Toronto, ON M5V 3M2\n🏦Investment\nRegular ticket Only $35\nEarly bird $30 or until sold out\n✋Format\nIn-person. Interactive. Beginner-friendly.\n📢Important notes\n• This event is for educational purposes only\n• No personalized financial advice will be provided\n • We love capturing moments from our events! Please note that photos and videos may be taken throughout the event. By attending, you permit us to use images or recordings that may include you for promotional and communications purposes, including social media, website content, and marketing materials\nCome curious.\nLeave confident.\nStart building wealth with the same intention you build products.\n💎Sponsors\nOria on King\nDose Juice\nSmart Sweets\nVS Bone Broth \nMore to come\n🎙️About your Hosts\nChristine Iskander is the VP of Client Growth at MiAccounting and Your Go-To Girl for Go-To Market, with over a decade of experience scaling revenue from startups to enterprise, including Microsoft. A Forbes 30 Under 30 Semi-Finalist, she’s built her career turning strategy into growth and helping high-performers position their value where it counts. \n🩵Follow her on linkedIn: Linkedin.com/in/christineiskander/\nAzia To is the founder of HerDailyInvest, Toronto’s first women-only investing club, closing the financial confidence gap, so women can take ownership of their money and future. A financial educator and influencer with over 100K followers across social platforms, Azia has grown a 1,000+ member community through sold-out events and online education. She teaches how to build wealth that supports a life of freedom, flexibility, and choice, and that financial independence is a radical act of liberation.\n 📸 Connect with Azia on Instagram @azia_mery https://www.instagram.com/azia_mery/\nToronto Tech Week\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T10006",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Organizational Behavior and Human Resource Management",
-          "topic": "Job Satisfaction and Organizational Behavior"
-        },
-        {
-          "id": "T12377",
-          "domain": "Social Sciences",
-          "field": "Arts and Humanities",
-          "subfield": "Literature and Literary Theory",
-          "topic": "Digital Humanities and Scholarship"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/bd29yyh6",
-      "slug": "bd29yyh6",
-      "title": "Women in STEM Leadership Accelerator Lab (Toronto Tech Week Event)",
-      "description": "Women in STEM Leadership Accelerator Lab\nConnect, Accelerate & Thrive\n\nWhy you want to join us?\n\nYou got the IT expertise and project management experience. You might even have the manager title✅.\n\nYet You are not recognized as a leader. You are spoken over at meetings. You are overlooked for a promotion...more than once. \n\nOr you are unsure what your next career step should be.\nIf you want to advance your career and influence in the male-dominated industries/ sectors but not sure what it takes?\n\nWe can help.\n\nUnderstand your unique leadership voice, building visibility, and navigating complex workplace dynamics are critical.\nJoin Amy Au (Innovate You) and Hilda Gan (People Bright Consulting), experts in People Leadership and Confidence development, for an empowering Leadership Accelerator Lab during Toronto Tech Week 2026 designed specifically for Women in STEM leaders, professionals.\n\n(All ticket price already include HST and processing fees.)\n*******************************************************\nWhat is a Lab?\nA Lab is practical, interactive, and applied.\nYou will learn, explore, practice, and apply. And leave with clear, strategic actions you can use immediately.\n\nWe offer two half-day accelerator sessions, each focused on practical leadership development and real-world application.\nIn the Morning Accelerator Lab ( 9:00am - 12:00pm), participants will be introduced to the Fascinate® System, a research-based framework that helps individuals identify their unique communication style and strengths. Through guided exercises in real-world scenarios, participants will learn how to communicate with greater confidence, clarity, and influence. \nPre-requisite: None\nThe Afternoon Accelerator Lab (1:30pm - 4:30pm) focuses on applying Fascinate Advantage on career navigation, advancement and leadership visibility.\nThrough interactive exercises, participants will explore how to navigate career pathways, amplify their leadership voices in real-world scenarios, build strong relationships with demanding stakeholders, bosses, and overcome challenges often faced in male-dominated industries/ sectors.\nParticipants who sign up for only the afternoon session are expected to have already learned about the Fascinate Advantage® System.\nParticipants may attend one or both sessions depending on their interests and needs.\nBetween sessions, attendees are invited to join a complimentary guided tour (12:00–1:00 PM) of an exhibition in the building.\nCome ready to connect with other trailblazing women, accelerate your leadership growth, and thrive in your career.\n\nAll participants are invited to join Amy and Hilda for an optional social networking time after 4:30pm at a nearby restaurant. \n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com\nWe are proud to be one of the events hosts during this week!",
-      "openalex_topics": [
-        {
-          "id": "T12377",
-          "domain": "Social Sciences",
-          "field": "Arts and Humanities",
-          "subfield": "Literature and Literary Theory",
-          "topic": "Digital Humanities and Scholarship"
-        },
-        {
-          "id": "T10006",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Organizational Behavior and Human Resource Management",
-          "topic": "Job Satisfaction and Organizational Behavior"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/74mdxonk",
-      "slug": "74mdxonk",
-      "title": "Women in Tech, Consulting and Finance: Networking and Leading the Future | by Synergi Club",
-      "description": "About the Event\nJoin Synergi Club on May 26, 2026 for an exclusive evening designed for women with careers across tech, finance, and consulting. From boardrooms to startups, from strategic deals to scaling tech products, these are the women shaping what's next in the new age of AI. They lead teams, drive innovation, and build the new future.\n\nWho Should Attend\nWomen with 5+ YOE who currently or in the past worked across:\nTech: Operators at startups, scale-ups, or tech companies\nFinance: Investment banking, private equity, Big 4, corporate finance, asset management\nConsulting: Strategy, operations, tech, and management consulting\nRoles include: Manager, Director, VP, Principal, Partner\nAttendees are looking for:\n🤝 Peer-level connections with ambitious professionals\n💡 Insights on innovation, leadership, and shaping industries\n✨ A curated, high-caliber networking experience\n\nAgenda\n🕕 5:30 – 5:45 PM · Arrival & Check-In\n🎤 5:45 – 6:15 PM · Speakers + Q&A\n🤝 6:15 – 7:30 PM · Networking & Connections\n\nHosted By\nElena D. Kaiache – Founder of Synergi Club, ex Director of Strategic Finance at an AI startup, and former management consultant who led 40+ M&A and strategy projects for private equity clients. Connect with her on LinkedIn\n\nAbout Synergi Club\nSynergi Club is a private, curated network and career platform for professionals across the USA and Canada with backgrounds in consulting, Big 4, IB, BizOps, and adjacent fields.\nMembers gain access to:\n✅ Honest conversations about career moves, money, work-life balance, and life transitions\n✅ Curated peer connections via coffee chats, online discussions, and in-person events\n✅ Real insights from professionals navigating exits to tech, startups, entrepreneurship, or unconventional paths\n✅ Workshops, skill-building sessions, and paid mentorship opportunities\n✅ Founding member perks: complimentary membership during soft launch, priority event access, and recognition on the website\n\n📌 Stay Connected with Synergi Club\n📅 Apply here for priority waitlist to become a founding member\n🔗 Follow Synergi Club on LinkedIn\n📩 Subscribe to our newsletter for updates\n\nPhotography & Videography Notice\nBy registering, you consent to being photographed and filmed. Media may be shared on social media and other platforms.\n\nMarketing Notice\nBy registering, you consent to receiving event updates and marketing emails. You can opt-out any time.\n\nCorporate Partner Opportunities\nInterested in putting your brand in front of a curated audience of women leaders in tech, finance, and consulting? Benefits include branding, access to high-caliber professionals, and association with a premium event. Contact us here.\n\nSpeaker Opportunities\nWe’re looking for women leaders to share insights on innovation, leadership, and career growth. Contact us here.\n\n📍 Location\nExact address shared upon registration (TBD).\n\nAbout Toronto Tech Week\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T13346",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "General Economics, Econometrics and Finance",
-          "topic": "Digital Transformation in Financial Services"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/n20v2pka",
-      "slug": "n20v2pka",
-      "title": "Women Who Build: A Toronto Tech Week Fireside",
-      "description": "A curated gathering of women founders, operators, and emerging leaders for a candid fireside with accomplished women in tech —career growth, leadership, and the realities of building in this ecosystem, told without the LinkedIn filter.\n\nThen: structured networking that goes somewhere. Conversation prompts that skip the surface, easy drinks and small bites. Leave with one relationship or insight that wasn’t on your calendar this morning.\n\nFireside Guest:\nWe’re joined by Upasana Sharma, a leader at TiE (one of the world’s largest entrepreneurship networks) bringing a rare perspective on what it takes to build, scale, and lead in tech across borders and industries.\nExpect an honest conversation, not a rehearsed one.\n\nWho this is for:\nWomen building, leading, or operating in tech: early-stage founders, product and growth operators, engineers and designers stepping into leadership, and emerging leaders looking for the room they haven’t found yet. If you’re past the introductory networking circuit and want conversations with substance, you’re in the right place.\n\nWhy this one:\nToronto Tech Week is full of panels, pitches, and crowded mixers. This isn’t that. The room is small by design, the guest list is curated, and the format is built for real conversation rather than business card exchanges. You’ll hear stories that don’t get told on stage, meet women operating at your level or one step ahead, and leave with something useful —a sharper perspective, a new contact, or the answer to something you’ve been sitting with.\n\nOne evening. The right room. Conversations worth having.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T10006",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Organizational Behavior and Human Resource Management",
-          "topic": "Job Satisfaction and Organizational Behavior"
-        },
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        }
-      ]
+      "url": "https://luma.com/7ksrszkg",
+      "slug": "7ksrszkg",
+      "title": "Building with Barakah",
+      "description": "Two communities. One room. One evening during Toronto Tech Week.\nMuslim women in Product meet Muslim women founders and investors - because the best products are built when the people who know how to build meet the people who are building and backing them.\nBuilding with Barakah is an intimate working evening hosted by MVP - a Canadian registered non-profit and global community of 200+ minority women in Product across 5 continents.\nThis is not a panel. This is not a pitch competition. This is operator expertise meeting founder ambition meeting investor insight.\nIf you're a Muslim woman founder with a product you're trying to take to the next level - this room has the expertise to help you get there.\nIf you're a Muslim woman in Product - this room has the founders who need exactly what you know.\nIf you're a Muslim woman investor - this room has the founders and operators you rarely get access to in one place.\n\nWhat to expect\n🔹 Facilitated product roundtables: founders bring real challenges, product leaders bring operator expertise, investors bring market perspective. Real problems, real solutions.\n🔹 Honest peer exchange across the founder, operator, and investor divide: the conversations that usually only happen in expensive consulting engagements or closed-door VC meetings, happening here over dinner.\n🔹 Meaningful networking: in a space where you don't have to explain yourself before you can be yourself.\n🔹 Community: MVP members, Muslim women founders, and investors in Toronto together in one room for the first time.\nSpace is intentionally limited to keep the conversation real and the connections meaningful.\n\n\nDid you know?\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
     }
   ]
 }

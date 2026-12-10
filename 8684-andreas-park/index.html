@@ -314,19 +314,33 @@
         }
 
         .portrait-box {
-            width: 72px;
+            height: 72px;
+            width: auto;
+            min-width: 72px;
+            max-width: 112px;
             margin-top: 0.14rem;
             background: var(--paper-chrome);
             border: 1px solid var(--tui-border);
             border-radius: 3px;
             overflow: hidden;
             flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .portrait-box img {
-            width: 100%;
-            height: auto;
+            height: 100%;
+            width: auto;
             display: block;
+        }
+
+        .portrait-initials {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.06em;
+            user-select: none;
         }
 
         .identity-info {
@@ -422,15 +436,17 @@
                         </div>
                     </div>
 
-                    <!-- Pane: Research Areas -->
+                    <!-- Pane: Research Interests -->
                     <div class="tui-pane">
-                        <span class="pane-title">TOPICS</span>
+                        <span class="pane-title">RESEARCH_INTERESTS</span>
                         <div class="tag-grid">
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Financial Markets and Investment Strategies</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Blockchain Technology Applications and Security</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Stochastic processes and financial applications</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>FinTech, Crowdfunding, Digital Finance</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Experimental Behavioral Economics Studies</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Financial systems and banking</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Financial economics</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Financial management</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Finance</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Stock markets</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Economics</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Economics and business administration</span></span>
                         </div>
                     </div>
 
@@ -440,9 +456,7 @@
                     <a href="https://discover.research.utoronto.ca/8684-andreas-park" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/8684-andreas-park">
                         Profile ↗
                     </a>
-                    <a href="mailto:" class="footer-link secondary" title="">
-                        Contact ↗
-                    </a>
+
                 </footer>
 
             </section>
@@ -466,18 +480,18 @@
                         <span class="pane-title">RELATED_TTW_EVENTS</span>
                         <div class="record-list">
                             <article class="record-item">
-                                <span class="record-title">DIGITAL ASSET SUMMIT | CANADA</span>
-                                <p class="record-body">DIGITAL ASSET SUMMIT CANADA🍁 Toronto Tech Week’s Premier Digital Asset &amp; Blockchain Event 📍 Toronto, Canada 📅 Tuesday May 26, 2026 Digital Asset Summit…</p>
+                                <span class="record-title">Robinhood Toronto - Engineering The Future of Finance Information Session &amp; Networking Event</span>
+                                <p class="record-body">Back by popular demand, we’re thrilled to invite you to Robinhood Markets’ first event of 2026 - an Engineering Information Session &amp; Networking Event…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/DASCANADA" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/hup7oglg" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">IEEE Canada Blockchain Forum 2026 (4th edition)</span>
-                                <p class="record-body">The IEEE Blockchain Forum is returning for the fourth time as part of Toronto Tech Week. The goal of this compact one-day event is…</p>
+                                <span class="record-title">Mantle&#x27;s AI Showcase: Fintech Agents</span>
+                                <p class="record-body">Join us at Mantle HQ for an afternoon of deep-dive technical demos, networking, and a look into the future of AI in financial technology.…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/77gsy7qj" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/4oig8vtj" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
@@ -490,18 +504,18 @@
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">CryptoMondays Toronto x Toronto Tech Week — Startup Demo Night</span>
-                                <p class="record-body">Join us on May 25, 2026, from 6:00 PM to 9:00 PM for a special CryptoMondays Toronto event as part of Toronto Tech Week.…</p>
+                                <span class="record-title">From Signal to Execution: The AI Trading Frontier</span>
+                                <p class="record-body">Moomoo Trade will host an exclusive, high-impact session at its Bloor Street flagship store, bringing together advanced traders, technologists, and media for a first…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/q5kq85kx" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/cfu15o75" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">Fixing Crypto&#x27;s Trust Problem: Regulation, Lending, and What’s Next</span>
-                                <p class="record-body">Event Overview An invitation-only morning event for investors who hold or are considering significant crypto positions. Hosted by APX Lending and DLA Piper during…</p>
+                                <span class="record-title">Market Mindfulness and Finliti&#x27;s Game of Gains</span>
+                                <p class="record-body">Market Mindfulness is a beginner-friendly board game about investing, designed to make the stock market fun, social, and easy to understand. At the Finliti…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/tr486kov" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/ss16uemv" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                         </div>

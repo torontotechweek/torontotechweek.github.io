@@ -49,6 +49,240 @@
     "value": "Angela Schoellig is an Associate Professor at the University of Toronto Institute for Aerospace Studies and a Faculty Member of the Vector Institute for Artificial Intelligence. She holds a Canada Research Chair (Tier 2) in Machine Learning for Robotics and Control and a Canada CIFAR Chair in Artificial Intelligence. She is a principal investigator of the NSERC Canadian Robotics Network and the University’s Robotics Institute. She conducts research at the intersection of robotics, controls, and machine learning. <br /><br />Her goal is to enhance the performance, safety, and autonomy of robots by enabling them to learn from past experiments and from each other. She is a recipient of a Alexander von Humboldt Professorship (2021), the Robotics: Science and Systems Early Career Spotlight Award (2019), a Sloan Research Fellowship (2017), and an Ontario Early Researcher Award (2017). She is one of MIT Technology Review’s Innovators Under 35 (2017), a Canada Science Leadership Program Fellow (2014), and one of Robohub’s “25 women in robotics you need to know about (2013)”. Her team won the North-American SAE AutoDrive Challenge four times (2018-21) sponsored by General Motors.<br /><br />Her PhD at ETH Zurich (2013) was awarded the ETH Medal and the Dimitris N. Chorafas Foundation Award. She holds both an M.Sc. in Engineering Cybernetics from the University of Stuttgart (2008) and an M.Sc. in Engineering Science and Mechanics from the Georgia Institute of Technology (2007).<br /><br />Media availability: TV, Radio, Print/Online",
     "htmlStripped": "Angela Schoellig is an Associate Professor at the University of Toronto Institute for Aerospace Studies and a Faculty Member of the Vector Institute for Artificial Intelligence. She holds a Canada Research Chair (Tier 2) in Machine Learning for Robotics and Control and a Canada CIFAR Chair in Artificial Intelligence. She is a principal investigator of the NSERC Canadian Robotics Network and the University’s Robotics Institute. She conducts research at the intersection of robotics, controls, and machine learning. Her goal is to enhance the performance, safety, and autonomy of robots by enabling them to learn from past experiments and from each other. She is a recipient of a Alexander von Humboldt Professorship (2021), the Robotics: Science and Systems Early Career Spotlight Award (2019), a Sloan Research Fellowship (2017), and an Ontario Early Researcher Award (2017). She is one of MIT Technology Review’s Innovators Under 35 (2017), a Canada Science Leadership Program Fellow (2014), and one of Robohub’s “25 women in robotics you need to know about (2013)”. Her team won the North-American SAE AutoDrive Challenge four times (2018-21) sponsored by General Motors.Her PhD at ETH Zurich (2013) was awarded the ETH Medal and the Dimitris N. Chorafas Foundation Award. She holds both an M.Sc. in Engineering Cybernetics from the University of Stuttgart (2008) and an M.Sc. in Engineering Science and Mechanics from the Georgia Institute of Technology (2007).Media availability: TV, Radio, Print/Online"
   },
+  "linkedObjectIds": {
+    "publications": [
+      80408,
+      88613,
+      80415,
+      80412,
+      80427,
+      117323,
+      117343,
+      207198,
+      209796,
+      222683,
+      222687,
+      243216,
+      243217,
+      243218,
+      243220,
+      243223,
+      261219,
+      267397,
+      267405,
+      293327,
+      293328,
+      293340,
+      293354,
+      293364,
+      293368,
+      293376,
+      293377,
+      293381,
+      293432,
+      296571,
+      296572,
+      296573,
+      296574,
+      296570,
+      296569,
+      296568,
+      296567,
+      296566,
+      296565,
+      296564,
+      296563,
+      296562,
+      243225,
+      296561,
+      296560,
+      296559,
+      296558,
+      296557,
+      296575,
+      296595,
+      296596,
+      296597,
+      296598,
+      296599,
+      296600,
+      296576,
+      296577,
+      296578,
+      296579,
+      296580,
+      296581,
+      296582,
+      296583,
+      296584,
+      296590,
+      296591,
+      296592,
+      296593,
+      296594,
+      296585,
+      296586,
+      296587,
+      296588,
+      296589,
+      296601,
+      296602,
+      296603,
+      296604,
+      296605,
+      296606,
+      296607,
+      296608,
+      296609,
+      296610,
+      296611,
+      334441,
+      338257,
+      347568,
+      347569,
+      347570,
+      436371,
+      452449,
+      459934,
+      471993,
+      474066,
+      481229,
+      481242,
+      501217,
+      502927,
+      502928,
+      529608,
+      529609,
+      536477,
+      540468,
+      540469,
+      543138,
+      575963,
+      578577,
+      578770,
+      583861,
+      591146,
+      591147,
+      595165,
+      598175,
+      606481,
+      735037,
+      741158,
+      742151,
+      749217,
+      759770,
+      800222,
+      802037,
+      809491,
+      925207,
+      962431,
+      965513,
+      978580,
+      978585,
+      979184,
+      991057,
+      991316,
+      995148,
+      1014070,
+      1036529,
+      1038582,
+      1040296,
+      1040297,
+      1043302,
+      1046444,
+      1050793,
+      1057447,
+      1108333,
+      1130223,
+      1136435,
+      1136436,
+      1136445,
+      1136446,
+      1145318,
+      1145335,
+      1354954,
+      1369569,
+      1377340,
+      1378213,
+      1380581,
+      1585576,
+      1585634,
+      1585643,
+      1705441,
+      1710017,
+      1839569,
+      2101875,
+      2102391,
+      2102392,
+      2106154,
+      2119349,
+      2127429,
+      2137392,
+      2137393,
+      2139159,
+      2149426,
+      2156531,
+      2265464,
+      2301142,
+      2310605,
+      2310606,
+      2330683,
+      2359203,
+      2359236,
+      2359238,
+      2388769,
+      2388770,
+      2402292,
+      2403973
+    ],
+    "grants": [
+      688678,
+      689235,
+      692113,
+      692114,
+      692115,
+      692991,
+      693219,
+      693220,
+      696355,
+      696802,
+      701734,
+      701951,
+      702206,
+      702336,
+      706222,
+      706223,
+      706625,
+      706721,
+      706722,
+      707484,
+      710704,
+      710767,
+      711606,
+      711611,
+      711612,
+      716804,
+      721815,
+      726948,
+      727311,
+      728161,
+      728546,
+      940930,
+      1100692,
+      1100693,
+      1100694
+    ],
+    "professionalActivities": [
+      563337,
+      739267,
+      739268,
+      739269,
+      739270,
+      739271,
+      739272,
+      1350193
+    ]
+  },
   "customFilterThree": [
     "Media enquiries"
   ],
@@ -292,58 +526,48 @@
     }
   ],
   "hasCollaborationData": true,
-  "openalex_author_id": "A5052147335",
-  "publications": [
-    {
-      "id": "https://openalex.org/W3195968524",
-      "doi": "https://doi.org/10.1146/annurev-control-042920-020211",
-      "title": "Safe Learning in Robotics: From Learning-Based Control to Safe Reinforcement Learning",
-      "publication_year": 2022,
-      "authors": [
-        "Lukas Brunke",
-        "Melissa Greeff",
-        "Adam W. Hall",
-        "Zhaocong Yuan",
-        "Siqi Zhou"
-      ],
-      "authors_count": 7,
-      "journal": "Annual Review of Control Robotics and Autonomous Systems",
-      "volume": "5",
-      "issue": "1",
-      "first_page": "411",
-      "last_page": "444",
-      "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-control-042920-020211",
-      "cited_by_count": 1469,
-      "primary_topic": "Reinforcement Learning in Robotics",
-      "topics": [
-        {
-          "id": "T10462",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Reinforcement Learning in Robotics"
-        },
-        {
-          "id": "T10653",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Control and Systems Engineering",
-          "topic": "Robot Manipulation and Learning"
-        },
-        {
-          "id": "T12794",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Control and Systems Engineering",
-          "topic": "Adaptive Dynamic Programming Control"
-        }
-      ],
-      "abstract": "The last half decade has seen a steep rise in the number of contributions on safe learning methods for real-world robotic deployments from both the control and reinforcement learning communities. This article provides a concise but holistic review of the recent advances made in using machine learning to achieve safe decision-making under uncertainties, with a focus on unifying the language…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W3195968524",
-        "most_related": [
+  "slug": "18575-angela-schoellig",
+  "profile_url": "https://discover.research.utoronto.ca/18575-angela-schoellig",
+  "openalex": {
+    "id": "A5052147335",
+    "topics": [
+      "Reinforcement Learning in Robotics",
+      "Advanced Control Systems Optimization",
+      "Robotics and Sensor-Based Localization",
+      "Adaptive Control of Nonlinear Systems",
+      "Robot Manipulation and Learning"
+    ],
+    "top_publications": [
+      {
+        "id": "W3195968524",
+        "doi": "https://doi.org/10.1146/annurev-control-042920-020211",
+        "title": "Safe Learning in Robotics: From Learning-Based Control to Safe Reinforcement Learning",
+        "publication_year": 2022,
+        "authors": [
+          "Lukas Brunke",
+          "Melissa Greeff",
+          "Adam W. Hall",
+          "Zhaocong Yuan",
+          "Siqi Zhou"
+        ],
+        "authors_count": 7,
+        "journal": "Annual Review of Control Robotics and Autonomous Systems",
+        "volume": "5",
+        "issue": "1",
+        "first_page": "411",
+        "last_page": "444",
+        "oa_url": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-control-042920-020211",
+        "cited_by_count": 1490,
+        "primary_topic": "Reinforcement Learning in Robotics",
+        "topics": [
+          "Reinforcement Learning in Robotics",
+          "Robot Manipulation and Learning",
+          "Adaptive Dynamic Programming Control"
+        ],
+        "abstract": "The last half decade has seen a steep rise in the number of contributions on safe learning methods for real-world robotic deployments from both the control and reinforcement learning communities. This article provides a concise but holistic review of the recent advances made in using machine learning to achieve safe decision-making under uncertainties, with a focus on unifying the language…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W4415483146",
+            "id": "W4415483146",
             "doi": "https://doi.org/10.1201/9781003683650",
             "title": "Assuring Safe Operation of Robotic Systems under Uncertainty: Control and Learning Methods",
             "publication_year": 2025,
@@ -363,32 +587,14 @@
             "cited_by_count": 0,
             "primary_topic": "Adaptive Control of Nonlinear Systems",
             "topics": [
-              {
-                "id": "T10040",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Control and Systems Engineering",
-                "topic": "Adaptive Control of Nonlinear Systems"
-              },
-              {
-                "id": "T12794",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Control and Systems Engineering",
-                "topic": "Adaptive Dynamic Programming Control"
-              },
-              {
-                "id": "T10791",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Control and Systems Engineering",
-                "topic": "Advanced Control Systems Optimization"
-              }
+              "Adaptive Control of Nonlinear Systems",
+              "Adaptive Dynamic Programming Control",
+              "Advanced Control Systems Optimization"
             ],
             "abstract": "Assuring Safe Operation of Robotic Systems under Uncertainty: Control and Learning Methods applies set-theoretic and reinforcement learning approaches to formulate, analyze, and solve the challenge of ensuring safe operation of robotic systems in an uncertain environment. The authors adopt learning-supported, set-theoretic methods—specifically, the barrier Lyapunov function and the control barrier function—to achieve desirable robust safety with guaranteed performance in continuous-time…"
           },
           {
-            "id": "https://openalex.org/W4415996138",
+            "id": "W4415996138",
             "doi": "https://doi.org/10.2139/ssrn.5587352",
             "title": "Reinforcement Learning in Robotics: Foundations, Advances, and Emerging Directions",
             "publication_year": 2025,
@@ -405,32 +611,14 @@
             "cited_by_count": 0,
             "primary_topic": "Reinforcement Learning in Robotics",
             "topics": [
-              {
-                "id": "T10462",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Reinforcement Learning in Robotics"
-              },
-              {
-                "id": "T12794",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Control and Systems Engineering",
-                "topic": "Adaptive Dynamic Programming Control"
-              },
-              {
-                "id": "T10653",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Control and Systems Engineering",
-                "topic": "Robot Manipulation and Learning"
-              }
+              "Reinforcement Learning in Robotics",
+              "Adaptive Dynamic Programming Control",
+              "Robot Manipulation and Learning"
             ],
             "abstract": null
           },
           {
-            "id": "https://openalex.org/W4406092515",
+            "id": "W4406092515",
             "doi": "https://doi.org/10.48550/arxiv.2501.01432",
             "title": "Survey on safe robot control via learning",
             "publication_year": 2025,
@@ -447,82 +635,43 @@
             "cited_by_count": 0,
             "primary_topic": "Reinforcement Learning in Robotics",
             "topics": [
-              {
-                "id": "T10462",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Reinforcement Learning in Robotics"
-              },
-              {
-                "id": "T10653",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Control and Systems Engineering",
-                "topic": "Robot Manipulation and Learning"
-              },
-              {
-                "id": "T10791",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Control and Systems Engineering",
-                "topic": "Advanced Control Systems Optimization"
-              }
+              "Reinforcement Learning in Robotics",
+              "Robot Manipulation and Learning",
+              "Advanced Control Systems Optimization"
             ],
             "abstract": "Control systems are critical to modern technological infrastructure, spanning industries from aerospace to healthcare. This survey explores the landscape of safe robot learning, investigating methods that balance high-performance control with rigorous safety constraints. By examining classical control techniques, learning-based approaches, and embedded system design, the research seeks to understand how robotic systems can be developed to prevent hazardous states while…"
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W2618318883",
-      "doi": "https://doi.org/10.48550/arxiv.1705.08551",
-      "title": "Safe Model-based Reinforcement Learning with Stability Guarantees",
-      "publication_year": 2017,
-      "authors": [
-        "Felix Berkenkamp",
-        "Matteo Turchetta",
-        "Angela P. Schoellig",
-        "Andreas Krause"
-      ],
-      "authors_count": 4,
-      "journal": "neural information processing systems",
-      "volume": "30",
-      "issue": null,
-      "first_page": "908",
-      "last_page": "918",
-      "oa_url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/766ebcd59621e305170616ba3d3dac32-Paper.pdf",
-      "cited_by_count": 1173,
-      "primary_topic": "Reinforcement Learning in Robotics",
-      "topics": [
-        {
-          "id": "T10462",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Reinforcement Learning in Robotics"
-        },
-        {
-          "id": "T12794",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Control and Systems Engineering",
-          "topic": "Adaptive Dynamic Programming Control"
-        },
-        {
-          "id": "T10791",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Control and Systems Engineering",
-          "topic": "Advanced Control Systems Optimization"
-        }
-      ],
-      "abstract": "Reinforcement learning is a powerful paradigm for learning optimal policies from experimental data. However, to find optimal policies, most reinforcement learning algorithms explore all possible actions, which may be harmful for real-world systems. As a consequence, learning algorithms are rarely applied on safety-critical systems in the real world. In this paper, we present a learning algorithm that explicitly considers safety,…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2618318883",
-        "most_related": [
+      },
+      {
+        "id": "W2618318883",
+        "doi": "https://doi.org/10.48550/arxiv.1705.08551",
+        "title": "Safe Model-based Reinforcement Learning with Stability Guarantees",
+        "publication_year": 2017,
+        "authors": [
+          "Felix Berkenkamp",
+          "Matteo Turchetta",
+          "Angela P. Schoellig",
+          "Andreas Krause"
+        ],
+        "authors_count": 4,
+        "journal": "neural information processing systems",
+        "volume": "30",
+        "issue": null,
+        "first_page": "908",
+        "last_page": "918",
+        "oa_url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/766ebcd59621e305170616ba3d3dac32-Paper.pdf",
+        "cited_by_count": 1181,
+        "primary_topic": "Reinforcement Learning in Robotics",
+        "topics": [
+          "Reinforcement Learning in Robotics",
+          "Adaptive Dynamic Programming Control",
+          "Advanced Control Systems Optimization"
+        ],
+        "abstract": "Reinforcement learning is a powerful paradigm for learning optimal policies from experimental data. However, to find optimal policies, most reinforcement learning algorithms explore all possible actions, which may be harmful for real-world systems. As a consequence, learning algorithms are rarely applied on safety-critical systems in the real world. In this paper, we present a learning algorithm that explicitly considers safety,…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W4388417299",
+            "id": "W4388417299",
             "doi": "https://doi.org/10.1360/sst-2022-0321",
             "title": "Conditional neural processes for model-based reinforcement learning with stability guarantees",
             "publication_year": 2023,
@@ -543,32 +692,14 @@
             "cited_by_count": 2,
             "primary_topic": "Reinforcement Learning in Robotics",
             "topics": [
-              {
-                "id": "T10462",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Reinforcement Learning in Robotics"
-              },
-              {
-                "id": "T12794",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Control and Systems Engineering",
-                "topic": "Adaptive Dynamic Programming Control"
-              },
-              {
-                "id": "T10791",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Control and Systems Engineering",
-                "topic": "Advanced Control Systems Optimization"
-              }
+              "Reinforcement Learning in Robotics",
+              "Adaptive Dynamic Programming Control",
+              "Advanced Control Systems Optimization"
             ],
             "abstract": "Safety is an essential property that enables the further extensive applications of reinforcement learning. This paper introduces a framework of safe model-based reinforcement learning by employing the classic Lyapunov methods (uniformly ultimate boundness) in control theory with safety guarantees during both training and deployment without the intervention mechanism. More specifically, an efficient way is presented to collect data and learn…"
           },
           {
-            "id": "https://openalex.org/W4399115387",
+            "id": "W4399115387",
             "doi": "https://doi.org/10.48550/arxiv.2405.16184",
             "title": "Safe Deep Model-Based Reinforcement Learning with Lyapunov Functions",
             "publication_year": 2024,
@@ -585,32 +716,14 @@
             "cited_by_count": 4,
             "primary_topic": "Reinforcement Learning in Robotics",
             "topics": [
-              {
-                "id": "T10462",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Reinforcement Learning in Robotics"
-              },
-              {
-                "id": "T10791",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Control and Systems Engineering",
-                "topic": "Advanced Control Systems Optimization"
-              },
-              {
-                "id": "T12794",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Control and Systems Engineering",
-                "topic": "Adaptive Dynamic Programming Control"
-              }
+              "Reinforcement Learning in Robotics",
+              "Advanced Control Systems Optimization",
+              "Adaptive Dynamic Programming Control"
             ],
             "abstract": "Model-based Reinforcement Learning (MBRL) has shown many desirable properties for intelligent control tasks. However, satisfying safety and stability constraints during training and rollout remains an open question. We propose a new Model-based RL framework to enable efficient policy learning with unknown dynamics based on learning model predictive control (LMPC) framework with mathematically provable guarantees of stability. We introduce and explore…"
           },
           {
-            "id": "https://openalex.org/W4312916991",
+            "id": "W4312916991",
             "doi": "https://doi.org/10.1109/ojcsys.2022.3209945",
             "title": "Reinforcement Learning With Safety and Stability Guarantees During Exploration For Linear Systems",
             "publication_year": 2022,
@@ -628,81 +741,42 @@
             "cited_by_count": 13,
             "primary_topic": "Adaptive Dynamic Programming Control",
             "topics": [
-              {
-                "id": "T12794",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Control and Systems Engineering",
-                "topic": "Adaptive Dynamic Programming Control"
-              },
-              {
-                "id": "T10462",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Reinforcement Learning in Robotics"
-              },
-              {
-                "id": "T10791",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Control and Systems Engineering",
-                "topic": "Advanced Control Systems Optimization"
-              }
+              "Adaptive Dynamic Programming Control",
+              "Reinforcement Learning in Robotics",
+              "Advanced Control Systems Optimization"
             ],
             "abstract": "The satisfaction of the safety and stability properties of reinforcement learning (RL) algorithms has been a long-standing challenge. These properties must be satisfied even during learning, for which exploration is required to collect rich data. However, satisfying the safety of actions when little is known about the system dynamics is a daunting challenge. After all, predicting the consequence of RL…"
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W2284548247",
-      "doi": "https://doi.org/10.1007/s10994-021-06019-1",
-      "title": "Bayesian optimization with safety constraints: safe and automatic parameter tuning in robotics",
-      "publication_year": 2021,
-      "authors": [
-        "Felix Berkenkamp",
-        "Andreas Krause",
-        "Angela P. Schoellig"
-      ],
-      "authors_count": 3,
-      "journal": "Machine Learning",
-      "volume": "112",
-      "issue": "10",
-      "first_page": "3713",
-      "last_page": "3747",
-      "oa_url": "https://link.springer.com/content/pdf/10.1007/s10994-021-06019-1.pdf",
-      "cited_by_count": 466,
-      "primary_topic": "Advanced Bandit Algorithms Research",
-      "topics": [
-        {
-          "id": "T12101",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Advanced Bandit Algorithms Research"
-        },
-        {
-          "id": "T10462",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Reinforcement Learning in Robotics"
-        },
-        {
-          "id": "T12814",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Gaussian Processes and Bayesian Inference"
-        }
-      ],
-      "abstract": "Selecting the right tuning parameters for algorithms is a pravelent problem in machine learning that can significantly affect the performance of algorithms. Data-efficient optimization algorithms, such as Bayesian optimization, have been used to automate this process. During experiments on real-world systems such as robotic platforms these methods can evaluate unsafe parameters that lead to safety-critical system failures and can destroy…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2284548247",
-        "most_related": [
+      },
+      {
+        "id": "W2284548247",
+        "doi": "https://doi.org/10.1007/s10994-021-06019-1",
+        "title": "Bayesian optimization with safety constraints: safe and automatic parameter tuning in robotics",
+        "publication_year": 2021,
+        "authors": [
+          "Felix Berkenkamp",
+          "Andreas Krause",
+          "Angela P. Schoellig"
+        ],
+        "authors_count": 3,
+        "journal": "Machine Learning",
+        "volume": "112",
+        "issue": "10",
+        "first_page": "3713",
+        "last_page": "3747",
+        "oa_url": "https://link.springer.com/content/pdf/10.1007/s10994-021-06019-1.pdf",
+        "cited_by_count": 470,
+        "primary_topic": "Advanced Bandit Algorithms Research",
+        "topics": [
+          "Advanced Bandit Algorithms Research",
+          "Reinforcement Learning in Robotics",
+          "Gaussian Processes and Bayesian Inference"
+        ],
+        "abstract": "Selecting the right tuning parameters for algorithms is a pravelent problem in machine learning that can significantly affect the performance of algorithms. Data-efficient optimization algorithms, such as Bayesian optimization, have been used to automate this process. During experiments on real-world systems such as robotic platforms these methods can evaluate unsafe parameters that lead to safety-critical system failures and can destroy…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W4214945361",
+            "id": "W4214945361",
             "doi": "https://doi.org/10.7746/jkros.2022.17.1.076",
             "title": "Online Adaptation of Control Parameters with Safe Exploration by Control Barrier Function",
             "publication_year": 2022,
@@ -720,32 +794,14 @@
             "cited_by_count": 0,
             "primary_topic": "Reinforcement Learning in Robotics",
             "topics": [
-              {
-                "id": "T10462",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Reinforcement Learning in Robotics"
-              },
-              {
-                "id": "T12794",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Control and Systems Engineering",
-                "topic": "Adaptive Dynamic Programming Control"
-              },
-              {
-                "id": "T10040",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Control and Systems Engineering",
-                "topic": "Adaptive Control of Nonlinear Systems"
-              }
+              "Reinforcement Learning in Robotics",
+              "Adaptive Dynamic Programming Control",
+              "Adaptive Control of Nonlinear Systems"
             ],
             "abstract": "One of the most fundamental challenges when designing controllers for dynamic systems is the adjustment of controller parameters. Usually the system model is used to get the initial controller, but eventually the controller parameters must be manually adjusted in the real system to achieve the best performance. To avoid this manual tuning step, data-driven methods such as machine learning were…"
           },
           {
-            "id": "https://openalex.org/W4406793415",
+            "id": "W4406793415",
             "doi": "https://doi.org/10.48550/arxiv.2501.13697",
             "title": "Safety in safe Bayesian optimization and its ramifications for control",
             "publication_year": 2025,
@@ -764,32 +820,14 @@
             "cited_by_count": 0,
             "primary_topic": "Advanced Bandit Algorithms Research",
             "topics": [
-              {
-                "id": "T12101",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "Management Science and Operations Research",
-                "topic": "Advanced Bandit Algorithms Research"
-              },
-              {
-                "id": "T12814",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Gaussian Processes and Bayesian Inference"
-              },
-              {
-                "id": "T10462",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Reinforcement Learning in Robotics"
-              }
+              "Advanced Bandit Algorithms Research",
+              "Gaussian Processes and Bayesian Inference",
+              "Reinforcement Learning in Robotics"
             ],
             "abstract": "A recurring and important task in control engineering is parameter tuning under constraints, which conceptually amounts to optimization of a blackbox function accessible only through noisy evaluations. For example, in control practice parameters of a pre-designed controller are often tuned online in feedback with a plant, and only safe parameter values should be tried, avoiding for example instability. Recently, machine…"
           },
           {
-            "id": "https://openalex.org/W2143277772",
+            "id": "W2143277772",
             "doi": "https://doi.org/10.1109/icra.2016.7487170",
             "title": "Safe controller optimization for quadrotors with Gaussian processes",
             "publication_year": 2016,
@@ -805,685 +843,32 @@
             "first_page": "491",
             "last_page": "496",
             "oa_url": "https://arxiv.org/pdf/1509.01066",
-            "cited_by_count": 402,
+            "cited_by_count": 405,
             "primary_topic": "Advanced Bandit Algorithms Research",
             "topics": [
-              {
-                "id": "T12101",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "Management Science and Operations Research",
-                "topic": "Advanced Bandit Algorithms Research"
-              },
-              {
-                "id": "T10040",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Control and Systems Engineering",
-                "topic": "Adaptive Control of Nonlinear Systems"
-              },
-              {
-                "id": "T10462",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Reinforcement Learning in Robotics"
-              }
+              "Advanced Bandit Algorithms Research",
+              "Adaptive Control of Nonlinear Systems",
+              "Reinforcement Learning in Robotics"
             ],
             "abstract": "One of the most fundamental problems when designing controllers for dynamic systems is the tuning of the controller parameters. Typically, a model of the system is used to obtain an initial controller, but ultimately the controller parameters must be tuned manually on the real system to achieve the best performance. To avoid this manual tuning step, methods from machine learning,…"
           }
         ]
       }
-    },
-    {
-      "id": "https://openalex.org/W2062731992",
-      "doi": "https://doi.org/10.1109/iros.2012.6385823",
-      "title": "Generation of collision-free trajectories for a quadrocopter fleet: A sequential convex programming approach",
-      "publication_year": 2012,
-      "authors": [
-        "Federico Augugliaro",
-        "Angela P. Schoellig",
-        "Raffaello D’Andrea"
-      ],
-      "authors_count": 3,
-      "journal": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "volume": null,
-      "issue": null,
-      "first_page": "1917",
-      "last_page": "1922",
-      "oa_url": null,
-      "cited_by_count": 413,
-      "primary_topic": "Robotic Path Planning Algorithms",
-      "topics": [
-        {
-          "id": "T10586",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Control and Systems Engineering",
-          "topic": "Robotic Path Planning Algorithms"
-        },
-        {
-          "id": "T11489",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Aerospace Engineering",
-          "topic": "Air Traffic Management and Optimization"
-        },
-        {
-          "id": "T10249",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Control and Systems Engineering",
-          "topic": "Distributed Control Multi-Agent Systems"
-        }
-      ],
-      "abstract": "This paper presents an algorithm that generates collision-free trajectories in three dimensions for multiple vehicles within seconds. The problem is cast as a non-convex optimization problem, which is iteratively solved using sequential convex programming that approximates non-convex constraints by using convex ones. The method generates trajectories that account for simple dynamics constraints and is thus independent of the vehicle's type.…"
-    },
-    {
-      "id": "https://openalex.org/W2143277772",
-      "doi": "https://doi.org/10.1109/icra.2016.7487170",
-      "title": "Safe controller optimization for quadrotors with Gaussian processes",
-      "publication_year": 2016,
-      "authors": [
-        "Felix Berkenkamp",
-        "Angela P. Schoellig",
-        "Andreas Krause"
-      ],
-      "authors_count": 3,
-      "journal": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
-      "volume": null,
-      "issue": null,
-      "first_page": "491",
-      "last_page": "496",
-      "oa_url": "https://arxiv.org/pdf/1509.01066",
-      "cited_by_count": 402,
-      "primary_topic": "Advanced Bandit Algorithms Research",
-      "topics": [
-        {
-          "id": "T12101",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Advanced Bandit Algorithms Research"
-        },
-        {
-          "id": "T10040",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Control and Systems Engineering",
-          "topic": "Adaptive Control of Nonlinear Systems"
-        },
-        {
-          "id": "T10462",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Reinforcement Learning in Robotics"
-        }
-      ],
-      "abstract": "One of the most fundamental problems when designing controllers for dynamic systems is the tuning of the controller parameters. Typically, a model of the system is used to obtain an initial controller, but ultimately the controller parameters must be tuned manually on the real system to achieve the best performance. To avoid this manual tuning step, methods from machine learning,…"
-    },
-    {
-      "id": "https://openalex.org/W3134537774",
-      "doi": "https://doi.org/10.1109/iros51168.2021.9635857",
-      "title": "Learning to Fly—a Gym Environment with PyBullet Physics for Reinforcement Learning of Multi-agent Quadcopter Control",
-      "publication_year": 2021,
-      "authors": [
-        "Jacopo Panerati",
-        "Hehui Zheng",
-        "Siqi Zhou",
-        "James Y. Xu",
-        "Amanda Prorok"
-      ],
-      "authors_count": 6,
-      "journal": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
-      "volume": null,
-      "issue": null,
-      "first_page": "7512",
-      "last_page": "7519",
-      "oa_url": "https://arxiv.org/pdf/2103.02142",
-      "cited_by_count": 377,
-      "primary_topic": "Reinforcement Learning in Robotics",
-      "topics": [
-        {
-          "id": "T10462",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Reinforcement Learning in Robotics"
-        },
-        {
-          "id": "T13855",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Aerospace Engineering",
-          "topic": "Aerospace Engineering and Control Systems"
-        },
-        {
-          "id": "T12125",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Aerospace Engineering",
-          "topic": "Aerospace and Aviation Technology"
-        }
-      ],
-      "abstract": "Robotic simulators are crucial for academic research and education as well as the development of safety-critical applications. Reinforcement learning environments— simple simulations coupled with a problem specification in the form of a reward function—are also important to standardize the development (and benchmarking) of learning algorithms. Yet, full-scale simulators typically lack portability and paral-lelizability. Vice versa, many reinforcement learning environments trade-off…"
-    },
-    {
-      "id": "https://openalex.org/W3144742656",
-      "doi": "https://doi.org/10.1109/robot.2010.5509452",
-      "title": "A simple learning strategy for high-speed quadrocopter multi-flips",
-      "publication_year": 2010,
-      "authors": [
-        "Sergei Lupashin",
-        "Angela P. Schoellig",
-        "Michael Sherback",
-        "Raffaello D’Andrea"
-      ],
-      "authors_count": 4,
-      "journal": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
-      "volume": null,
-      "issue": null,
-      "first_page": "1642",
-      "last_page": "1648",
-      "oa_url": null,
-      "cited_by_count": 376,
-      "primary_topic": "Reinforcement Learning in Robotics",
-      "topics": [
-        {
-          "id": "T10462",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Reinforcement Learning in Robotics"
-        },
-        {
-          "id": "T12125",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Aerospace Engineering",
-          "topic": "Aerospace and Aviation Technology"
-        },
-        {
-          "id": "T10040",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Control and Systems Engineering",
-          "topic": "Adaptive Control of Nonlinear Systems"
-        }
-      ],
-      "abstract": "We describe a simple and intuitive policy gradient method for improving parametrized quadrocopter multi-flips by combining iterative experiments with information from a first-principles model. We start by formulating an N-flip maneuver as a five-step primitive with five adjustable parameters. Optimization using a low-order first-principles 2D vertical plane model of the quadrocopter yields an initial set of parameters and a corrective…"
-    },
-    {
-      "id": "https://openalex.org/W2972941110",
-      "doi": "https://doi.org/10.1109/lra.2020.2964159",
-      "title": "Online Trajectory Generation With Distributed Model Predictive Control for Multi-Robot Motion Planning",
-      "publication_year": 2020,
-      "authors": [
-        "Carlos E. Luis",
-        "Marijan Vukosavljev",
-        "Angela P. Schoellig"
-      ],
-      "authors_count": 3,
-      "journal": "IEEE Robotics and Automation Letters",
-      "volume": "5",
-      "issue": "2",
-      "first_page": "604",
-      "last_page": "611",
-      "oa_url": "https://arxiv.org/pdf/1909.05150",
-      "cited_by_count": 353,
-      "primary_topic": "Robotic Path Planning Algorithms",
-      "topics": [
-        {
-          "id": "T10586",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Control and Systems Engineering",
-          "topic": "Robotic Path Planning Algorithms"
-        },
-        {
-          "id": "T10249",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Control and Systems Engineering",
-          "topic": "Distributed Control Multi-Agent Systems"
-        },
-        {
-          "id": "T10791",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Control and Systems Engineering",
-          "topic": "Advanced Control Systems Optimization"
-        }
-      ],
-      "abstract": "We present a distributed model predictive control (DMPC) algorithm to generate trajectories in real-time for multiple robots. We adopted the on-demand collision avoidance method presented in previous work to efficiently compute non-colliding trajectories in transition tasks. An event-triggered replanning strategy is proposed to account for disturbances. Our simulation results show that the proposed collision avoidance method can reduce, on average,…"
-    },
-    {
-      "id": "https://openalex.org/W2591892707",
-      "doi": "https://doi.org/10.1161/circulationaha.116.026318",
-      "title": "Optimizing a Drone Network to Deliver Automated External Defibrillators",
-      "publication_year": 2017,
-      "authors": [
-        "Justin J. Boutilier",
-        "Steven C. Brooks",
-        "Alyf Janmohamed",
-        "Adam Byers",
-        "Jason E. Buick"
-      ],
-      "authors_count": 10,
-      "journal": "Circulation",
-      "volume": "135",
-      "issue": "25",
-      "first_page": "2454",
-      "last_page": "2465",
-      "oa_url": "https://europepmc.org/articles/PMC5516537",
-      "cited_by_count": 316,
-      "primary_topic": "Facility Location and Emergency Management",
-      "topics": [
-        {
-          "id": "T11502",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Facility Location and Emergency Management"
-        },
-        {
-          "id": "T10645",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Emergency Medicine",
-          "topic": "Cardiac Arrest and Resuscitation"
-        },
-        {
-          "id": "T11133",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Aerospace Engineering",
-          "topic": "UAV Applications and Optimization"
-        }
-      ],
-      "abstract": "BACKGROUND: Public access defibrillation programs can improve survival after out-of-hospital cardiac arrest, but automated external defibrillators (AEDs) are rarely available for bystander use at the scene. Drones are an emerging technology that can deliver an AED to the scene of an out-of-hospital cardiac arrest for bystander use. We hypothesize that a drone network designed with the aid of a mathematical…"
-    },
-    {
-      "id": "https://openalex.org/W1987526470",
-      "doi": "https://doi.org/10.1016/j.mechatronics.2013.11.006",
-      "title": "A platform for aerial robotics research and demonstration: The Flying Machine Arena",
-      "publication_year": 2014,
-      "authors": [
-        "Sergei Lupashin",
-        "Markus Hehn",
-        "Mark W. Mueller",
-        "Angela P. Schoellig",
-        "Michael Sherback"
-      ],
-      "authors_count": 6,
-      "journal": "Mechatronics",
-      "volume": "24",
-      "issue": "1",
-      "first_page": "41",
-      "last_page": "54",
-      "oa_url": null,
-      "cited_by_count": 310,
-      "primary_topic": "Distributed Control Multi-Agent Systems",
-      "topics": [
-        {
-          "id": "T10249",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Control and Systems Engineering",
-          "topic": "Distributed Control Multi-Agent Systems"
-        },
-        {
-          "id": "T13855",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Aerospace Engineering",
-          "topic": "Aerospace Engineering and Control Systems"
-        },
-        {
-          "id": "T12125",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Aerospace Engineering",
-          "topic": "Aerospace and Aviation Technology"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W2396317032",
-      "doi": "https://doi.org/10.1177/0278364916645661",
-      "title": "Robust Constrained Learning-based NMPC enabling reliable mobile robot path tracking",
-      "publication_year": 2016,
-      "authors": [
-        "Chris J. Ostafew",
-        "Angela P. Schoellig",
-        "Timothy D. Barfoot"
-      ],
-      "authors_count": 3,
-      "journal": "The International Journal of Robotics Research",
-      "volume": "35",
-      "issue": "13",
-      "first_page": "1547",
-      "last_page": "1563",
-      "oa_url": null,
-      "cited_by_count": 283,
-      "primary_topic": "Control and Dynamics of Mobile Robots",
-      "topics": [
-        {
-          "id": "T11615",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Control and Systems Engineering",
-          "topic": "Control and Dynamics of Mobile Robots"
-        },
-        {
-          "id": "T10791",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Control and Systems Engineering",
-          "topic": "Advanced Control Systems Optimization"
-        },
-        {
-          "id": "T10805",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Automotive Engineering",
-          "topic": "Vehicle Dynamics and Control Systems"
-        }
-      ],
-      "abstract": "This paper presents a Robust Constrained Learning-based Nonlinear Model Predictive Control (RC-LB-NMPC) algorithm for path-tracking in off-road terrain. For mobile robots, constraints may represent solid obstacles or localization limits. As a result, constraint satisfaction is required for safety. Constraint satisfaction is typically guaranteed through the use of accurate, a priori models or robust control. However, accurate models are generally not…"
-    },
-    {
-      "id": "https://openalex.org/W4327692895",
-      "doi": "https://doi.org/10.1177/02783649231160195",
-      "title": "Boreas: A multi-season autonomous driving dataset",
-      "publication_year": 2023,
-      "authors": [
-        "Keenan Burnett",
-        "David Juny Yoon",
-        "Yuchen Wu",
-        "Andrew Z. Li",
-        "Haowei Zhang"
-      ],
-      "authors_count": 12,
-      "journal": "The International Journal of Robotics Research",
-      "volume": "42",
-      "issue": "1-2",
-      "first_page": "33",
-      "last_page": "42",
-      "oa_url": "https://doi.org/10.1177/02783649231160195",
-      "cited_by_count": 265,
-      "primary_topic": "Autonomous Vehicle Technology and Safety",
-      "topics": [
-        {
-          "id": "T11099",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Automotive Engineering",
-          "topic": "Autonomous Vehicle Technology and Safety"
-        },
-        {
-          "id": "T10191",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Robotics and Sensor-Based Localization"
-        },
-        {
-          "id": "T10531",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Advanced Vision and Imaging"
-        }
-      ],
-      "abstract": "The Boreas dataset was collected by driving a repeated route over the course of 1 year, resulting in stark seasonal variations and adverse weather conditions such as rain and falling snow. In total, the Boreas dataset includes over 350 km of driving data featuring a 128-channel Velodyne Alpha-Prime lidar, a 360° Navtech CIR304-H scanning radar, a 5MP FLIR Blackfly S…"
-    },
-    {
-      "id": "https://openalex.org/W2298163601",
-      "doi": "https://doi.org/10.1109/cdc.2016.7798979",
-      "title": "Safe learning of regions of attraction for uncertain, nonlinear systems with Gaussian processes",
-      "publication_year": 2016,
-      "authors": [
-        "Felix Berkenkamp",
-        "Riccardo Moriconi",
-        "Angela P. Schoellig",
-        "Andreas Krause"
-      ],
-      "authors_count": 4,
-      "journal": "IEEE Conference on Decision and Control (CDC)",
-      "volume": "2016",
-      "issue": null,
-      "first_page": "4661",
-      "last_page": "4666",
-      "oa_url": "https://arxiv.org/pdf/1603.04915",
-      "cited_by_count": 248,
-      "primary_topic": "Gaussian Processes and Bayesian Inference",
-      "topics": [
-        {
-          "id": "T12814",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Gaussian Processes and Bayesian Inference"
-        },
-        {
-          "id": "T10142",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computational Theory and Mathematics",
-          "topic": "Formal Methods in Verification"
-        },
-        {
-          "id": "T10791",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Control and Systems Engineering",
-          "topic": "Advanced Control Systems Optimization"
-        }
-      ],
-      "abstract": "Control theory can provide useful insights into the properties of controlled, dynamic systems. One important property of nonlinear systems is the region of attraction (ROA), a safe subset of the state space in which a given controller renders an equilibrium point asymptotically stable. The ROA is typically estimated based on a model of the system. However, since models are only…"
-    },
-    {
-      "id": "https://openalex.org/W1591375184",
-      "doi": "https://doi.org/10.1002/rob.21587",
-      "title": "Learning-based Nonlinear Model Predictive Control to Improve Vision-based Mobile Robot Path Tracking",
-      "publication_year": 2015,
-      "authors": [
-        "Chris J. Ostafew",
-        "Angela P. Schoellig",
-        "Timothy D. Barfoot",
-        "Jack A. Collier"
-      ],
-      "authors_count": 4,
-      "journal": "Journal of Field Robotics",
-      "volume": "33",
-      "issue": "1",
-      "first_page": "133",
-      "last_page": "152",
-      "oa_url": null,
-      "cited_by_count": 228,
-      "primary_topic": "Control and Dynamics of Mobile Robots",
-      "topics": [
-        {
-          "id": "T11615",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Control and Systems Engineering",
-          "topic": "Control and Dynamics of Mobile Robots"
-        },
-        {
-          "id": "T10805",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Automotive Engineering",
-          "topic": "Vehicle Dynamics and Control Systems"
-        },
-        {
-          "id": "T10791",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Control and Systems Engineering",
-          "topic": "Advanced Control Systems Optimization"
-        }
-      ],
-      "abstract": "This paper presents a Learning-based Nonlinear Model Predictive Control (LB-NMPC) algorithm to achieve high-performance path tracking in challenging off-road terrain through learning. The LB-NMPC algorithm uses a simple a priori vehicle model and a learned disturbance model. Disturbances are modeled as a Gaussian process (GP) as a function of system state, input, and other relevant variables. The GP is updated…"
-    },
-    {
-      "id": "https://openalex.org/W2143346970",
-      "doi": "https://doi.org/10.1109/ecc.2015.7330913",
-      "title": "Safe and robust learning control with Gaussian processes",
-      "publication_year": 2015,
-      "authors": [
-        "Felix Berkenkamp",
-        "Angela P. Schoellig"
-      ],
-      "authors_count": 2,
-      "journal": "European Control Conference (ECC)",
-      "volume": null,
-      "issue": null,
-      "first_page": "2496",
-      "last_page": "2501",
-      "oa_url": null,
-      "cited_by_count": 217,
-      "primary_topic": "Adaptive Control of Nonlinear Systems",
-      "topics": [
-        {
-          "id": "T10040",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Control and Systems Engineering",
-          "topic": "Adaptive Control of Nonlinear Systems"
-        },
-        {
-          "id": "T12814",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Gaussian Processes and Bayesian Inference"
-        },
-        {
-          "id": "T11236",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Control and Systems Engineering",
-          "topic": "Control Systems and Identification"
-        }
-      ],
-      "abstract": "This paper introduces a learning-based robust control algorithm that provides robust stability and performance guarantees during learning. The approach uses Gaussian process (GP) regression based on data gathered during operation to update an initial model of the system and to gradually decrease the uncertainty related to this model. Embedding this data-based update scheme in a robust control framework guarantees stability…"
-    }
-  ],
-  "openalex_topics": [
-    {
-      "id": "T10462",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Artificial Intelligence",
-      "topic": "Reinforcement Learning in Robotics"
-    },
-    {
-      "id": "T10791",
-      "domain": "Physical Sciences",
-      "field": "Engineering",
-      "subfield": "Control and Systems Engineering",
-      "topic": "Advanced Control Systems Optimization"
-    },
-    {
-      "id": "T10040",
-      "domain": "Physical Sciences",
-      "field": "Engineering",
-      "subfield": "Control and Systems Engineering",
-      "topic": "Adaptive Control of Nonlinear Systems"
-    },
-    {
-      "id": "T10191",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Computer Vision and Pattern Recognition",
-      "topic": "Robotics and Sensor-Based Localization"
-    },
-    {
-      "id": "T10653",
-      "domain": "Physical Sciences",
-      "field": "Engineering",
-      "subfield": "Control and Systems Engineering",
-      "topic": "Robot Manipulation and Learning"
-    }
-  ],
-  "tags": [
+    ]
+  },
+  "research_interests": [
     "Reinforcement Learning in Robotics",
     "Advanced Control Systems Optimization",
-    "Adaptive Control of Nonlinear Systems",
     "Robotics and Sensor-Based Localization",
+    "Adaptive Control of Nonlinear Systems",
     "Robot Manipulation and Learning"
   ],
-  "related_ttw_events": [
+  "ttw": [
     {
       "url": "https://luma.com/tron5yd9",
       "slug": "tron5yd9",
       "title": "Toronto Robotics Community Event",
-      "description": "Join us at our inaugural Robotics Networking & Innovation Event in Toronto!\nWorldwide Robotics Hub (WWRH) invites you to an exclusive evening of insight, innovation, and connection in the world of robotics.\nWhat to Expect\nKeynote speech:\nClare Barnett- Head of Economic Development at City of Toronto\nAlireza Saboukhi - Founder and CEO at Worldwide Robotics Hub\n• Discussion Panels: We are bringing in industry experts, wait for the full lineup to be posted!\nModerator: Hallie Siegel -CEO at Canadian Robotics Council\nIlija Jovanovic - COO at Taiga Robotics\nSharif Virani - CEO at SPUR Innovation Center\nNhung Nguyen - CEO at Horizon Legacy\n• Expert Lightning Talks:\nBobby Bradford - Manager, UX at OTTO by Rockwell Automation\nPaul Bovbel - Director, Robotics Autonomy at Locus Robotics\n• Networking and showcasing session 🤝 : Meet and connect with innovators, investors, researchers, and entrepreneurs shaping the future of robotics.\n• Exhibitors 🛠️: TBA\n• Complimentary Refreshments: beverages and snacks during the networking session.\nWhether you’re an engineer, founder, investor, or tech enthusiast, come connect with your peers in Toronto's growing robotics community.\nDate: 25 May 2026\nTime: Doors open at 4:30 PM\nLocation: EY office, Downtown Toronto\nSpots are limited, reserve yours now!\nAlso, don't miss our Waterloo event on April 16th. Register here.\nFor any questions, please reach out to: info@wwrh.org\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T14306",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Technology Assessment and Management"
-        },
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/jxj32nm2",
-      "slug": "jxj32nm2",
-      "title": "The Business Case for Safe Autonomy: Efficiency, Accountability, and Remote Oversight",
-      "description": "Autonomy can deliver real efficiency , lower operating costs, better utilization, and more consistent service , but only when deployments are designed with clear accountability and a credible safety approach. \n\nThis virtual session is for founders and companies evaluating autonomy as an operational advantage. We will share a practical, non-proprietary framework to assess autonomy initiatives: where ROI is most achievable, how to define measurable efficiency outcomes, what “safe enough” means in day-to-day operations, and how remote oversight (human-in-the-loop support and escalation) helps maintain control, uptime, and responsible decision-making. \n\nWe will also cover common reasons pilots fail, mis-scoped use cases, unclear success metrics, missing incident processes, and stakeholder misalignment and how to structure pilots that can progress toward scalable deployments. Attendees will leave with a buyer-ready checklist for evaluating autonomy solutions and designing pilots that satisfy both efficiency goals and safety requirements. Q&A included.\nAbout Speaker\nOmid Sadeghi, a Toronto-based product leader with 15 years of experience in bridging innovation and commercialization. Over the past 5 years in mobility product commercialization domain, I have built over 20 partnerships worth $3M+ through grants, pilots, and industry collaborations, aligning R&D with market goals. As an early-stage product developer and commercialization strategist, I help startups validate products faster, refine investor narratives, and turn complex tech into scalable solutions.\n\nAbout Telebotics\nTelebotics is developing cost-effective autonomy for urban and campus fleets, helping them operate more safely and efficiently.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.",
-      "openalex_topics": [
-        {
-          "id": "T12328",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Dermatology",
-          "topic": "Autoimmune and Inflammatory Disorders"
-        },
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/wiupfm5m",
-      "slug": "wiupfm5m",
-      "title": "Mapping the Pulse of the Grid: Space, Time, and Physics. ⚡🌍",
-      "description": "Mapping the Pulse of the Grid: Space, Time, and Physics. ⚡🌍\nJoin Kraftgene AI for a Toronto Tech Week deep-dive into the \"Big Three\" of Energy AI. See how we’re building the universal intelligence layer for a decentralized future using GNNs, LSTMs/Transformers, and Physics-Informed Learning.\nAs the global energy transition accelerates, our aging power grids are facing unprecedented stress. Kraftgene AI is at the forefront of this challenge, developing \"EnergyEminence\"—an AI-native platform designed as a comprehensive framework for orchestrating stability across the entire energy ecosystem.\nIn this intimate, high-level technical workshop, our founding team will pull back the curtain on:\nSpatial Intelligence (GNNs): Why Graph Neural Networks are the superior architecture for mapping complex energy networks, from Microgrids to EV charging.\nTemporal Forecasting (LSTMs/Transformers): Mastering the \"Time\" element—predicting the exact timing and propagation paths of cascade failures before they occur to enable proactive de-energization.\nPhysics-Informed Learning: Bridging the gap between \"Black Box\" AI and power engineering to ensure industrial-grade reliability.\nInteractive Demo: A live, real-time look at our models simulating and mitigating grid risks.\nWho should attend? Whether you are a utility professional, an AI researcher, or an investor interested in the \"AI for Sustainability\" movement, join us to see how we are leveraging the Toronto tech ecosystem to build a more resilient global energy infrastructure.\nEvent Details:\n\n📅 Date/Time: May 26, 2026 | 3:00 PM – 5:00 PM EDT\n\n🎟️ Tickets: $20 CAD (Includes complimentary coffee/tea and snacks)\n\n(Note: Capacity is limited to 40 guests. Registration is subject to host approval to ensure a high-quality networking environment.)\n\n\nAbout Toronto Tech Week\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T14306",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Technology Assessment and Management"
-        }
-      ]
+      "description": "Join us at our inaugural Robotics Networking & Innovation Event in Toronto!\nWorldwide Robotics Hub (WWRH) invites you to an exclusive evening of insight, innovation, and connection in the world of robotics.\nWhat to Expect\nKeynote speech:\nClare Barnett- Head of Economic Development at City of Toronto\nAlireza Saboukhi - Founder and CEO at Worldwide Robotics Hub\n• Discussion Panels: We are bringing in industry experts, wait for the full lineup to be posted!\nModerator: Hallie Siegel -CEO at Canadian Robotics Council\nIlija Jovanovic - COO at Taiga Robotics\nSharif Virani - CEO at SPUR Innovation Center\nNhung Nguyen - CEO at Horizon Legacy\n• Expert Lightning Talks:\nBobby Bradford - Manager, UX at OTTO by Rockwell Automation\nPaul Bovbel - Director, Robotics Autonomy at Locus Robotics\n• Networking and showcasing session 🤝 : Meet and connect with innovators, investors, researchers, and entrepreneurs shaping the future of robotics.\n• Exhibitors 🛠️: TBA\n• Complimentary Refreshments: beverages and snacks during the networking session.\nWhether you’re an engineer, founder, investor, or tech enthusiast, come connect with your peers in Toronto's growing robotics community.\nDate: 25 May 2026\nTime: Doors open at 4:30 PM\nLocation: EY office, Downtown Toronto\nSpots are limited, reserve yours now!\nAlso, don't miss our Waterloo event on April 16th. Register here.\nFor any questions, please reach out to: info@wwrh.org\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     }
   ]
 }

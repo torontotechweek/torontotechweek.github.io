@@ -314,19 +314,33 @@
         }
 
         .portrait-box {
-            width: 72px;
+            height: 72px;
+            width: auto;
+            min-width: 72px;
+            max-width: 112px;
             margin-top: 0.14rem;
             background: var(--paper-chrome);
             border: 1px solid var(--tui-border);
             border-radius: 3px;
             overflow: hidden;
             flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .portrait-box img {
-            width: 100%;
-            height: auto;
+            height: 100%;
+            width: auto;
             display: block;
+        }
+
+        .portrait-initials {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.06em;
+            user-select: none;
         }
 
         .identity-info {
@@ -422,13 +436,13 @@
                         </div>
                     </div>
 
-                    <!-- Pane: Research Areas -->
+                    <!-- Pane: Research Interests -->
                     <div class="tui-pane">
-                        <span class="pane-title">TOPICS</span>
+                        <span class="pane-title">RESEARCH_INTERESTS</span>
                         <div class="tag-grid">
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Complex Network Analysis Techniques</span></span>
                             <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Ethics and Social Impacts of AI</span></span>
                             <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Topic Modeling</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Complex Network Analysis Techniques</span></span>
                             <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Recommender Systems and Techniques</span></span>
                             <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Explainable Artificial Intelligence (XAI)</span></span>
                         </div>
@@ -449,9 +463,7 @@
                     <a href="https://discover.research.utoronto.ca/16476-ashton-anderson" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/16476-ashton-anderson">
                         Profile ↗
                     </a>
-                    <a href="mailto:" class="footer-link secondary" title="">
-                        Contact ↗
-                    </a>
+
                 </footer>
 
             </section>
@@ -475,42 +487,42 @@
                         <span class="pane-title">RELATED_TTW_EVENTS</span>
                         <div class="record-list">
                             <article class="record-item">
-                                <span class="record-title">AI in Retail (AiR) Meetup @ Toronto Tech Week</span>
-                                <p class="record-body">The AI in Retail (AiR) Meetup is a curated gathering of retail leaders, AI innovators, founders, and investors exploring how artificial intelligence is reshaping…</p>
+                                <span class="record-title">Toronto Tech Week x University of Toronto Mississauga Computer Science Project Showcase</span>
+                                <p class="record-body">Join us to learn about innovative software solutions that students in our CSC398: Building Ethical Software Solutions with Industry Collaboration and in CSC392/ CSC492:…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/jm4i8q2f" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/xiffnouy" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">Krista Kim’s Heart Space at Toronto Tech Week 2026</span>
-                                <p class="record-body">When Worlds Converge: Art, AI &amp; the Future of Human-Centered Innovation. Co‑Hosted by Schulich Office of Innovation &amp; Entrepreneurship, Pursuits Inc. and Demo Room!…</p>
+                                <span class="record-title">Democracy &amp; AI at Toronto Tech Week 2026</span>
+                                <p class="record-body">Join us during Toronto Tech Week for a panel discussion that will bring together civil society and academic perspectives to consider how advances in…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/6zzd1jlt" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/ityq2j78" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">Desjardins Speaker Series: How to Build a $100B Company, Brick by Brick</span>
-                                <p class="record-body">University of Toronto&#x27;s Desjardins Speaker Series joins Toronto Tech Week&#x27;s citywide lineup celebrating and connecting builders across Toronto! Join Reynold Xin, co-founder of Databricks,…</p>
+                                <span class="record-title">Serving Hospitality: OpenTable Toronto</span>
+                                <p class="record-body">As part of Toronto Tech Week 2026, join OpenTable for an evening dedicated to product and design leaders shaping the future of hospitality. During…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/ss-ttw-uoft-2026" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/uiv0tu3o" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">Interactive Viewing Party: Desjardins Speaker Series: How to Build a $100B Company, Brick by Brick</span>
-                                <p class="record-body">Overview Join your fellow innovators, founders, and curious minds for our interactive viewing party at the Schwartz Reisman Innovation Campus! Come for the live…</p>
+                                <span class="record-title">Setting the Stage: Infrastructure for the Next Wave of LLMs</span>
+                                <p class="record-body">This event showcases how Spotify leverages cutting-edge AI and open-source infrastructure to drive large-scale personalization and engineering productivity. The presentations cover a broad spectrum…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/vswmg1ip" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/2hymiess" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">TiEQuest Summit 2026</span>
-                                <p class="record-body">TiEQuest Summit 2026 brings together founders, operators, investors, and builders for a lively morning of big ideas, honest conversations, and fresh momentum around building…</p>
+                                <span class="record-title">AI at Lyft: From Data Foundations to Shipping Faster</span>
+                                <p class="record-body">Join Lyft Engineering during Toronto Tech Week 2026! AI only works when the foundation does. In this fast-paced lightning session, two Lyft practitioners cover…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/tiequest-2026" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/m7xed1iw" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                         </div>

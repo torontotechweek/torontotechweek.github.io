@@ -314,19 +314,33 @@
         }
 
         .portrait-box {
-            width: 72px;
+            height: 72px;
+            width: auto;
+            min-width: 72px;
+            max-width: 112px;
             margin-top: 0.14rem;
             background: var(--paper-chrome);
             border: 1px solid var(--tui-border);
             border-radius: 3px;
             overflow: hidden;
             flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .portrait-box img {
-            width: 100%;
-            height: auto;
+            height: 100%;
+            width: auto;
             display: block;
+        }
+
+        .portrait-initials {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.06em;
+            user-select: none;
         }
 
         .identity-info {
@@ -422,15 +436,15 @@
                         </div>
                     </div>
 
-                    <!-- Pane: Research Areas -->
+                    <!-- Pane: Research Interests -->
                     <div class="tui-pane">
-                        <span class="pane-title">TOPICS</span>
+                        <span class="pane-title">RESEARCH_INTERESTS</span>
                         <div class="tag-grid">
                             <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Consumer Market Behavior and Pricing</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Labor market dynamics and wage inequality</span></span>
                             <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Digital Platforms and Economics</span></span>
                             <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>ICT Impact and Policies</span></span>
                             <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Agglomeration and Urban Systems</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Labor market dynamics and wage inequality</span></span>
                         </div>
                     </div>
 
@@ -453,9 +467,7 @@
                     <a href="https://discover.research.utoronto.ca/7532-avi-goldfarb" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/7532-avi-goldfarb">
                         Profile ↗
                     </a>
-                    <a href="mailto:" class="footer-link secondary" title="">
-                        Contact ↗
-                    </a>
+
                 </footer>
 
             </section>
@@ -479,10 +491,10 @@
                         <span class="pane-title">RELATED_TTW_EVENTS</span>
                         <div class="record-list">
                             <article class="record-item">
-                                <span class="record-title">Hype versus reality: Valuation in the age of AI</span>
-                                <p class="record-body">The investment decisions VCs make today are influencing the technologies of tomorrow. But how are investors assessing early-stage AI companies and their solutions? Hear…</p>
+                                <span class="record-title">Shopify Tech Talks</span>
+                                <p class="record-body">Making the Impossible Possible: How Shopify goes beyond step change to redefine commerce intelligence Step inside Shopify for a day made for engineers, by…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/MaRSTTW-HypeVSReality" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/7wuig10w" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
@@ -495,26 +507,26 @@
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">AI in Retail (AiR) Meetup @ Toronto Tech Week</span>
-                                <p class="record-body">The AI in Retail (AiR) Meetup is a curated gathering of retail leaders, AI innovators, founders, and investors exploring how artificial intelligence is reshaping…</p>
+                                <span class="record-title">CVC Leaders Happy Hour</span>
+                                <p class="record-body">Join us for an exclusive evening of connection and collaboration at our CVC Leaders Happy Hour — a curated gathering designed for corporate venture…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/jm4i8q2f" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/qf57nkqn" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">Desjardins Speaker Series: How to Build a $100B Company, Brick by Brick</span>
-                                <p class="record-body">University of Toronto&#x27;s Desjardins Speaker Series joins Toronto Tech Week&#x27;s citywide lineup celebrating and connecting builders across Toronto! Join Reynold Xin, co-founder of Databricks,…</p>
+                                <span class="record-title">Beyond Automation: How AI Reveals What Customers Really Want</span>
+                                <p class="record-body">AI is changing how businesses understand their customers. Yet most companies are still missing valuable signals hidden in everyday interactions. In this online webinar,…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/ss-ttw-uoft-2026" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/qj2syu93" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">TiEQuest Summit 2026</span>
-                                <p class="record-body">TiEQuest Summit 2026 brings together founders, operators, investors, and builders for a lively morning of big ideas, honest conversations, and fresh momentum around building…</p>
+                                <span class="record-title">Compute costs: Accounting for AI’s hidden energy bill</span>
+                                <p class="record-body">This panel explores how energy prices, data centres and infrastructure constraints are reshaping AI economics and how innovators are tackling AI’s energy issues. We…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/tiequest-2026" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/MaRSTTW-ComputeCostsAI" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                         </div>
@@ -626,17 +638,6 @@
                                             <div class="record-links">
                                                 
                                                 <a class="action-link" href="https://openalex.org/W2412052207" target="_blank" rel="noopener noreferrer">Read ↗</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <hr class="record-sep">
-                                    <div class="record-item">
-                                        <div class="record-title sub">Machinery of the mind : inside the new science of artificial intelligence</div>
-                                        <div class="record-meta">Johnson, G. (1987). Monograph / Archive.</div>
-                                        <div class="record-footer">
-                                            <div class="record-links">
-                                                
-                                                <a class="action-link" href="https://openalex.org/W149636725" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>

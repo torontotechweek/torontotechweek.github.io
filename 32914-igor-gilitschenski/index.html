@@ -314,19 +314,33 @@
         }
 
         .portrait-box {
-            width: 72px;
+            height: 72px;
+            width: auto;
+            min-width: 72px;
+            max-width: 112px;
             margin-top: 0.14rem;
             background: var(--paper-chrome);
             border: 1px solid var(--tui-border);
             border-radius: 3px;
             overflow: hidden;
             flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .portrait-box img {
-            width: 100%;
-            height: auto;
+            height: 100%;
+            width: auto;
             display: block;
+        }
+
+        .portrait-initials {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.06em;
+            user-select: none;
         }
 
         .identity-info {
@@ -422,15 +436,17 @@
                         </div>
                     </div>
 
-                    <!-- Pane: Research Areas -->
+                    <!-- Pane: Research Interests -->
                     <div class="tui-pane">
-                        <span class="pane-title">TOPICS</span>
+                        <span class="pane-title">RESEARCH_INTERESTS</span>
                         <div class="tag-grid">
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Autonomous Vehicle Technology and Safety</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Reinforcement Learning in Robotics</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Robotics and Sensor-Based Localization</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Target Tracking and Data Fusion in Sensor Networks</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Inertial Sensor and Navigation</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Industry Projects</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Masters Research or PhD student supervision</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Collaborative projects</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Membership of an advisory committee</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Mentoring (long-term)</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Mentoring (short-term)</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Career advice</span></span>
                         </div>
                     </div>
 
@@ -457,9 +473,7 @@
                     <a href="https://discover.research.utoronto.ca/32914-igor-gilitschenski" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/32914-igor-gilitschenski">
                         Profile ↗
                     </a>
-                    <a href="mailto:" class="footer-link secondary" title="">
-                        Contact ↗
-                    </a>
+
                 </footer>
 
             </section>
@@ -483,18 +497,10 @@
                         <span class="pane-title">RELATED_TTW_EVENTS</span>
                         <div class="record-list">
                             <article class="record-item">
-                                <span class="record-title">The Business Case for Safe Autonomy: Efficiency, Accountability, and Remote Oversight</span>
-                                <p class="record-body">Autonomy can deliver real efficiency , lower operating costs, better utilization, and more consistent service , but only when deployments are designed with clear…</p>
+                                <span class="record-title">Toronto Robotics Community Event</span>
+                                <p class="record-body">Join us at our inaugural Robotics Networking &amp; Innovation Event in Toronto! Worldwide Robotics Hub (WWRH) invites you to an exclusive evening of insight,…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/jxj32nm2" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
-                                <span class="record-title">Mapping the Pulse of the Grid: Space, Time, and Physics. ⚡🌍</span>
-                                <p class="record-body">Mapping the Pulse of the Grid: Space, Time, and Physics. ⚡🌍 Join Kraftgene AI for a Toronto Tech Week deep-dive into the &quot;Big Three&quot;…</p>
-                                <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/wiupfm5m" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/tron5yd9" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
@@ -503,6 +509,30 @@
                                 <p class="record-body">Start your afternoon with a community BBQ and open house at Horizon Legacy’s Gananoque project site — home to Canada’s first and largest neighbourhood…</p>
                                 <div class="record-footer">
                                     <a class="action-link" href="https://luma.com/x233b8ez" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Sports and Tech Re-imagined</span>
+                                <p class="record-body">Sports and Tech Re-imagined hosted by QSLA in partnership with Toronto Tech Week will bring together sport enthusiasts, industry leaders, entrepreneurs, tech founders and…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/v0vyddr1" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Run the Loop</span>
+                                <p class="record-body">Run the Loop Toronto Tech Week Edition A casual, community-led run and walk for people building and investing in real-world systems. We’ll meet at…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/0w34hn3q" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">The RAG Blueprint: Hands-On Retrieval-Augmented Generation (RAG) Lab</span>
+                                <p class="record-body">Most AI tutorials teach you how to call an API. They don’t teach you how to build systems that return reliable answers from your…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/3429l8ir" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                         </div>

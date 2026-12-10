@@ -35,6 +35,198 @@
     "value": "<p>Avi Goldfarb is the Rotman Chair in Artificial Intelligence and Healthcare and a professor of marketing at the Rotman School of Management, University of Toronto. Avi is also Chief Data Scientist at the Creative Destruction Lab, a research lead at the Acceleration Consortium, and a Research Associate at the National Bureau of Economic Research. Avi’s research focuses on the economics of digital technology and artificial intelligence.<br /><br />Along with Ajay Agrawal and Joshua Gans, Avi is the author of the bestselling books Prediction Machines: The Simple Economics of Artificial Intelligence and Power &amp; Prediction: The Disruptive Economics of Artificial Intelligence.&#160;<br /><br />He has published academic articles in marketing, statistics, law, management, medicine, political science, refugee studies, physics, computing, and economics. Avi is a former Senior Editor at Marketing Science. His work on online advertising won the INFORMS Society of Marketing Science Long Term Impact Award, and he testified before the U.S. Senate Judiciary Committee on competition and privacy in digital advertising and before the Canadian House of Commons on the AI and Data Act.&#160;</p>",
     "htmlStripped": "Avi Goldfarb is the Rotman Chair in Artificial Intelligence and Healthcare and a professor of marketing at the Rotman School of Management, University of Toronto. Avi is also Chief Data Scientist at the Creative Destruction Lab, a research lead at the Acceleration Consortium, and a Research Associate at the National Bureau of Economic Research. Avi’s research focuses on the economics of digital technology and artificial intelligence.Along with Ajay Agrawal and Joshua Gans, Avi is the author of the bestselling books Prediction Machines: The Simple Economics of Artificial Intelligence and Power &amp; Prediction: The Disruptive Economics of Artificial Intelligence.&nbsp;He has published academic articles in marketing, statistics, law, management, medicine, political science, refugee studies, physics, computing, and economics. Avi is a former Senior Editor at Marketing Science. His work on online advertising won the INFORMS Society of Marketing Science Long Term Impact Award, and he testified before the U.S. Senate Judiciary Committee on competition and privacy in digital advertising and before the Canadian House of Commons on the AI and Data Act.&nbsp;"
   },
+  "linkedObjectIds": {
+    "publications": [
+      135201,
+      149270,
+      127561,
+      149296,
+      149297,
+      149298,
+      149299,
+      149300,
+      149302,
+      149303,
+      149304,
+      149305,
+      149306,
+      149307,
+      149308,
+      149309,
+      149310,
+      149311,
+      149312,
+      149313,
+      149314,
+      149315,
+      149316,
+      149317,
+      149318,
+      149319,
+      149320,
+      149321,
+      149322,
+      149323,
+      149324,
+      149325,
+      149326,
+      149327,
+      149328,
+      149329,
+      149330,
+      149331,
+      149332,
+      149333,
+      149334,
+      149335,
+      149337,
+      149338,
+      149339,
+      149340,
+      149341,
+      149342,
+      149343,
+      149344,
+      149345,
+      149346,
+      149347,
+      149348,
+      149349,
+      149350,
+      149351,
+      149352,
+      149353,
+      149354,
+      149356,
+      149357,
+      149358,
+      149359,
+      149361,
+      149362,
+      149363,
+      149365,
+      149366,
+      149367,
+      409946,
+      409947,
+      410095,
+      410098,
+      410100,
+      247050,
+      410099,
+      442179,
+      442181,
+      442182,
+      442555,
+      442556,
+      442557,
+      442558,
+      442559,
+      442560,
+      442561,
+      442562,
+      442563,
+      442564,
+      442565,
+      442566,
+      442567,
+      442568,
+      444083,
+      444088,
+      444089,
+      444105,
+      468344,
+      468346,
+      468349,
+      468350,
+      468351,
+      498666,
+      529850,
+      531418,
+      531419,
+      531420,
+      531421,
+      531422,
+      531423,
+      531425,
+      531427,
+      531428,
+      543849,
+      572870,
+      581415,
+      596474,
+      599625,
+      602539,
+      602540,
+      605367,
+      614487,
+      617509,
+      737905,
+      737906,
+      795117,
+      823291,
+      923468,
+      932723,
+      936512,
+      936513,
+      936514,
+      937106,
+      950550,
+      975517,
+      992427,
+      1042332,
+      1054460,
+      1064254,
+      1080664,
+      1092668,
+      1109195,
+      1344217,
+      1353582,
+      1571105,
+      1712392,
+      1837777,
+      1948790,
+      1948791,
+      2088901,
+      2306445,
+      2373370,
+      2373371,
+      2373372,
+      2407169
+    ],
+    "grants": [
+      654176,
+      656499,
+      659321,
+      667143,
+      670990,
+      671553,
+      677311,
+      680799,
+      681612,
+      684227,
+      687938,
+      696485,
+      702466,
+      702467,
+      712114,
+      668691,
+      678361,
+      687220,
+      702590,
+      707314,
+      711543,
+      727576
+    ],
+    "professionalActivities": [
+      635854,
+      635855,
+      635856,
+      635857,
+      635858,
+      635859
+    ]
+  },
   "degrees": [
     {
       "institution": {
@@ -223,55 +415,45 @@
   ],
   "showAISummarisationButton": true,
   "hasCollaborationData": true,
-  "openalex_author_id": "A5053397554",
-  "publications": [
-    {
-      "id": "https://openalex.org/W4252846263",
-      "doi": "https://doi.org/10.1257/jel.20171452",
-      "title": "Digital Economics",
-      "publication_year": 2019,
-      "authors": [
-        "Avi Goldfarb",
-        "Catherine E. Tucker"
-      ],
-      "authors_count": 2,
-      "journal": "Journal of Economic Literature",
-      "volume": "57",
-      "issue": "1",
-      "first_page": "3",
-      "last_page": "43",
-      "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jel.20171452",
-      "cited_by_count": 3739,
-      "primary_topic": "Digital Platforms and Economics",
-      "topics": [
-        {
-          "id": "T11437",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Strategy and Management",
-          "topic": "Digital Platforms and Economics"
-        },
-        {
-          "id": "T12958",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Strategy and Management",
-          "topic": "Digital Economy and Transformation"
-        },
-        {
-          "id": "T11499",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "ICT Impact and Policies"
-        }
-      ],
-      "abstract": "Digital technology is the representation of information in bits. This technology has reduced the cost of storage, computation, and transmission of data. Research on digital economics examines whether and how digital technology changes economic activity. In this review, we emphasize the reduction in five distinct economic costs associated with digital economic activity: search costs, replication costs, transportation costs, tracking costs,…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W4252846263",
-        "most_related": [
+  "slug": "7532-avi-goldfarb",
+  "profile_url": "https://discover.research.utoronto.ca/7532-avi-goldfarb",
+  "openalex": {
+    "id": "A5053397554",
+    "topics": [
+      "Consumer Market Behavior and Pricing",
+      "Digital Platforms and Economics",
+      "ICT Impact and Policies",
+      "Agglomeration and Urban Systems",
+      "Labor market dynamics and wage inequality"
+    ],
+    "top_publications": [
+      {
+        "id": "W4252846263",
+        "doi": "https://doi.org/10.1257/jel.20171452",
+        "title": "Digital Economics",
+        "publication_year": 2019,
+        "authors": [
+          "Avi Goldfarb",
+          "Catherine E. Tucker"
+        ],
+        "authors_count": 2,
+        "journal": "Journal of Economic Literature",
+        "volume": "57",
+        "issue": "1",
+        "first_page": "3",
+        "last_page": "43",
+        "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jel.20171452",
+        "cited_by_count": 3780,
+        "primary_topic": "Digital Platforms and Economics",
+        "topics": [
+          "Digital Platforms and Economics",
+          "Digital Economy and Transformation",
+          "ICT Impact and Policies"
+        ],
+        "abstract": "Digital technology is the representation of information in bits. This technology has reduced the cost of storage, computation, and transmission of data. Research on digital economics examines whether and how digital technology changes economic activity. In this review, we emphasize the reduction in five distinct economic costs associated with digital economic activity: search costs, replication costs, transportation costs, tracking costs,…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W4235277471",
+            "id": "W4235277471",
             "doi": "https://doi.org/10.7208/chicago/9780226206981.003.0016",
             "title": "Introduction",
             "publication_year": 2015,
@@ -290,32 +472,14 @@
             "cited_by_count": 8,
             "primary_topic": "Digital Platforms and Economics",
             "topics": [
-              {
-                "id": "T11437",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Strategy and Management",
-                "topic": "Digital Platforms and Economics"
-              },
-              {
-                "id": "T12958",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Strategy and Management",
-                "topic": "Digital Economy and Transformation"
-              },
-              {
-                "id": "T11499",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "ICT Impact and Policies"
-              }
+              "Digital Platforms and Economics",
+              "Digital Economy and Transformation",
+              "ICT Impact and Policies"
             ],
             "abstract": "Research on the economics of digitization studies how markets change when digitization leads to reproduction at zero cost and an abundance of digital data. Digital technology has led to a rapid decline in the cost of storage, computation, and transmission of data. As a consequence, economic activity is increasingly digital. The transformative nature of digital technology has implications for understanding…"
           },
           {
-            "id": "https://openalex.org/W1732823242",
+            "id": "W1732823242",
             "doi": "https://doi.org/10.7208/chicago/9780226206981.001.0001",
             "title": "Economic Analysis of the Digital Economy",
             "publication_year": 2015,
@@ -331,35 +495,17 @@
             "first_page": null,
             "last_page": null,
             "oa_url": null,
-            "cited_by_count": 131,
+            "cited_by_count": 130,
             "primary_topic": "Digital Economy and Transformation",
             "topics": [
-              {
-                "id": "T12958",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Strategy and Management",
-                "topic": "Digital Economy and Transformation"
-              },
-              {
-                "id": "T11499",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "ICT Impact and Policies"
-              },
-              {
-                "id": "T11437",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Strategy and Management",
-                "topic": "Digital Platforms and Economics"
-              }
+              "Digital Economy and Transformation",
+              "ICT Impact and Policies",
+              "Digital Platforms and Economics"
             ],
             "abstract": "As the cost of storing, sharing, and analyzing data has decreased, economic activity has become increasingly digital. But while the effects of digital technology and improved digital communication have been explored in a variety of contexts, the impact on economic activity-from consumer and entrepreneurial behavior to the ways in which governments determine policy-is less well understood. Economic Analysis of the…"
           },
           {
-            "id": "https://openalex.org/W4385612544",
+            "id": "W4385612544",
             "doi": "https://doi.org/10.30970/ves.2022.63.0.6301",
             "title": "ON SOME FUNDAMENTAL CONSEQUENCES OF DIGITALIZATION IMPACT ON THE ECONOMY",
             "publication_year": 2023,
@@ -376,81 +522,42 @@
             "cited_by_count": 2,
             "primary_topic": "Digital Platforms and Economics",
             "topics": [
-              {
-                "id": "T11437",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Strategy and Management",
-                "topic": "Digital Platforms and Economics"
-              },
-              {
-                "id": "T12958",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Strategy and Management",
-                "topic": "Digital Economy and Transformation"
-              },
-              {
-                "id": "T12501",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Sociology and Political Science",
-                "topic": "Digital Economy and Work Transformation"
-              }
+              "Digital Platforms and Economics",
+              "Digital Economy and Transformation",
+              "Digital Economy and Work Transformation"
             ],
             "abstract": "During the last decades, the world has entered the era of an information economy, in which knowledge, information, and services are more valuable than manufacturing. The key role in the development of such an economy is the large-scale implementation of digital technologies, which sharply reduce the costs of data storage, processing, and transmission. So, the analysis of these changes’ eff…"
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W2981278614",
-      "doi": null,
-      "title": "Prediction Machines: The Simple Economics of Artificial Intelligence",
-      "publication_year": 2018,
-      "authors": [
-        "Avi Goldfarb",
-        "Ajay Agrawal",
-        "Joshua S. Gans"
-      ],
-      "authors_count": 3,
-      "journal": null,
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": null,
-      "cited_by_count": 1727,
-      "primary_topic": "Artificial Intelligence Applications",
-      "topics": [
-        {
-          "id": "T13904",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Artificial Intelligence Applications"
-        },
-        {
-          "id": "T14260",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Impact of AI and Big Data on Business and Society"
-        },
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        }
-      ],
-      "abstract": "Cheap changes everything -- The magic of prediction -- Why it's called intelligence -- Data is the new oil -- The new division of labor -- Unpacking decisions -- The value of judgment -- Taming complexity -- What machines can learn -- Fully automated decision-making -- Deconstructing workflows -- Decomposing decisions -- Job redesign -- AI in the C-suite --…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2981278614",
-        "most_related": [
+      },
+      {
+        "id": "W2981278614",
+        "doi": null,
+        "title": "Prediction Machines: The Simple Economics of Artificial Intelligence",
+        "publication_year": 2018,
+        "authors": [
+          "Avi Goldfarb",
+          "Ajay Agrawal",
+          "Joshua S. Gans"
+        ],
+        "authors_count": 3,
+        "journal": null,
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null,
+        "oa_url": null,
+        "cited_by_count": 1734,
+        "primary_topic": "Artificial Intelligence Applications",
+        "topics": [
+          "Artificial Intelligence Applications",
+          "Impact of AI and Big Data on Business and Society",
+          "Ethics and Social Impacts of AI"
+        ],
+        "abstract": "Cheap changes everything -- The magic of prediction -- Why it's called intelligence -- Data is the new oil -- The new division of labor -- Unpacking decisions -- The value of judgment -- Taming complexity -- What machines can learn -- Fully automated decision-making -- Deconstructing workflows -- Decomposing decisions -- Job redesign -- AI in the C-suite --…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W7116697305",
+            "id": "W7116697305",
             "doi": "https://doi.org/10.13140/rg.2.2.29419.40485",
             "title": "AI-Driven Prediction",
             "publication_year": 2025,
@@ -467,32 +574,14 @@
             "cited_by_count": 0,
             "primary_topic": "Artificial Intelligence Applications",
             "topics": [
-              {
-                "id": "T13904",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Artificial Intelligence Applications"
-              },
-              {
-                "id": "T11918",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "Management Science and Operations Research",
-                "topic": "Forecasting Techniques and Applications"
-              },
-              {
-                "id": "T13373",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Information Systems",
-                "topic": "Data Mining and Machine Learning Applications"
-              }
+              "Artificial Intelligence Applications",
+              "Forecasting Techniques and Applications",
+              "Data Mining and Machine Learning Applications"
             ],
             "abstract": null
           },
           {
-            "id": "https://openalex.org/W2412052207",
+            "id": "W2412052207",
             "doi": null,
             "title": "Prediction Trees: At the Cross-road of Statistics and Artificial Intelligence",
             "publication_year": 2007,
@@ -509,123 +598,42 @@
             "cited_by_count": 0,
             "primary_topic": "Data Mining Algorithms and Applications",
             "topics": [
-              {
-                "id": "T10538",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Information Systems",
-                "topic": "Data Mining Algorithms and Applications"
-              },
-              {
-                "id": "T13373",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Information Systems",
-                "topic": "Data Mining and Machine Learning Applications"
-              },
-              {
-                "id": "T13141",
-                "domain": "Physical Sciences",
-                "field": "Mathematics",
-                "subfield": "Statistics and Probability",
-                "topic": "Statistical Methods and Applications"
-              }
-            ],
-            "abstract": null
-          },
-          {
-            "id": "https://openalex.org/W149636725",
-            "doi": null,
-            "title": "Machinery of the mind : inside the new science of artificial intelligence",
-            "publication_year": 1987,
-            "authors": [
-              "George Johnson"
-            ],
-            "authors_count": 1,
-            "journal": null,
-            "volume": null,
-            "issue": null,
-            "first_page": null,
-            "last_page": null,
-            "oa_url": null,
-            "cited_by_count": 14,
-            "primary_topic": "Artificial Intelligence Applications",
-            "topics": [
-              {
-                "id": "T13904",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Artificial Intelligence Applications"
-              },
-              {
-                "id": "T13308",
-                "domain": "Social Sciences",
-                "field": "Arts and Humanities",
-                "subfield": "History and Philosophy of Science",
-                "topic": "Cybernetics and Technology in Society"
-              },
-              {
-                "id": "T14381",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Psychiatry, Mental Health, Neuroscience"
-              }
+              "Data Mining Algorithms and Applications",
+              "Data Mining and Machine Learning Applications",
+              "Statistical Methods and Applications"
             ],
             "abstract": null
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W2154478757",
-      "doi": "https://doi.org/10.1111/jems.12093",
-      "title": "Crowdfunding: Geography, Social Networks, and the Timing of Investment Decisions",
-      "publication_year": 2015,
-      "authors": [
-        "Ajay K. Agrawal",
-        "Christian Catalini",
-        "Avi Goldfarb"
-      ],
-      "authors_count": 3,
-      "journal": "Journal of Economics & Management Strategy",
-      "volume": "24",
-      "issue": "2",
-      "first_page": "253",
-      "last_page": "274",
-      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jems.12093",
-      "cited_by_count": 1299,
-      "primary_topic": "FinTech, Crowdfunding, Digital Finance",
-      "topics": [
-        {
-          "id": "T11995",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management Information Systems",
-          "topic": "FinTech, Crowdfunding, Digital Finance"
-        },
-        {
-          "id": "T11437",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Strategy and Management",
-          "topic": "Digital Platforms and Economics"
-        },
-        {
-          "id": "T11704",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Science Applications",
-          "topic": "Mobile Crowdsensing and Crowdsourcing"
-        }
-      ],
-      "abstract": "We examine a crowdfunding platform that connects artists with funders. Although the Internet reduces many distance‐related frictions, local and distant funders exhibit different funding patterns. Local funders appear less responsive to information about the cumulative funds raised by an artist. However, this distance effect appears to proxy for a social effect: it is largely explained by funders who likely have…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2154478757",
-        "most_related": [
+      },
+      {
+        "id": "W2154478757",
+        "doi": "https://doi.org/10.1111/jems.12093",
+        "title": "Crowdfunding: Geography, Social Networks, and the Timing of Investment Decisions",
+        "publication_year": 2015,
+        "authors": [
+          "Ajay K. Agrawal",
+          "Christian Catalini",
+          "Avi Goldfarb"
+        ],
+        "authors_count": 3,
+        "journal": "Journal of Economics & Management Strategy",
+        "volume": "24",
+        "issue": "2",
+        "first_page": "253",
+        "last_page": "274",
+        "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jems.12093",
+        "cited_by_count": 1305,
+        "primary_topic": "FinTech, Crowdfunding, Digital Finance",
+        "topics": [
+          "FinTech, Crowdfunding, Digital Finance",
+          "Digital Platforms and Economics",
+          "Mobile Crowdsensing and Crowdsourcing"
+        ],
+        "abstract": "We examine a crowdfunding platform that connects artists with funders. Although the Internet reduces many distance‐related frictions, local and distant funders exhibit different funding patterns. Local funders appear less responsive to information about the cumulative funds raised by an artist. However, this distance effect appears to proxy for a social effect: it is largely explained by funders who likely have…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W2140196078",
+            "id": "W2140196078",
             "doi": null,
             "title": "Offline relationships, distance, and the Internet: the geography of crowdfunding",
             "publication_year": 2012,
@@ -644,32 +652,14 @@
             "cited_by_count": 11,
             "primary_topic": "FinTech, Crowdfunding, Digital Finance",
             "topics": [
-              {
-                "id": "T11995",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Management Information Systems",
-                "topic": "FinTech, Crowdfunding, Digital Finance"
-              },
-              {
-                "id": "T11903",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Finance",
-                "topic": "Private Equity and Venture Capital"
-              },
-              {
-                "id": "T11410",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Urban Studies",
-                "topic": "Cultural Industries and Urban Development"
-              }
+              "FinTech, Crowdfunding, Digital Finance",
+              "Private Equity and Venture Capital",
+              "Cultural Industries and Urban Development"
             ],
             "abstract": "The internet facilitates instant and inexpensive communication across large distances. Perhaps the most striking feature of online 'crowdfunding' is the broad geographic dispersion of investors in small, early-stage projects. This contrasts with existing theories that predict entrepreneurs and investors will be co-located due to distance-sensitive costs. The authors examine a crowdfunding setting that connects artist-entrepreneurs with investors over the internet…"
           },
           {
-            "id": "https://openalex.org/W2182781854",
+            "id": "W2182781854",
             "doi": null,
             "title": "Friends, Family, and the Flat World: The Geography of Crowdfunding",
             "publication_year": 2011,
@@ -688,32 +678,14 @@
             "cited_by_count": 41,
             "primary_topic": "FinTech, Crowdfunding, Digital Finance",
             "topics": [
-              {
-                "id": "T11995",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Management Information Systems",
-                "topic": "FinTech, Crowdfunding, Digital Finance"
-              },
-              {
-                "id": "T11903",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Finance",
-                "topic": "Private Equity and Venture Capital"
-              },
-              {
-                "id": "T11410",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Urban Studies",
-                "topic": "Cultural Industries and Urban Development"
-              }
+              "FinTech, Crowdfunding, Digital Finance",
+              "Private Equity and Venture Capital",
+              "Cultural Industries and Urban Development"
             ],
             "abstract": "The internet facilitates instant and inexpensive communication across large distances. Perhaps the most striking feature of online “crowdfunding ” is the broad geographic dispersion of investors in small, early-stage projects. This contrasts with existing theories that predict entrepreneurs and investors will be co-located due to distance-sensitive costs. We examine a crowdfunding setting that connects artist-entrepreneurs with investors over the internet…"
           },
           {
-            "id": "https://openalex.org/W2133263811",
+            "id": "W2133263811",
             "doi": "https://doi.org/10.3386/w16820",
             "title": "The Geography of Crowdfunding",
             "publication_year": 2011,
@@ -729,717 +701,56 @@
             "first_page": null,
             "last_page": null,
             "oa_url": "https://doi.org/10.3386/w16820",
-            "cited_by_count": 941,
+            "cited_by_count": 953,
             "primary_topic": "FinTech, Crowdfunding, Digital Finance",
             "topics": [
-              {
-                "id": "T11995",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Management Information Systems",
-                "topic": "FinTech, Crowdfunding, Digital Finance"
-              },
-              {
-                "id": "T11903",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Finance",
-                "topic": "Private Equity and Venture Capital"
-              },
-              {
-                "id": "T11410",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Urban Studies",
-                "topic": "Cultural Industries and Urban Development"
-              }
+              "FinTech, Crowdfunding, Digital Finance",
+              "Private Equity and Venture Capital",
+              "Cultural Industries and Urban Development"
             ],
             "abstract": "Perhaps the most striking feature of \"crowdfunding\" is the broad geographic dispersion of investors in small, early-stage projects. This contrasts with existing theories that predict entrepreneurs and investors will be co-located due to distance-sensitive costs. We examine a crowdfunding setting that connects artist-entrepreneurs with investors over the internet for financing musical projects. The average distance between artists and investors is…"
           }
         ]
       }
-    },
-    {
-      "id": "https://openalex.org/W2101743006",
-      "doi": "https://doi.org/10.1086/674021",
-      "title": "Some Simple Economics of Crowdfunding",
-      "publication_year": 2014,
-      "authors": [
-        "Ajay K. Agrawal",
-        "Christian Catalini",
-        "Avi Goldfarb"
-      ],
-      "authors_count": 3,
-      "journal": "Innovation Policy and the Economy",
-      "volume": "14",
-      "issue": null,
-      "first_page": "63",
-      "last_page": "97",
-      "oa_url": "https://utoronto.scholaris.ca/bitstreams/a056271f-2671-472a-93dd-6671a710ece0/download",
-      "cited_by_count": 1148,
-      "primary_topic": "FinTech, Crowdfunding, Digital Finance",
-      "topics": [
-        {
-          "id": "T11995",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management Information Systems",
-          "topic": "FinTech, Crowdfunding, Digital Finance"
-        },
-        {
-          "id": "T11903",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Private Equity and Venture Capital"
-        },
-        {
-          "id": "T14464",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Community Development and Social Impact"
-        }
-      ],
-      "abstract": "It is not surprising that the financing of early-stage creative projects and ventures is typically geographically localized since these types of funding decisions are usually predicated on personal relationships and due diligence requiring face-to-face interactions in response to high levels of risk, uncertainty, and information asymmetry. So, to economists, the recent rise of crowdfunding—raising capital from many people through an…"
-    },
-    {
-      "id": "https://openalex.org/W2088640816",
-      "doi": "https://doi.org/10.1287/mksc.1100.0583",
-      "title": "Online Display Advertising: Targeting and Obtrusiveness",
-      "publication_year": 2011,
-      "authors": [
-        "Avi Goldfarb",
-        "Catherine E. Tucker"
-      ],
-      "authors_count": 2,
-      "journal": "Marketing Science",
-      "volume": "30",
-      "issue": "3",
-      "first_page": "389",
-      "last_page": "404",
-      "oa_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1600288",
-      "cited_by_count": 1042,
-      "primary_topic": "Digital Marketing and Social Media",
-      "topics": [
-        {
-          "id": "T10609",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Marketing",
-          "topic": "Digital Marketing and Social Media"
-        },
-        {
-          "id": "T11161",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Marketing",
-          "topic": "Consumer Market Behavior and Pricing"
-        },
-        {
-          "id": "T13355",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Marketing",
-          "topic": "Marketing and Advertising Strategies"
-        }
-      ],
-      "abstract": "We use data from a large-scale field experiment to explore what influences the effectiveness of online advertising. We find that matching an ad to website content and increasing an ad's obtrusiveness independently increase purchase intent. However, in combination, these two strategies are ineffective. Ads that match both website content and are obtrusive do worse at increasing purchase intent than ads…"
-    },
-    {
-      "id": "https://openalex.org/W3170494682",
-      "doi": "https://doi.org/10.7208/chicago/9780226613475.001.0001",
-      "title": "The Economics of Artificial Intelligence: An Agenda",
-      "publication_year": 2018,
-      "authors": [
-        "Ajay K. Agrawal",
-        "Joshua Gans",
-        "Avi Goldfarb"
-      ],
-      "authors_count": 3,
-      "journal": "University of Chicago Press eBooks",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://www.nber.org/chapters/c14005.pdf",
-      "cited_by_count": 1012,
-      "primary_topic": "Labor market dynamics and wage inequality",
-      "topics": [
-        {
-          "id": "T10208",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Labor market dynamics and wage inequality"
-        },
-        {
-          "id": "T14260",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Impact of AI and Big Data on Business and Society"
-        },
-        {
-          "id": "T10393",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Economic Growth and Productivity"
-        }
-      ],
-      "abstract": "Artifi cial intelligence (AI) technologies have advanced rapidly over the last several years. As the technology continues to improve, it may have a substantial impact on the economy with respect to productivity, growth, inequality, market power, innovation, and employment. In 2016, the White House put out several reports emphasizing this potential impact. Despite its importance, there is little economics research…"
-    },
-    {
-      "id": "https://openalex.org/W2920166258",
-      "doi": "https://doi.org/10.1257/jep.33.2.31",
-      "title": "Artificial Intelligence: The Ambiguous Labor Market Impact of Automating Prediction",
-      "publication_year": 2019,
-      "authors": [
-        "Ajay Agrawal",
-        "Joshua S. Gans",
-        "Avi Goldfarb"
-      ],
-      "authors_count": 3,
-      "journal": "The Journal of Economic Perspectives",
-      "volume": "33",
-      "issue": "2",
-      "first_page": "31",
-      "last_page": "50",
-      "oa_url": "https://doi.org/10.1257/jep.33.2.31",
-      "cited_by_count": 985,
-      "primary_topic": "Labor market dynamics and wage inequality",
-      "topics": [
-        {
-          "id": "T10208",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Labor market dynamics and wage inequality"
-        },
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T14260",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Impact of AI and Big Data on Business and Society"
-        }
-      ],
-      "abstract": "Recent advances in artificial intelligence are primarily driven by machine learning, a prediction technology. Prediction is useful because it is an input into decision-making. In order to appreciate the impact of artificial intelligence on jobs, it is important to understand the relative roles of prediction and decision tasks. We describe and provide examples of how artificial intelligence will affect labor,…"
-    },
-    {
-      "id": "https://openalex.org/W2133263811",
-      "doi": "https://doi.org/10.3386/w16820",
-      "title": "The Geography of Crowdfunding",
-      "publication_year": 2011,
-      "authors": [
-        "Ajay K. Agrawal",
-        "Christian Catalini",
-        "Avi Goldfarb"
-      ],
-      "authors_count": 3,
-      "journal": "National Bureau of Economic Research",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://doi.org/10.3386/w16820",
-      "cited_by_count": 941,
-      "primary_topic": "FinTech, Crowdfunding, Digital Finance",
-      "topics": [
-        {
-          "id": "T11995",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management Information Systems",
-          "topic": "FinTech, Crowdfunding, Digital Finance"
-        },
-        {
-          "id": "T11903",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Private Equity and Venture Capital"
-        },
-        {
-          "id": "T11410",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Urban Studies",
-          "topic": "Cultural Industries and Urban Development"
-        }
-      ],
-      "abstract": "Perhaps the most striking feature of \"crowdfunding\" is the broad geographic dispersion of investors in small, early-stage projects. This contrasts with existing theories that predict entrepreneurs and investors will be co-located due to distance-sensitive costs. We examine a crowdfunding setting that connects artist-entrepreneurs with investors over the internet for financing musical projects. The average distance between artists and investors is…"
-    },
-    {
-      "id": "https://openalex.org/W2610239316",
-      "doi": "https://doi.org/10.1287/mnsc.1100.1246",
-      "title": "Privacy Regulation and Online Advertising",
-      "publication_year": 2010,
-      "authors": [
-        "Avi Goldfarb",
-        "Catherine E. Tucker"
-      ],
-      "authors_count": 2,
-      "journal": "Management Science",
-      "volume": "57",
-      "issue": "1",
-      "first_page": "57",
-      "last_page": "71",
-      "oa_url": "https://utoronto.scholaris.ca/bitstreams/f97d68ff-1293-43df-b344-33a4235337ec/download",
-      "cited_by_count": 907,
-      "primary_topic": "Privacy, Security, and Data Protection",
-      "topics": [
-        {
-          "id": "T11045",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Privacy, Security, and Data Protection"
-        },
-        {
-          "id": "T11161",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Marketing",
-          "topic": "Consumer Market Behavior and Pricing"
-        },
-        {
-          "id": "T10609",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Marketing",
-          "topic": "Digital Marketing and Social Media"
-        }
-      ],
-      "abstract": "Advertisers use online customer data to target their marketing appeals. This has heightened consumers' privacy concerns, leading governments to pass laws designed to protect consumer privacy by restricting the use of data and by restricting online tracking techniques used by websites. We use the responses of 3.3 million survey takers who had been randomly exposed to 9,596 online display (banner)…"
-    },
-    {
-      "id": "https://openalex.org/W3124922652",
-      "doi": "https://doi.org/10.1287/mnsc.1080.0932",
-      "title": "Competition Between Local and Electronic Markets: How the Benefit of Buying Online Depends on Where You Live",
-      "publication_year": 2008,
-      "authors": [
-        "Chris Forman",
-        "Anindya Ghose",
-        "Avi Goldfarb"
-      ],
-      "authors_count": 3,
-      "journal": "Management Science",
-      "volume": "55",
-      "issue": "1",
-      "first_page": "47",
-      "last_page": "57",
-      "oa_url": "https://archive.nyu.edu/bitstream/2451/27746/2/CPP-02-07.pdf",
-      "cited_by_count": 636,
-      "primary_topic": "Consumer Market Behavior and Pricing",
-      "topics": [
-        {
-          "id": "T11161",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Marketing",
-          "topic": "Consumer Market Behavior and Pricing"
-        },
-        {
-          "id": "T10328",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Supply Chain and Inventory Management"
-        },
-        {
-          "id": "T11536",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Marketing",
-          "topic": "Consumer Retail Behavior Studies"
-        }
-      ],
-      "abstract": "Our paper shows that the parameters in existing theoretical models of channel substitution such as offline transportation cost, online disutility cost, and the prices of online and offline retailers interact to determine consumer choice of channels. In this way, our results provide empirical support for many such models. In particular, we empirically examine the trade-off between the benefits of buying…"
-    },
-    {
-      "id": "https://openalex.org/W2132534623",
-      "doi": "https://doi.org/10.1287/isre.1120.0453",
-      "title": "How Is the Mobile Internet Different? Search Costs and Local Activities",
-      "publication_year": 2012,
-      "authors": [
-        "Anindya Ghose",
-        "Avi Goldfarb",
-        "Sang Pil Han"
-      ],
-      "authors_count": 3,
-      "journal": "Information Systems Research",
-      "volume": "24",
-      "issue": "3",
-      "first_page": "613",
-      "last_page": "631",
-      "oa_url": "https://doi.org/10.2139/ssrn.1732759",
-      "cited_by_count": 623,
-      "primary_topic": "Information Retrieval and Search Behavior",
-      "topics": [
-        {
-          "id": "T10286",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Information Systems",
-          "topic": "Information Retrieval and Search Behavior"
-        },
-        {
-          "id": "T10609",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Marketing",
-          "topic": "Digital Marketing and Social Media"
-        },
-        {
-          "id": "T11161",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Marketing",
-          "topic": "Consumer Market Behavior and Pricing"
-        }
-      ],
-      "abstract": "We explore how Internet browsing behavior varies between mobile phones and personal computers. Smaller screen sizes on mobile phones increase the cost to the user of browsing for information. In addition, a wider range of offline locations for mobile Internet usage suggests that local activities are particularly important. Using data on user behavior at a (Twitter-like) microblogging service, we exploit…"
-    },
-    {
-      "id": "https://openalex.org/W2094111477",
-      "doi": "https://doi.org/10.1257/aer.102.1.556",
-      "title": "The Internet and Local Wages: A Puzzle",
-      "publication_year": 2012,
-      "authors": [
-        "Chris Forman",
-        "Avi Goldfarb",
-        "Shane M. Greenstein"
-      ],
-      "authors_count": 3,
-      "journal": "American Economic Review",
-      "volume": "102",
-      "issue": "1",
-      "first_page": "556",
-      "last_page": "575",
-      "oa_url": null,
-      "cited_by_count": 553,
-      "primary_topic": "Labor market dynamics and wage inequality",
-      "topics": [
-        {
-          "id": "T10208",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Labor market dynamics and wage inequality"
-        },
-        {
-          "id": "T11499",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "ICT Impact and Policies"
-        },
-        {
-          "id": "T11014",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Agglomeration and Urban Systems"
-        }
-      ],
-      "abstract": "How did the diffusion of the internet affect regional wage inequality? We examine the relationship between business investment in advanced internet technology and local variation in US wage growth between 1995 and 2000. We identify a puzzle. The internet is widespread, but the economic payoffs are not. Advanced internet technology is only associated with substantial wage growth in the 6…"
-    },
-    {
-      "id": "https://openalex.org/W3122351843",
-      "doi": "https://doi.org/10.1016/j.infoecopol.2007.05.001",
-      "title": "Internet adoption and usage patterns are different: Implications for the digital divide",
-      "publication_year": 2007,
-      "authors": [
-        "Avi Goldfarb",
-        "Jeffrey T. Prince"
-      ],
-      "authors_count": 2,
-      "journal": "Information Economics and Policy",
-      "volume": "20",
-      "issue": "1",
-      "first_page": "2",
-      "last_page": "15",
-      "oa_url": "https://utoronto.scholaris.ca/bitstreams/712cfd56-7543-4ad1-9fcd-0de75f058d6d/download",
-      "cited_by_count": 547,
-      "primary_topic": "ICT Impact and Policies",
-      "topics": [
-        {
-          "id": "T11499",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "ICT Impact and Policies"
-        },
-        {
-          "id": "T13066",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "General Social Sciences",
-          "topic": "Information Society and Technology Trends"
-        },
-        {
-          "id": "T10068",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Information Systems and Management",
-          "topic": "Technology Adoption and User Behaviour"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W2947151330",
-      "doi": "https://doi.org/10.2196/13659",
-      "title": "Artificial Intelligence and the Implementation Challenge",
-      "publication_year": 2019,
-      "authors": [
-        "James Shaw",
-        "Frank Rudzicz",
-        "Trevor Jamieson",
-        "Avi Goldfarb"
-      ],
-      "authors_count": 4,
-      "journal": "Journal of Medical Internet Research",
-      "volume": "21",
-      "issue": "7",
-      "first_page": "e13659",
-      "last_page": "e13659",
-      "oa_url": "https://doi.org/10.2196/13659",
-      "cited_by_count": 523,
-      "primary_topic": "Artificial Intelligence in Healthcare and Education",
-      "topics": [
-        {
-          "id": "T11636",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Health Informatics",
-          "topic": "Artificial Intelligence in Healthcare and Education"
-        },
-        {
-          "id": "T11396",
-          "domain": "Health Sciences",
-          "field": "Health Professions",
-          "subfield": "Health Information Management",
-          "topic": "Artificial Intelligence in Healthcare"
-        },
-        {
-          "id": "T10350",
-          "domain": "Health Sciences",
-          "field": "Health Professions",
-          "subfield": "Health Information Management",
-          "topic": "Electronic Health Records Systems"
-        }
-      ],
-      "abstract": "BACKGROUND: Applications of artificial intelligence (AI) in health care have garnered much attention in recent years, but the implementation issues posed by AI have not been substantially addressed. OBJECTIVE: In this paper, we have focused on machine learning (ML) as a form of AI and have provided a framework for thinking about use cases of ML in health care. We…"
-    },
-    {
-      "id": "https://openalex.org/W2804691590",
-      "doi": "https://doi.org/10.1016/j.infoecopol.2019.05.001",
-      "title": "Exploring the impact of artificial Intelligence: Prediction versus judgment",
-      "publication_year": 2019,
-      "authors": [
-        "Ajay Agrawal",
-        "Joshua S. Gans",
-        "Avi Goldfarb"
-      ],
-      "authors_count": 3,
-      "journal": "Information Economics and Policy",
-      "volume": "47",
-      "issue": null,
-      "first_page": "1",
-      "last_page": "6",
-      "oa_url": "https://utoronto.scholaris.ca/bitstreams/ac1dad77-3301-4fa7-9305-098cec02d708/download",
-      "cited_by_count": 484,
-      "primary_topic": "Impact of AI and Big Data on Business and Society",
-      "topics": [
-        {
-          "id": "T14260",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Impact of AI and Big Data on Business and Society"
-        },
-        {
-          "id": "T10208",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Labor market dynamics and wage inequality"
-        },
-        {
-          "id": "T13904",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Artificial Intelligence Applications"
-        }
-      ],
-      "abstract": null
-    }
-  ],
-  "openalex_topics": [
-    {
-      "id": "T11161",
-      "domain": "Social Sciences",
-      "field": "Business, Management and Accounting",
-      "subfield": "Marketing",
-      "topic": "Consumer Market Behavior and Pricing"
-    },
-    {
-      "id": "T10208",
-      "domain": "Social Sciences",
-      "field": "Economics, Econometrics and Finance",
-      "subfield": "Economics and Econometrics",
-      "topic": "Labor market dynamics and wage inequality"
-    },
-    {
-      "id": "T11437",
-      "domain": "Social Sciences",
-      "field": "Business, Management and Accounting",
-      "subfield": "Strategy and Management",
-      "topic": "Digital Platforms and Economics"
-    },
-    {
-      "id": "T11499",
-      "domain": "Social Sciences",
-      "field": "Economics, Econometrics and Finance",
-      "subfield": "Economics and Econometrics",
-      "topic": "ICT Impact and Policies"
-    },
-    {
-      "id": "T11014",
-      "domain": "Social Sciences",
-      "field": "Economics, Econometrics and Finance",
-      "subfield": "Economics and Econometrics",
-      "topic": "Agglomeration and Urban Systems"
-    }
-  ],
-  "tags": [
+    ]
+  },
+  "research_interests": [
     "Consumer Market Behavior and Pricing",
-    "Labor market dynamics and wage inequality",
     "Digital Platforms and Economics",
     "ICT Impact and Policies",
-    "Agglomeration and Urban Systems"
+    "Agglomeration and Urban Systems",
+    "Labor market dynamics and wage inequality"
   ],
-  "related_ttw_events": [
+  "ttw": [
     {
-      "url": "https://luma.com/MaRSTTW-HypeVSReality",
-      "slug": "MaRSTTW-HypeVSReality",
-      "title": "Hype versus reality: Valuation in the age of AI",
-      "description": "The investment decisions VCs make today are influencing the technologies of tomorrow. But how are investors assessing early-stage AI companies and their solutions? Hear from several seasoned AI investors as they share their decision-making strategies and how AI is changing the concept of risk in the venture capital space.\n\nAgenda\n9:00 a.m. - Registration\n9:15 a.m. - Opening remarks\n9:20 a.m. - Panel discussion\n10:00 a.m. - Networking\n\nSpeakers:\nBrandon Zhao, Partner, Two Small Fish Ventures\nParinaz Sobhani, Head of AI, Sagard Holdings\nRobbie Marks, Director of Investments, MaRS IAF\nJeanne Lam, SVP Growth & Global Marketing, Propel Holdings (moderator)\n\nAttend MaRS Mornings during Toronto Tech Week for networking and insights from tech and innovation leaders. Whether you are scaling a startup, managing a fund or seeking new opportunities this is your \"daily stand-up\" with the innovation community.\nAttendees include:\nFounders\nInvestors\nPolicy-makers\nCorporate partners\nTech media\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T11285",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Developmental and Educational Psychology",
-          "topic": "Hearing Impairment and Communication"
-        },
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        }
-      ]
+      "url": "https://luma.com/7wuig10w",
+      "slug": "7wuig10w",
+      "title": "Shopify Tech Talks",
+      "description": "Making the Impossible Possible: How Shopify goes beyond step change to redefine commerce intelligence\nStep inside Shopify for a day made for engineers, by engineers!\nJoin us for an afternoon of technical sessions on the new problems we're tackling from Toronto that impact merchants worldwide — the kind of work that only happens when you're building at the frontier of commerce and AI.\nOn the agenda:\nUniversal Commerce Protocol and Agentic Commerce — Designing the open protocol powering this new world\nSimGym — Simulating human behavior with Shopify's AI Shoppers\nDev Tooling for the Agentic Age — Rebuilding Shopify's infrastructure around a monorepo\nWe're not done.\nClose out the afternoon with Shopify Head of Engineering Farhan Thawar in conversation with Christian Weedbrook, Founder & CEO of Xanadu  — on building things that don't exist yet, the intersection of quantum computing and AI, and what's next.\nCap it off with a reception from 5 to 6:30pm — drinks, lite bites, and good conversation with the most vibrant devs in the Toronto tech community.\nPlease note: Registration is subject to review — approved attendees will receive a confirmation and ticket via email. Last year's event had a wait list of over 500, so if your plans change, please release your ticket via lu.ma so that we may accommodate additional guests from the community.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
       "url": "https://luma.com/jyzp2z96",
       "slug": "jyzp2z96",
       "title": "The Agentic Boardroom: Canada's AI Leadership Conversation",
-      "description": "Most AI events are about tools.\nThis one is about leadership.\nThe question is no longer whether your team uses AI. They already do. The leadership question is whether your company has a clear operating model for AI: what it can access, where it can take action, who approves the work, and who owns the outcomes.\nThe Agentic Boardroom brings a curated group of CEOs, founders, operators, investors, and AI leaders together during Toronto Tech Week for one focused evening at Harbour Sixty.\nWe will open with a keynote from Aaqib Azeem, Global AI and ML Partner Lead at Google, on where enterprise AI is heading. From there, the conversation moves into practical leadership questions: adoption, governance, workflow ownership, risk, and the operating muscle required to turn AI from scattered experimentation into real company leverage.\nThen the room goes to work.\nGuests will be invited into the conversation through live Q&A, practitioner discussion, and facilitated boardroom roundtables.\nThis is a private working room for leaders being asked to shape:\n- Where AI can safely take action inside a real company\n- What should still require human judgment\n- Who owns AI when it moves from experiment to operating system\n- What a Chief Agent Officer, or equivalent AI owner, needs to control\n- What Canadian AI leadership should look like as agentic systems enter the business mainstream\nThe evening is designed to give guests a clearer map of the agentic shift, a sharper view of where their organization sits, and a seat inside a founding conversation that should continue beyond the room.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T12328",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Dermatology",
-          "topic": "Autoimmune and Inflammatory Disorders"
-        }
-      ]
+      "description": "Most AI events are about tools.\nThis one is about leadership.\nThe question is no longer whether your team uses AI. They already do. The leadership question is whether your company has a clear operating model for AI: what it can access, where it can take action, who approves the work, and who owns the outcomes.\nThe Agentic Boardroom brings a curated group of CEOs, founders, operators, investors, and AI leaders together during Toronto Tech Week for one focused evening at Harbour Sixty.\nWe will open with a keynote from Aaqib Azeem, Global AI and ML Partner Lead at Google, on where enterprise AI is heading. From there, the conversation moves into practical leadership questions: adoption, governance, workflow ownership, risk, and the operating muscle required to turn AI from scattered experimentation into real company leverage.\nThen the room goes to work.\nGuests will be invited into the conversation through live Q&A, practitioner discussion, and facilitated boardroom roundtables.\nThis is a private working room for leaders being asked to shape:\n- Where AI can safely take action inside a real company\n- What should still require human judgment\n- Who owns AI when it moves from experiment to operating system\n- What a Chief Agent Officer, or equivalent AI owner, needs to control\n- What Canadian AI leadership should look like as agentic systems enter the business mainstream\nThe evening is designed to give guests a clearer map of the agentic shift, a sharper view of where their organization sits, and a seat inside a founding conversation that should continue beyond the room.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
-      "url": "https://luma.com/jm4i8q2f",
-      "slug": "jm4i8q2f",
-      "title": "AI in Retail (AiR) Meetup @ Toronto Tech Week",
-      "description": "The AI in Retail (AiR) Meetup is a curated gathering of retail leaders, AI innovators, founders, and investors exploring how artificial intelligence is reshaping the future of commerce.\nPresented by RETHINK Retail in partnership with the University of Toronto’s Schwartz Reisman Innovation Campus, the event takes place during Toronto Tech Week and connects the global retail industry with one of North America’s fastest growing technology ecosystems.\n\n\n\nThe program brings together leaders from retail, AI, venture, and enterprise technology for an evening of strategic content and high-intent networking designed to accelerate collaboration across the commerce and technology sectors.\nThe AiR Conference & Reception is part of a series of events presented by RETHINK Retail, a global community advancing practical AI adoption across the retail industry. The largest of its kind AI in Retail (AiR) Conference & Reception has been held annually for 5 years now in New York City during the Retail Big Show Event via a direct partnership with the National Retail Federation.\nFEATURED SPEAKERS:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAGENDA:\n4:00 PM – 6:00 PM\nA fast-paced series of panels and keynotes featuring retail operators and technology leaders discussing how AI is being deployed across commerce.\n\n\n\nIndustry Reception\n6:00 PM – 8:00 PM\nA networking reception connecting speakers, attendees, founders, investors, and members of the Toronto commerce & tech ecosystem.\n\n\nIS THIS FOR ME?\nThis event is designed for retail executives, commerce innovators and AI enthusiasts who are actively contributing to the future of retail and commerce.\n\n\nPRESENTED BY:\nRETHINK Retail\nRETHINK Retail is the global community and intelligence platform shaping the future of commerce. We bring together retail leaders, technology innovators, and industry partners through trusted communities, research, events, and media. By connecting decision-makers with emerging ideas, technologies, and each other, RETHINK Retail helps the industry move faster, make smarter decisions, and build the next generation of retail.\nUniversity of Toronto’s Schwartz Reisman Innovation Campus\nThe new Schwartz Reisman Innovation Campus at the University of Toronto is turbocharging the next wave of Canadian innovation, creating unparalleled opportunities for research, partnerships, idea-sharing and brilliant new enterprises.\nIN PARTNERSHIP WITH:\nZeroStone AI\nZeroStone is a Toronto-based AI transformation firm that helps mid-market organizations find where AI creates real value, then builds production-grade systems and hands off the capability to run them independently. Founded by operators and engineers who have built and scaled companies, ZeroStone combines technical depth with a human-centered approach to make transformation last. ZeroStone works with Canadian retailers to transform how they create demand and convert customers, with custom AI built on their brand, data and workflows.\n\n\n\n“Toronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com”",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T10838",
-          "domain": "Life Sciences",
-          "field": "Agricultural and Biological Sciences",
-          "subfield": "Animal Science and Zoology",
-          "topic": "Animal Behavior and Welfare Studies"
-        }
-      ]
+      "url": "https://luma.com/qf57nkqn",
+      "slug": "qf57nkqn",
+      "title": "CVC Leaders Happy Hour",
+      "description": "Join us for an exclusive evening of connection and collaboration at our CVC Leaders Happy Hour — a curated gathering designed for corporate venture capital leaders who are exploring how AI is transforming the way they scout, source, and manage startup relationships.\nThis is more than just networking — it's an opportunity to engage with a group of active CVC professionals who are on the front lines of integrating AI into their investment workflows. Over drinks and conversation, you'll connect with fellow CVC leaders navigating AI adoption, share how your team is using — or planning to use — AI for deal scouting, startup intake, and relationship tracking, discuss the latest AI trends shaping the global CVC landscape, and exchange insights on what's working, what's overhyped, and where the real opportunities lie.  Come ready to share your experiences, learn what's ahead, and build relationships with the CVC leaders who are shaping how corporate innovation gets done.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
     },
     {
-      "url": "https://luma.com/ss-ttw-uoft-2026",
-      "slug": "ss-ttw-uoft-2026",
-      "title": "Desjardins Speaker Series: How to Build a $100B Company, Brick by Brick",
-      "description": "University of Toronto's Desjardins Speaker Series joins Toronto Tech Week's citywide lineup celebrating and connecting builders across Toronto!\nJoin Reynold Xin, co-founder of Databricks, a San Francsico-based data & AI infrastructure startup valued at over $130B and one of the fastest growing tech startups in history. Reynold, a proud U of T alumnus (BASc in Engineering Science), in conversation with award-winning business journalist Amanda Lang, will share his story of a founding team that turned a research project into a business with a global footprint, over 8,000 employees and thousands of enterprise customers.\nTopics covered include:\nOrigin story of the company and advice for young founders\nHow to effectively commercialize research and what has changed since 2013 when Databricks was founded\nTrends, opportunities, and threats in the field of big data and artificial intelligence\nLessons learned from a life spent in Silicon Valley\nWhat Canadian business leaders, innovators, investors, and government need to do to compete\nThis event is open to:\nFounders and entrepreneurs in tech\nCorporate innovation leaders and investors\nTech researchers and practitioners\nStudents and professionals interested in tech innovation\nIndustry partners seeking tech collaboration opportunities\nRegistration is required due to limited capacity. If you can't make it in person, register for the livestream. There is also a viewing party on the U of T St. George campus at the Schwartz Reisman Innovation Campus. Register here.\nThis event is presented by:\n\nCelebrating Toronto Tech Week:\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        }
-      ]
+      "url": "https://luma.com/qj2syu93",
+      "slug": "qj2syu93",
+      "title": "Beyond Automation: How AI Reveals What Customers Really Want",
+      "description": "AI is changing how businesses understand their customers. Yet most companies are still missing valuable signals hidden in everyday interactions. In this online webinar, we will explore how conversations, searches, and customer questions contain insights that businesses often overlook. Attendees will learn how modern AI tools can help capture and analyze these signals to better understand what customers actually want. The session will explain key concepts behind AI-driven business intelligence, how customer conversations can become useful data, and why understanding these signals is becoming essential for growth. This webinar is designed for business owners, operators, and anyone interested in learning how AI is shaping the future of customer insight and decision making.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
-      "url": "https://luma.com/tiequest-2026",
-      "slug": "tiequest-2026",
-      "title": "TiEQuest Summit 2026",
-      "description": "TiEQuest Summit 2026 brings together founders, operators, investors, and builders for a lively morning of big ideas, honest conversations, and fresh momentum around building in Canada for the world.\n\nSet at the U of T Schwartz Reisman Innovation Campus, the summit will spotlight the challenges and opportunities of scaling ambitious companies from Toronto and beyond, with a focus on what it really takes to turn local talent and bold thinking into global impact.\n\nExpect an energizing mix of sharp talks, practical insights, and plenty of room to connect with people who are actively shaping the future of tech and entrepreneurship in Canada.\n\nWhether you are launching your first company, growing something meaningful, or looking for your next spark, this is a great chance to learn, meet interesting people, and leave feeling fired up for what comes next.\n\n\nTechTO is Canada’s largest community of tech builders - connecting 60,000+ founders, operators, and investors through year-round meetups, curated dinners, peer tables, and media storytelling. Interested in learning more? techto.org. For sponsorship inquiries, reach out to partnerships@techto.org.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com\n\nAll tickets are final sale and may not be transferred or refunded. By attending the event, you consent to being photographed and recorded on video, and to receiving communications from us, including our newsletter.",
-      "openalex_topics": [
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        },
-        {
-          "id": "T14306",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Technology Assessment and Management"
-        }
-      ]
+      "url": "https://luma.com/MaRSTTW-ComputeCostsAI",
+      "slug": "MaRSTTW-ComputeCostsAI",
+      "title": "Compute costs: Accounting for AI’s hidden energy bill",
+      "description": "This panel explores how energy prices, data centres and infrastructure constraints are reshaping AI economics and how innovators are tackling AI’s energy issues. We will look at how the industry is responding and what innovations are emerging to address these challenges.\n\nAgenda\n9:00 a.m. - Registration\n9:15 a.m. - Opening remarks\n9:20 a.m. - Panel discussion\n10:00 a.m. - Networking\n\nPanelists (more speakers to be announced):\nJohn D. Malcolm, Chief Technical Product Officer, Multiverse Computing\nHemant Agrawal, Director of Product, TELUS AI Factory\nShannon Bell, Executive Vice President, Chief Digital Officer and Chief Information Officer, OpenText\nMurad Hemmadi, AI Reporter, The Logic (moderator)\n\nAttend MaRS Mornings during Toronto Tech Week for networking and insights from tech and innovation leaders. Whether you are scaling a startup, managing a fund, or seeking new opportunities this is your \"daily stand-up\" with the innovation community.\nAttendees include:\nFounders from pre-seed to IPO.\nInvestors scouting the next signal in the noise.\nPolicy-makers shaping the regulatory landscape.\nCorporate partners seeking innovation.\nTech media telling the stories of the ecosystem.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     }
   ]
 }

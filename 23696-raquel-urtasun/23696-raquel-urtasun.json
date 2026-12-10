@@ -4,6 +4,345 @@
     "value": "Raquel Urtasun is the Founder and CEO of Waabi. She is also a Full Professor in the Department of Computer Science at the University of Toronto and a co-founder of the Vector Institute for AI. From 2017 to 2021 she was the Chief Scientist and Head of R&amp;D at Uber ATG. From 2015-2017 she was a Canada Research Chair in Machine Learning and Computer Vision (from which she resigned to join Uber). Prior to this, she was an Assistant Professor at the Toyota Technological Institute at Chicago (TTIC), an academic computer science institute affiliated with the University of Chicago. She was also a visiting professor at ETH Zurich during the spring semester of 2010. She received her Bachelors degree from Universidad Publica de Navarra in 2000, her Ph.D. degree from the Computer Science department at Ecole Polytechnique Federal de Lausanne (EPFL) in 2006 and did her postdoc at MIT and UC Berkeley. She is a world leading expert in AI for self-driving cars. Her research interests include machine learning, computer vision, robotics, AI and remote sensing. Her lab was selected as an NVIDIA NVAIL lab. She is a recipient of an NSERC EWR Steacie Award, an NVIDIA Pioneers of AI Award, a Ministry of Education and Innovation Early Researcher Award, three Google Faculty Research Awards, an Amazon Faculty Research Award, two NVIDIA Pioneer Research Awards, a Connaught New Researcher Award, a Fallona Family Research Award and two Best Paper Runner up Prize awarded at CVPR in 2013 and 2017 respectively. She was also named Chatelaine 2018 Woman of the year, and 2018 Toronto's top influencers by Adweek magazine.<br /><br />Media availability: TV, Radio, Print/Online",
     "htmlStripped": "Raquel Urtasun is the Founder and CEO of Waabi. She is also a Full Professor in the Department of Computer Science at the University of Toronto and a co-founder of the Vector Institute for AI. From 2017 to 2021 she was the Chief Scientist and Head of R&amp;D at Uber ATG. From 2015-2017 she was a Canada Research Chair in Machine Learning and Computer Vision (from which she resigned to join Uber). Prior to this, she was an Assistant Professor at the Toyota Technological Institute at Chicago (TTIC), an academic computer science institute affiliated with the University of Chicago. She was also a visiting professor at ETH Zurich during the spring semester of 2010. She received her Bachelors degree from Universidad Publica de Navarra in 2000, her Ph.D. degree from the Computer Science department at Ecole Polytechnique Federal de Lausanne (EPFL) in 2006 and did her postdoc at MIT and UC Berkeley. She is a world leading expert in AI for self-driving cars. Her research interests include machine learning, computer vision, robotics, AI and remote sensing. Her lab was selected as an NVIDIA NVAIL lab. She is a recipient of an NSERC EWR Steacie Award, an NVIDIA Pioneers of AI Award, a Ministry of Education and Innovation Early Researcher Award, three Google Faculty Research Awards, an Amazon Faculty Research Award, two NVIDIA Pioneer Research Awards, a Connaught New Researcher Award, a Fallona Family Research Award and two Best Paper Runner up Prize awarded at CVPR in 2013 and 2017 respectively. She was also named Chatelaine 2018 Woman of the year, and 2018 Toronto's top influencers by Adweek magazine.Media availability: TV, Radio, Print/Online"
   },
+  "linkedObjectIds": {
+    "publications": [
+      91124,
+      91316,
+      91317,
+      101471,
+      103119,
+      103120,
+      103124,
+      103189,
+      103223,
+      103227,
+      103472,
+      106010,
+      106055,
+      106063,
+      108173,
+      118678,
+      118679,
+      118682,
+      118691,
+      118692,
+      118702,
+      118705,
+      118708,
+      118711,
+      118712,
+      118713,
+      118716,
+      137394,
+      137398,
+      137403,
+      137404,
+      140893,
+      152229,
+      153384,
+      186209,
+      186211,
+      186212,
+      186900,
+      199799,
+      199862,
+      199877,
+      202411,
+      202421,
+      202422,
+      207595,
+      226354,
+      226356,
+      215669,
+      235738,
+      235739,
+      235740,
+      235741,
+      235742,
+      235743,
+      235744,
+      235745,
+      235746,
+      235747,
+      235748,
+      235749,
+      235750,
+      235752,
+      235753,
+      235754,
+      235755,
+      235756,
+      235757,
+      235758,
+      235759,
+      235760,
+      235761,
+      235762,
+      235763,
+      235764,
+      235765,
+      235766,
+      235767,
+      235768,
+      235769,
+      235770,
+      235771,
+      235772,
+      235773,
+      235774,
+      235775,
+      235776,
+      235777,
+      235778,
+      235779,
+      235780,
+      235781,
+      235782,
+      235783,
+      235784,
+      235785,
+      235786,
+      235787,
+      235788,
+      235789,
+      235790,
+      235791,
+      235792,
+      235793,
+      235794,
+      235795,
+      235796,
+      235797,
+      235798,
+      235799,
+      235800,
+      235801,
+      235802,
+      235803,
+      235804,
+      235805,
+      235806,
+      235807,
+      235808,
+      235809,
+      235810,
+      235811,
+      235812,
+      235813,
+      235814,
+      235815,
+      235816,
+      235817,
+      235818,
+      235819,
+      304998,
+      304997,
+      305000,
+      305001,
+      305002,
+      360018,
+      422812,
+      422813,
+      422814,
+      460162,
+      460163,
+      460164,
+      502287,
+      512039,
+      512040,
+      512041,
+      512037,
+      512038,
+      512042,
+      512043,
+      512044,
+      512045,
+      512046,
+      512047,
+      512048,
+      512049,
+      512055,
+      512056,
+      512057,
+      512058,
+      512059,
+      512060,
+      512061,
+      512062,
+      512050,
+      512051,
+      512052,
+      512053,
+      512054,
+      512070,
+      512071,
+      512072,
+      512085,
+      512086,
+      512087,
+      512088,
+      512089,
+      512090,
+      512091,
+      512073,
+      520979,
+      512074,
+      512075,
+      512063,
+      512064,
+      512065,
+      512066,
+      512067,
+      512068,
+      512069,
+      512083,
+      512084,
+      512076,
+      512077,
+      512078,
+      512079,
+      512080,
+      512081,
+      512082,
+      522589,
+      522590,
+      530818,
+      530819,
+      522588,
+      572063,
+      572064,
+      572065,
+      572066,
+      572067,
+      572068,
+      572069,
+      572070,
+      572071,
+      572072,
+      572073,
+      576550,
+      577582,
+      579221,
+      579222,
+      579223,
+      594391,
+      595147,
+      599335,
+      599336,
+      607227,
+      744831,
+      744832,
+      744833,
+      744836,
+      744837,
+      744838,
+      744839,
+      744840,
+      744841,
+      744842,
+      744843,
+      744844,
+      744845,
+      768495,
+      788219,
+      801129,
+      801558,
+      926780,
+      951587,
+      951588,
+      951589,
+      955472,
+      956828,
+      974899,
+      975499,
+      975500,
+      982360,
+      992225,
+      992226,
+      992227,
+      992228,
+      992229,
+      992573,
+      992916,
+      992917,
+      992918,
+      992919,
+      1003257,
+      1006919,
+      1026619,
+      1026620,
+      1026621,
+      1026622,
+      1026623,
+      1046506,
+      1048010,
+      1048011,
+      1057401,
+      1057402,
+      1057791,
+      1057959,
+      1058825,
+      1087831,
+      1132719,
+      1133632,
+      1133633,
+      1348548,
+      1352303,
+      1353585,
+      1360305,
+      1574540,
+      2095886,
+      2095887,
+      2095888,
+      2123413,
+      2123414,
+      2128802,
+      2128803,
+      2139094,
+      2264889,
+      2351593,
+      2372530,
+      2375021,
+      2378442,
+      2378443,
+      2385168
+    ],
+    "grants": [
+      691847,
+      692022,
+      692836,
+      692881,
+      693061,
+      693219,
+      693220,
+      695983,
+      695984,
+      696970,
+      697141,
+      697483,
+      697484,
+      697485,
+      701319,
+      701477,
+      701478,
+      701479,
+      701480,
+      701481,
+      702175,
+      702176,
+      702177,
+      702206,
+      707081,
+      712949
+    ],
+    "professionalActivities": [
+      564969,
+      789065,
+      1335771,
+      1335878,
+      2353185
+    ]
+  },
   "customFilterThree": [
     "Media enquiries"
   ],
@@ -235,57 +574,47 @@
   ],
   "showAISummarisationButton": true,
   "hasCollaborationData": true,
-  "openalex_author_id": "A5010469348",
-  "publications": [
-    {
-      "id": "https://openalex.org/W2115579991",
-      "doi": "https://doi.org/10.1177/0278364913491297",
-      "title": "Vision meets robotics: The KITTI dataset",
-      "publication_year": 2013,
-      "authors": [
-        "Andreas Geiger",
-        "Philip Lenz",
-        "Christoph Stiller",
-        "Raquel Urtasun"
-      ],
-      "authors_count": 4,
-      "journal": "The International Journal of Robotics Research",
-      "volume": "32",
-      "issue": "11",
-      "first_page": "1231",
-      "last_page": "1237",
-      "oa_url": null,
-      "cited_by_count": 12293,
-      "primary_topic": "Autonomous Vehicle Technology and Safety",
-      "topics": [
-        {
-          "id": "T11099",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Automotive Engineering",
-          "topic": "Autonomous Vehicle Technology and Safety"
-        },
-        {
-          "id": "T10531",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Advanced Vision and Imaging"
-        },
-        {
-          "id": "T10191",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Robotics and Sensor-Based Localization"
-        }
-      ],
-      "abstract": "We present a novel dataset captured from a VW station wagon for use in mobile robotics and autonomous driving research. In total, we recorded 6 hours of traffic scenarios at 10–100 Hz using a variety of sensor modalities such as high-resolution color and grayscale stereo cameras, a Velodyne 3D laser scanner and a high-precision GPS/IMU inertial navigation system. The scenarios…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2115579991",
-        "most_related": [
+  "slug": "23696-raquel-urtasun",
+  "profile_url": "https://discover.research.utoronto.ca/23696-raquel-urtasun",
+  "openalex": {
+    "id": "A5010469348",
+    "topics": [
+      "Advanced Neural Network Applications",
+      "Autonomous Vehicle Technology and Safety",
+      "Advanced Vision and Imaging",
+      "3D Shape Modeling and Analysis",
+      "Advanced Image and Video Retrieval Techniques"
+    ],
+    "top_publications": [
+      {
+        "id": "W2115579991",
+        "doi": "https://doi.org/10.1177/0278364913491297",
+        "title": "Vision meets robotics: The KITTI dataset",
+        "publication_year": 2013,
+        "authors": [
+          "Andreas Geiger",
+          "Philip Lenz",
+          "Christoph Stiller",
+          "Raquel Urtasun"
+        ],
+        "authors_count": 4,
+        "journal": "The International Journal of Robotics Research",
+        "volume": "32",
+        "issue": "11",
+        "first_page": "1231",
+        "last_page": "1237",
+        "oa_url": null,
+        "cited_by_count": 12394,
+        "primary_topic": "Autonomous Vehicle Technology and Safety",
+        "topics": [
+          "Autonomous Vehicle Technology and Safety",
+          "Advanced Vision and Imaging",
+          "Robotics and Sensor-Based Localization"
+        ],
+        "abstract": "We present a novel dataset captured from a VW station wagon for use in mobile robotics and autonomous driving research. In total, we recorded 6 hours of traffic scenarios at 10–100 Hz using a variety of sensor modalities such as high-resolution color and grayscale stereo cameras, a Velodyne 3D laser scanner and a high-precision GPS/IMU inertial navigation system. The scenarios…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W2006548260",
+            "id": "W2006548260",
             "doi": "https://doi.org/10.1177/0278364909103911",
             "title": "The New College Vision and Laser Data Set",
             "publication_year": 2009,
@@ -303,35 +632,17 @@
             "first_page": "595",
             "last_page": "599",
             "oa_url": null,
-            "cited_by_count": 370,
+            "cited_by_count": 381,
             "primary_topic": "Robotics and Sensor-Based Localization",
             "topics": [
-              {
-                "id": "T10191",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Vision and Pattern Recognition",
-                "topic": "Robotics and Sensor-Based Localization"
-              },
-              {
-                "id": "T11099",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Automotive Engineering",
-                "topic": "Autonomous Vehicle Technology and Safety"
-              },
-              {
-                "id": "T11211",
-                "domain": "Physical Sciences",
-                "field": "Earth and Planetary Sciences",
-                "subfield": "Geology",
-                "topic": "3D Surveying and Cultural Heritage"
-              }
+              "Robotics and Sensor-Based Localization",
+              "Autonomous Vehicle Technology and Safety",
+              "3D Surveying and Cultural Heritage"
             ],
             "abstract": "In this paper we present a large dataset intended for use in mobile robotics research. Gathered from a robot driving several kilometers through a park and campus, it contains a five-degree-of-freedom dead-reckoned trajectory, laser range/reflectance data and 20 Hz stereoscopic and omnidirectional imagery. All data is carefully timestamped and all data logs are in human readable form with the images…"
           },
           {
-            "id": "https://openalex.org/W2972996040",
+            "id": "W2972996040",
             "doi": "https://doi.org/10.1109/icra40945.2020.9197277",
             "title": "Brno Urban Dataset - The New Data for Self-Driving Agents and Mapping Tasks",
             "publication_year": 2020,
@@ -350,32 +661,14 @@
             "cited_by_count": 63,
             "primary_topic": "Autonomous Vehicle Technology and Safety",
             "topics": [
-              {
-                "id": "T11099",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Automotive Engineering",
-                "topic": "Autonomous Vehicle Technology and Safety"
-              },
-              {
-                "id": "T10191",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Vision and Pattern Recognition",
-                "topic": "Robotics and Sensor-Based Localization"
-              },
-              {
-                "id": "T11211",
-                "domain": "Physical Sciences",
-                "field": "Earth and Planetary Sciences",
-                "subfield": "Geology",
-                "topic": "3D Surveying and Cultural Heritage"
-              }
+              "Autonomous Vehicle Technology and Safety",
+              "Robotics and Sensor-Based Localization",
+              "3D Surveying and Cultural Heritage"
             ],
             "abstract": "Autonomous driving is a dynamically growing field of research, where quality and amount of experimental data is critical. Although several rich datasets are available these days, the demands of researchers and technical possibilities are evolving. Through this paper, we bring a new dataset recorded in Brno - Czech Republic. It offers data from four WUXGA cameras, two 3D LiDARs, inertial…"
           },
           {
-            "id": "https://openalex.org/W2150066425",
+            "id": "W2150066425",
             "doi": "https://doi.org/10.1109/cvpr.2012.6248074",
             "title": "Are we ready for autonomous driving? The KITTI vision benchmark suite",
             "publication_year": 2012,
@@ -391,86 +684,47 @@
             "first_page": "3354",
             "last_page": "3361",
             "oa_url": null,
-            "cited_by_count": 18856,
+            "cited_by_count": 18986,
             "primary_topic": "Advanced Vision and Imaging",
             "topics": [
-              {
-                "id": "T10531",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Vision and Pattern Recognition",
-                "topic": "Advanced Vision and Imaging"
-              },
-              {
-                "id": "T11099",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Automotive Engineering",
-                "topic": "Autonomous Vehicle Technology and Safety"
-              },
-              {
-                "id": "T10191",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Vision and Pattern Recognition",
-                "topic": "Robotics and Sensor-Based Localization"
-              }
+              "Advanced Vision and Imaging",
+              "Autonomous Vehicle Technology and Safety",
+              "Robotics and Sensor-Based Localization"
             ],
             "abstract": "Today, visual recognition systems are still rarely employed in robotics applications. Perhaps one of the main reasons for this is the lack of demanding benchmarks that mimic such scenarios. In this paper, we take advantage of our autonomous driving platform to develop novel challenging benchmarks for the tasks of stereo, optical flow, visual odometry/SLAM and 3D object detection. Our recording…"
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W1566289585",
-      "doi": "https://doi.org/10.1109/iccv.2015.11",
-      "title": "Aligning Books and Movies: Towards Story-Like Visual Explanations by Watching Movies and Reading Books",
-      "publication_year": 2015,
-      "authors": [
-        "Yukun Zhu",
-        "Ryan Kiros",
-        "Rich Zemel",
-        "Ruslan Salakhutdinov",
-        "Raquel Urtasun"
-      ],
-      "authors_count": 7,
-      "journal": "IEEE/CVF International Conference on Computer Vision (ICCV)",
-      "volume": null,
-      "issue": null,
-      "first_page": "19",
-      "last_page": "27",
-      "oa_url": "https://arxiv.org/pdf/1506.06724",
-      "cited_by_count": 3516,
-      "primary_topic": "Multimodal Machine Learning Applications",
-      "topics": [
-        {
-          "id": "T11714",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Multimodal Machine Learning Applications"
-        },
-        {
-          "id": "T10028",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Topic Modeling"
-        },
-        {
-          "id": "T11439",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Video Analysis and Summarization"
-        }
-      ],
-      "abstract": "Books are a rich source of both fine-grained information, how a character, an object or a scene looks like, as well as high-level semantics, what someone is thinking, feeling and how these states evolve through a story. This paper aims to align books to their movie releases in order to provide rich descriptive explanations for visual content that go semantically…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W1566289585",
-        "most_related": [
+      },
+      {
+        "id": "W1566289585",
+        "doi": "https://doi.org/10.1109/iccv.2015.11",
+        "title": "Aligning Books and Movies: Towards Story-Like Visual Explanations by Watching Movies and Reading Books",
+        "publication_year": 2015,
+        "authors": [
+          "Yukun Zhu",
+          "Ryan Kiros",
+          "Rich Zemel",
+          "Ruslan Salakhutdinov",
+          "Raquel Urtasun"
+        ],
+        "authors_count": 7,
+        "journal": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+        "volume": null,
+        "issue": null,
+        "first_page": "19",
+        "last_page": "27",
+        "oa_url": "https://arxiv.org/pdf/1506.06724",
+        "cited_by_count": 3539,
+        "primary_topic": "Multimodal Machine Learning Applications",
+        "topics": [
+          "Multimodal Machine Learning Applications",
+          "Topic Modeling",
+          "Video Analysis and Summarization"
+        ],
+        "abstract": "Books are a rich source of both fine-grained information, how a character, an object or a scene looks like, as well as high-level semantics, what someone is thinking, feeling and how these states evolve through a story. This paper aims to align books to their movie releases in order to provide rich descriptive explanations for visual content that go semantically…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W3186001723",
+            "id": "W3186001723",
             "doi": null,
             "title": "Aligning books and movies through cross-modal neural networks",
             "publication_year": 2021,
@@ -487,32 +741,14 @@
             "cited_by_count": 0,
             "primary_topic": "Multimodal Machine Learning Applications",
             "topics": [
-              {
-                "id": "T11714",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Vision and Pattern Recognition",
-                "topic": "Multimodal Machine Learning Applications"
-              },
-              {
-                "id": "T10028",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Topic Modeling"
-              },
-              {
-                "id": "T11439",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Vision and Pattern Recognition",
-                "topic": "Video Analysis and Summarization"
-              }
+              "Multimodal Machine Learning Applications",
+              "Topic Modeling",
+              "Video Analysis and Summarization"
             ],
             "abstract": "Aquesta tesi explora les millors pràctiques per alinear llibres amb la seva adaptació cinematogràfica utilitzant xarxes neuronals cros-modals. Primer col·lectem dades per la classificació de paràgrafs basada en el seu contingut i construïm un model per separar el llibre en diàlegs i frases visuals. Avaluem l'ús d'embeddings de frases i altres mesures de similitud entre textos per alinear els diàlegs…"
           },
           {
-            "id": "https://openalex.org/W2750212996",
+            "id": "W2750212996",
             "doi": "https://doi.org/10.48550/arxiv.1708.04923",
             "title": "mAnI: Movie Amalgamation using Neural Imitation",
             "publication_year": 2017,
@@ -533,32 +769,14 @@
             "cited_by_count": 1,
             "primary_topic": "Multimodal Machine Learning Applications",
             "topics": [
-              {
-                "id": "T11714",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Vision and Pattern Recognition",
-                "topic": "Multimodal Machine Learning Applications"
-              },
-              {
-                "id": "T10775",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Vision and Pattern Recognition",
-                "topic": "Generative Adversarial Networks and Image Synthesis"
-              },
-              {
-                "id": "T10028",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Topic Modeling"
-              }
+              "Multimodal Machine Learning Applications",
+              "Generative Adversarial Networks and Image Synthesis",
+              "Topic Modeling"
             ],
             "abstract": "Cross-modal data retrieval has been the basis of various creative tasks performed by Artificial Intelligence (AI). One such highly challenging task for AI is to convert a book into its corresponding movie, which most of the creative film makers do as of today. In this research, we take the first step towards it by visualizing the content of a book…"
           },
           {
-            "id": "https://openalex.org/W2563833050",
+            "id": "W2563833050",
             "doi": "https://doi.org/10.5445/ir/1000056619",
             "title": "Story Understanding through Semantic Analysis and Automatic Alignment of Text and Video",
             "publication_year": 2016,
@@ -575,82 +793,43 @@
             "cited_by_count": 5,
             "primary_topic": "Multimodal Machine Learning Applications",
             "topics": [
-              {
-                "id": "T11714",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Vision and Pattern Recognition",
-                "topic": "Multimodal Machine Learning Applications"
-              },
-              {
-                "id": "T11439",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Vision and Pattern Recognition",
-                "topic": "Video Analysis and Summarization"
-              },
-              {
-                "id": "T10028",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Topic Modeling"
-              }
+              "Multimodal Machine Learning Applications",
+              "Video Analysis and Summarization",
+              "Topic Modeling"
             ],
             "abstract": "Humans spend a large amount of time listening, watching, and reading stories. We argue that the ability to model, analyze, and create new stories is a stepping stone towards strong AI. We thus work on teaching AI to understand stories in films and TV series. To obtain a holistic view of the story, we align videos with plot synopses and…"
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W2556967412",
-      "doi": "https://doi.org/10.48550/arxiv.1701.04128",
-      "title": "Understanding the Effective Receptive Field in Deep Convolutional Neural Networks",
-      "publication_year": 2016,
-      "authors": [
-        "Wenjie Luo",
-        "Yujia Li",
-        "Raquel Urtasun",
-        "Richard S. Zemel"
-      ],
-      "authors_count": 4,
-      "journal": "neural information processing systems",
-      "volume": "29",
-      "issue": null,
-      "first_page": "4898",
-      "last_page": "4906",
-      "oa_url": "https://proceedings.neurips.cc/paper_files/paper/2016/file/c8067ad1937f728f51288b3eb986afaa-Paper.pdf",
-      "cited_by_count": 2816,
-      "primary_topic": "Advanced Neural Network Applications",
-      "topics": [
-        {
-          "id": "T10036",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Advanced Neural Network Applications"
-        },
-        {
-          "id": "T11605",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Visual Attention and Saliency Detection"
-        },
-        {
-          "id": "T10627",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Advanced Image and Video Retrieval Techniques"
-        }
-      ],
-      "abstract": "We study characteristics of receptive fields of units in deep convolutional networks. The receptive field size is a crucial issue in many visual tasks, as the output must respond to large enough areas in the image to capture information about large objects. We introduce the notion of an effective receptive field, and show that it both has a Gaussian distribution…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2556967412",
-        "most_related": [
+      },
+      {
+        "id": "W2556967412",
+        "doi": "https://doi.org/10.48550/arxiv.1701.04128",
+        "title": "Understanding the Effective Receptive Field in Deep Convolutional Neural Networks",
+        "publication_year": 2016,
+        "authors": [
+          "Wenjie Luo",
+          "Yujia Li",
+          "Raquel Urtasun",
+          "Richard S. Zemel"
+        ],
+        "authors_count": 4,
+        "journal": "neural information processing systems",
+        "volume": "29",
+        "issue": null,
+        "first_page": "4898",
+        "last_page": "4906",
+        "oa_url": "https://proceedings.neurips.cc/paper_files/paper/2016/file/c8067ad1937f728f51288b3eb986afaa-Paper.pdf",
+        "cited_by_count": 2833,
+        "primary_topic": "Advanced Neural Network Applications",
+        "topics": [
+          "Advanced Neural Network Applications",
+          "Visual Attention and Saliency Detection",
+          "Advanced Image and Video Retrieval Techniques"
+        ],
+        "abstract": "We study characteristics of receptive fields of units in deep convolutional networks. The receptive field size is a crucial issue in many visual tasks, as the output must respond to large enough areas in the image to capture information about large objects. We introduce the notion of an effective receptive field, and show that it both has a Gaussian distribution…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W2275093451",
+            "id": "W2275093451",
             "doi": "https://doi.org/10.48550/arxiv.1511.07347",
             "title": "Node Specificity in Convolutional Deep Nets Depends on Receptive Field Position and Size",
             "publication_year": 2015,
@@ -667,32 +846,14 @@
             "cited_by_count": 0,
             "primary_topic": "Advanced Neural Network Applications",
             "topics": [
-              {
-                "id": "T10036",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Vision and Pattern Recognition",
-                "topic": "Advanced Neural Network Applications"
-              },
-              {
-                "id": "T10320",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Neural Networks and Applications"
-              },
-              {
-                "id": "T10627",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Vision and Pattern Recognition",
-                "topic": "Advanced Image and Video Retrieval Techniques"
-              }
+              "Advanced Neural Network Applications",
+              "Neural Networks and Applications",
+              "Advanced Image and Video Retrieval Techniques"
             ],
             "abstract": "In convolutional deep neural networks, receptive field (RF) size increases with hierarchical depth. When RF size approaches full coverage of the input image, different RF positions result in RFs with different specificity, as portions of the RF fall out of the input space. This leads to a departure from the convolutional concept of positional invariance and opens the possibility for…"
           },
           {
-            "id": "https://openalex.org/W3106234331",
+            "id": "W3106234331",
             "doi": "https://doi.org/10.1109/itnt49337.2020.9253219",
             "title": "Influence of the receptive field size on accuracy and performance of a convolutional neural network",
             "publication_year": 2020,
@@ -710,32 +871,14 @@
             "cited_by_count": 27,
             "primary_topic": "Advanced Neural Network Applications",
             "topics": [
-              {
-                "id": "T10036",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Vision and Pattern Recognition",
-                "topic": "Advanced Neural Network Applications"
-              },
-              {
-                "id": "T11307",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Domain Adaptation and Few-Shot Learning"
-              },
-              {
-                "id": "T10320",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Neural Networks and Applications"
-              }
+              "Advanced Neural Network Applications",
+              "Domain Adaptation and Few-Shot Learning",
+              "Neural Networks and Applications"
             ],
             "abstract": "Convolutional neural networks (CNNs) have been successfully applied to many tasks such as digit and object recognition. In this paper we study the size of the receptive field of deep convolutional neural networks, in particular, we check the idea of a \"redundant\" receptive field. We run a set of experiments on two common CNN models - VGG16 and ResNet18 -…"
           },
           {
-            "id": "https://openalex.org/W2620258460",
+            "id": "W2620258460",
             "doi": "https://doi.org/10.48550/arxiv.1705.07049",
             "title": "What are the Receptive, Effective Receptive, and Projective Fields of Neurons in Convolutional Neural Networks?",
             "publication_year": 2017,
@@ -750,737 +893,56 @@
             "first_page": null,
             "last_page": null,
             "oa_url": "https://arxiv.org/pdf/1705.07049",
-            "cited_by_count": 88,
+            "cited_by_count": 89,
             "primary_topic": "Advanced Neural Network Applications",
             "topics": [
-              {
-                "id": "T10036",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Vision and Pattern Recognition",
-                "topic": "Advanced Neural Network Applications"
-              },
-              {
-                "id": "T10320",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Neural Networks and Applications"
-              },
-              {
-                "id": "T11105",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Vision and Pattern Recognition",
-                "topic": "Advanced Image Processing Techniques"
-              }
+              "Advanced Neural Network Applications",
+              "Neural Networks and Applications",
+              "Advanced Image Processing Techniques"
             ],
             "abstract": "In this work, we explain in detail how receptive fields, effective receptive fields, and projective fields of neurons in different layers, convolution or pooling, of a Convolutional Neural Network (CNN) are calculated. While our focus here is on CNNs, the same operations, but in the reverse order, can be used to calculate these quantities for deconvolutional neural networks. These are…"
           }
         ]
       }
-    },
-    {
-      "id": "https://openalex.org/W2795282075",
-      "doi": "https://doi.org/10.48550/arxiv.1803.09050",
-      "title": "Learning to Reweight Examples for Robust Deep Learning",
-      "publication_year": 2018,
-      "authors": [
-        "Mengye Ren",
-        "Wenyuan Zeng",
-        "Bin Yang",
-        "Raquel Urtasun"
-      ],
-      "authors_count": 4,
-      "journal": "International Conference on Machine Learning",
-      "volume": null,
-      "issue": null,
-      "first_page": "4334",
-      "last_page": "4343",
-      "oa_url": "http://proceedings.mlr.press/v80/ren18a/ren18a.pdf",
-      "cited_by_count": 1979,
-      "primary_topic": "Machine Learning and Data Classification",
-      "topics": [
-        {
-          "id": "T12535",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Machine Learning and Data Classification"
-        },
-        {
-          "id": "T11652",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Imbalanced Data Classification Techniques"
-        },
-        {
-          "id": "T11307",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Domain Adaptation and Few-Shot Learning"
-        }
-      ],
-      "abstract": "Deep neural networks have been shown to be very powerful modeling tools for many supervised learning tasks involving complex input patterns. However, they can also easily overfit to training set biases and label noises. In addition to various regularizers, example reweighting algorithms are popular solutions to these problems, but they require careful tuning of additional hyperparameters, such as example mining…"
-    },
-    {
-      "id": "https://openalex.org/W2125215748",
-      "doi": "https://doi.org/10.1109/cvpr.2014.119",
-      "title": "The Role of Context for Object Detection and Semantic Segmentation in the Wild",
-      "publication_year": 2014,
-      "authors": [
-        "Roozbeh Mottaghi",
-        "Xianjie Chen",
-        "Xiaobai Liu",
-        "Nam-Gyu Cho",
-        "Seong–Whan Lee"
-      ],
-      "authors_count": 8,
-      "journal": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
-      "volume": null,
-      "issue": null,
-      "first_page": "891",
-      "last_page": "898",
-      "oa_url": null,
-      "cited_by_count": 1897,
-      "primary_topic": "Advanced Neural Network Applications",
-      "topics": [
-        {
-          "id": "T10036",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Advanced Neural Network Applications"
-        },
-        {
-          "id": "T10627",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Advanced Image and Video Retrieval Techniques"
-        },
-        {
-          "id": "T11605",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Visual Attention and Saliency Detection"
-        }
-      ],
-      "abstract": "In this paper we study the role of context in existing state-of-the-art detection and segmentation approaches. Towards this goal, we label every pixel of PASCAL VOC 2010 detection challenge with a semantic category. We believe this data will provide plenty of challenges to the community, as it contains 520 additional classes for semantic segmentation and object detection. Our analysis shows…"
-    },
-    {
-      "id": "https://openalex.org/W2798965597",
-      "doi": "https://doi.org/10.1109/cvpr.2018.00798",
-      "title": "PIXOR: Real-time 3D Object Detection from Point Clouds",
-      "publication_year": 2018,
-      "authors": [
-        "Bin Yang",
-        "Wenjie Luo",
-        "Raquel Urtasun"
-      ],
-      "authors_count": 3,
-      "journal": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
-      "volume": null,
-      "issue": null,
-      "first_page": "7652",
-      "last_page": "7660",
-      "oa_url": "https://arxiv.org/pdf/1902.06326",
-      "cited_by_count": 1508,
-      "primary_topic": "Advanced Neural Network Applications",
-      "topics": [
-        {
-          "id": "T10036",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Advanced Neural Network Applications"
-        },
-        {
-          "id": "T11099",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Automotive Engineering",
-          "topic": "Autonomous Vehicle Technology and Safety"
-        },
-        {
-          "id": "T10719",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Graphics and Computer-Aided Design",
-          "topic": "3D Shape Modeling and Analysis"
-        }
-      ],
-      "abstract": "We address the problem of real-time 3D object detection from point clouds in the context of autonomous driving. Speed is critical as detection is a necessary component for safety. Existing approaches are, however, expensive in computation due to high dimensionality of point clouds. We utilize the 3D data more efficiently by representing the scene from the Bird's Eye View (BEV),…"
-    },
-    {
-      "id": "https://openalex.org/W1486649854",
-      "doi": "https://doi.org/10.48550/arxiv.1506.06726",
-      "title": "Skip-Thought Vectors",
-      "publication_year": 2015,
-      "authors": [
-        "Ryan Kiros",
-        "Yukun Zhu",
-        "Ruslan Salakhutdinov",
-        "Richard S. Zemel",
-        "Antonio B. Torralba"
-      ],
-      "authors_count": 7,
-      "journal": "neural information processing systems",
-      "volume": "28",
-      "issue": null,
-      "first_page": "3294",
-      "last_page": "3302",
-      "oa_url": "https://proceedings.neurips.cc/paper_files/paper/2015/file/f442d33fa06832082290ad8544a8da27-Paper.pdf",
-      "cited_by_count": 1351,
-      "primary_topic": "Topic Modeling",
-      "topics": [
-        {
-          "id": "T10028",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Topic Modeling"
-        },
-        {
-          "id": "T10664",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Sentiment Analysis and Opinion Mining"
-        },
-        {
-          "id": "T10181",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Natural Language Processing Techniques"
-        }
-      ],
-      "abstract": "We describe an approach for unsupervised learning of a generic, distributed sentence encoder. Using the continuity of text from books, we train an encoder-decoder model that tries to reconstruct the surrounding sentences of an encoded passage. Sentences that share semantic and syntactic properties are thus mapped to similar vector representations. We next introduce a simple vocabulary expansion method to encode…"
-    },
-    {
-      "id": "https://openalex.org/W2468368736",
-      "doi": "https://doi.org/10.1109/cvpr.2016.236",
-      "title": "Monocular 3D Object Detection for Autonomous Driving",
-      "publication_year": 2016,
-      "authors": [
-        "Xiaozhi Chen",
-        "Kaustav Kundu",
-        "Ziyu Zhang",
-        "Huimin Ma",
-        "Sanja Fidler"
-      ],
-      "authors_count": 6,
-      "journal": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
-      "volume": "2016",
-      "issue": null,
-      "first_page": "2147",
-      "last_page": "2156",
-      "oa_url": null,
-      "cited_by_count": 1222,
-      "primary_topic": "Advanced Neural Network Applications",
-      "topics": [
-        {
-          "id": "T10036",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Advanced Neural Network Applications"
-        },
-        {
-          "id": "T11099",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Automotive Engineering",
-          "topic": "Autonomous Vehicle Technology and Safety"
-        },
-        {
-          "id": "T10627",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Advanced Image and Video Retrieval Techniques"
-        }
-      ],
-      "abstract": "The goal of this paper is to perform 3D object detection from a single monocular image in the domain of autonomous driving. Our method first aims to generate a set of candidate class-specific object proposals, which are then run through a standard CNN pipeline to obtain high-quality object detections. The focus of this paper is on proposal generation. In particular,…"
-    },
-    {
-      "id": "https://openalex.org/W3117804044",
-      "doi": "https://doi.org/10.1007/978-3-030-01270-0_39",
-      "title": "Deep Continuous Fusion for Multi-sensor 3D Object Detection",
-      "publication_year": 2018,
-      "authors": [
-        "Ming Liang",
-        "Bin Yang",
-        "Shenlong Wang",
-        "Raquel Urtasun"
-      ],
-      "authors_count": 4,
-      "journal": "Lecture notes in computer science",
-      "volume": null,
-      "issue": null,
-      "first_page": "663",
-      "last_page": "678",
-      "oa_url": "https://arxiv.org/pdf/2012.10992",
-      "cited_by_count": 1104,
-      "primary_topic": "Advanced Neural Network Applications",
-      "topics": [
-        {
-          "id": "T10036",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Advanced Neural Network Applications"
-        },
-        {
-          "id": "T11099",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Automotive Engineering",
-          "topic": "Autonomous Vehicle Technology and Safety"
-        },
-        {
-          "id": "T10531",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Advanced Vision and Imaging"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W3108486966",
-      "doi": "https://doi.org/10.1007/978-3-030-58536-5_32",
-      "title": "Learning Lane Graph Representations for Motion Forecasting",
-      "publication_year": 2020,
-      "authors": [
-        "Ming Liang",
-        "Bin Yang",
-        "Rui Hu",
-        "Yun Chen",
-        "Renjie Liao"
-      ],
-      "authors_count": 7,
-      "journal": "Lecture notes in computer science",
-      "volume": null,
-      "issue": null,
-      "first_page": "541",
-      "last_page": "556",
-      "oa_url": "https://arxiv.org/pdf/2007.13732",
-      "cited_by_count": 1064,
-      "primary_topic": "Autonomous Vehicle Technology and Safety",
-      "topics": [
-        {
-          "id": "T11099",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Automotive Engineering",
-          "topic": "Autonomous Vehicle Technology and Safety"
-        },
-        {
-          "id": "T11344",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Transportation",
-          "topic": "Traffic Prediction and Management Techniques"
-        },
-        {
-          "id": "T11273",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Advanced Graph Neural Networks"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W2184393491",
-      "doi": null,
-      "title": "3D object proposals for accurate object class detection",
-      "publication_year": 2015,
-      "authors": [
-        "Xiaozhi Chen",
-        "Kaustav Kundu",
-        "Yukun Zhu",
-        "Andrew Berneshawi",
-        "Huimin Ma"
-      ],
-      "authors_count": 7,
-      "journal": "neural information processing systems",
-      "volume": "28",
-      "issue": null,
-      "first_page": "424",
-      "last_page": "432",
-      "oa_url": "https://proceedings.neurips.cc/paper_files/paper/2015/file/6da37dd3139aa4d9aa55b8d237ec5d4a-Paper.pdf",
-      "cited_by_count": 953,
-      "primary_topic": "Advanced Neural Network Applications",
-      "topics": [
-        {
-          "id": "T10036",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Advanced Neural Network Applications"
-        },
-        {
-          "id": "T10531",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Advanced Vision and Imaging"
-        },
-        {
-          "id": "T11099",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Automotive Engineering",
-          "topic": "Autonomous Vehicle Technology and Safety"
-        }
-      ],
-      "abstract": "The goal of this paper is to generate high-quality 3D object proposals in the context of autonomous driving. Our method exploits stereo imagery to place proposals in the form of 3D bounding boxes. We formulate the problem as minimizing an energy function encoding object size priors, ground plane as well as several depth informed features that reason about free space,…"
-    },
-    {
-      "id": "https://openalex.org/W3109991383",
-      "doi": "https://doi.org/10.1007/978-3-030-58536-5_36",
-      "title": "V2VNet: Vehicle-to-Vehicle Communication for Joint Perception and Prediction",
-      "publication_year": 2020,
-      "authors": [
-        "Tsun-Hsuan Johnson Wang",
-        "Sivabalan Manivasagam",
-        "Ming Liang",
-        "Bin Yang",
-        "Wenyuan Zeng"
-      ],
-      "authors_count": 6,
-      "journal": "Lecture notes in computer science",
-      "volume": null,
-      "issue": null,
-      "first_page": "605",
-      "last_page": "621",
-      "oa_url": "https://arxiv.org/pdf/2008.07519",
-      "cited_by_count": 912,
-      "primary_topic": "Autonomous Vehicle Technology and Safety",
-      "topics": [
-        {
-          "id": "T11099",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Automotive Engineering",
-          "topic": "Autonomous Vehicle Technology and Safety"
-        },
-        {
-          "id": "T10761",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Electrical and Electronic Engineering",
-          "topic": "Vehicular Ad Hoc Networks (VANETs)"
-        },
-        {
-          "id": "T10036",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Advanced Neural Network Applications"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W2190067570",
-      "doi": "https://doi.org/10.1109/cvpr.2016.501",
-      "title": "MovieQA: Understanding Stories in Movies through Question-Answering",
-      "publication_year": 2016,
-      "authors": [
-        "Makarand Tapaswi",
-        "Yukun Zhu",
-        "Rainer Stiefelhagen",
-        "Antonio B. Torralba",
-        "Raquel Urtasun"
-      ],
-      "authors_count": 6,
-      "journal": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
-      "volume": null,
-      "issue": null,
-      "first_page": "4631",
-      "last_page": "4640",
-      "oa_url": "https://arxiv.org/pdf/1512.02902",
-      "cited_by_count": 912,
-      "primary_topic": "Multimodal Machine Learning Applications",
-      "topics": [
-        {
-          "id": "T11714",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Multimodal Machine Learning Applications"
-        },
-        {
-          "id": "T10028",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Topic Modeling"
-        },
-        {
-          "id": "T11439",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Video Analysis and Summarization"
-        }
-      ],
-      "abstract": "We introduce the MovieQA dataset which aims to evaluate automatic story comprehension from both video and text. The dataset consists of 14,944 questions about 408 movies with high semantic diversity. The questions range from simpler \"Who\" did \"What\" to \"Whom\", to \"Why\" and \"How\" certain events occurred. Each question comes with a set of five possible answers, a correct one…"
-    },
-    {
-      "id": "https://openalex.org/W2951517617",
-      "doi": "https://doi.org/10.1109/cvpr.2019.00752",
-      "title": "Multi-Task Multi-Sensor Fusion for 3D Object Detection",
-      "publication_year": 2019,
-      "authors": [
-        "Ming Liang",
-        "Bin Yang",
-        "Yun Chen",
-        "Rui Hu",
-        "Raquel Urtasun"
-      ],
-      "authors_count": 5,
-      "journal": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
-      "volume": null,
-      "issue": null,
-      "first_page": "7337",
-      "last_page": "7345",
-      "oa_url": "https://arxiv.org/pdf/2012.12397",
-      "cited_by_count": 890,
-      "primary_topic": "Advanced Neural Network Applications",
-      "topics": [
-        {
-          "id": "T10036",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Advanced Neural Network Applications"
-        },
-        {
-          "id": "T11099",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Automotive Engineering",
-          "topic": "Autonomous Vehicle Technology and Safety"
-        },
-        {
-          "id": "T10531",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Advanced Vision and Imaging"
-        }
-      ],
-      "abstract": "In this paper we propose to exploit multiple related tasks for accurate multi-sensor 3D object detection. Towards this goal we present an end-to-end learnable architecture that reasons about 2D and 3D object detection as well as ground estimation and depth completion. Our experiments show that all these tasks are complementary and help the network learn better representations by fusing information…"
-    },
-    {
-      "id": "https://openalex.org/W1912649600",
-      "doi": "https://doi.org/10.1007/978-3-642-19315-6_3",
-      "title": "Efficient Large-Scale Stereo Matching",
-      "publication_year": 2011,
-      "authors": [
-        "Andreas Geiger",
-        "Martin Roser",
-        "Raquel Urtasun"
-      ],
-      "authors_count": 3,
-      "journal": "Lecture notes in computer science",
-      "volume": null,
-      "issue": null,
-      "first_page": "25",
-      "last_page": "38",
-      "oa_url": null,
-      "cited_by_count": 878,
-      "primary_topic": "Advanced Vision and Imaging",
-      "topics": [
-        {
-          "id": "T10531",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Advanced Vision and Imaging"
-        },
-        {
-          "id": "T10627",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Advanced Image and Video Retrieval Techniques"
-        },
-        {
-          "id": "T12983",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Satellite Image Processing and Photogrammetry"
-        }
-      ],
-      "abstract": null
-    }
-  ],
-  "openalex_topics": [
-    {
-      "id": "T10036",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Computer Vision and Pattern Recognition",
-      "topic": "Advanced Neural Network Applications"
-    },
-    {
-      "id": "T11099",
-      "domain": "Physical Sciences",
-      "field": "Engineering",
-      "subfield": "Automotive Engineering",
-      "topic": "Autonomous Vehicle Technology and Safety"
-    },
-    {
-      "id": "T10531",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Computer Vision and Pattern Recognition",
-      "topic": "Advanced Vision and Imaging"
-    },
-    {
-      "id": "T10627",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Computer Vision and Pattern Recognition",
-      "topic": "Advanced Image and Video Retrieval Techniques"
-    },
-    {
-      "id": "T10719",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Computer Graphics and Computer-Aided Design",
-      "topic": "3D Shape Modeling and Analysis"
-    }
-  ],
-  "tags": [
+    ]
+  },
+  "research_interests": [
     "Advanced Neural Network Applications",
     "Autonomous Vehicle Technology and Safety",
     "Advanced Vision and Imaging",
-    "Advanced Image and Video Retrieval Techniques",
-    "3D Shape Modeling and Analysis"
+    "3D Shape Modeling and Analysis",
+    "Advanced Image and Video Retrieval Techniques"
   ],
-  "related_ttw_events": [
+  "ttw": [
     {
-      "url": "https://luma.com/jxj32nm2",
-      "slug": "jxj32nm2",
-      "title": "The Business Case for Safe Autonomy: Efficiency, Accountability, and Remote Oversight",
-      "description": "Autonomy can deliver real efficiency , lower operating costs, better utilization, and more consistent service , but only when deployments are designed with clear accountability and a credible safety approach. \n\nThis virtual session is for founders and companies evaluating autonomy as an operational advantage. We will share a practical, non-proprietary framework to assess autonomy initiatives: where ROI is most achievable, how to define measurable efficiency outcomes, what “safe enough” means in day-to-day operations, and how remote oversight (human-in-the-loop support and escalation) helps maintain control, uptime, and responsible decision-making. \n\nWe will also cover common reasons pilots fail, mis-scoped use cases, unclear success metrics, missing incident processes, and stakeholder misalignment and how to structure pilots that can progress toward scalable deployments. Attendees will leave with a buyer-ready checklist for evaluating autonomy solutions and designing pilots that satisfy both efficiency goals and safety requirements. Q&A included.\nAbout Speaker\nOmid Sadeghi, a Toronto-based product leader with 15 years of experience in bridging innovation and commercialization. Over the past 5 years in mobility product commercialization domain, I have built over 20 partnerships worth $3M+ through grants, pilots, and industry collaborations, aligning R&D with market goals. As an early-stage product developer and commercialization strategist, I help startups validate products faster, refine investor narratives, and turn complex tech into scalable solutions.\n\nAbout Telebotics\nTelebotics is developing cost-effective autonomy for urban and campus fleets, helping them operate more safely and efficiently.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.",
-      "openalex_topics": [
-        {
-          "id": "T12328",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Dermatology",
-          "topic": "Autoimmune and Inflammatory Disorders"
-        },
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        }
-      ]
+      "url": "https://luma.com/v0vyddr1",
+      "slug": "v0vyddr1",
+      "title": "Sports and Tech Re-imagined",
+      "description": "Sports and Tech Re-imagined hosted by QSLA in partnership with Toronto Tech Week will bring together sport enthusiasts, industry leaders, entrepreneurs, tech founders and coaches for a dynamic exploration of how innovation is reshaping the future of sport. This high energy event features a panel discussion diving into the technologies transforming athlete development, performance analytics, coaching strategies and how lessons from sports can help to cultivate habits of success in life!\nAttendees will walk away with gain insider perspectives on:\n• How AI, data, and wearable tech are elevating athletic performance and recovery\n• How the business of sport is evolving \n• Emerging opportunities for entrepreneurs, athletes and job seekers\n• How coaches and performance experts are integrating technology into real world training environments\n• How lessons from sport can inspire habits that drive personal success\nPanel Speakers:\nRey Lambie, Founder and CEO, Founder Athlete Inc. and Ex-Hockey Player\nAbz Prakash, Director of Mental Performance at Above The Neck Inc.\nKelvin Chu, Co-founder, Peripheral Labs\nRyan Mingo, Coach with Uchenna Academy and Certified Personal Trainer with Jump Labs\nModerator and Event Co-host: Stacey Ann Berry, President and Founder, Bstellar®Group Inc.\nExclusive Fireside Chat: featuring Claude Nembhard, CEO of Ontario Basketball. Moderated by Dave McNee, chair for QSLA and Principal at Uchenna Academy\nTo elevate the experience, guests will enjoy light lunch, and a live DJ, creating a vibrant atmosphere for networking across the sport and tech ecosystems. The event will conclude with the official campaign launch announcement for the QSLA’s Foundation, unveiling its mission and future initiatives.\nABOUT Toronto Tech Week:\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
-      "url": "https://luma.com/axp0tudp",
-      "slug": "axp0tudp",
-      "title": "LangChain Meetup: Building Deep Agents and Deploying to Production (Toronto)",
-      "description": "Join us for an evening in Toronto with Haider Zaidi, Deployed Engineer @ LangChain, and Jasen Mackie, Senior Principal AI Engineer @ Questrade.\nMost teams can build agents, but far fewer have the infrastructure or know-how to run them reliably in production. In this meetup, Haider Zaidi will walk through what it actually takes to deploy long-running agents and the runtime capabilities that make it possible. We'll cover how to:\nDeploy agents with durable execution so runs survive crashes, deploys, and long waits for human input\nUse checkpoints and memory stores\nAdd human-in-the-loop gates for consequential decisions\nWe'll also discuss how teams operationalize this in practice, from sandboxed code execution to scheduled runs and open integrations via MCP and A2A.\nThen, see deep agents in practice with Jasen! Jasen will share his journey partnering with LangChain, and using LangSmith and deep agents at Questrade.\nFeaturing:\nHaider Zaidi, Deployed Engineer @ LangChain\nJasen Mackie, Senior Principal AI Engineer @ Questrade\nAgenda ⏰\n5:15 PM: Doors Open + Refreshments + Pizza\n6:00 PM: Presentation with Haider Zaidi (LangChain) - Building Deep Agents and Deploying to Production\n6:20 PM: Presentation with Jasen Mackie (Questrade) -Deep Agents: See them in Practice!\n6:40 PM: Q&A Session\n6:55 PM: Networking + Pizza + Refreshments\n8:30 PM: Event Ends\n🎤 Please note this event is fully in-person in Toronto and will not be live-streamed online\n📍 Location: Financial District – address provided upon approval.\n🎟️ We can only admit guests with approved registrations. If you’re still on the waitlist or haven’t received a confirmation yet, please stay tuned for future events—but please sit this one out.\n\nAbout LangChain:\nLangChain provides the agent engineering platform used by millions of developers globally. LangSmith brings observability, evaluation, and deployment together in one platform so teams can iterate and improve production agents. LangSmith works with any stack, including our open source frameworks like Deep Agents and custom code.\n\nLangSmith powers top AI teams, from startups to global enterprises -- including Cloudflare, Toyota, Rippling, and Clay. Learn more: https://www.langchain.com/\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com”",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T11500",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Safety Research",
-          "topic": "Evacuation and Crowd Dynamics"
-        }
-      ]
+      "url": "https://luma.com/gjb415cp",
+      "slug": "gjb415cp",
+      "title": "Courtside Capital: Where Tech Meets Sports - Brampton Innovation District x Brampton Honey Badgers",
+      "description": "Courtside Capital: Where Tech Meets Sports is a flagship Toronto Tech Week event hosted by the Brampton Innovation District in collaboration with the Brampton Honey Badgers.\n\nSet inside the CAA Centre on game night, this event brings together founders, investors, corporate leaders, and ecosystem builders for a premium experience at the intersection of sports, innovation, and capital.\nThis is not a traditional networking event. It is a curated environment where innovation is experienced live through a startup showcase, reverse-pitch conversations, high-value networking, experiential demos, and a Brampton Honey Badgers game-night atmosphere.\nThe event is designed to:\nShowcase the strength of Brampton’s growing innovation ecosystem\nConnect high-potential founders with investors, partners, and capital\nChampion the intersection of sport and innovation, leveraging the Brampton Honey Badgers platform to spotlight sports tech, performance, fan engagement, AI, and data-driven solutions\nToronto Tech Week experience, blending live professional basketball with high-impact innovation and networking outside downtown Toronto\nAbout the Speakers\n\n\n\n\n\nAgenda Overview\n3:30 PM – 5:15 PM | Arrival & Innovation Alley Experience\n\nStep into an immersive showcase of Brampton’s innovation ecosystem.\nInnovation Alley comes alive with curated startups presenting cutting-edge solutions across sports tech, performance, fan engagement, media, and AI. Connect directly with founders, explore live demos, and experience innovation in action.\n4:30 PM | Official Kick-Off: Innovation Alley\nBe part of the moment as the Innovation District showcase officially opens.\n5:15 PM | Transition to Main Stage\nGuests take their seats as the evening shifts into high-impact programming.\nSpecial guest arrival: Deputy Mayor of Brampton\n5:20 PM – 6:30 PM | Main Stage Program\nOpening Remarks\nSetting the stage for an evening at the intersection of capital, innovation, and sport.\nCivic Address\nRemarks from the Mayor of Brampton, highlighting the city’s vision and momentum.\nInvestor Reverse Pitch\nTop venture capital firms—including Altitude Angels, Green Sky, Maple Leaf Ventures, and BDC Thrive—take the stage to share what they’re investing in and where they see opportunity.\nFeatured Keynote\nSaud Juman, President of the Brampton Honey Badgers, explores the powerful convergence of sport, community, and innovation.\n6:30 PM – 7:00 PM | High-Value Networking\nReturn to Innovation Alley for curated connections and meaningful conversations between founders, investors, and ecosystem leaders.\n7:00 PM – 7:30 PM | Pre-Game Experience\nTransition into the arena and settle in for an electrifying game-night atmosphere.\n7:30 PM onwards | Tip-Off & Courtside Networking\nThe Brampton Honey Badgers hit the court—bringing energy, excitement, and a one-of-a-kind backdrop for continued networking.\nWhere innovation meets energy. Where connections become opportunities.\n\n\n\n\n\n\nPresented by"
     },
     {
-      "url": "https://luma.com/5al4buns",
-      "slug": "5al4buns",
-      "title": "How Cybersecurity protects and grows Revenue (without buying an Arsenal of tools)",
-      "description": "Description: How Cybersecurity protects Revenue Operations and steers revenue growth (without buying 20 tools)\nHeadlines\nA practical and user-friendly lens to securing your Revenue operations\nA short How to: Leveraging Cybersecurity as a Revenue Generator\nTraditionally, cybersecurity has served as a digital guardian, protecting an organisation’s systems, data, and infrastructure from cybercriminals.\nBut in the age of AI, cyberattacks are multiplying faster than browser tabs during a late-night research rabbit hole. SMBs and enterprises alike are facing a constant stream of phishing attempts, credential theft, ransomware, and AI-powered social engineering.\nThe challenge today is not simply buying more security tools. That is infact counterproductive. The challenge is to design a cybersecurity posture that actually aligns with how your organisation operates and grows.\nThis session explores cybersecurity not just as a defensive function, but as a strategic lever for protecting AS WELL AS enabling revenue. (Approx Total: 90 -120 minutes)\nThe talk covers two key areas: (Approx 60-75 minutes)\nA practical Cybersecurity Posture (for SMBs and growing teams; Enterprises also welcome) that ensures Revenue Protection:\nCybersecurity as a Revenue Enabler:\nA well-designed security posture does more than prevent breaches. It improves uptime, protects brand trust, safeguards sales channels (like email and web infrastructure), and ultimately acts as a catalyst for revenue growth.\nIn a world overflowing with attack types and security products, how do you decide what actually matters?\nUsing the Pareto Principle, we’ll explore how organisations can focus on the relatively smaller but highly impactful bits of security controls that reduce real-world risks almost entirely while protecting their most important assets.\nWorkshop (Approx: 30 - 45 Minutes)\nA live demo + self-implementation workshop of a lightweight, in-house tool that can:\nAudit your organisation’s cybersecurity posture\nEvaluate the domain and email security health\nAssess personal cyber resilience habits\nThink of it as a quick “cyber hygiene check-up” for both organisations and individuals.\nNo fear-mongering. No vendor jargon. Just practical insights, a bit of geek humour, and tools you can actually use.\nThe session draws on observations from SMB realities, and yet, Enterprise teams are likely to find some practical takeaways :)\n\nAmbial Networks. Protecting Revenue. Powering Growth\nQ&A Session, Workshop ( Appetisers + 1 Drink Included). \nDinner available for Purchase\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com\nAudience: Investors (Pre-Seed/Seed/Seed Plus), IT Leaders, IT Engineers, CIO's, CISOs, Engineers, Business Development Executives and Leadership  Finance, Marketing, Product, General Startup Operators\nTheme: AI, Cybersecurity, GTM (Marketing  Sales  Growth), Other (please specify)\nFormat: Workshop / Roundtable, Dinner, Networking\nEvent Access: Open to attendee applications.\nEvent Entry: This event contains both FREE and PAID tickets.\nCapacity: 50",
-      "openalex_topics": [
-        {
-          "id": "T12328",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Dermatology",
-          "topic": "Autoimmune and Inflammatory Disorders"
-        },
-        {
-          "id": "T11500",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Safety Research",
-          "topic": "Evacuation and Crowd Dynamics"
-        }
-      ]
+      "url": "https://luma.com/3z6xgd4m",
+      "slug": "3z6xgd4m",
+      "title": "Agentics Foundation Toronto Tech Week",
+      "description": "AGI, ruVector, Cognitum.One...\n\nJoin Reuven Cohen, the #1 trending engineer globally on Github and the Agentics Foundation for an evening of frontier AI exploration.\n\nruVector and ruFlo have garnered international adoption and Cognitum.One has just launched as the worlds first Agentic co-processor semi-conductor.\n\nWe'll walk through functional cutting edge tools, use cases, and have a myriad of projects and case studies with guest speakers from afar. \n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.\n\nNotice of Filming & Photography\nBy registering for and entering this Agentics Foundation meetup, you acknowledge that audio, video, and photographic recording may occur. Your continued presence constitutes consent to the capture and subsequent use of your image, voice, or likeness by the Foundation for educational, archival,and promotional purposes."
     },
     {
-      "url": "https://luma.com/g7oj4jm7",
-      "slug": "g7oj4jm7",
-      "title": "HealthTech Meets Its People: Founders, Funds & The Folks Who Buy",
-      "description": "Join Esplanade Ventures, Pender Ventures and Amplify Capital for an afternoon of real healthtech conversations at Luma Restaurant during Toronto Tech Week. We're putting founders, investors, and the actual buyers in the same room, the decision-makers who evaluate, champion, and ultimately sign off on healthtech deals, talking candidly about what moves things forward and what doesn't.\n2–4pm. Drinks included. Come through.\nAgenda coming soon\nSponsored by MNP:\nMNP is a Canadian professional services firm providing client-focused accounting, consulting, tax, and digital services. National in scope and local in focus, MNP supports clients in more than 150 communities from coast to coast.\nAbout Amplify Capital:\nFounded in 2016, Amplify Capital is an early-stage venture fund focused on backing companies using transformational technology to solve today’s biggest problems. Headquartered in Toronto and with offices in Montreal, Amplify Capital manages 3 funds, $100M in assets and specializes in Climate and Health solutions. We leverage impact-led, differentiated diligence, deep sector expertise, and a founder-first approach to deliver superior returns.\nAbout Esplanade Ventures:\nEsplanade Ventures is a venture capital firm focused on digital health. Based in Toronto, with offices in Montreal, the fund invests globally and actively partners with early-stage and high growth digital health companies shaping the future of healthcare delivery. Esplanade has deep entrepreneurial, investment, and industry experience and provides its portfolio company founders with privileged access to the firm's partners, experts, and broader global ecosystem. Learn more at esplanadeventures.com.\nAbout Pender Ventures:\nPender Ventures is a venture capital investor focused on health tech and B2B technology companies at the inflection point between commercialization and scale. As a hands-on, high-conviction investor, Pender Ventures partners closely with founders to accelerate growth and build category-leading businesses. Learn more at penderventures.com.\nWe Are Part of Toronto Tech Week!\nWe are officially part of Toronto Tech Week 2026, a weeklong citywide collection of events to connect and celebrate the builders. May 25 → May 29, 2026 | torontotechweek.com.",
-      "openalex_topics": [
-        {
-          "id": "T11029",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Nephrology",
-          "topic": "Renal Diseases and Glomerulopathies"
-        },
-        {
-          "id": "T11285",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Developmental and Educational Psychology",
-          "topic": "Hearing Impairment and Communication"
-        }
-      ]
+      "url": "https://luma.com/w5rqsjlf",
+      "slug": "w5rqsjlf",
+      "title": "Women In Tech Meetup - A CodePub Workshop",
+      "description": "What is Code Pub?\nThe Code Pub is an international network with events for women and gender diverse individuals who want to learn more about tech. Our goal is empowering every individual in the tech industry by creating a platform where one can be inspired and inspire others.\nThe Code Pub was created by Netlight in 2013 with the purpose of increasing the number of women and gender diverse individuals in the tech industry. By lowering the threshold for getting started with programming and highlighting female role models within tech, we believe that we can make a difference.\nJoin us on May 28 for a friendly hands-on session: Build and Program Your Own Plant Moisture Sensor!\nEver wondered how to make a plant \"talk\" to your software? In this workshop, you’ll work with an ESP32 microcontroller to build a soil moisture sensor, dip your toes into embedded programming, and stream real-time readings into a shared dashboard.\nNo technical experience necessary- just curiosity and enthusiasm, as well, please bring your own computer! Whether you’re a beginner or a seasoned pro, you’ll leave with new skills and new friends.\nWhat is Netlight:\nNetlight is an international digital consultancy, helping leading companies to succeed in the digital landscape, from advice to implementation.\n\nOur service contains the collective intelligence of 2,200 consultants offering a comprehensive range of digital services, from strategy to technology. We support industries that are facing new challenges and opportunities based on new technology, to make better business.\nNetlight has been awarded several times for profitable growth and management, as a top employer, and for our engagement in Diversity, Equity, and Inclusion. Located in Stockholm, Gothenburg, Oslo, Helsinki, Copenhagen, Munich, Hamburg, Berlin, Frankfurt, Zurich, Cologne, Amsterdam, Madrid, Toronto and London. Co-creating the future today, since 1999.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech.  Torontotechweek.com\n\nPhotography Disclaimer: Please note that filming/photography is taking place at the event for promotional and archival purposes. These images will be used by Netlight. If you have any questions, please contact us at any time."
     },
     {
-      "url": "https://luma.com/wiupfm5m",
-      "slug": "wiupfm5m",
-      "title": "Mapping the Pulse of the Grid: Space, Time, and Physics. ⚡🌍",
-      "description": "Mapping the Pulse of the Grid: Space, Time, and Physics. ⚡🌍\nJoin Kraftgene AI for a Toronto Tech Week deep-dive into the \"Big Three\" of Energy AI. See how we’re building the universal intelligence layer for a decentralized future using GNNs, LSTMs/Transformers, and Physics-Informed Learning.\nAs the global energy transition accelerates, our aging power grids are facing unprecedented stress. Kraftgene AI is at the forefront of this challenge, developing \"EnergyEminence\"—an AI-native platform designed as a comprehensive framework for orchestrating stability across the entire energy ecosystem.\nIn this intimate, high-level technical workshop, our founding team will pull back the curtain on:\nSpatial Intelligence (GNNs): Why Graph Neural Networks are the superior architecture for mapping complex energy networks, from Microgrids to EV charging.\nTemporal Forecasting (LSTMs/Transformers): Mastering the \"Time\" element—predicting the exact timing and propagation paths of cascade failures before they occur to enable proactive de-energization.\nPhysics-Informed Learning: Bridging the gap between \"Black Box\" AI and power engineering to ensure industrial-grade reliability.\nInteractive Demo: A live, real-time look at our models simulating and mitigating grid risks.\nWho should attend? Whether you are a utility professional, an AI researcher, or an investor interested in the \"AI for Sustainability\" movement, join us to see how we are leveraging the Toronto tech ecosystem to build a more resilient global energy infrastructure.\nEvent Details:\n\n📅 Date/Time: May 26, 2026 | 3:00 PM – 5:00 PM EDT\n\n🎟️ Tickets: $20 CAD (Includes complimentary coffee/tea and snacks)\n\n(Note: Capacity is limited to 40 guests. Registration is subject to host approval to ensure a high-quality networking environment.)\n\n\nAbout Toronto Tech Week\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T14306",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Technology Assessment and Management"
-        }
-      ]
+      "url": "https://luma.com/m7xed1iw",
+      "slug": "m7xed1iw",
+      "title": "AI at Lyft: From Data Foundations to Shipping Faster",
+      "description": "Join Lyft Engineering during Toronto Tech Week 2026!\nAI only works when the foundation does. In this fast-paced lightning session, two Lyft practitioners cover both ends of the spectrum—followed by a panel discussion on lessons learned, trade-offs, and what's next.\n\nPart 1 — Unifying Data and Metadata for Reliable AI\nShankar Vedaraman, Head of Corporate Data & Analytics\n\nMost AI failures aren't model failures—they're data failures. Shankar shares how Lyft is converging a fragmented data estate into a metadata-driven platform, the prerequisite for trustworthy AI at enterprise scale.\n\nPart 2 — Expanding Lyft to Europe with Cursor and Claude\nArshiya Sayyed, Engineering\n\nA continent-scale Lyft + FreeNow integration should have taken a year of ramp-up. It didn't. Arshiya's team is building Roaming—letting Lyft riders hail rides across Europe—and she'll share how Cursor powered by Claude transformed how they plan, write, and review code.\n\nWe'll close with a panel discussion, connecting data foundations to developer velocity and exploring what it really takes to ship AI-powered systems faster in production. We'll share our perspectives on transforming Lyft's engineering towards AI-first development.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech.\nTorontotechweek.com"
     }
   ]
 }

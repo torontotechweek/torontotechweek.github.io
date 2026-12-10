@@ -314,19 +314,33 @@
         }
 
         .portrait-box {
-            width: 72px;
+            height: 72px;
+            width: auto;
+            min-width: 72px;
+            max-width: 112px;
             margin-top: 0.14rem;
             background: var(--paper-chrome);
             border: 1px solid var(--tui-border);
             border-radius: 3px;
             overflow: hidden;
             flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .portrait-box img {
-            width: 100%;
-            height: auto;
+            height: 100%;
+            width: auto;
             display: block;
+        }
+
+        .portrait-initials {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.06em;
+            user-select: none;
         }
 
         .identity-info {
@@ -422,15 +436,14 @@
                         </div>
                     </div>
 
-                    <!-- Pane: Research Areas -->
+                    <!-- Pane: Research Interests -->
                     <div class="tui-pane">
-                        <span class="pane-title">TOPICS</span>
+                        <span class="pane-title">RESEARCH_INTERESTS</span>
                         <div class="tag-grid">
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Interactive and Immersive Displays</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Usability and User Interface Design</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Data Visualization and Analytics</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Innovative Human-Technology Interaction</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Hand Gesture Recognition Systems</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>User-adaptive and personalized systems</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Computer and information sciences</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Human computer interaction</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Interaction design for human-centered computing</span></span>
                         </div>
                     </div>
 
@@ -440,9 +453,7 @@
                     <a href="https://discover.research.utoronto.ca/4643-tovi-grossman" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/4643-tovi-grossman">
                         Profile ↗
                     </a>
-                    <a href="mailto:" class="footer-link secondary" title="">
-                        Contact ↗
-                    </a>
+
                 </footer>
 
             </section>
@@ -466,42 +477,34 @@
                         <span class="pane-title">RELATED_TTW_EVENTS</span>
                         <div class="record-list">
                             <article class="record-item">
+                                <span class="record-title">Creative Room — Designers &amp; Coffee</span>
+                                <p class="record-body">Creative Room is a curated evening for those shaping digital experiences across Toronto — designers, creatives, and brand-minded builders. Hosted by Designers &amp; Coffee…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/p093zhjn" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Anchored In Innovation - Agentic AI, Data Architecture &amp; Governance</span>
+                                <p class="record-body">This ‘Anchored In Innovation Executive Session’ is designed for senior technology leaders responsible for enabling AI-driven transformation while maintaining operational stability, trust, and control.…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/4eciyuzk" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Ship an AI Integration in 2 Hours: React + Apollo + MCP Apps</span>
+                                <p class="record-body">You&#x27;ve built a React app. It has data, logic, and real functionality. Now imagine letting an AI agent actually use it, displaying your UI…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/h5d8uvn1" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
                                 <span class="record-title">Build with AI: A hands-on lab for product, design, and innovation teams</span>
                                 <p class="record-body">Build with AI: A hands-on lab for product , design, and innovation teams Toronto Tech Week · OCAD Waterfront Campus AI is already changing…</p>
                                 <div class="record-footer">
                                     <a class="action-link" href="https://luma.com/qfew5x5v" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
-                                <span class="record-title">Reimagining Education in the Age of AI</span>
-                                <p class="record-body">Land to Innovate Presents &quot;Reimagining Education in the Age of AI&quot; Part of Toronto Tech Week Event. Toronto Tech Week is a citywide celebration…</p>
-                                <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/6ssgo8vw" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
-                                <span class="record-title">The Last Skill: Self-Directed Learning in the Age of AI</span>
-                                <p class="record-body">As AI reshapes how we access and organize knowledge, the most valuable ability may be the skill to direct your own learning. Join Diego…</p>
-                                <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/i0ljt9f1" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
-                                <span class="record-title">How To Use AI To Build Your Prototype</span>
-                                <p class="record-body">Go from idea to prototype without a full technical team. Designed for founders and builders at the earliest stages, you’ll learn how to use…</p>
-                                <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/0jwueove" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
-                                <span class="record-title">Cursor / Toronto Tech Week (Workshops + Hackathon)</span>
-                                <p class="record-body">Join Canada&#x27;s First Largest Cursor Event in Canada (Everyone gets free Cursor, Lovable, ElevenLabs &amp; Composio credits 🥳) AI isn&#x27;t coming. It&#x27;s already building.…</p>
-                                <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/11fprizv" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                         </div>

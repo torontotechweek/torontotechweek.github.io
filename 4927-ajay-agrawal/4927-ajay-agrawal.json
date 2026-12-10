@@ -26,6 +26,132 @@
     "value": "<p>Ajay Agrawal is the Geoffrey Taber Chair in Entrepreneurship and Innovation and Professor of Entrepreneurship at the University of Toronto's Rotman School of Management where he conducts research on the economics of artificial intelligence, science policy, entrepreneurial finance, and geography of innovation. Professor Agrawal is a Research Associate at the National Bureau of Economic Research in Cambridge, MA, co-founder of The Next 36 and NextAI, and founder of the Creative Destruction Lab.</p>",
     "htmlStripped": "Ajay Agrawal is the Geoffrey Taber Chair in Entrepreneurship and Innovation and Professor of Entrepreneurship at the University of Toronto's Rotman School of Management where he conducts research on the economics of artificial intelligence, science policy, entrepreneurial finance, and geography of innovation. Professor Agrawal is a Research Associate at the National Bureau of Economic Research in Cambridge, MA, co-founder of The Next 36 and NextAI, and founder of the Creative Destruction Lab."
   },
+  "linkedObjectIds": {
+    "publications": [
+      103371,
+      118947,
+      124777,
+      124778,
+      149304,
+      234643,
+      149306,
+      149307,
+      149311,
+      149313,
+      149314,
+      149318,
+      149321,
+      149366,
+      293904,
+      409943,
+      409944,
+      409945,
+      293906,
+      297411,
+      409946,
+      409947,
+      409948,
+      409949,
+      409950,
+      409951,
+      409952,
+      409953,
+      440763,
+      409954,
+      409957,
+      409958,
+      409959,
+      409960,
+      440756,
+      442171,
+      442172,
+      456015,
+      468346,
+      442173,
+      442169,
+      442170,
+      442174,
+      442175,
+      442176,
+      442177,
+      442178,
+      442180,
+      442182,
+      442183,
+      442184,
+      442185,
+      442168,
+      442187,
+      529853,
+      529854,
+      533306,
+      533310,
+      534892,
+      529850,
+      529851,
+      531423,
+      543849,
+      543850,
+      596474,
+      581415,
+      794250,
+      795117,
+      936512,
+      936513,
+      937106,
+      950550,
+      975517,
+      1015223,
+      1033186,
+      1042332,
+      737906,
+      1723204,
+      2099313,
+      1054460,
+      2277661,
+      2289811,
+      2289812,
+      2398203,
+      2387160
+    ],
+    "grants": [
+      656767,
+      656903,
+      657241,
+      659882,
+      661965,
+      671602,
+      680818,
+      687220,
+      711543,
+      712114
+    ],
+    "professionalActivities": [
+      610519,
+      610520,
+      610521,
+      610522,
+      610523,
+      610524,
+      610525,
+      618305,
+      618306,
+      618307,
+      618308,
+      618309,
+      618310,
+      618312,
+      618313,
+      618314,
+      618315,
+      618316,
+      618317,
+      618318,
+      618320,
+      618321,
+      789061
+    ]
+  },
   "degrees": [
     {
       "fieldOfStudy": "Strategy & Business Economics",
@@ -268,56 +394,46 @@
   ],
   "showAISummarisationButton": true,
   "hasCollaborationData": true,
-  "openalex_author_id": "A5087299999",
-  "publications": [
-    {
-      "id": "https://openalex.org/W2981278614",
-      "doi": null,
-      "title": "Prediction Machines: The Simple Economics of Artificial Intelligence",
-      "publication_year": 2018,
-      "authors": [
-        "Avi Goldfarb",
-        "Ajay Agrawal",
-        "Joshua S. Gans"
-      ],
-      "authors_count": 3,
-      "journal": null,
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": null,
-      "cited_by_count": 1727,
-      "primary_topic": "Artificial Intelligence Applications",
-      "topics": [
-        {
-          "id": "T13904",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Artificial Intelligence Applications"
-        },
-        {
-          "id": "T14260",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Impact of AI and Big Data on Business and Society"
-        },
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        }
-      ],
-      "abstract": "Cheap changes everything -- The magic of prediction -- Why it's called intelligence -- Data is the new oil -- The new division of labor -- Unpacking decisions -- The value of judgment -- Taming complexity -- What machines can learn -- Fully automated decision-making -- Deconstructing workflows -- Decomposing decisions -- Job redesign -- AI in the C-suite --…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2981278614",
-        "most_related": [
+  "slug": "4927-ajay-agrawal",
+  "profile_url": "https://discover.research.utoronto.ca/4927-ajay-agrawal",
+  "openalex": {
+    "id": "A5087299999",
+    "topics": [
+      "Labor market dynamics and wage inequality",
+      "Economic Growth and Productivity",
+      "Ethics and Social Impacts of AI",
+      "Artificial Intelligence Applications",
+      "Impact of AI and Big Data on Business and Society"
+    ],
+    "top_publications": [
+      {
+        "id": "W2981278614",
+        "doi": null,
+        "title": "Prediction Machines: The Simple Economics of Artificial Intelligence",
+        "publication_year": 2018,
+        "authors": [
+          "Avi Goldfarb",
+          "Ajay Agrawal",
+          "Joshua S. Gans"
+        ],
+        "authors_count": 3,
+        "journal": null,
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null,
+        "oa_url": null,
+        "cited_by_count": 1734,
+        "primary_topic": "Artificial Intelligence Applications",
+        "topics": [
+          "Artificial Intelligence Applications",
+          "Impact of AI and Big Data on Business and Society",
+          "Ethics and Social Impacts of AI"
+        ],
+        "abstract": "Cheap changes everything -- The magic of prediction -- Why it's called intelligence -- Data is the new oil -- The new division of labor -- Unpacking decisions -- The value of judgment -- Taming complexity -- What machines can learn -- Fully automated decision-making -- Deconstructing workflows -- Decomposing decisions -- Job redesign -- AI in the C-suite --…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W7116697305",
+            "id": "W7116697305",
             "doi": "https://doi.org/10.13140/rg.2.2.29419.40485",
             "title": "AI-Driven Prediction",
             "publication_year": 2025,
@@ -334,32 +450,14 @@
             "cited_by_count": 0,
             "primary_topic": "Artificial Intelligence Applications",
             "topics": [
-              {
-                "id": "T13904",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Artificial Intelligence Applications"
-              },
-              {
-                "id": "T11918",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "Management Science and Operations Research",
-                "topic": "Forecasting Techniques and Applications"
-              },
-              {
-                "id": "T13373",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Information Systems",
-                "topic": "Data Mining and Machine Learning Applications"
-              }
+              "Artificial Intelligence Applications",
+              "Forecasting Techniques and Applications",
+              "Data Mining and Machine Learning Applications"
             ],
             "abstract": null
           },
           {
-            "id": "https://openalex.org/W2412052207",
+            "id": "W2412052207",
             "doi": null,
             "title": "Prediction Trees: At the Cross-road of Statistics and Artificial Intelligence",
             "publication_year": 2007,
@@ -376,167 +474,42 @@
             "cited_by_count": 0,
             "primary_topic": "Data Mining Algorithms and Applications",
             "topics": [
-              {
-                "id": "T10538",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Information Systems",
-                "topic": "Data Mining Algorithms and Applications"
-              },
-              {
-                "id": "T13373",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Information Systems",
-                "topic": "Data Mining and Machine Learning Applications"
-              },
-              {
-                "id": "T13141",
-                "domain": "Physical Sciences",
-                "field": "Mathematics",
-                "subfield": "Statistics and Probability",
-                "topic": "Statistical Methods and Applications"
-              }
-            ],
-            "abstract": null
-          },
-          {
-            "id": "https://openalex.org/W149636725",
-            "doi": null,
-            "title": "Machinery of the mind : inside the new science of artificial intelligence",
-            "publication_year": 1987,
-            "authors": [
-              "George Johnson"
-            ],
-            "authors_count": 1,
-            "journal": null,
-            "volume": null,
-            "issue": null,
-            "first_page": null,
-            "last_page": null,
-            "oa_url": null,
-            "cited_by_count": 14,
-            "primary_topic": "Artificial Intelligence Applications",
-            "topics": [
-              {
-                "id": "T13904",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Artificial Intelligence Applications"
-              },
-              {
-                "id": "T13308",
-                "domain": "Social Sciences",
-                "field": "Arts and Humanities",
-                "subfield": "History and Philosophy of Science",
-                "topic": "Cybernetics and Technology in Society"
-              },
-              {
-                "id": "T14381",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Psychiatry, Mental Health, Neuroscience"
-              }
+              "Data Mining Algorithms and Applications",
+              "Data Mining and Machine Learning Applications",
+              "Statistical Methods and Applications"
             ],
             "abstract": null
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W2920166258",
-      "doi": "https://doi.org/10.1257/jep.33.2.31",
-      "title": "Artificial Intelligence: The Ambiguous Labor Market Impact of Automating Prediction",
-      "publication_year": 2019,
-      "authors": [
-        "Ajay Agrawal",
-        "Joshua S. Gans",
-        "Avi Goldfarb"
-      ],
-      "authors_count": 3,
-      "journal": "The Journal of Economic Perspectives",
-      "volume": "33",
-      "issue": "2",
-      "first_page": "31",
-      "last_page": "50",
-      "oa_url": "https://doi.org/10.1257/jep.33.2.31",
-      "cited_by_count": 985,
-      "primary_topic": "Labor market dynamics and wage inequality",
-      "topics": [
-        {
-          "id": "T10208",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Labor market dynamics and wage inequality"
-        },
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T14260",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Impact of AI and Big Data on Business and Society"
-        }
-      ],
-      "abstract": "Recent advances in artificial intelligence are primarily driven by machine learning, a prediction technology. Prediction is useful because it is an input into decision-making. In order to appreciate the impact of artificial intelligence on jobs, it is important to understand the relative roles of prediction and decision tasks. We describe and provide examples of how artificial intelligence will affect labor,…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2920166258",
-        "most_related": [
+      },
+      {
+        "id": "W2920166258",
+        "doi": "https://doi.org/10.1257/jep.33.2.31",
+        "title": "Artificial Intelligence: The Ambiguous Labor Market Impact of Automating Prediction",
+        "publication_year": 2019,
+        "authors": [
+          "Ajay Agrawal",
+          "Joshua S. Gans",
+          "Avi Goldfarb"
+        ],
+        "authors_count": 3,
+        "journal": "The Journal of Economic Perspectives",
+        "volume": "33",
+        "issue": "2",
+        "first_page": "31",
+        "last_page": "50",
+        "oa_url": "https://doi.org/10.1257/jep.33.2.31",
+        "cited_by_count": 993,
+        "primary_topic": "Labor market dynamics and wage inequality",
+        "topics": [
+          "Labor market dynamics and wage inequality",
+          "Ethics and Social Impacts of AI",
+          "Impact of AI and Big Data on Business and Society"
+        ],
+        "abstract": "Recent advances in artificial intelligence are primarily driven by machine learning, a prediction technology. Prediction is useful because it is an input into decision-making. In order to appreciate the impact of artificial intelligence on jobs, it is important to understand the relative roles of prediction and decision tasks. We describe and provide examples of how artificial intelligence will affect labor,…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W2804691590",
-            "doi": "https://doi.org/10.1016/j.infoecopol.2019.05.001",
-            "title": "Exploring the impact of artificial Intelligence: Prediction versus judgment",
-            "publication_year": 2019,
-            "authors": [
-              "Ajay Agrawal",
-              "Joshua S. Gans",
-              "Avi Goldfarb"
-            ],
-            "authors_count": 3,
-            "journal": "Information Economics and Policy",
-            "volume": "47",
-            "issue": null,
-            "first_page": "1",
-            "last_page": "6",
-            "oa_url": "https://utoronto.scholaris.ca/bitstreams/ac1dad77-3301-4fa7-9305-098cec02d708/download",
-            "cited_by_count": 484,
-            "primary_topic": "Impact of AI and Big Data on Business and Society",
-            "topics": [
-              {
-                "id": "T14260",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "Management Science and Operations Research",
-                "topic": "Impact of AI and Big Data on Business and Society"
-              },
-              {
-                "id": "T10208",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Labor market dynamics and wage inequality"
-              },
-              {
-                "id": "T13904",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Artificial Intelligence Applications"
-              }
-            ],
-            "abstract": null
-          },
-          {
-            "id": "https://openalex.org/W7213976023",
+            "id": "W7213976023",
             "doi": "https://doi.org/10.2139/ssrn.7490258",
             "title": "Predicting AI's Impact on Labor Is a Core Machine Learning Problem",
             "publication_year": 2026,
@@ -553,32 +526,14 @@
             "cited_by_count": 0,
             "primary_topic": "Labor market dynamics and wage inequality",
             "topics": [
-              {
-                "id": "T10208",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Labor market dynamics and wage inequality"
-              },
-              {
-                "id": "T10883",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Ethics and Social Impacts of AI"
-              },
-              {
-                "id": "T12501",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Sociology and Political Science",
-                "topic": "Digital Economy and Work Transformation"
-              }
+              "Labor market dynamics and wage inequality",
+              "Ethics and Social Impacts of AI",
+              "Digital Economy and Work Transformation"
             ],
             "abstract": "Artificial intelligence is increasingly reshaping how work is performed, organized, and valued. Predicting AI's impact on labor is an interdisciplinary scientific question that examines how evolving AI capabilities interact with adoption, organizational change, and political and economic adjustments to reshape work and labor. This paper argues that predicting AI's impact on labor is a core problem for the AI and…"
           },
           {
-            "id": "https://openalex.org/W7125484962",
+            "id": "W7125484962",
             "doi": "https://doi.org/10.1109/iceei68459.2025.11330969",
             "title": "The Impact of Predictive Robotics on the Labor Economy Through the Lens of Artificial Intelligence",
             "publication_year": 2025,
@@ -599,81 +554,68 @@
             "cited_by_count": 0,
             "primary_topic": "Labor market dynamics and wage inequality",
             "topics": [
-              {
-                "id": "T10208",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Labor market dynamics and wage inequality"
-              },
-              {
-                "id": "T14260",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "Management Science and Operations Research",
-                "topic": "Impact of AI and Big Data on Business and Society"
-              },
-              {
-                "id": "T13812",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Organizational Behavior and Human Resource Management",
-                "topic": "AI and HR Technologies"
-              }
+              "Labor market dynamics and wage inequality",
+              "Impact of AI and Big Data on Business and Society",
+              "AI and HR Technologies"
             ],
             "abstract": "The AI-Driven Predictive Robotics Framework (AIPRF) integrates labor forecasting through machine learning with intelligent robotics to address dynamic workforce challenges. Unlike conventional systems that struggle with dislocation, rigidity, and weak execution mapping, AIPRF enables adaptive task reallocation, predictive reporting, and resilience to economic shifts. By simulating applications across varied labor environments, the framework demonstrates measurable efficiency gains while reducing workforce…"
+          },
+          {
+            "id": "W4412198838",
+            "doi": "https://doi.org/10.69938/keas.con2.250224",
+            "title": "Strategic forecasting of the economic importance of artificial intelligence in the labor market within the mechanisms of digital transformation (automation)",
+            "publication_year": 2025,
+            "authors": [
+              "Shuaib Abdul Muttalib Al-Hadithi",
+              "Mustafa Ahmed Abdel",
+              "Saeed Ali Mohammed"
+            ],
+            "authors_count": 3,
+            "journal": "خزائن للعلوم الاقتصادية والإدارية.",
+            "volume": null,
+            "issue": null,
+            "first_page": "264",
+            "last_page": "275",
+            "oa_url": "https://keas.uodiyala.edu.iq/index.php/kjeas/article/download/161/78",
+            "cited_by_count": 0,
+            "primary_topic": "Labor market dynamics and wage inequality",
+            "topics": [
+              "Labor market dynamics and wage inequality",
+              "Digital Economy and Work Transformation",
+              "Impact of AI and Big Data on Business and Society"
+            ],
+            "abstract": "Artificial intelligence (AI) is a branch of computer science that aims to develop systems capable of performing tasks that require human intelligence, such as learning, reasoning, analysis, and decision-making. It relies on technologies such as machine learning and deep learning to analyze big data and automatically improve performance. AI is radically transforming the labor market, enhancing efficiency and creating new…"
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W2804691590",
-      "doi": "https://doi.org/10.1016/j.infoecopol.2019.05.001",
-      "title": "Exploring the impact of artificial Intelligence: Prediction versus judgment",
-      "publication_year": 2019,
-      "authors": [
-        "Ajay Agrawal",
-        "Joshua S. Gans",
-        "Avi Goldfarb"
-      ],
-      "authors_count": 3,
-      "journal": "Information Economics and Policy",
-      "volume": "47",
-      "issue": null,
-      "first_page": "1",
-      "last_page": "6",
-      "oa_url": "https://utoronto.scholaris.ca/bitstreams/ac1dad77-3301-4fa7-9305-098cec02d708/download",
-      "cited_by_count": 484,
-      "primary_topic": "Impact of AI and Big Data on Business and Society",
-      "topics": [
-        {
-          "id": "T14260",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Impact of AI and Big Data on Business and Society"
-        },
-        {
-          "id": "T10208",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Labor market dynamics and wage inequality"
-        },
-        {
-          "id": "T13904",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Artificial Intelligence Applications"
-        }
-      ],
-      "abstract": null,
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2804691590",
-        "most_related": [
+      },
+      {
+        "id": "W2804691590",
+        "doi": "https://doi.org/10.1016/j.infoecopol.2019.05.001",
+        "title": "Exploring the impact of artificial Intelligence: Prediction versus judgment",
+        "publication_year": 2019,
+        "authors": [
+          "Ajay Agrawal",
+          "Joshua S. Gans",
+          "Avi Goldfarb"
+        ],
+        "authors_count": 3,
+        "journal": "Information Economics and Policy",
+        "volume": "47",
+        "issue": null,
+        "first_page": "1",
+        "last_page": "6",
+        "oa_url": "https://utoronto.scholaris.ca/bitstreams/ac1dad77-3301-4fa7-9305-098cec02d708/download",
+        "cited_by_count": 487,
+        "primary_topic": "Impact of AI and Big Data on Business and Society",
+        "topics": [
+          "Impact of AI and Big Data on Business and Society",
+          "Labor market dynamics and wage inequality",
+          "Artificial Intelligence Applications"
+        ],
+        "abstract": null,
+        "related_publications": [
           {
-            "id": "https://openalex.org/W3125403953",
+            "id": "W3125403953",
             "doi": "https://doi.org/10.3386/w25619",
             "title": "Artificial Intelligence: The Ambiguous Labor Market Impact of Automating Prediction",
             "publication_year": 2019,
@@ -689,35 +631,17 @@
             "first_page": null,
             "last_page": null,
             "oa_url": "https://doi.org/10.3386/w25619",
-            "cited_by_count": 24,
+            "cited_by_count": 25,
             "primary_topic": "Labor market dynamics and wage inequality",
             "topics": [
-              {
-                "id": "T10208",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Labor market dynamics and wage inequality"
-              },
-              {
-                "id": "T10883",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Ethics and Social Impacts of AI"
-              },
-              {
-                "id": "T14260",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "Management Science and Operations Research",
-                "topic": "Impact of AI and Big Data on Business and Society"
-              }
+              "Labor market dynamics and wage inequality",
+              "Ethics and Social Impacts of AI",
+              "Impact of AI and Big Data on Business and Society"
             ],
             "abstract": "Recent advances in artificial intelligence are primarily driven by machine learning, a prediction technology. Prediction is useful because it is an input into decision-making. In order to appreciate the impact of artificial intelligence on jobs, it is important to understand the relative roles of prediction and decision tasks. We describe and provide examples of how artificial intelligence will affect labor,…"
           },
           {
-            "id": "https://openalex.org/W2801238846",
+            "id": "W2801238846",
             "doi": "https://doi.org/10.3386/w24243",
             "title": "Prediction, Judgment and Complexity: A Theory of Decision Making and Artificial Intelligence",
             "publication_year": 2018,
@@ -733,35 +657,17 @@
             "first_page": "89",
             "last_page": "110",
             "oa_url": "https://doi.org/10.3386/w24243",
-            "cited_by_count": 217,
+            "cited_by_count": 220,
             "primary_topic": "Decision-Making and Behavioral Economics",
             "topics": [
-              {
-                "id": "T10315",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "General Decision Sciences",
-                "topic": "Decision-Making and Behavioral Economics"
-              },
-              {
-                "id": "T13904",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Artificial Intelligence Applications"
-              },
-              {
-                "id": "T14260",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "Management Science and Operations Research",
-                "topic": "Impact of AI and Big Data on Business and Society"
-              }
+              "Decision-Making and Behavioral Economics",
+              "Artificial Intelligence Applications",
+              "Impact of AI and Big Data on Business and Society"
             ],
             "abstract": "We interpret recent developments in the field of artificial intelligence (AI) as improvements in prediction technology. In this paper, we explore the consequences of improved prediction in decision-making. To do so, we adapt existing models of decision-making under uncertainty to account for the process of determining payoffs. We label this process of determining the payoffs 'judgment.'There is a risky action,…"
           },
           {
-            "id": "https://openalex.org/W7123536262",
+            "id": "W7123536262",
             "doi": "https://doi.org/10.7551/mitpress/15248.003.0008",
             "title": "Complements to Prediction",
             "publication_year": 2025,
@@ -778,721 +684,53 @@
             "cited_by_count": 0,
             "primary_topic": "Artificial Intelligence Applications",
             "topics": [
-              {
-                "id": "T13904",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Artificial Intelligence Applications"
-              },
-              {
-                "id": "T11636",
-                "domain": "Health Sciences",
-                "field": "Medicine",
-                "subfield": "Health Informatics",
-                "topic": "Artificial Intelligence in Healthcare and Education"
-              },
-              {
-                "id": "T10315",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "General Decision Sciences",
-                "topic": "Decision-Making and Behavioral Economics"
-              }
+              "Artificial Intelligence Applications",
+              "Artificial Intelligence in Healthcare and Education",
+              "Decision-Making and Behavioral Economics"
             ],
             "abstract": "Complements to Prediction While substitutes reduce the demand for prediction, complements increase it. Given our focus here on how prediction improves decision-making, a complement is a skill or activity that will improve the marginal value of prediction in making decisions. In this chapter, it is argued that the main complement to prediction in decision-making is what will be termed judgment.…"
           }
         ]
       }
-    },
-    {
-      "id": "https://openalex.org/W4366595687",
-      "doi": "https://doi.org/10.1111/jems.12521",
-      "title": "AI Adoption and System-Wide Change",
-      "publication_year": 2021,
-      "authors": [
-        "Ajay Agrawal",
-        "Joshua S. Gans",
-        "Avi Goldfarb"
-      ],
-      "authors_count": 3,
-      "journal": "Journal of Economics & Management Strategy",
-      "volume": "33",
-      "issue": "2",
-      "first_page": "327",
-      "last_page": "337",
-      "oa_url": "https://doi.org/10.1111/jems.12521",
-      "cited_by_count": 198,
-      "primary_topic": "Impact of AI and Big Data on Business and Society",
-      "topics": [
-        {
-          "id": "T14260",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Impact of AI and Big Data on Business and Society"
-        },
-        {
-          "id": "T13904",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Artificial Intelligence Applications"
-        },
-        {
-          "id": "T11024",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management Information Systems",
-          "topic": "Information Systems Theories and Implementation"
-        }
-      ],
-      "abstract": "Analyses of AI adoption focus on its adoption at the individual task level. What has received significantly less attention is how AI adoption is shaped by the fact that organisations are composed of many interacting tasks.AI adoption may, therefore, require system-wide change which is both a constraint and an opportunity. We provide the first formal analysis where multiple tasks may…"
-    },
-    {
-      "id": "https://openalex.org/W2611628695",
-      "doi": "https://doi.org/10.1257/pol.20140467",
-      "title": "Tax Credits and Small Firm R&D Spending",
-      "publication_year": 2020,
-      "authors": [
-        "Ajay Agrawal",
-        "Carlos Rosell",
-        "Timothy S. Simcoe"
-      ],
-      "authors_count": 3,
-      "journal": "American Economic Journal Economic Policy",
-      "volume": "12",
-      "issue": "2",
-      "first_page": "1",
-      "last_page": "21",
-      "oa_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2515193",
-      "cited_by_count": 175,
-      "primary_topic": "Innovation Policy and R&D",
-      "topics": [
-        {
-          "id": "T12722",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Innovation Policy and R&D"
-        },
-        {
-          "id": "T12851",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Firm Innovation and Growth"
-        },
-        {
-          "id": "T13042",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Economic and Fiscal Studies"
-        }
-      ],
-      "abstract": "In 2004, Canada changed the eligibility rules for its Scientific Research and Experimental Development (SRED) tax credit, which provides tax incentives for R&D conducted by small private firms. Difference-in-difference estimates show a 17 percent increase in total R&D among eligible firms. The impact was larger for firms that took the tax credits as refunds because they had no current tax…"
-    },
-    {
-      "id": "https://openalex.org/W2783006506",
-      "doi": "https://doi.org/10.3386/w24541",
-      "title": "Finding Needles in Haystacks: Artificial Intelligence and Recombinant Growth",
-      "publication_year": 2018,
-      "authors": [
-        "Ajay Agrawal",
-        "John McHale",
-        "Alexander Oettl"
-      ],
-      "authors_count": 3,
-      "journal": "National Bureau of Economic Research",
-      "volume": null,
-      "issue": null,
-      "first_page": "149",
-      "last_page": "174",
-      "oa_url": "https://doi.org/10.3386/w24541",
-      "cited_by_count": 133,
-      "primary_topic": "Economic Growth and Productivity",
-      "topics": [
-        {
-          "id": "T10393",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Economic Growth and Productivity"
-        },
-        {
-          "id": "T14143",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Economic and Technological Innovation"
-        },
-        {
-          "id": "T12659",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Innovation Diffusion and Forecasting"
-        }
-      ],
-      "abstract": "Innovation is often predicated on discovering useful new combinations of existing knowledge in highly complex knowledge spaces. These needle-in-a-haystack type problems are pervasive in fields like genomics, drug discovery, materials science, and particle physics. We develop a combinatorial-based knowledge production function and embed it in the classic Jones growth model (1995) to explore how breakthroughs in artificial intelligence (AI) that…"
-    },
-    {
-      "id": "https://openalex.org/W3037226056",
-      "doi": "https://doi.org/10.1287/mnsc.2020.3920",
-      "title": "Enabling Entrepreneurial Choice",
-      "publication_year": 2021,
-      "authors": [
-        "Ajay Agrawal",
-        "Joshua S. Gans",
-        "Scott Stern"
-      ],
-      "authors_count": 3,
-      "journal": "Management Science",
-      "volume": "67",
-      "issue": "9",
-      "first_page": "5510",
-      "last_page": "5524",
-      "oa_url": null,
-      "cited_by_count": 99,
-      "primary_topic": "Entrepreneurship Studies and Influences",
-      "topics": [
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        },
-        {
-          "id": "T11903",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Private Equity and Venture Capital"
-        },
-        {
-          "id": "T13151",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Strategy and Management",
-          "topic": "Corporate Strategy and Business Model Case Studies"
-        }
-      ],
-      "abstract": "Entrepreneurs must choose between alternative strategies for bringing their idea to market. They face uncertainty regarding both the quality of their idea as well as the efficacy of each strategy. Although entrepreneurs can reduce this uncertainty by conducting tests, any single test conflates the signal of the efficacy of the particular strategy and the quality of the idea. Resolving this…"
-    },
-    {
-      "id": "https://openalex.org/W1562339146",
-      "doi": "https://doi.org/10.3386/w18720",
-      "title": "Does Information Help or Hinder Job Applicants from Less Developed Countries in Online Markets?",
-      "publication_year": 2013,
-      "authors": [
-        "Ajay Agrawal",
-        "Nicola Lacetera",
-        "Elizabeth Lyons"
-      ],
-      "authors_count": 3,
-      "journal": "National Bureau of Economic Research",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://doi.org/10.3386/w18720",
-      "cited_by_count": 72,
-      "primary_topic": "Digital Economy and Work Transformation",
-      "topics": [
-        {
-          "id": "T12501",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Digital Economy and Work Transformation"
-        },
-        {
-          "id": "T12970",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Names, Identity, and Discrimination Research"
-        },
-        {
-          "id": "T10349",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Migration and Labor Dynamics"
-        }
-      ],
-      "abstract": "Online markets reduce certain transaction costs related to global outsourcing. We focus on the role of verified work experience information in affecting online hiring decisions. Prior research shows that additional information about job applicants may disproportionately help or hinder disadvantaged populations. Using data from a major online contract labor platform, we find that contractors from less developed countries (LDCs) are…"
-    },
-    {
-      "id": "https://openalex.org/W4414598080",
-      "doi": "https://doi.org/10.3386/w34256",
-      "title": "A Research Agenda for the Economics of Transformative AI",
-      "publication_year": 2025,
-      "authors": [
-        "Erik Brynjolfsson",
-        "Anton Korinek",
-        "Ajay Agrawal"
-      ],
-      "authors_count": 3,
-      "journal": "National Bureau of Economic Research",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://doi.org/10.3386/w34256",
-      "cited_by_count": 67,
-      "primary_topic": "Economic Growth and Productivity",
-      "topics": [
-        {
-          "id": "T10393",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Economic Growth and Productivity"
-        },
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T13498",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "General Economics, Econometrics and Finance",
-          "topic": "Economic Development and Digital Transformation"
-        }
-      ],
-      "abstract": "As we approach Transformative Artificial Intelligence (TAI), there is an urgent need to advance our understanding of how it could reshape our economic models, institutions and policies. We propose a research agenda for the economics of TAI by identifying nine Grand Challenges: economic growth, innovation, income distribution, decision-making power, geoeconomics, information flows, safety risks, human well-being, and transition dynamics. By…"
-    },
-    {
-      "id": "https://openalex.org/W4205980352",
-      "doi": "https://doi.org/10.1001/jama.2021.24355",
-      "title": "False-Positive Results in Rapid Antigen Tests for SARS-CoV-2",
-      "publication_year": 2022,
-      "authors": [
-        "Joshua S. Gans",
-        "Avi Goldfarb",
-        "Ajay Agrawal",
-        "Sonia Sennik",
-        "Janice Gross Stein"
-      ],
-      "authors_count": 6,
-      "journal": "JAMA",
-      "volume": "327",
-      "issue": "5",
-      "first_page": "485",
-      "last_page": "486",
-      "oa_url": "https://jamanetwork.com/journals/jama/articlepdf/2788067/jama_gans_2022_ld_210088_1643052345.91124.pdf",
-      "cited_by_count": 65,
-      "primary_topic": "SARS-CoV-2 detection and testing",
-      "topics": [
-        {
-          "id": "T11754",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Infectious Diseases",
-          "topic": "SARS-CoV-2 detection and testing"
-        },
-        {
-          "id": "T10118",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Infectious Diseases",
-          "topic": "SARS-CoV-2 and COVID-19 Research"
-        },
-        {
-          "id": "T10041",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Infectious Diseases",
-          "topic": "COVID-19 Clinical Research Studies"
-        }
-      ],
-      "abstract": "CoV-2 can result in false-positive test results 1,2 and undermine pandemic management for COVID-19. This study investigated the incidence of false-positive results in a large sample of rapid antigen tests used to serially screen asymptomatic workers throughout Canada."
-    },
-    {
-      "id": "https://openalex.org/W2039584788",
-      "doi": "https://doi.org/10.1016/0006-291x(87)91118-1",
-      "title": "Functional drug targeting to erythrocytes in vivo using antibody bearing liposomes as drug vehicles",
-      "publication_year": 1987,
-      "authors": [
-        "Ajay Agrawal",
-        "Arun K. Singhal",
-        "Chhitar M. Gupta"
-      ],
-      "authors_count": 3,
-      "journal": "Biochemical and Biophysical Research Communications",
-      "volume": "148",
-      "issue": "1",
-      "first_page": "357",
-      "last_page": "361",
-      "oa_url": null,
-      "cited_by_count": 62,
-      "primary_topic": "Nanoparticle-Based Drug Delivery",
-      "topics": [
-        {
-          "id": "T10063",
-          "domain": "Physical Sciences",
-          "field": "Materials Science",
-          "subfield": "Biomaterials",
-          "topic": "Nanoparticle-Based Drug Delivery"
-        },
-        {
-          "id": "T10725",
-          "domain": "Life Sciences",
-          "field": "Biochemistry, Genetics and Molecular Biology",
-          "subfield": "Molecular Biology",
-          "topic": "RNA Interference and Gene Delivery"
-        },
-        {
-          "id": "T10920",
-          "domain": "Life Sciences",
-          "field": "Pharmacology, Toxicology and Pharmaceutics",
-          "subfield": "Pharmaceutical Science",
-          "topic": "Advanced Drug Delivery Systems"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W4214481571",
-      "doi": "https://doi.org/10.1126/sciadv.abm3608",
-      "title": "Large-scale implementation of rapid antigen testing system for COVID-19 in workplaces",
-      "publication_year": 2022,
-      "authors": [
-        "Laura C. Rosella",
-        "Ajay Agrawal",
-        "Joshua S. Gans",
-        "Avi Goldfarb",
-        "Sonia Sennik"
-      ],
-      "authors_count": 6,
-      "journal": "Science Advances",
-      "volume": "8",
-      "issue": "8",
-      "first_page": "eabm3608",
-      "last_page": "eabm3608",
-      "oa_url": "https://doi.org/10.1126/sciadv.abm3608",
-      "cited_by_count": 61,
-      "primary_topic": "SARS-CoV-2 detection and testing",
-      "topics": [
-        {
-          "id": "T11754",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Infectious Diseases",
-          "topic": "SARS-CoV-2 detection and testing"
-        },
-        {
-          "id": "T10410",
-          "domain": "Physical Sciences",
-          "field": "Mathematics",
-          "subfield": "Modeling and Simulation",
-          "topic": "COVID-19 epidemiological studies"
-        },
-        {
-          "id": "T10118",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Infectious Diseases",
-          "topic": "SARS-CoV-2 and COVID-19 Research"
-        }
-      ],
-      "abstract": "The transmission of coronavirus disease 2019 (COVID-19) in workplaces has been a persistent issue throughout the pandemic. In response, a not-for-profit initiative emerged to mitigate COVID-19 workplace transmission in Canada. We report the process for establishing a workplace frequent rapid antigen test (RAT) program. The screening program identified 473 asymptomatic individuals who tested positive on the RAT and confirmed positive…"
-    },
-    {
-      "id": "https://openalex.org/W2892148986",
-      "doi": "https://doi.org/10.3386/w14592",
-      "title": "Brain Drain or Brain Bank? The Impact of Skilled Emigration on Poor-Country Innovation",
-      "publication_year": 2008,
-      "authors": [
-        "Ajay Agrawal",
-        "Devesh Kapur",
-        "John McHale"
-      ],
-      "authors_count": 3,
-      "journal": "National Bureau of Economic Research",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://doi.org/10.3386/w14592",
-      "cited_by_count": 58,
-      "primary_topic": "Migration and Labor Dynamics",
-      "topics": [
-        {
-          "id": "T10349",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Migration and Labor Dynamics"
-        },
-        {
-          "id": "T14143",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Economic and Technological Innovation"
-        },
-        {
-          "id": "T10856",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Intellectual Property and Patents"
-        }
-      ],
-      "abstract": "The development prospects of a poor country depend in part on its capacity for innovation. The productivity of its innovators depends in turn on their access to technological knowledge. The emigration of highly skilled individuals weakens local knowledge networks (brain drain), but may also help remaining innovators access valuable knowledge accumulated abroad (brain bank). We develop a model in which…"
-    },
-    {
-      "id": "https://openalex.org/W4387444341",
-      "doi": "https://doi.org/10.3386/w31767",
-      "title": "The Turing Transformation: Artificial Intelligence, Intelligence Augmentation, and Skill Premiums",
-      "publication_year": 2023,
-      "authors": [
-        "Ajay Agrawal",
-        "Joshua S. Gans",
-        "Avi Goldfarb"
-      ],
-      "authors_count": 3,
-      "journal": "National Bureau of Economic Research",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://doi.org/10.3386/w31767",
-      "cited_by_count": 49,
-      "primary_topic": "Labor market dynamics and wage inequality",
-      "topics": [
-        {
-          "id": "T10208",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Labor market dynamics and wage inequality"
-        },
-        {
-          "id": "T12501",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Digital Economy and Work Transformation"
-        },
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        }
-      ],
-      "abstract": "We ask whether a technical objective of using human performance of tasks as a benchmark for AI performance will result in the negative outcomes highlighted in prior work in terms of jobs and inequality. Instead, we argue that task automation, especially when driven by AI advances, can enhance job prospects and potentially widen the scope for employment of many workers.…"
-    },
-    {
-      "id": "https://openalex.org/W1590173878",
-      "doi": "https://doi.org/10.3386/w17793",
-      "title": "Why are Some Regions More Innovative than Others? The Role of Firm Size Diversity",
-      "publication_year": 2012,
-      "authors": [
-        "Ajay Agrawal",
-        "Iain Cockburn",
-        "Alberto Galasso",
-        "Alexander Oettl"
-      ],
-      "authors_count": 4,
-      "journal": "National Bureau of Economic Research",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://doi.org/10.3386/w17793",
-      "cited_by_count": 34,
-      "primary_topic": "Agglomeration and Urban Systems",
-      "topics": [
-        {
-          "id": "T11014",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Agglomeration and Urban Systems"
-        },
-        {
-          "id": "T12851",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Firm Innovation and Growth"
-        },
-        {
-          "id": "T12636",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Development",
-          "topic": "Regional Development and Innovation"
-        }
-      ],
-      "abstract": "Large labs may spawn spin-outs caused by innovations deemed unrelated to the firm's overall business. Small labs generate demand for specialized services that lower entry costs for others. We develop a theoretical framework to study the interplay of these two localized externalities and their impact on regional innovation. We examine MSA-level patent data during the period 1975-2000 and find that…"
-    }
-  ],
-  "openalex_topics": [
-    {
-      "id": "T10208",
-      "domain": "Social Sciences",
-      "field": "Economics, Econometrics and Finance",
-      "subfield": "Economics and Econometrics",
-      "topic": "Labor market dynamics and wage inequality"
-    },
-    {
-      "id": "T10393",
-      "domain": "Social Sciences",
-      "field": "Economics, Econometrics and Finance",
-      "subfield": "Economics and Econometrics",
-      "topic": "Economic Growth and Productivity"
-    },
-    {
-      "id": "T14260",
-      "domain": "Social Sciences",
-      "field": "Decision Sciences",
-      "subfield": "Management Science and Operations Research",
-      "topic": "Impact of AI and Big Data on Business and Society"
-    },
-    {
-      "id": "T10883",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Artificial Intelligence",
-      "topic": "Ethics and Social Impacts of AI"
-    },
-    {
-      "id": "T13904",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Artificial Intelligence",
-      "topic": "Artificial Intelligence Applications"
-    }
-  ],
-  "tags": [
+    ]
+  },
+  "research_interests": [
     "Labor market dynamics and wage inequality",
     "Economic Growth and Productivity",
-    "Impact of AI and Big Data on Business and Society",
     "Ethics and Social Impacts of AI",
-    "Artificial Intelligence Applications"
+    "Artificial Intelligence Applications",
+    "Impact of AI and Big Data on Business and Society"
   ],
-  "related_ttw_events": [
+  "ttw": [
     {
-      "url": "https://luma.com/MaRSTTW-HypeVSReality",
-      "slug": "MaRSTTW-HypeVSReality",
-      "title": "Hype versus reality: Valuation in the age of AI",
-      "description": "The investment decisions VCs make today are influencing the technologies of tomorrow. But how are investors assessing early-stage AI companies and their solutions? Hear from several seasoned AI investors as they share their decision-making strategies and how AI is changing the concept of risk in the venture capital space.\n\nAgenda\n9:00 a.m. - Registration\n9:15 a.m. - Opening remarks\n9:20 a.m. - Panel discussion\n10:00 a.m. - Networking\n\nSpeakers:\nBrandon Zhao, Partner, Two Small Fish Ventures\nParinaz Sobhani, Head of AI, Sagard Holdings\nRobbie Marks, Director of Investments, MaRS IAF\nJeanne Lam, SVP Growth & Global Marketing, Propel Holdings (moderator)\n\nAttend MaRS Mornings during Toronto Tech Week for networking and insights from tech and innovation leaders. Whether you are scaling a startup, managing a fund or seeking new opportunities this is your \"daily stand-up\" with the innovation community.\nAttendees include:\nFounders\nInvestors\nPolicy-makers\nCorporate partners\nTech media\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T11285",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Developmental and Educational Psychology",
-          "topic": "Hearing Impairment and Communication"
-        },
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        }
-      ]
+      "url": "https://luma.com/4eciyuzk",
+      "slug": "4eciyuzk",
+      "title": "Anchored In Innovation - Agentic AI, Data Architecture & Governance",
+      "description": "This ‘Anchored In Innovation Executive Session’ is designed for senior technology leaders responsible for enabling AI-driven transformation while maintaining operational stability, trust, and control.\nAs organizations move beyond experimentation into AI systems that can plan, decide, and act, technology executives sit at the center of a rapidly expanding mandate—balancing innovation velocity with security, governance, and enterprise risk.\nThis executive technology briefing session provides a practical, executive‑level forum to explore how Agentic AI, modern data architecture, and AI governance must evolve together to support scalable, defensible adoption.\nThis session is deliberately non‑vendor, non‑theoretical, and grounded in real operating environments.\nThis session is deliberately non vendor, non theoretical, and grounded in real operating environments.\nAgentic AI in Practice\r\n• What distinguishes Agentic AI from GenAI, RPA, and traditional automation\r\n• Where enterprises are realistically deploying agents today\r\n• Early signals that indicate whether an initiative can scale safely\nData Architecture as an Enabler (and Governor)\r\nTechnology executives will explore:\r\n• Why agentic systems are only as reliable as their underlying data architecture\r\n• Architectural controls for:\r\no Data quality and validation\r\no Lineage, traceability, and explainability\r\no Context management and grounding\r\n• Patterns that allow innovation without sacrificing operability or auditability\nEngineering Governance into the Stack\r\nMoving governance “left” into solution design, including:\r\n• Embedding guardrails into platforms rather than relying on downstream controls\r\n• Integrating AI governance with existing SDLC, platform, and risk practices\r\n• Defining clear ownership for agent behaviour, outcomes, and failures\r\n• Designing for human in the loop and human on the loop oversight where it matters\nSecurity, Resilience & Trust\r\n• How agentic AI expands the attack surface across data pipelines and orchestration layers\r\n• Risks introduced by tool calling agents and autonomous decision flows\r\n• Practical controls to preserve trust without slowing teams down\nFormat\r\n• Closed door, peer level executive session\r\n• Facilitated discussion with shared problem solving\r\n• Designed to surface patterns, pitfalls, and pragmatic solutions\r\nThe session prioritizes technology leader realities—budget pressure, constrained talent, legacy platforms, and rising expectations from boards and regulators.\nOutcomes for Technology Executives\r\nParticipants will leave with:\r\n• A clearer mental model of where Agentic AI belongs (and doesn’t)\r\n• Reference architecture patterns for enabling autonomous systems safely\r\n• Practical governance models aligned to engineering and platform teams\r\n• Better questions to ask vendors, architects, and delivery teams\r\n• Peer validated insights from leaders facing similar challenges\nWhy Anchoram Consulting / Harry Cheema\r\nAnchoram Consulting works with organizations operating in regulated, security sensitive, and mission critical environments, specializing in:\r\n• AI governance and responsible AI implementation\r\n• Data architecture and digital strategy\r\n• Cybersecurity and enterprise risk\r\n• Complex transformation under operational constraints\nHarpreet (Harry) Cheema brings hands on experience advising technology leaders where failure is not an option, translating governance and risk into architectural and operational decisions that teams can actually implement.\nThis session is particularly well suited for:\r\n• CIOs, CTOs, and CDOs\r\n• Heads of Engineering, Architecture, and Platforms\r\n• CISOs and technology risk leaders\r\n• Digital and transformation executives preparing for AI scale\nSpace is limited and there will be a waitlist for this highly anticipated event.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
-      "url": "https://luma.com/ttw-instalily",
-      "slug": "ttw-instalily",
-      "title": "Building AI for Enterprise with InstaLILY x Google",
-      "description": "What does it actually take to deploy AI inside enterprise systems?\n\nInstaLILY builds AI agents that automate workflows across industrial distribution, healthcare, and construction. We're backed by Insight Partners and supported by the Google, NVIDIA, and Microsoft ecosystems.\n\nJoin us for a rooftop evening in Toronto with drinks and a fireside conversation between our CEO Amit Shah and Naveen Nigam, who leads Google's Americas Startup and Developer Ecosystem. They'll dig into the InstaLILY journey: how we got here, what works, what breaks, and what changes when AI runs in production. Stay for small-group conversations led by the InstaLILY team and Toronto operators building in this space.\n\nSpace is limited. Registration is reviewed.\nMonday, May 25 · Toronto Tech Week · Toronto\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T10006",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Organizational Behavior and Human Resource Management",
-          "topic": "Job Satisfaction and Organizational Behavior"
-        }
-      ]
+      "url": "https://luma.com/3z6xgd4m",
+      "slug": "3z6xgd4m",
+      "title": "Agentics Foundation Toronto Tech Week",
+      "description": "AGI, ruVector, Cognitum.One...\n\nJoin Reuven Cohen, the #1 trending engineer globally on Github and the Agentics Foundation for an evening of frontier AI exploration.\n\nruVector and ruFlo have garnered international adoption and Cognitum.One has just launched as the worlds first Agentic co-processor semi-conductor.\n\nWe'll walk through functional cutting edge tools, use cases, and have a myriad of projects and case studies with guest speakers from afar. \n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.\n\nNotice of Filming & Photography\nBy registering for and entering this Agentics Foundation meetup, you acknowledge that audio, video, and photographic recording may occur. Your continued presence constitutes consent to the capture and subsequent use of your image, voice, or likeness by the Foundation for educational, archival,and promotional purposes."
     },
     {
-      "url": "https://luma.com/u2kjub55",
-      "slug": "u2kjub55",
-      "title": "2-Person Unicorn?",
-      "description": "Join us for Breakfast and a discussion where four founders and investors debate how AI is rewriting what it takes to build, scale and win.\nPanelists include Marc Gingas, Founder @ Bloks, 2x acquired founder; Raif Barbaros, Partner @ Mistral, 2x acquired CTO; Tammer Kamel, GP @ Antler Canada, Exited founder of Quandl; and Cato Pastoll, Founder @ Loop Financial.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T11285",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Developmental and Educational Psychology",
-          "topic": "Hearing Impairment and Communication"
-        }
-      ]
+      "url": "https://luma.com/oe7vdexz",
+      "slug": "oe7vdexz",
+      "title": "Agents After Hours - Lazer",
+      "description": "Join Lazer for an evening dedicated to the builders, engineers, and founders defining what frontier agents look like in 2026.\n\nThe Vibe: No panels. No pitch decks. Just live code, high-signal conversations, a premium open bar, and full catering.\n\nThe Schedule\n6:00 PM | 🥂 Doors Open & Mingling Arrive early for the open bar and light bites. This is your time to connect with the founders and engineers who are actually shipping.\n6:30 PM | 🏠 Inside the Studio (The Lazer Showcase) We’re opening the hood. We’ll showcase internal agentic workflows that help us ship 10x faster and real-world client projects where AI agents are solving high-stakes problems. We’ll also share our best practices for AI-augmented coding.\n7:15 PM | 💰 The Investor’s Lens (Fireside Chat) We’re sitting down with a guest investor to cut through the hype. We’ll discuss the future of venture capital in an agent-first world and which AI trends are signal vs. noise.\n7:45 PM | 🍽️ Dinner & Drinks Break A full catering spread and open bar. Refuel and network before the community demos begin.\n8:15 PM | 👀 Community Demo Stage The floor belongs to the makers. We’ve selected 3-4 builders from the Toronto community to show off the agentic tools they’re pushing to the limit.\n9:00 PM | 🍸 After Hours Stick around for cocktails and the kind of deep-dive conversations that only happen when the right people are in the same room.\nCall for Demos 🚀\n\nAre you building something agentic? We have 1-2 slots left for the Community Showcase. We want to see working code, not slides. If you want to demo your project to a room of 100+ AI builders and investors, fill out this google form to apply: https://forms.gle/hSYnFSVdnWe7DBJV8\n\nLocation: Downtown Toronto (TBA to confirmed guests)"
     },
     {
-      "url": "https://luma.com/ai-strategy-dinner",
-      "slug": "ai-strategy-dinner",
-      "title": "Executive AI Strategy Dinner",
-      "description": "Join us during Toronto Tech Week for our intimate, closed-door dinner roundtable discussion focused on emerging AI trends and practical strategy considerations for 2026. This private discussion is designed for senior leaders and decision-makers responsible for technology, data, and business strategy.\nThe roundtable will be held in a private dining space at an exclusive members-only wine club with a maximum capacity of 12 guests, to ensure a candid, high-signal conversation among peers. Attendance is subject to approval to maintain a focused, leadership-only audience and \"Chatham House Rules\" apply.\nThis roundtable is intended for thoughtful, off-the-record discussion (Chatham House rule) around where AI strategy is heading, what is proving durable in enterprise settings, and how leaders should prepare their organizations for the next phase of adoption.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        }
-      ]
+      "url": "https://luma.com/7wuig10w",
+      "slug": "7wuig10w",
+      "title": "Shopify Tech Talks",
+      "description": "Making the Impossible Possible: How Shopify goes beyond step change to redefine commerce intelligence\nStep inside Shopify for a day made for engineers, by engineers!\nJoin us for an afternoon of technical sessions on the new problems we're tackling from Toronto that impact merchants worldwide — the kind of work that only happens when you're building at the frontier of commerce and AI.\nOn the agenda:\nUniversal Commerce Protocol and Agentic Commerce — Designing the open protocol powering this new world\nSimGym — Simulating human behavior with Shopify's AI Shoppers\nDev Tooling for the Agentic Age — Rebuilding Shopify's infrastructure around a monorepo\nWe're not done.\nClose out the afternoon with Shopify Head of Engineering Farhan Thawar in conversation with Christian Weedbrook, Founder & CEO of Xanadu  — on building things that don't exist yet, the intersection of quantum computing and AI, and what's next.\nCap it off with a reception from 5 to 6:30pm — drinks, lite bites, and good conversation with the most vibrant devs in the Toronto tech community.\nPlease note: Registration is subject to review — approved attendees will receive a confirmation and ticket via email. Last year's event had a wait list of over 500, so if your plans change, please release your ticket via lu.ma so that we may accommodate additional guests from the community.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
-      "url": "https://luma.com/accelerating-ai-startups-2026",
-      "slug": "accelerating-ai-startups-2026",
-      "title": "Accelerating AI Startups in 2026: Insights from Founders, Operators, and Investors",
-      "description": "Join us for this informative panel discussion, bringing together two founders from PRAKTIKAI’s KAI Accelerate program and an investor from our Toronto network for an honest, practical conversation about building and scaling AI startups. We’ll cover what’s actually working in early-stage AI, how teams are using data and model-driven workflows to accelerate product development, and what investors are looking for in 2026.The discussion will focus on the challenges of building startups in Canada's AI ecosystem, real founder experiences, how to prototype and build MVPs, and how to navigate early customer adoption in a market crowded with hype. Attendees will walk away with practical insights they can apply immediately, if they’re building, investing, or leading teams through AI adoption.\nAbout the Speakers\nDr. Andrew Reaume, PhD, MBA, is the President, CEO, and Co-Founder of Melior Discovery, which he established in 2005, and the Founder of MeliorIQ. With over 25 years in the pharmaceutical industry, including leadership roles in drug discovery and business analytics at Pfizer and Cephalon, he has raised more than $15 million in investment capital and secured over $40 million in partnering deals. MeliorIQ leverages machine learning to address reproducibility challenges in pre-clinical pharmaceutical research, analyzing environmental variables to reduce industry costs and improve outcomes.\nNissrine Saidi is the Founder and CEO of Seniconnect, an AI-powered platform providing companionship and monitoring for seniors aging at home through voice interactions, health tracking, and family alerts. With a background in AI, IoT, and industrial systems from her education at École Polytechnique de Montréal, she currently serves as OT Security Manager at Deloitte in Toronto. Her work focuses on bridging human care with technology to reduce loneliness and detect early cognitive changes while prioritizing privacy.\nWendy Huang is an Investor at Comma Capital and the Founder of Maple Leaf Venture Club, a non-profit community platform connecting founders, investors, and operators through events like pitch nights, panels, and socials. A University of Toronto alumna, she leads initiatives like Comma Maple to support Canadian startups with early-stage funding, mentorship, and networks, emphasizing conviction in ambitious builders across borders.\nPRAKTIKAI’s KAI Accelerate offering is a flexible technical partnership program designed for AI startups at any stage, offering hands-on mentorship, advisory support, collaborative building of core components like MVPs, go-to-market strategies, and investor introductions to help founders overcome common hurdles with pragmatic, experience-based guidance. Learn more at prktk.ai/accelerate\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        }
-      ]
+      "url": "https://luma.com/r5r1znvf",
+      "slug": "r5r1znvf",
+      "title": "Building a Generative AI Product",
+      "description": "Join us at Ideogram's Toronto HQ for a founder conversation and live demo exploring the technical challenges behind building generative AI that actually understands design, and how Ideogram is solving them at scale.\nAgenda\n6:00PM\nDoors Open (with snacks and drinks)\n6:20PM \nWelcome Remarks + Vision Story from Mohammad Nozouri (CEO)\n\n6:40PM\nLive demo from our team + Q&A\n\n7PM-8PM\nNetworking\nWho This Event Is For\nThis event is designed for engineers and builders who are curious to learn about what it takes to build AI at the frontier of design.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     }
   ]
 }

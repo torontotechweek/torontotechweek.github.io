@@ -314,19 +314,33 @@
         }
 
         .portrait-box {
-            width: 72px;
+            height: 72px;
+            width: auto;
+            min-width: 72px;
+            max-width: 112px;
             margin-top: 0.14rem;
             background: var(--paper-chrome);
             border: 1px solid var(--tui-border);
             border-radius: 3px;
             overflow: hidden;
             flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .portrait-box img {
-            width: 100%;
-            height: auto;
+            height: 100%;
+            width: auto;
             display: block;
+        }
+
+        .portrait-initials {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.06em;
+            user-select: none;
         }
 
         .identity-info {
@@ -422,15 +436,12 @@
                         </div>
                     </div>
 
-                    <!-- Pane: Research Areas -->
+                    <!-- Pane: Research Interests -->
                     <div class="tui-pane">
-                        <span class="pane-title">TOPICS</span>
+                        <span class="pane-title">RESEARCH_INTERESTS</span>
                         <div class="tag-grid">
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Intellectual Property and Patents</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Entrepreneurship Studies and Influences</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Firm Innovation and Growth</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Game Theory and Applications</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Labor market dynamics and wage inequality</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Competitiveness and innovation</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Economic history and heterodox economics</span></span>
                         </div>
                     </div>
 
@@ -449,9 +460,7 @@
                     <a href="https://discover.research.utoronto.ca/15527-kevin-bryan" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/15527-kevin-bryan">
                         Profile ↗
                     </a>
-                    <a href="mailto:" class="footer-link secondary" title="">
-                        Contact ↗
-                    </a>
+
                 </footer>
 
             </section>
@@ -475,14 +484,6 @@
                         <span class="pane-title">RELATED_TTW_EVENTS</span>
                         <div class="record-list">
                             <article class="record-item">
-                                <span class="record-title">Hype versus reality: Valuation in the age of AI</span>
-                                <p class="record-body">The investment decisions VCs make today are influencing the technologies of tomorrow. But how are investors assessing early-stage AI companies and their solutions? Hear…</p>
-                                <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/MaRSTTW-HypeVSReality" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
                                 <span class="record-title">New world order: Scaling globally in an era of “middle power” ties</span>
                                 <p class="record-body">Tariffs and market uncertainty have had detrimental effects on Canadian startups. Amid the upheaval, however, new opportunities are emerging. This panel will explore how…</p>
                                 <div class="record-footer">
@@ -491,26 +492,34 @@
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">BetaKit Most Ambitious: Town Hall</span>
-                                <p class="record-body">BetaKit Most Ambitious: Town Hall is the marquee opening event of Toronto Tech Week 2026. Hosted at the iconic TIFF Lightbox, BetaKit Most Ambitious:…</p>
+                                <span class="record-title">Capital Without Dilution: The Global Incentive Stack for AI &amp; Tech Growth</span>
+                                <p class="record-body">Toronto Tech Week 2026 | Hosted by NovaForge AI Venture Lab For AI and technology companies, growth is no longer funded from one market,…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/betakit-mostambitious" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/le804uri" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">TiEQuest Summit 2026</span>
-                                <p class="record-body">TiEQuest Summit 2026 brings together founders, operators, investors, and builders for a lively morning of big ideas, honest conversations, and fresh momentum around building…</p>
+                                <span class="record-title">Toronto takes on the world: Winning strategies for global growth</span>
+                                <p class="record-body">Global expansion is one of the biggest steps a company can make, but navigating legal requirements, regulatory hurdles and ongoing economic and geopolitical tensions…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/tiequest-2026" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/mars-edc-torontoworld" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">U of T x Toronto Tech Week Lawn Party</span>
-                                <p class="record-body">Join us at the University of Toronto’s front campus for a lawn party following the Desjardins Speaker Series — equal parts science fair and…</p>
+                                <span class="record-title">Czech Tech Day</span>
+                                <p class="record-body">Are you curious about European tech, research, and innovation? Join us for an afternoon exploring research and innovation cooperation between Canada and the Czech…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/ttw-uoft-lawnparty-2026" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/54mfg3bw" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Democracy &amp; AI at Toronto Tech Week 2026</span>
+                                <p class="record-body">Join us during Toronto Tech Week for a panel discussion that will bring together civil society and academic perspectives to consider how advances in…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/ityq2j78" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                         </div>
@@ -640,46 +649,45 @@
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <h2 class="record-title">Antitrust Limits on Startup Acquisitions</h2>
-                                <div class="record-meta">Bryan, K. &amp; Hovenkamp, E. (2020). <em>Review of Industrial Organization</em>, <em>56</em>(4), 615–636.</div>
+                                <h2 class="record-title">Innovation: market failures and public policies</h2>
+                                <div class="record-meta">Bryan, K. &amp; Williams, H. (2021). <em>Handbook of Industrial Organization</em>, 281–388.</div>
                                 <div class="record-footer">
                                     <div class="record-links">
-                                    <a class="action-link" href="https://utoronto.scholaris.ca/bitstreams/efaf4c6f-5dbf-4e2b-a95a-461de928eea9/download" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                        <a class="action-link" href="https://doi.org/10.1007/s11151-020-09751-5" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                        <a class="action-link" href="https://doi.org/10.1016/bs.hesind.2021.11.013" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                     </div>
                                 </div>
                                 <div class="sub-section" aria-label="Related OpenAlex papers">
                                     <div class="sub-label">RELATED</div>
                                     <div class="record-list compact">
                                     <div class="record-item">
-                                        <div class="record-title sub">Startup Acquisitions, Error Costs, and Antitrust Policy</div>
-                                        <div class="record-meta">Bryan, K. &amp; Hovenkamp, E. (2020). <em>The University of Chicago Law Review</em>, <em>87</em>(2), 3.</div>
+                                        <div class="record-title sub">Inequality and creative destruction</div>
+                                        <div class="record-meta">Toivanen, O., Jaravel, X., &amp; Blundell, R. W. (2022). Monograph / Archive.</div>
                                         <div class="record-footer">
                                             <div class="record-links">
-                                                <a class="action-link" href="https://chicagounbound.uchicago.edu/cgi/viewcontent.cgi?article=6180&amp;context=uclrev" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://openalex.org/W2993408854" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://ifs.org.uk/sites/default/files/output_url_files/WP202208-Inequality-and-creative-destruction.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1920/wp.ifs.2022.0822" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">Are Start‐Up Acquisitions by Dominant Firms Driving Innovation or Killing Competition?</div>
-                                        <div class="record-meta">Whelan, A. &amp; Hynes, K. (2026). <em>Managerial and Decision Economics</em>, <em>47</em>(8), 2084–2100.</div>
-                                        <div class="record-footer">
-                                            <div class="record-links">
-                                                <a class="action-link" href="https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mde.70133" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.1002/mde.70133" target="_blank" rel="noopener noreferrer">Read ↗</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <hr class="record-sep">
-                                    <div class="record-item">
-                                        <div class="record-title sub">Start-up acquisitions and innovation strategies</div>
-                                        <div class="record-meta">Schmutzler, A., Letina, I., &amp; Seibel, R. (2020). <em>RePEc: Research Papers in Economics</em>.</div>
+                                        <div class="record-title sub">An introduction to policies</div>
+                                        <div class="record-meta">Capriati, M. &amp; Lemma, H. B. (2017). <em>Routledge eBooks</em>, 145–155.</div>
                                         <div class="record-footer">
                                             <div class="record-links">
                                                 
-                                                <a class="action-link" href="https://openalex.org/W3098721856" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.4324/9781315718415-7" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Market Failures and the Design of Innovation Policy</div>
+                                        <div class="record-meta">Martin, S. &amp; Scott, J. T. (1998). Monograph / Archive.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://openalex.org/W2143556499" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>

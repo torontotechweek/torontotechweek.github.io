@@ -44,6 +44,222 @@
     "value": "Prof. Daniel Wigdor is a professor and associate chair, partnerships and innovation, of computer science at the University of Toronto, and the director, research science of Meta’s Reality Labs Research Toronto. My general area of research is the leveraging of computing technology to enable people to live better lives. This work includes the study of human uses of technologies, of basic human needs and capabilities, and the development of technologies to help meet those needs given their capabilities. <br /><br />These technologies include sensing methods, operating system architectures, development platforms, interaction methods, AI systems, and human-AI interaction. Talks about Prof. Wigdor's work in may be found online: haptics &amp; high performance UX, post-WIMP user interfaces, and the symphony of devices.<br /><br />Media availability: TV, Radio, Print/Online",
     "htmlStripped": "Prof. Daniel Wigdor is a professor and associate chair, partnerships and innovation, of computer science at the University of Toronto, and the director, research science of Meta’s Reality Labs Research Toronto. My general area of research is the leveraging of computing technology to enable people to live better lives. This work includes the study of human uses of technologies, of basic human needs and capabilities, and the development of technologies to help meet those needs given their capabilities. These technologies include sensing methods, operating system architectures, development platforms, interaction methods, AI systems, and human-AI interaction. Talks about Prof. Wigdor's work in may be found online: haptics &amp; high performance UX, post-WIMP user interfaces, and the symphony of devices.Media availability: TV, Radio, Print/Online"
   },
+  "linkedObjectIds": {
+    "publications": [
+      105952,
+      106117,
+      116746,
+      121671,
+      121672,
+      121681,
+      121690,
+      121692,
+      121694,
+      121695,
+      121698,
+      121705,
+      121706,
+      121710,
+      121718,
+      121721,
+      123820,
+      123861,
+      123878,
+      123903,
+      144047,
+      150006,
+      150809,
+      150813,
+      150817,
+      150827,
+      150906,
+      153229,
+      166304,
+      166306,
+      193528,
+      193530,
+      221576,
+      221581,
+      221589,
+      221609,
+      221612,
+      221614,
+      221616,
+      221622,
+      221627,
+      221640,
+      234869,
+      306410,
+      306411,
+      306412,
+      306414,
+      306407,
+      306408,
+      306409,
+      306429,
+      306437,
+      306438,
+      306439,
+      306440,
+      306441,
+      306442,
+      306443,
+      306444,
+      306445,
+      306446,
+      306447,
+      306448,
+      306449,
+      306450,
+      306451,
+      306452,
+      306453,
+      306454,
+      306430,
+      306431,
+      306432,
+      306415,
+      306416,
+      306417,
+      306418,
+      306419,
+      306420,
+      306422,
+      306423,
+      306424,
+      306425,
+      306468,
+      306469,
+      306470,
+      306471,
+      306472,
+      306473,
+      306474,
+      306426,
+      306427,
+      306428,
+      306433,
+      306434,
+      306435,
+      306455,
+      306456,
+      306457,
+      306458,
+      306459,
+      306460,
+      306461,
+      306462,
+      306463,
+      306464,
+      306465,
+      306466,
+      306467,
+      352048,
+      412655,
+      421317,
+      421318,
+      421319,
+      421320,
+      421321,
+      421322,
+      421323,
+      421324,
+      494438,
+      498347,
+      498348,
+      498349,
+      498350,
+      498351,
+      521502,
+      556016,
+      556430,
+      564451,
+      569716,
+      594406,
+      603694,
+      608902,
+      612449,
+      612684,
+      753819,
+      759006,
+      769737,
+      808824,
+      875994,
+      937642,
+      937643,
+      994266,
+      1036546,
+      1045978,
+      1113010,
+      1336051,
+      1336052,
+      1351846,
+      1577443,
+      1579271,
+      1700669,
+      1719829,
+      2097067,
+      2097068,
+      2097069,
+      2097070,
+      2097071,
+      2097072,
+      2097073,
+      2097074,
+      2097075,
+      2097076,
+      2097077,
+      2097078,
+      2097079,
+      2097080,
+      2097081,
+      2097082,
+      2097083,
+      2097084,
+      2097085,
+      2097086,
+      2097087,
+      2097088,
+      2097089,
+      2097090,
+      2097091,
+      2108930,
+      2268492,
+      2275281,
+      2285863,
+      2396285
+    ],
+    "grants": [
+      678762,
+      678763,
+      681112,
+      681113,
+      685038,
+      688490,
+      688747,
+      692620,
+      692621,
+      692622,
+      693129,
+      693183,
+      693185,
+      693211,
+      693212,
+      700634,
+      700635,
+      711399,
+      711400,
+      711401,
+      717062,
+      728266,
+      765907
+    ],
+    "professionalActivities": [
+      560779,
+      560787,
+      563342
+    ]
+  },
   "customFilterThree": [
     "Industry Projects",
     "Mentoring (long-term)",
@@ -406,13 +622,28 @@
     "projects": false,
     "groups": false
   },
-  "tags": [
-    "Interactive and Immersive Displays",
-    "Usability and User Interface Design",
-    "Hand Gesture Recognition Systems",
-    "Innovative Human-Technology Interaction",
-    "Data Visualization and Analytics"
-  ],
+  "tags": {
+    "explicit": [
+      {
+        "value": "Ubiquitous and mobile computing"
+      },
+      {
+        "value": "Human-computer systems and interface"
+      },
+      {
+        "value": "Computing systems"
+      },
+      {
+        "value": "Brain-computer interface"
+      }
+    ],
+    "implicit": [
+      "Ubiquitous and mobile computing",
+      "Human-computer systems and interface",
+      "Computing systems",
+      "Brain-computer interface"
+    ]
+  },
   "labels": [
     {
       "schemeDisplayName": "Availability",
@@ -485,55 +716,45 @@
     }
   ],
   "hasCollaborationData": true,
-  "openalex_author_id": "A5083735800",
-  "publications": [
-    {
-      "id": "https://openalex.org/W1489098793",
-      "doi": null,
-      "title": "Brave NUI World: Designing Natural User Interfaces for Touch and Gesture",
-      "publication_year": 2011,
-      "authors": [
-        "Daniel Wigdor",
-        "Dennis R. Wixon"
-      ],
-      "authors_count": 2,
-      "journal": null,
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": null,
-      "cited_by_count": 559,
-      "primary_topic": "Interactive and Immersive Displays",
-      "topics": [
-        {
-          "id": "T10789",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Interactive and Immersive Displays"
-        },
-        {
-          "id": "T10470",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Usability and User Interface Design"
-        },
-        {
-          "id": "T10803",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Innovative Human-Technology Interaction"
-        }
-      ],
-      "abstract": "Touch and gestural devices have been hailed as next evolutionary step in human-computer interaction. As software companies struggle to catch up with one another in terms of developing the next great touch-based interface, designers are charged with the daunting task of keeping up with the advances in new technology and this new aspect to user experience design. Product and interaction…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W1489098793",
-        "most_related": [
+  "slug": "22832-daniel-wigdor",
+  "profile_url": "https://discover.research.utoronto.ca/22832-daniel-wigdor",
+  "openalex": {
+    "id": "A5083735800",
+    "topics": [
+      "Interactive and Immersive Displays",
+      "Usability and User Interface Design",
+      "Data Visualization and Analytics",
+      "Hand Gesture Recognition Systems",
+      "Innovative Human-Technology Interaction"
+    ],
+    "top_publications": [
+      {
+        "id": "W1489098793",
+        "doi": null,
+        "title": "Brave NUI World: Designing Natural User Interfaces for Touch and Gesture",
+        "publication_year": 2011,
+        "authors": [
+          "Daniel Wigdor",
+          "Dennis R. Wixon"
+        ],
+        "authors_count": 2,
+        "journal": null,
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null,
+        "oa_url": null,
+        "cited_by_count": 569,
+        "primary_topic": "Interactive and Immersive Displays",
+        "topics": [
+          "Interactive and Immersive Displays",
+          "Usability and User Interface Design",
+          "Innovative Human-Technology Interaction"
+        ],
+        "abstract": "Touch and gestural devices have been hailed as next evolutionary step in human-computer interaction. As software companies struggle to catch up with one another in terms of developing the next great touch-based interface, designers are charged with the daunting task of keeping up with the advances in new technology and this new aspect to user experience design. Product and interaction…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W2079931251",
+            "id": "W2079931251",
             "doi": "https://doi.org/10.1145/1520340.1520399",
             "title": "Designing user interfaces for multi-touch and gesture devices",
             "publication_year": 2009,
@@ -549,35 +770,17 @@
             "first_page": "2755",
             "last_page": "2758",
             "oa_url": null,
-            "cited_by_count": 54,
+            "cited_by_count": 55,
             "primary_topic": "Interactive and Immersive Displays",
             "topics": [
-              {
-                "id": "T10789",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Interactive and Immersive Displays"
-              },
-              {
-                "id": "T10470",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Usability and User Interface Design"
-              },
-              {
-                "id": "T11398",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Hand Gesture Recognition Systems"
-              }
+              "Interactive and Immersive Displays",
+              "Usability and User Interface Design",
+              "Hand Gesture Recognition Systems"
             ],
             "abstract": "Initially Designers only had a keyboard and lines of text to design. Then, the mouse enabled a richer design ecosystem with two dimensional plains of UI. Now the Design and Research communities have access to multi-touch and gestural interfaces which have been released on a mass market scale. This allows them to design and develop new, unique, and richer design…"
           },
           {
-            "id": "https://openalex.org/W2151015191",
+            "id": "W2151015191",
             "doi": "https://doi.org/10.1145/1753846.1753954",
             "title": "Designing user interfaces for multi-touch and surface-gesture devices",
             "publication_year": 2010,
@@ -592,35 +795,17 @@
             "first_page": "3193",
             "last_page": "3196",
             "oa_url": null,
-            "cited_by_count": 5,
+            "cited_by_count": 6,
             "primary_topic": "Interactive and Immersive Displays",
             "topics": [
-              {
-                "id": "T10789",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Interactive and Immersive Displays"
-              },
-              {
-                "id": "T10470",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Usability and User Interface Design"
-              },
-              {
-                "id": "T11398",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Hand Gesture Recognition Systems"
-              }
+              "Interactive and Immersive Displays",
+              "Usability and User Interface Design",
+              "Hand Gesture Recognition Systems"
             ],
             "abstract": "Initially Designers only had a keyboard and lines of text to design. Then, the mouse enabled a richer design ecosystem with two dimensional plains of UI. Now the Design and Research communities have access to multi-touch and gestural interfaces which have been released on a mass market scale. This allows them to design and develop new, unique, and richer design…"
           },
           {
-            "id": "https://openalex.org/W2485899394",
+            "id": "W2485899394",
             "doi": "https://doi.org/10.1016/b978-0-12-382231-4.00002-2",
             "title": "The Natural User Interface",
             "publication_year": 2011,
@@ -638,82 +823,43 @@
             "cited_by_count": 120,
             "primary_topic": "Interactive and Immersive Displays",
             "topics": [
-              {
-                "id": "T10789",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Interactive and Immersive Displays"
-              },
-              {
-                "id": "T10470",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Usability and User Interface Design"
-              },
-              {
-                "id": "T10803",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Innovative Human-Technology Interaction"
-              }
+              "Interactive and Immersive Displays",
+              "Usability and User Interface Design",
+              "Innovative Human-Technology Interaction"
             ],
             "abstract": null
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W4301456664",
-      "doi": "https://doi.org/10.1145/3173574.3174040",
-      "title": "You Watch, You Give, and You Engage: A Study of Live Streaming Practices in China",
-      "publication_year": 2018,
-      "authors": [
-        "Zhicong Lu",
-        "Haijun Xia",
-        "Seongkook Heo",
-        "Daniel Wigdor"
-      ],
-      "authors_count": 4,
-      "journal": "CHI Conference on Human Factors in Computing Systems",
-      "volume": null,
-      "issue": null,
-      "first_page": "1",
-      "last_page": "13",
-      "oa_url": "https://arxiv.org/pdf/1803.06032",
-      "cited_by_count": 513,
-      "primary_topic": "Media and Digital Communication",
-      "topics": [
-        {
-          "id": "T13745",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Communication",
-          "topic": "Media and Digital Communication"
-        },
-        {
-          "id": "T11197",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Digital Games and Media"
-        },
-        {
-          "id": "T10803",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Innovative Human-Technology Interaction"
-        }
-      ],
-      "abstract": "Despite gaining traction in North America, live streaming has not reached the popularity it has in China, where live- streaming has a tremendous impact on the social behaviors of users. To better understand this socio-technological phenomenon, we conducted a mixed methods study of live streaming practices in China. We present the results of an online survey of 527 live streaming…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W4301456664",
-        "most_related": [
+      },
+      {
+        "id": "W4301456664",
+        "doi": "https://doi.org/10.1145/3173574.3174040",
+        "title": "You Watch, You Give, and You Engage: A Study of Live Streaming Practices in China",
+        "publication_year": 2018,
+        "authors": [
+          "Zhicong Lu",
+          "Haijun Xia",
+          "Seongkook Heo",
+          "Daniel Wigdor"
+        ],
+        "authors_count": 4,
+        "journal": "CHI Conference on Human Factors in Computing Systems",
+        "volume": null,
+        "issue": null,
+        "first_page": "1",
+        "last_page": "13",
+        "oa_url": "https://arxiv.org/pdf/1803.06032",
+        "cited_by_count": 511,
+        "primary_topic": "Media and Digital Communication",
+        "topics": [
+          "Media and Digital Communication",
+          "Digital Games and Media",
+          "Innovative Human-Technology Interaction"
+        ],
+        "abstract": "Despite gaining traction in North America, live streaming has not reached the popularity it has in China, where live- streaming has a tremendous impact on the social behaviors of users. To better understand this socio-technological phenomenon, we conducted a mixed methods study of live streaming practices in China. We present the results of an online survey of 527 live streaming…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W2988065279",
+            "id": "W2988065279",
             "doi": "https://doi.org/10.1145/3359127",
             "title": "Vicariously Experiencing it all Without Going Outside: A Study of Outdoor Livestreaming in China",
             "publication_year": 2019,
@@ -729,35 +875,17 @@
             "first_page": "1",
             "last_page": "28",
             "oa_url": null,
-            "cited_by_count": 76,
+            "cited_by_count": 77,
             "primary_topic": "Media and Digital Communication",
             "topics": [
-              {
-                "id": "T13745",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Communication",
-                "topic": "Media and Digital Communication"
-              },
-              {
-                "id": "T11197",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Sociology and Political Science",
-                "topic": "Digital Games and Media"
-              },
-              {
-                "id": "T10609",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Marketing",
-                "topic": "Digital Marketing and Social Media"
-              }
+              "Media and Digital Communication",
+              "Digital Games and Media",
+              "Digital Marketing and Social Media"
             ],
             "abstract": "The livestreaming industry in China is gaining greater traction than its European and North American counterparts and has a profound impact on the stakeholders' online and offline lives. An emerging genre of livestreaming that has become increasingly popular in China is outdoor livestreaming. With outdoor livestreams, streamers broadcast outdoor activities, travel, or socialize with passersby in outdoor settings, often for…"
           },
           {
-            "id": "https://openalex.org/W4388830764",
+            "id": "W4388830764",
             "doi": "https://doi.org/10.1016/j.tele.2023.102075",
             "title": "Why do Chinese people consume video game live streaming on the platform? An exploratory study connecting affordance-based gratifications, user identification, and user engagement",
             "publication_year": 2023,
@@ -772,35 +900,17 @@
             "first_page": "102075",
             "last_page": "102075",
             "oa_url": "https://doi.org/10.2139/ssrn.4549843",
-            "cited_by_count": 41,
+            "cited_by_count": 43,
             "primary_topic": "Digital Games and Media",
             "topics": [
-              {
-                "id": "T11197",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Sociology and Political Science",
-                "topic": "Digital Games and Media"
-              },
-              {
-                "id": "T13745",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Communication",
-                "topic": "Media and Digital Communication"
-              },
-              {
-                "id": "T10609",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Marketing",
-                "topic": "Digital Marketing and Social Media"
-              }
+              "Digital Games and Media",
+              "Media and Digital Communication",
+              "Digital Marketing and Social Media"
             ],
             "abstract": null
           },
           {
-            "id": "https://openalex.org/W3102618766",
+            "id": "W3102618766",
             "doi": null,
             "title": "Understanding viewer behaviors in live streaming : the investigations on social live streaming service in China",
             "publication_year": 2020,
@@ -817,82 +927,43 @@
             "cited_by_count": 2,
             "primary_topic": "Media and Digital Communication",
             "topics": [
-              {
-                "id": "T13745",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Communication",
-                "topic": "Media and Digital Communication"
-              },
-              {
-                "id": "T10609",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Marketing",
-                "topic": "Digital Marketing and Social Media"
-              },
-              {
-                "id": "T10068",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "Information Systems and Management",
-                "topic": "Technology Adoption and User Behaviour"
-              }
+              "Media and Digital Communication",
+              "Digital Marketing and Social Media",
+              "Technology Adoption and User Behaviour"
             ],
             "abstract": "Live streaming is a new form of video-based social media for live sharing. It has become a mass phenomenon in China due to its astonishing popularity and business potential. Live streaming service is special in terms of how the content is created and produced and its monetization model. In a live stream session, there are two levels of social interaction…"
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W2102005779",
-      "doi": "https://doi.org/10.1145/1240624.1240726",
-      "title": "Direct-touch vs. mouse input for tabletop displays",
-      "publication_year": 2007,
-      "authors": [
-        "Clifton Forlines",
-        "Daniel Wigdor",
-        "Chia Shen",
-        "Ravin Balakrishnan"
-      ],
-      "authors_count": 4,
-      "journal": "CHI Conference on Human Factors in Computing Systems",
-      "volume": null,
-      "issue": null,
-      "first_page": "647",
-      "last_page": "656",
-      "oa_url": null,
-      "cited_by_count": 470,
-      "primary_topic": "Interactive and Immersive Displays",
-      "topics": [
-        {
-          "id": "T10789",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Interactive and Immersive Displays"
-        },
-        {
-          "id": "T10470",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Usability and User Interface Design"
-        },
-        {
-          "id": "T10914",
-          "domain": "Life Sciences",
-          "field": "Neuroscience",
-          "subfield": "Cognitive Neuroscience",
-          "topic": "Tactile and Sensory Interactions"
-        }
-      ],
-      "abstract": "We investigate the differences -- in terms of bothquantitative performance and subjective preference -- between direct-touch and mouse input for unimanual andbimanual tasks on tabletop displays. The results of twoexperiments show that for bimanual tasks performed ontabletops, users benefit from direct-touch input. However,our results also indicate that mouse input may be moreappropriate for a single user working on tabletop tasksrequiring…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2102005779",
-        "most_related": [
+      },
+      {
+        "id": "W2102005779",
+        "doi": "https://doi.org/10.1145/1240624.1240726",
+        "title": "Direct-touch vs. mouse input for tabletop displays",
+        "publication_year": 2007,
+        "authors": [
+          "Clifton Forlines",
+          "Daniel Wigdor",
+          "Chia Shen",
+          "Ravin Balakrishnan"
+        ],
+        "authors_count": 4,
+        "journal": "CHI Conference on Human Factors in Computing Systems",
+        "volume": null,
+        "issue": null,
+        "first_page": "647",
+        "last_page": "656",
+        "oa_url": null,
+        "cited_by_count": 481,
+        "primary_topic": "Interactive and Immersive Displays",
+        "topics": [
+          "Interactive and Immersive Displays",
+          "Usability and User Interface Design",
+          "Tactile and Sensory Interactions"
+        ],
+        "abstract": "We investigate the differences -- in terms of bothquantitative performance and subjective preference -- between direct-touch and mouse input for unimanual andbimanual tasks on tabletop displays. The results of twoexperiments show that for bimanual tasks performed ontabletops, users benefit from direct-touch input. However,our results also indicate that mouse input may be moreappropriate for a single user working on tabletop tasksrequiring…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W2105563738",
+            "id": "W2105563738",
             "doi": "https://doi.org/10.1007/978-3-642-03655-2_65",
             "title": "A Comparison of Direct and Indirect Multi-touch Input for Large Surfaces",
             "publication_year": 2009,
@@ -908,35 +979,17 @@
             "first_page": "582",
             "last_page": "594",
             "oa_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-03655-2_65.pdf",
-            "cited_by_count": 67,
+            "cited_by_count": 69,
             "primary_topic": "Interactive and Immersive Displays",
             "topics": [
-              {
-                "id": "T10789",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Interactive and Immersive Displays"
-              },
-              {
-                "id": "T10914",
-                "domain": "Life Sciences",
-                "field": "Neuroscience",
-                "subfield": "Cognitive Neuroscience",
-                "topic": "Tactile and Sensory Interactions"
-              },
-              {
-                "id": "T11398",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Hand Gesture Recognition Systems"
-              }
+              "Interactive and Immersive Displays",
+              "Tactile and Sensory Interactions",
+              "Hand Gesture Recognition Systems"
             ],
             "abstract": null
           },
           {
-            "id": "https://openalex.org/W2167495023",
+            "id": "W2167495023",
             "doi": "https://doi.org/10.1177/154193120905301216",
             "title": "Evaluation of Mouse and Touch Input for a Tabletop Display Using Fitts' Reciprocal Tapping Task",
             "publication_year": 2009,
@@ -955,32 +1008,14 @@
             "cited_by_count": 68,
             "primary_topic": "Interactive and Immersive Displays",
             "topics": [
-              {
-                "id": "T10789",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Interactive and Immersive Displays"
-              },
-              {
-                "id": "T10982",
-                "domain": "Life Sciences",
-                "field": "Neuroscience",
-                "subfield": "Cognitive Neuroscience",
-                "topic": "Motor Control and Adaptation"
-              },
-              {
-                "id": "T10470",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Usability and User Interface Design"
-              }
+              "Interactive and Immersive Displays",
+              "Motor Control and Adaptation",
+              "Usability and User Interface Design"
             ],
             "abstract": "User performance with a tabletop display was tested using touch-based and mouse-based interaction in a traditional pointing task. Dependent variables were throughput, error rate, and movement time. In a study with 12 participants, touch had a higher throughput with average of 5.53 bps compared to 3.83 bps for the mouse. Touch also had a lower movement time on average, with…"
           },
           {
-            "id": "https://openalex.org/W2075136386",
+            "id": "W2075136386",
             "doi": "https://doi.org/10.1145/2512349.2512819",
             "title": "Deconstructing the touch experience",
             "publication_year": 2013,
@@ -997,724 +1032,37 @@
             "first_page": "199",
             "last_page": "208",
             "oa_url": null,
-            "cited_by_count": 54,
+            "cited_by_count": 56,
             "primary_topic": "Interactive and Immersive Displays",
             "topics": [
-              {
-                "id": "T10789",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Interactive and Immersive Displays"
-              },
-              {
-                "id": "T10470",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Usability and User Interface Design"
-              },
-              {
-                "id": "T10914",
-                "domain": "Life Sciences",
-                "field": "Neuroscience",
-                "subfield": "Cognitive Neuroscience",
-                "topic": "Tactile and Sensory Interactions"
-              }
+              "Interactive and Immersive Displays",
+              "Usability and User Interface Design",
+              "Tactile and Sensory Interactions"
             ],
             "abstract": "In this paper, we evaluate the performance and experience differences between direct touch and mouse input on horizontal and vertical surfaces using a simple application and several validated scales. We find that, not only are both speed and accuracy improved when using the multi-touch display over a mouse, but that participants were happier and more engaged. They also felt more…"
           }
         ]
       }
-    },
-    {
-      "id": "https://openalex.org/W2125872152",
-      "doi": "https://doi.org/10.1145/1294211.1294259",
-      "title": "Lucid touch: a see-through mobile device",
-      "publication_year": 2007,
-      "authors": [
-        "Daniel Wigdor",
-        "Clifton Forlines",
-        "Patrick Baudisch",
-        "John Barnwell",
-        "Chia Shen"
-      ],
-      "authors_count": 5,
-      "journal": "ACM Symposium on User Interface Software and Technology (UIST)",
-      "volume": null,
-      "issue": null,
-      "first_page": "269",
-      "last_page": "278",
-      "oa_url": null,
-      "cited_by_count": 322,
-      "primary_topic": "Interactive and Immersive Displays",
-      "topics": [
-        {
-          "id": "T10789",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Interactive and Immersive Displays"
-        },
-        {
-          "id": "T10914",
-          "domain": "Life Sciences",
-          "field": "Neuroscience",
-          "subfield": "Cognitive Neuroscience",
-          "topic": "Tactile and Sensory Interactions"
-        },
-        {
-          "id": "T10470",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Usability and User Interface Design"
-        }
-      ],
-      "abstract": "Touch is a compelling input modality for interactive devices; however, touch input on the small screen of a mobile device is problematic because a user's fingers occlude the graphical elements he wishes to work with. In this paper, we present LucidTouch, a mobile device that addresses this limitation by allowing the user to control the application by touching the back…"
-    },
-    {
-      "id": "https://openalex.org/W2403959797",
-      "doi": "https://doi.org/10.1145/2858036.2858134",
-      "title": "Annexing Reality: Enabling Opportunistic Use of Everyday Objects as Tangible Proxies in Augmented Reality",
-      "publication_year": 2016,
-      "authors": [
-        "Anuruddha Hettiarachchi",
-        "Daniel Wigdor"
-      ],
-      "authors_count": 2,
-      "journal": "CHI Conference on Human Factors in Computing Systems",
-      "volume": null,
-      "issue": null,
-      "first_page": "1957",
-      "last_page": "1967",
-      "oa_url": null,
-      "cited_by_count": 270,
-      "primary_topic": "Teleoperation and Haptic Systems",
-      "topics": [
-        {
-          "id": "T11687",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Mechanical Engineering",
-          "topic": "Teleoperation and Haptic Systems"
-        },
-        {
-          "id": "T10789",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Interactive and Immersive Displays"
-        },
-        {
-          "id": "T10914",
-          "domain": "Life Sciences",
-          "field": "Neuroscience",
-          "subfield": "Cognitive Neuroscience",
-          "topic": "Tactile and Sensory Interactions"
-        }
-      ],
-      "abstract": "Advances in display and tracking technologies hold the promise of increasingly immersive augmented-reality experiences. Unfortunately, the on-demand generation of haptic experiences is lagging behind these advances in other feedback channels. We present Annexing Reality; a system that opportunistically annexes physical objects from a user's current physical environment to provide the best-available haptic sensation for virtual objects. It allows content creators…"
-    },
-    {
-      "id": "https://openalex.org/W2133739410",
-      "doi": "https://doi.org/10.1145/2380116.2380174",
-      "title": "Designing for low-latency direct-touch input",
-      "publication_year": 2012,
-      "authors": [
-        "Albert Ng",
-        "Julian Lepinski",
-        "Daniel Wigdor",
-        "Steven Sanders",
-        "Paul Dietz"
-      ],
-      "authors_count": 5,
-      "journal": "ACM Symposium on User Interface Software and Technology (UIST)",
-      "volume": null,
-      "issue": null,
-      "first_page": "453",
-      "last_page": "464",
-      "oa_url": null,
-      "cited_by_count": 233,
-      "primary_topic": "Interactive and Immersive Displays",
-      "topics": [
-        {
-          "id": "T10789",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Interactive and Immersive Displays"
-        },
-        {
-          "id": "T10914",
-          "domain": "Life Sciences",
-          "field": "Neuroscience",
-          "subfield": "Cognitive Neuroscience",
-          "topic": "Tactile and Sensory Interactions"
-        },
-        {
-          "id": "T10470",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Usability and User Interface Design"
-        }
-      ],
-      "abstract": "Software designed for direct-touch interfaces often utilize a metaphor of direct physical manipulation of pseudo \"real-world\" objects. However, current touch systems typically take 50-200ms to update the display in response to a physi-cal touch action. Utilizing a high performance touch de-monstrator, subjects were able to experience touch latencies ranging from current levels down to about 1ms. Our tests show that…"
-    },
-    {
-      "id": "https://openalex.org/W2111175667",
-      "doi": "https://doi.org/10.1145/964696.964705",
-      "title": "TiltText: using tilt for text input to mobile phones",
-      "publication_year": 2003,
-      "authors": [
-        "Daniel Wigdor",
-        "Ravin Balakrishnan"
-      ],
-      "authors_count": 2,
-      "journal": "ACM Symposium on User Interface Software and Technology (UIST)",
-      "volume": null,
-      "issue": null,
-      "first_page": "81",
-      "last_page": "90",
-      "oa_url": null,
-      "cited_by_count": 230,
-      "primary_topic": "Interactive and Immersive Displays",
-      "topics": [
-        {
-          "id": "T10789",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Interactive and Immersive Displays"
-        },
-        {
-          "id": "T10470",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Usability and User Interface Design"
-        },
-        {
-          "id": "T11800",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Information Systems",
-          "topic": "User Authentication and Security Systems"
-        }
-      ],
-      "abstract": "TiltText, a new technique for entering text into a mobile phone is described. The standard 12-button text entry keypad of a mobile phone forces ambiguity when the 26- letter Roman alphabet is mapped in the traditional manner onto keys 2-9. The TiltText technique uses the orientation of the phone to resolve this ambiguity, by tilting the phone in one of…"
-    },
-    {
-      "id": "https://openalex.org/W1974535758",
-      "doi": "https://doi.org/10.1145/2470654.2481317",
-      "title": "How fast is fast enough? a study of the effects of latency in direct-touch pointing tasks",
-      "publication_year": 2013,
-      "authors": [
-        "Ricardo Jota",
-        "Albert Ng",
-        "Paul Dietz",
-        "Daniel Wigdor"
-      ],
-      "authors_count": 4,
-      "journal": "CHI Conference on Human Factors in Computing Systems",
-      "volume": null,
-      "issue": null,
-      "first_page": "2291",
-      "last_page": "2300",
-      "oa_url": null,
-      "cited_by_count": 208,
-      "primary_topic": "Interactive and Immersive Displays",
-      "topics": [
-        {
-          "id": "T10789",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Interactive and Immersive Displays"
-        },
-        {
-          "id": "T10470",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Usability and User Interface Design"
-        },
-        {
-          "id": "T10914",
-          "domain": "Life Sciences",
-          "field": "Neuroscience",
-          "subfield": "Cognitive Neuroscience",
-          "topic": "Tactile and Sensory Interactions"
-        }
-      ],
-      "abstract": "Although advances in touchscreen technology have provided us with more precise devices, touchscreens are still laden with latency issues. Common commercial devices present with latency up to 125ms. Although these levels have been shown to impact users' perception of the responsiveness of the system [16], relatively little is known about the impact of latency on the performance of tasks common…"
-    },
-    {
-      "id": "https://openalex.org/W3160843289",
-      "doi": "https://doi.org/10.1145/3411764.3445660",
-      "title": "More Kawaii than a Real-Person Live Streamer: Understanding How the Otaku Community Engages with and Perceives Virtual YouTubers",
-      "publication_year": 2021,
-      "authors": [
-        "Zhicong Lu",
-        "Chenxinran Shen",
-        "Jiannan Li",
-        "Hong Shen",
-        "Daniel Wigdor"
-      ],
-      "authors_count": 5,
-      "journal": "CHI Conference on Human Factors in Computing Systems",
-      "volume": null,
-      "issue": null,
-      "first_page": "1",
-      "last_page": "14",
-      "oa_url": "https://ink.library.smu.edu.sg/sis_research/8059",
-      "cited_by_count": 206,
-      "primary_topic": "Digital Games and Media",
-      "topics": [
-        {
-          "id": "T11197",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Digital Games and Media"
-        },
-        {
-          "id": "T13303",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Cultural Studies",
-          "topic": "Asian Culture and Media Studies"
-        },
-        {
-          "id": "T13745",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Communication",
-          "topic": "Media and Digital Communication"
-        }
-      ],
-      "abstract": "Live streaming has become increasingly popular, with most streamers presenting their real-life appearance. However, Virtual YouTubers (VTubers), virtual 2D or 3D avatars that are voiced by humans, are emerging as live streamers and attracting a growing viewership in East Asia. Although prior research has found that many viewers seek real-life interpersonal interactions with real-person streamers, it is currently unknown what…"
-    },
-    {
-      "id": "https://openalex.org/W2286501983",
-      "doi": "https://doi.org/10.1145/2839462.2839484",
-      "title": "Snake Charmer: Physically Enabling Virtual Objects",
-      "publication_year": 2016,
-      "authors": [
-        "Bruno De Araujo",
-        "Ricardo Jota",
-        "Varun Perumal C",
-        "Jia Xian Yao",
-        "Karan S. Singh"
-      ],
-      "authors_count": 6,
-      "journal": "International Conference on Tangible, Embedded, and Embodied Interaction (TEI)",
-      "volume": null,
-      "issue": null,
-      "first_page": "218",
-      "last_page": "226",
-      "oa_url": null,
-      "cited_by_count": 204,
-      "primary_topic": "Interactive and Immersive Displays",
-      "topics": [
-        {
-          "id": "T10789",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Interactive and Immersive Displays"
-        },
-        {
-          "id": "T11687",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Mechanical Engineering",
-          "topic": "Teleoperation and Haptic Systems"
-        },
-        {
-          "id": "T10648",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Virtual Reality Applications and Impacts"
-        }
-      ],
-      "abstract": "Augmented and virtual reality have the potential of being indistinguishable from the real world. Holographic displays, including head mounted units, support this vision by creating rich stereoscopic scenes, with objects that appear to float in thin air - often within arm's reach. However, one has but to reach out and grasp nothing but air to destroy the suspension of disbelief.…"
-    },
-    {
-      "id": "https://openalex.org/W1989450868",
-      "doi": "https://doi.org/10.1145/1029632.1029644",
-      "title": "Multi-finger gestural interaction with 3d volumetric displays",
-      "publication_year": 2004,
-      "authors": [
-        "Tovi Grossman",
-        "Daniel Wigdor",
-        "Ravin Balakrishnan"
-      ],
-      "authors_count": 3,
-      "journal": "ACM Symposium on User Interface Software and Technology (UIST)",
-      "volume": null,
-      "issue": null,
-      "first_page": "61",
-      "last_page": "70",
-      "oa_url": null,
-      "cited_by_count": 204,
-      "primary_topic": "Interactive and Immersive Displays",
-      "topics": [
-        {
-          "id": "T10789",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Interactive and Immersive Displays"
-        },
-        {
-          "id": "T11398",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Hand Gesture Recognition Systems"
-        },
-        {
-          "id": "T11408",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Media Technology",
-          "topic": "Advanced Optical Imaging Technologies"
-        }
-      ],
-      "abstract": "Volumetric displays provide interesting opportunities and challenges for 3D interaction and visualization, particularly when used in a highly interactive manner. We explore this area through the design and implementation of techniques for interactive direct manipulation of objects with a 3D volumetric display. Motion tracking of the user's fingers provides for direct gestural interaction with the virtual objects, through manipulations on…"
-    },
-    {
-      "id": "https://openalex.org/W2940803735",
-      "doi": "https://doi.org/10.1145/3290605.3300459",
-      "title": "\"I feel it is my responsibility to stream\": Streaming and Engaging with Intangible Cultural Heritage through Livestreaming",
-      "publication_year": 2019,
-      "authors": [
-        "Zhicong Lu",
-        "Michelle Annett",
-        "Mingming Fan",
-        "Daniel Wigdor"
-      ],
-      "authors_count": 4,
-      "journal": "CHI Conference on Human Factors in Computing Systems",
-      "volume": null,
-      "issue": null,
-      "first_page": "1",
-      "last_page": "14",
-      "oa_url": null,
-      "cited_by_count": 203,
-      "primary_topic": "Cultural Heritage Management and Preservation",
-      "topics": [
-        {
-          "id": "T11846",
-          "domain": "Social Sciences",
-          "field": "Arts and Humanities",
-          "subfield": "Archeology (arts and humanities)",
-          "topic": "Cultural Heritage Management and Preservation"
-        },
-        {
-          "id": "T13807",
-          "domain": "Social Sciences",
-          "field": "Arts and Humanities",
-          "subfield": "Literature and Literary Theory",
-          "topic": "Cultural Insights and Digital Impacts"
-        },
-        {
-          "id": "T13745",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Communication",
-          "topic": "Media and Digital Communication"
-        }
-      ],
-      "abstract": "Globalization has led to the destruction of many cultural practices, expressions, and knowledge found within local communities. These practices, defined by UNESCO as Intangible Cultural Heritage (ICH), have been identified, promoted, and safeguarded by nations, academia, organizations and local communities to varying degrees. Despite such efforts, many practices are still in danger of being lost or forgotten forever. With the…"
-    },
-    {
-      "id": "https://openalex.org/W2147149886",
-      "doi": "https://doi.org/10.1145/2556288.2556955",
-      "title": "Duet: exploring joint interactions on a smart phone and a smart watch",
-      "publication_year": 2014,
-      "authors": [
-        "Xiang 'Anthony' Chen",
-        "Tovi Grossman",
-        "Daniel Wigdor",
-        "George W. Fitzmaurice"
-      ],
-      "authors_count": 4,
-      "journal": "CHI Conference on Human Factors in Computing Systems",
-      "volume": null,
-      "issue": null,
-      "first_page": "159",
-      "last_page": "168",
-      "oa_url": null,
-      "cited_by_count": 200,
-      "primary_topic": "Interactive and Immersive Displays",
-      "topics": [
-        {
-          "id": "T10789",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Interactive and Immersive Displays"
-        },
-        {
-          "id": "T10803",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Innovative Human-Technology Interaction"
-        },
-        {
-          "id": "T11398",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Hand Gesture Recognition Systems"
-        }
-      ],
-      "abstract": "The emergence of smart devices (e.g., smart watches and smart eyewear) is redefining mobile interaction from the solo performance of a smart phone, to a symphony of multiple devices. In this paper, we present Duet -- an interactive system that explores a design space of interactions between a smart phone and a smart watch. Based on the devices' spatial configurations,…"
-    },
-    {
-      "id": "https://openalex.org/W2150187269",
-      "doi": "https://doi.org/10.1145/1385569.1385595",
-      "title": "Combining and measuring the benefits of bimanual pen and direct-touch interaction on horizontal interfaces",
-      "publication_year": 2008,
-      "authors": [
-        "Peter Brandl",
-        "Clifton Forlines",
-        "Daniel Wigdor",
-        "Michael Haller",
-        "Chia Shen"
-      ],
-      "authors_count": 5,
-      "journal": "Working Conference on Advanced Visual Interfaces (AVI)",
-      "volume": null,
-      "issue": null,
-      "first_page": "154",
-      "last_page": "161",
-      "oa_url": null,
-      "cited_by_count": 186,
-      "primary_topic": "Interactive and Immersive Displays",
-      "topics": [
-        {
-          "id": "T10789",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Interactive and Immersive Displays"
-        },
-        {
-          "id": "T10470",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Usability and User Interface Design"
-        },
-        {
-          "id": "T10914",
-          "domain": "Life Sciences",
-          "field": "Neuroscience",
-          "subfield": "Cognitive Neuroscience",
-          "topic": "Tactile and Sensory Interactions"
-        }
-      ],
-      "abstract": "Many research projects have demonstrated the benefits of bimanual interaction for a variety of tasks. When choosing bimanual input, system designers must select the input device that each hand will control. In this paper, we argue for the use of pen and touch two-handed input, and describe an experiment in which users were faster and committed fewer errors using pen…"
-    },
-    {
-      "id": "https://openalex.org/W2969532307",
-      "doi": "https://doi.org/10.1109/ismar.2019.00027",
-      "title": "Performance Envelopes of Virtual Keyboard Text Input Strategies in Virtual Reality",
-      "publication_year": 2019,
-      "authors": [
-        "John J. Dudley",
-        "Hrvoje Benko",
-        "Daniel Wigdor",
-        "Per Ola Kristensson"
-      ],
-      "authors_count": 4,
-      "journal": "Proceedings - International Symposium on Mixed and Augmented Reality, ISMAR",
-      "volume": "2019",
-      "issue": null,
-      "first_page": "289",
-      "last_page": "300",
-      "oa_url": "https://www.repository.cam.ac.uk/bitstreams/d2827770-97d6-4c96-828b-af7ce804a70b/download",
-      "cited_by_count": 182,
-      "primary_topic": "Interactive and Immersive Displays",
-      "topics": [
-        {
-          "id": "T10789",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Interactive and Immersive Displays"
-        },
-        {
-          "id": "T11707",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Gaze Tracking and Assistive Technology"
-        },
-        {
-          "id": "T10648",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Virtual Reality Applications and Impacts"
-        }
-      ],
-      "abstract": "Virtual and Augmented Reality deliver engaging interaction experiences that can transport and extend the capabilities of the user. To ensure these paradigms are more broadly usable and effective, however, it is necessary to also deliver many of the conventional functions of a smartphone or personal computer. It remains unclear how conventional input tasks, such as text entry, can best be…"
-    }
+    ]
+  },
+  "research_interests": [
+    "Ubiquitous and mobile computing",
+    "Human-computer systems and interface",
+    "Computing systems",
+    "Brain-computer interface"
   ],
-  "openalex_topics": [
+  "ttw": [
     {
-      "id": "T10789",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Human-Computer Interaction",
-      "topic": "Interactive and Immersive Displays"
-    },
-    {
-      "id": "T10470",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Human-Computer Interaction",
-      "topic": "Usability and User Interface Design"
-    },
-    {
-      "id": "T11398",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Human-Computer Interaction",
-      "topic": "Hand Gesture Recognition Systems"
-    },
-    {
-      "id": "T10803",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Human-Computer Interaction",
-      "topic": "Innovative Human-Technology Interaction"
-    },
-    {
-      "id": "T10799",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Computer Graphics and Computer-Aided Design",
-      "topic": "Data Visualization and Analytics"
-    }
-  ],
-  "related_ttw_events": [
-    {
-      "url": "https://luma.com/qfew5x5v",
-      "slug": "qfew5x5v",
-      "title": "Build with AI: A hands-on lab for product, design, and innovation teams",
-      "description": "Build with AI: A hands-on lab for product , design, and innovation teams\nToronto Tech Week · OCAD Waterfront Campus\nAI is already changing how the best product and design teams work. Discovery is faster. Research synthesis that took days now takes minutes. Competitive intelligence runs in the background. Prototypes that used to take weeks ship in an afternoon. The practitioners who've figured this out have a real edge — and the gap is widening.\nBut speed without intention is just noise. The teams pulling ahead aren't just moving faster — they're asking better questions. Who is this designed for? What does responsibility look like when AI is doing the heavy lifting? What's the experience for the person on the other end?\nThat's what this workshop is about.\nWhat this is\nA hands-on practitioner lab — not a lecture. Momentum brings the real workflows. OCAD U CO brings the principled lens. Together, we're running a 3-hour session at OCAD's Waterfront Campus during Toronto Tech Week, designed for product managers, designers, innovation leads, and anyone bringing AI into their team's work with intention.\nYou'll see where AI is actually being used in product and design teams, which tools matter, where they break down — and then you'll try the workflows yourself with your own tools and accounts.\nWe cover the workflows that are already changing the job:\n→ Discovery & insight synthesis — turn interviews, support tickets, and research notes into usable patterns in minutes. Human judgment picks the question; AI collapses the time.\n→ Competitive intelligence — build AI-powered signal monitoring and translate insights directly into product and design strategy. A serious look at what changes when your team has this running.\n→ Prototyping & vibe coding — go from idea to working prototype in one session. A designer's eye on who experiences what you build — and what that means for the choices you make along the way.\nWe'll also address what teams do when their org restricts certain tools, how to adopt AI safely, and how to choose between tools depending on the task.\nAnd if you're actively interviewing? \"What's your AI toolkit?\" is now a first-15-minutes question from hiring managers. This workshop gives you a real answer.\nWhy this one is different\nPractitioners and principles, in the same room. Most AI workshops give you tools without a framework, or frameworks without anything you can use on Monday. This one gives you both. Momentum's practitioner-tested workflows meet OCAD U CO's human-centered design lens — so you leave with a toolkit that's not just fast, but intentional.\nBuilt for the people who ship. PMs, designers, innovation leads — this is for the people deciding what gets built and how. We've sat through the painful, time-consuming parts of the job, and we've rebuilt those workflows with AI.\nDedicated experts in the room. Momentum workshops have facilitators helping you during the session. You leave with something working.\nIn person for a reason. AI workflows click faster when you can ask questions live, experiment together, and troubleshoot in real time. And the space matters — OCAD U CO Waterfront Campus is a creative studio environment purpose-built for this kind of thinking.\nFirst in a series. Future sessions go deeper into AI-powered prototyping, vibe coding, competitive intel agents, and AI-enabled product strategy.\nAll attendees get access to the Momentum Product Community — a space for product and design folks actively building with AI and sharing what works.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T12678",
-          "domain": "Social Sciences",
-          "field": "Arts and Humanities",
-          "subfield": "Literature and Literary Theory",
-          "topic": "Themes in Literature Analysis"
-        }
-      ]
+      "url": "https://luma.com/1ad33o6p",
+      "slug": "1ad33o6p",
+      "title": "MVCC: Gibberish - Mini Hackathon",
+      "description": "Most people consume music.\nThis room is for the people who want to shape what comes next.\nDuring Toronto Tech Week, we’re bringing together an intimate group of builders, developers, designers, creatives, and founders for a high energy mini hackathon exploring the future of music, interaction, and digital experiences.\nThis is not a polished startup event.\nIt’s a room built for experimentation, ambitious ideas, fast building, and meeting people who genuinely inspire you.\nWe’re creating the kind of atmosphere where:\n• Ideas turn into prototypes in hours\n• Strangers become collaborators\n• Creativity and technology collide\n• The best conversations happen naturally\n• Everyone leaves feeling like they found their people\nExpect an evening full of building, collaboration, music, demos, creative energy, and some incredibly smart people in one room.\nWhether you’re technical, creative, or somewhere in between, this is your chance to build something exciting with people who care about where culture and technology are heading next.\nLimited spots. Curated room. Good energy only.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
       "url": "https://luma.com/cortjpyg",
       "slug": "cortjpyg",
       "title": "Invisible Friends: AI Motion Design Day for Artists & Builders At Toronto Tech Week",
-      "description": "Invisible Friends is a hands on workshop and gathering for artists, designers, and builders who want to use AI tools with more clarity, taste, and intention.\nThe session will focus on making visual material with prompts and AI tools, including images for posters, artwork, social media, and other creative projects.\nWe’re happy to have Dré Labre as the guest facilitator for the evening. Dré works across AI, motion, images, and visual work, bringing a practical approach to making images.\nCurated by JER Creative Lab, Invisible Friends is the first session in a new series built around creative tools, process, and good music.\nWorkshop participation is limited and requires an application.\nIf you would like to be considered for the workshop, please complete the application form here: APPLY\nPublic RSVP is for the gathering after the workshop.\nThe workshop begins at 7:00 PM.\nThe gathering begins at 8:00 PM, with a DJ set and conversation.",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T10762",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Clinical Psychology",
-          "topic": "Migration, Health and Trauma"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/v2hcabxq",
-      "slug": "v2hcabxq",
-      "title": "Devtools Toronto #7 • Toronto Tech Week",
-      "description": "DevTools Toronto is a community of software development tool builders, entrepreneurs, and enthusiasts.\n\nFor Demo Night, we've asked select community members to come and show us the bleeding edge tools they've been building. Everything from emerging AI tools, frameworks & libraries, to developer SaaS products.\n\nFeaturing:\nTraces – Make coding agents multiplayer\nParagon – The most accurate QA agent\nSuperuser – Team chat with AI tools\nTidra – AI code maintenance at scale\nCode Pathfinder – Trace vulnerabilities across your codebase\nDocsalot – Docs your agents can read\nSponsored by:\nOpenCode - The open source AI coding agent\nModem - your dev team's auto-triage PM\nBDC - The bank for Canadian entrepreneurs\nDevTools Toronto is taking place at BDC Square Toronto, 81 Bay St. Suite 3700. Food and non-alcoholic beverages will be provided.\n\nNOTE: Space is limited, registration requires approval. We will prioritize applicants with an obvious link to the software industry. If you omit answers during registration that make it hard for us to figure that out, your registration may not be approved.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.",
-      "openalex_topics": [
-        {
-          "id": "T11500",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Safety Research",
-          "topic": "Evacuation and Crowd Dynamics"
-        },
-        {
-          "id": "T12678",
-          "domain": "Social Sciences",
-          "field": "Arts and Humanities",
-          "subfield": "Literature and Literary Theory",
-          "topic": "Themes in Literature Analysis"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/h5d8uvn1",
-      "slug": "h5d8uvn1",
-      "title": "Ship an AI Integration in 2 Hours: React + Apollo + MCP Apps",
-      "description": "You've built a React app. It has data, logic, and real functionality. Now imagine letting an AI agent actually use it, displaying your UI right there in the chat window for users to interact with!\nIn this 2-hour hands-on workshop, Apollo GraphQL shows frontend developers how to take an existing web app and wire it up to an AI agent end-to-end. No prior GraphQL experience required! You'll leave with working code and a pattern you can use to embed any app into any MCP Apps-compatible host (like ChatGPT, Claude, and others).\nWhat you'll do:\nExplore an existing React + GraphQL application\nExpose your app's operations as AI-callable tools\nUse MCPJam's widget emulator to test against any LLM in the playground\nWhat you'll learn:\nHow to think about your existing React app as an AI-ready product with GraphQL & MCP\nHow Apollo Skills helps you build with confidence\nWho this is for:\nThis is a frontend-first workshop. If you know React and have built or consumed a REST API before, you're ready!\nPrerequisites:\nAttendees should arrive with:\nA laptop with Node.js v18+ and npm\nA code editor\n(Optional, if you want to add your app to ChatGPT without using the MCPJam emulator) A ChatGPT Plus account with OpenAI Apps SDK access\nThe workshop will be led by Michelle Mabuyo, Developer Educator at Apollo.\nWe'll send you a reminder email prior to the workshop!\nFood and drinks will be provided.\n\n“Toronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com”",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T11500",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Safety Research",
-          "topic": "Evacuation and Crowd Dynamics"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/7wuig10w",
-      "slug": "7wuig10w",
-      "title": "Shopify Tech Talks",
-      "description": "Making the Impossible Possible: How Shopify goes beyond step change to redefine commerce intelligence\nStep inside Shopify for a day made for engineers, by engineers!\nJoin us for an afternoon of technical sessions on the new problems we're tackling from Toronto that impact merchants worldwide — the kind of work that only happens when you're building at the frontier of commerce and AI.\nOn the agenda:\nUniversal Commerce Protocol and Agentic Commerce — Designing the open protocol powering this new world\nSimGym — Simulating human behavior with Shopify's AI Shoppers\nDev Tooling for the Agentic Age — Rebuilding Shopify's infrastructure around a monorepo\nWe're not done.\nClose out the afternoon with Shopify Head of Engineering Farhan Thawar in conversation with Christian Weedbrook, Founder & CEO of Xanadu  — on building things that don't exist yet, the intersection of quantum computing and AI, and what's next.\nCap it off with a reception from 5 to 6:30pm — drinks, lite bites, and good conversation with the most vibrant devs in the Toronto tech community.\nPlease note: Registration is subject to review — approved attendees will receive a confirmation and ticket via email. Last year's event had a wait list of over 500, so if your plans change, please release your ticket via lu.ma so that we may accommodate additional guests from the community.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T11500",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Safety Research",
-          "topic": "Evacuation and Crowd Dynamics"
-        }
-      ]
+      "description": "Invisible Friends is a hands on workshop and gathering for artists, designers, and builders who want to use AI tools with more clarity, taste, and intention.\nThe session will focus on making visual material with prompts and AI tools, including images for posters, artwork, social media, and other creative projects.\nWe’re happy to have Dré Labre as the guest facilitator for the evening. Dré works across AI, motion, images, and visual work, bringing a practical approach to making images.\nCurated by JER Creative Lab, Invisible Friends is the first session in a new series built around creative tools, process, and good music.\nWorkshop participation is limited and requires an application.\nIf you would like to be considered for the workshop, please complete the application form here: APPLY\nPublic RSVP is for the gathering after the workshop.\nThe workshop begins at 7:00 PM.\nThe gathering begins at 8:00 PM, with a DJ set and conversation."
     }
   ]
 }

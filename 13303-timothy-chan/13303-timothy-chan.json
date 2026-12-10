@@ -35,6 +35,301 @@
     "value": "Timothy Chan is the Associate Vice-President and Vice-Provost, Strategic Initiatives at the University of Toronto, the Canada Research Chair in Novel Optimization and Analytics in Health, a Professor in the department of Mechanical and Industrial Engineering, and a Senior Fellow of Massey College. He was previously Director of the Centre for Healthcare Engineering (2014-2021), Director of the Centre for Analytics and AI Engineering (2019-2022), and Associate Director, Research and Thematic Programming, of the Data Sciences Institute (2021-2022). His primary research interests are in operations research, optimization, and applied machine learning, with applications in healthcare, medicine, sustainability, and sports. He received his B.Sc. in Applied Mathematics from the University of British Columbia (2002), and his Ph.D. in Operations Research from the Massachusetts Institute of Technology (2007). Before coming to Toronto, he was an Associate in the Chicago office of McKinsey and Company (2007-2009), a global management consulting firm. During that time, he advised leading companies in the fields of medical device technology, travel and hospitality, telecommunications, and energy on issues of strategy, organization, technology and operations.<br /><br />Professor Chan received the George B. Dantzig Dissertation Award from INFORMS (2007), an Early Researcher Award from the Ministry of Economic Development and Innovation of Ontario (2012), the Early Career Teaching Award from the Department of Mechanical and Industrial Engineering (2012) and the Faculty of Applied Science &amp; Engineering (2013), the Teaching Award from the Department of Mechanical and Industrial Engineering (2019) and the Faculty of Applied Science &amp; Engineering (2020), second place in the INFORMS Section on Public Programs, Service and Needs best paper competition (2012), first place in the MIT Sloan Sports Analytics Conference research paper competition (2013), finalist in the CORS Practice Prize (2014), second place and finalist in the INFORMS Pierskalla Best Paper Award (2020, 2021, 2022), and first and second place in the INFORMS Case Competition (2022, 2020). His research has been featured by the CNN, ABC, Forbes, CBC, CTV, Toronto Star, Boston Globe, World Economic Forum, ESPN, Sportsnet, and Canadian Business magazine.<br /><br />Media availability: TV, Radio, Print/Online",
     "htmlStripped": "Timothy Chan is the Associate Vice-President and Vice-Provost, Strategic Initiatives at the University of Toronto, the Canada Research Chair in Novel Optimization and Analytics in Health, a Professor in the department of Mechanical and Industrial Engineering, and a Senior Fellow of Massey College. He was previously Director of the Centre for Healthcare Engineering (2014-2021), Director of the Centre for Analytics and AI Engineering (2019-2022), and Associate Director, Research and Thematic Programming, of the Data Sciences Institute (2021-2022). His primary research interests are in operations research, optimization, and applied machine learning, with applications in healthcare, medicine, sustainability, and sports. He received his B.Sc. in Applied Mathematics from the University of British Columbia (2002), and his Ph.D. in Operations Research from the Massachusetts Institute of Technology (2007). Before coming to Toronto, he was an Associate in the Chicago office of McKinsey and Company (2007-2009), a global management consulting firm. During that time, he advised leading companies in the fields of medical device technology, travel and hospitality, telecommunications, and energy on issues of strategy, organization, technology and operations.Professor Chan received the George B. Dantzig Dissertation Award from INFORMS (2007), an Early Researcher Award from the Ministry of Economic Development and Innovation of Ontario (2012), the Early Career Teaching Award from the Department of Mechanical and Industrial Engineering (2012) and the Faculty of Applied Science &amp; Engineering (2013), the Teaching Award from the Department of Mechanical and Industrial Engineering (2019) and the Faculty of Applied Science &amp; Engineering (2020), second place in the INFORMS Section on Public Programs, Service and Needs best paper competition (2012), first place in the MIT Sloan Sports Analytics Conference research paper competition (2013), finalist in the CORS Practice Prize (2014), second place and finalist in the INFORMS Pierskalla Best Paper Award (2020, 2021, 2022), and first and second place in the INFORMS Case Competition (2022, 2020). His research has been featured by the CNN, ABC, Forbes, CBC, CTV, Toronto Star, Boston Globe, World Economic Forum, ESPN, Sportsnet, and Canadian Business magazine.Media availability: TV, Radio, Print/Online"
   },
+  "linkedObjectIds": {
+    "publications": [
+      71208,
+      71221,
+      72553,
+      72573,
+      78486,
+      85164,
+      88561,
+      88578,
+      88593,
+      88611,
+      88613,
+      88621,
+      88632,
+      88690,
+      95285,
+      109961,
+      113849,
+      130483,
+      130587,
+      134529,
+      134530,
+      140303,
+      140304,
+      140308,
+      145468,
+      151537,
+      151545,
+      151559,
+      197915,
+      197920,
+      197924,
+      197925,
+      197926,
+      197938,
+      197942,
+      197950,
+      203026,
+      203034,
+      205496,
+      213927,
+      226255,
+      226257,
+      226259,
+      226260,
+      226262,
+      226266,
+      226267,
+      226272,
+      226273,
+      226274,
+      226275,
+      226276,
+      226278,
+      226280,
+      226281,
+      226287,
+      226289,
+      226290,
+      226291,
+      226292,
+      226293,
+      226295,
+      226296,
+      226301,
+      226302,
+      226303,
+      226304,
+      226305,
+      226308,
+      226334,
+      274861,
+      274862,
+      274863,
+      274864,
+      274865,
+      140298,
+      140300,
+      338388,
+      343369,
+      343370,
+      341198,
+      226288,
+      346962,
+      346963,
+      346964,
+      346965,
+      346966,
+      346967,
+      346969,
+      399728,
+      399729,
+      399730,
+      399731,
+      399732,
+      399733,
+      425301,
+      425302,
+      425303,
+      425304,
+      425305,
+      425306,
+      425309,
+      425314,
+      425324,
+      456557,
+      456761,
+      457520,
+      460078,
+      460200,
+      460201,
+      469868,
+      480192,
+      486236,
+      509433,
+      525795,
+      527809,
+      527859,
+      533175,
+      533176,
+      533781,
+      533782,
+      533783,
+      533784,
+      537980,
+      539460,
+      539461,
+      543357,
+      546342,
+      556157,
+      556421,
+      559852,
+      559890,
+      575040,
+      578413,
+      578414,
+      578415,
+      581768,
+      587780,
+      589878,
+      594093,
+      594278,
+      597793,
+      597794,
+      601485,
+      601486,
+      616590,
+      616591,
+      641112,
+      732619,
+      739739,
+      757826,
+      761152,
+      766150,
+      769588,
+      770324,
+      799623,
+      799624,
+      816838,
+      817144,
+      824450,
+      824451,
+      826854,
+      924806,
+      926731,
+      381707,
+      381708,
+      395360,
+      632148,
+      950633,
+      950638,
+      956646,
+      978589,
+      999845,
+      1007011,
+      1016833,
+      1028449,
+      1039744,
+      1039745,
+      1039746,
+      1039747,
+      1041233,
+      1042582,
+      1045968,
+      1046227,
+      1060047,
+      1066461,
+      1078936,
+      1081673,
+      1086400,
+      1086401,
+      1089947,
+      1094299,
+      1106976,
+      1106977,
+      1106978,
+      1110864,
+      1112716,
+      1120074,
+      1132282,
+      1138305,
+      1140341,
+      1145325,
+      1346214,
+      1347316,
+      1350334,
+      1352492,
+      1353719,
+      1361229,
+      1376693,
+      1571190,
+      1571191,
+      1574259,
+      1576899,
+      1582369,
+      1585363,
+      1591826,
+      1723207,
+      1724776,
+      1838356,
+      2106636,
+      2115931,
+      2118281,
+      2141189,
+      2261963,
+      2264042,
+      2267382,
+      2285631,
+      2303231,
+      2309927,
+      2363199,
+      2380409,
+      2385641,
+      2403957
+    ],
+    "grants": [
+      674716,
+      675234,
+      676873,
+      678058,
+      678059,
+      681310,
+      681481,
+      681557,
+      683932,
+      684157,
+      684729,
+      687505,
+      687569,
+      688049,
+      688050,
+      692636,
+      692805,
+      693041,
+      695851,
+      695852,
+      706453,
+      707382,
+      711577,
+      712816,
+      713526,
+      718440,
+      718441,
+      718442,
+      721819,
+      722100,
+      722420,
+      722421,
+      723703,
+      724064,
+      727436,
+      731778,
+      731863,
+      765880,
+      941380,
+      1044235,
+      1143684,
+      687121,
+      702759,
+      702760,
+      711543,
+      713129,
+      713130,
+      713131,
+      724070,
+      727979,
+      731651,
+      765931,
+      765971
+    ],
+    "professionalActivities": [
+      974980
+    ]
+  },
   "customFilterThree": [
     "Media enquiries"
   ],
@@ -249,58 +544,48 @@
     }
   ],
   "hasCollaborationData": true,
-  "openalex_author_id": "A5064304685",
-  "publications": [
-    {
-      "id": "https://openalex.org/W2885069035",
-      "doi": "https://doi.org/10.1016/j.jad.2018.08.073",
-      "title": "Applications of machine learning algorithms to predict therapeutic outcomes in depression: A meta-analysis and systematic review",
-      "publication_year": 2018,
-      "authors": [
-        "Yena L. Lee",
-        "Renee‐Marie Ragguett",
-        "Rodrigo Barbachan Mansur",
-        "Justin J. Boutilier",
-        "Joshua Daniel Rosenblat"
-      ],
-      "authors_count": 19,
-      "journal": "Journal of Affective Disorders",
-      "volume": "241",
-      "issue": null,
-      "first_page": "519",
-      "last_page": "532",
-      "oa_url": null,
-      "cited_by_count": 444,
-      "primary_topic": "Treatment of Major Depression",
-      "topics": [
-        {
-          "id": "T11071",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Pharmacology (medical)",
-          "topic": "Treatment of Major Depression"
-        },
-        {
-          "id": "T10854",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Psychiatry and Mental health",
-          "topic": "Bipolar Disorder and Treatment"
-        },
-        {
-          "id": "T11396",
-          "domain": "Health Sciences",
-          "field": "Health Professions",
-          "subfield": "Health Information Management",
-          "topic": "Artificial Intelligence in Healthcare"
-        }
-      ],
-      "abstract": null,
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2885069035",
-        "most_related": [
+  "slug": "13303-timothy-chan",
+  "profile_url": "https://discover.research.utoronto.ca/13303-timothy-chan",
+  "openalex": {
+    "id": "A5064304685",
+    "topics": [
+      "Cardiac Arrest and Resuscitation",
+      "Advanced Radiotherapy Techniques",
+      "Facility Location and Emergency Management",
+      "Radiation Therapy and Dosimetry",
+      "Trauma and Emergency Care Studies"
+    ],
+    "top_publications": [
+      {
+        "id": "W2885069035",
+        "doi": "https://doi.org/10.1016/j.jad.2018.08.073",
+        "title": "Applications of machine learning algorithms to predict therapeutic outcomes in depression: A meta-analysis and systematic review",
+        "publication_year": 2018,
+        "authors": [
+          "Yena L. Lee",
+          "Renee‐Marie Ragguett",
+          "Rodrigo Barbachan Mansur",
+          "Justin J. Boutilier",
+          "Joshua Daniel Rosenblat"
+        ],
+        "authors_count": 19,
+        "journal": "Journal of Affective Disorders",
+        "volume": "241",
+        "issue": null,
+        "first_page": "519",
+        "last_page": "532",
+        "oa_url": null,
+        "cited_by_count": 428,
+        "primary_topic": "Treatment of Major Depression",
+        "topics": [
+          "Treatment of Major Depression",
+          "Bipolar Disorder and Treatment",
+          "Artificial Intelligence in Healthcare"
+        ],
+        "abstract": null,
+        "related_publications": [
           {
-            "id": "https://openalex.org/W3205128576",
+            "id": "W3205128576",
             "doi": "https://doi.org/10.1017/s0033291721003871",
             "title": "Machine learning in the prediction of depression treatment outcomes: a systematic review and meta-analysis",
             "publication_year": 2021,
@@ -318,35 +603,17 @@
             "first_page": "2742",
             "last_page": "2751",
             "oa_url": null,
-            "cited_by_count": 188,
+            "cited_by_count": 186,
             "primary_topic": "Treatment of Major Depression",
             "topics": [
-              {
-                "id": "T11071",
-                "domain": "Health Sciences",
-                "field": "Medicine",
-                "subfield": "Pharmacology (medical)",
-                "topic": "Treatment of Major Depression"
-              },
-              {
-                "id": "T10853",
-                "domain": "Social Sciences",
-                "field": "Psychology",
-                "subfield": "Experimental and Cognitive Psychology",
-                "topic": "Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes"
-              },
-              {
-                "id": "T11396",
-                "domain": "Health Sciences",
-                "field": "Health Professions",
-                "subfield": "Health Information Management",
-                "topic": "Artificial Intelligence in Healthcare"
-              }
+              "Treatment of Major Depression",
+              "Anxiety, Depression, Psychometrics, Treatment, Cognitive Processes",
+              "Artificial Intelligence in Healthcare"
             ],
             "abstract": "BACKGROUND: Multiple treatments are effective for major depressive disorder (MDD), but the outcomes of each treatment vary broadly among individuals. Accurate prediction of outcomes is needed to help select a treatment that is likely to work for a given person. We aim to examine the performance of machine learning methods in delivering replicable predictions of treatment outcomes. METHODS: Of 7732…"
           },
           {
-            "id": "https://openalex.org/W3027100496",
+            "id": "W3027100496",
             "doi": "https://doi.org/10.3389/fpsyt.2020.00472",
             "title": "The Predictive Validity of Machine Learning Models in the Classification and Treatment of Major Depressive Disorder: State of the Art and Future Directions",
             "publication_year": 2020,
@@ -362,35 +629,17 @@
             "first_page": "472",
             "last_page": "472",
             "oa_url": "https://www.frontiersin.org/articles/10.3389/fpsyt.2020.00472/pdf",
-            "cited_by_count": 45,
+            "cited_by_count": 42,
             "primary_topic": "Artificial Intelligence in Healthcare",
             "topics": [
-              {
-                "id": "T11396",
-                "domain": "Health Sciences",
-                "field": "Health Professions",
-                "subfield": "Health Information Management",
-                "topic": "Artificial Intelligence in Healthcare"
-              },
-              {
-                "id": "T11071",
-                "domain": "Health Sciences",
-                "field": "Medicine",
-                "subfield": "Pharmacology (medical)",
-                "topic": "Treatment of Major Depression"
-              },
-              {
-                "id": "T13702",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Machine Learning in Healthcare"
-              }
+              "Artificial Intelligence in Healthcare",
+              "Treatment of Major Depression",
+              "Machine Learning in Healthcare"
             ],
             "abstract": "Major depressive disorder imposes a substantial disease burden worldwide, ranking as the third leading contributor to global disability. In spite of its ubiquity, classifying and treating depression has proven troublesome. One argument put forward to explain this predicament is the heterogeneity of patients diagnosed with the disorder. Recently, many areas of daily life have witnessed the surge of machine learning…"
           },
           {
-            "id": "https://openalex.org/W4413167984",
+            "id": "W4413167984",
             "doi": "https://doi.org/10.3389/fpsyt.2025.1588963",
             "title": "Machine learning approaches in the therapeutic outcome prediction in major depressive disorder: a systematic review",
             "publication_year": 2025,
@@ -410,83 +659,44 @@
             "cited_by_count": 10,
             "primary_topic": "Treatment of Major Depression",
             "topics": [
-              {
-                "id": "T11071",
-                "domain": "Health Sciences",
-                "field": "Medicine",
-                "subfield": "Pharmacology (medical)",
-                "topic": "Treatment of Major Depression"
-              },
-              {
-                "id": "T11396",
-                "domain": "Health Sciences",
-                "field": "Health Professions",
-                "subfield": "Health Information Management",
-                "topic": "Artificial Intelligence in Healthcare"
-              },
-              {
-                "id": "T13702",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Machine Learning in Healthcare"
-              }
+              "Treatment of Major Depression",
+              "Artificial Intelligence in Healthcare",
+              "Machine Learning in Healthcare"
             ],
             "abstract": "Background: Various factors impact treatment outcomes in major depressive disorder (MDD), complicating prediction of treatment success. Therefore, applying machine learning (ML) algorithms for therapeutic outcome prediction on the basis of individual patient data has become a promising approach to tailor the treatment strategy in MDD. However, the applicability of such decision support systems in clinical settings has not been sufficiently…"
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W2894964113",
-      "doi": "https://doi.org/10.1088/1361-6560/aae659",
-      "title": "Robust radiotherapy planning",
-      "publication_year": 2018,
-      "authors": [
-        "Jan Unkelbach",
-        "Markus L. Alber",
-        "Mark Bangert",
-        "Rasmus Bokrantz",
-        "Timothy C. Y. Chan"
-      ],
-      "authors_count": 15,
-      "journal": "Physics in Medicine and Biology",
-      "volume": "63",
-      "issue": "22",
-      "first_page": "22TR02",
-      "last_page": "22TR02",
-      "oa_url": "https://research.manchester.ac.uk/en/publications/553ee4b5-b1a5-476a-850a-90632b6aa570",
-      "cited_by_count": 340,
-      "primary_topic": "Advanced Radiotherapy Techniques",
-      "topics": [
-        {
-          "id": "T10358",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Radiation",
-          "topic": "Advanced Radiotherapy Techniques"
-        },
-        {
-          "id": "T11176",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Radiation",
-          "topic": "Radiation Therapy and Dosimetry"
-        },
-        {
-          "id": "T11395",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Radiology, Nuclear Medicine and Imaging",
-          "topic": "Radiopharmaceutical Chemistry and Applications"
-        }
-      ],
-      "abstract": "Motion and uncertainty in radiotherapy is traditionally handled via margins. The clinical target volume (CTV) is expanded to a larger planning target volume (PTV), which is irradiated to the prescribed dose. However, the PTV concept has several limitations, especially in proton therapy. Therefore, robust and probabilistic optimization methods have been developed that directly incorporate motion and uncertainty into treatment plan…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2894964113",
-        "most_related": [
+      },
+      {
+        "id": "W2894964113",
+        "doi": "https://doi.org/10.1088/1361-6560/aae659",
+        "title": "Robust radiotherapy planning",
+        "publication_year": 2018,
+        "authors": [
+          "Jan Unkelbach",
+          "Markus L. Alber",
+          "Mark Bangert",
+          "Rasmus Bokrantz",
+          "Timothy C. Y. Chan"
+        ],
+        "authors_count": 15,
+        "journal": "Physics in Medicine and Biology",
+        "volume": "63",
+        "issue": "22",
+        "first_page": "22TR02",
+        "last_page": "22TR02",
+        "oa_url": "https://research.manchester.ac.uk/en/publications/553ee4b5-b1a5-476a-850a-90632b6aa570",
+        "cited_by_count": 341,
+        "primary_topic": "Advanced Radiotherapy Techniques",
+        "topics": [
+          "Advanced Radiotherapy Techniques",
+          "Radiation Therapy and Dosimetry",
+          "Radiopharmaceutical Chemistry and Applications"
+        ],
+        "abstract": "Motion and uncertainty in radiotherapy is traditionally handled via margins. The clinical target volume (CTV) is expanded to a larger planning target volume (PTV), which is irradiated to the prescribed dose. However, the PTV concept has several limitations, especially in proton therapy. Therefore, robust and probabilistic optimization methods have been developed that directly incorporate motion and uncertainty into treatment plan…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W2802172296",
+            "id": "W2802172296",
             "doi": "https://doi.org/10.1016/j.semradonc.2017.11.005",
             "title": "Robust Proton Treatment Planning: Physical and Biological Optimization",
             "publication_year": 2018,
@@ -501,35 +711,17 @@
             "first_page": "88",
             "last_page": "96",
             "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5942229/",
-            "cited_by_count": 210,
+            "cited_by_count": 214,
             "primary_topic": "Radiation Therapy and Dosimetry",
             "topics": [
-              {
-                "id": "T11176",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Radiation",
-                "topic": "Radiation Therapy and Dosimetry"
-              },
-              {
-                "id": "T10358",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Radiation",
-                "topic": "Advanced Radiotherapy Techniques"
-              },
-              {
-                "id": "T11395",
-                "domain": "Health Sciences",
-                "field": "Medicine",
-                "subfield": "Radiology, Nuclear Medicine and Imaging",
-                "topic": "Radiopharmaceutical Chemistry and Applications"
-              }
+              "Radiation Therapy and Dosimetry",
+              "Advanced Radiotherapy Techniques",
+              "Radiopharmaceutical Chemistry and Applications"
             ],
             "abstract": null
           },
           {
-            "id": "https://openalex.org/W2103101993",
+            "id": "W2103101993",
             "doi": "https://doi.org/10.1118/1.3679340",
             "title": "Robust optimization of intensity modulated proton therapy",
             "publication_year": 2012,
@@ -546,35 +738,17 @@
             "first_page": "1079",
             "last_page": "1091",
             "oa_url": "http://europepmc.org/articles/PMC3281975",
-            "cited_by_count": 420,
+            "cited_by_count": 421,
             "primary_topic": "Radiation Therapy and Dosimetry",
             "topics": [
-              {
-                "id": "T11176",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Radiation",
-                "topic": "Radiation Therapy and Dosimetry"
-              },
-              {
-                "id": "T10358",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Radiation",
-                "topic": "Advanced Radiotherapy Techniques"
-              },
-              {
-                "id": "T11395",
-                "domain": "Health Sciences",
-                "field": "Medicine",
-                "subfield": "Radiology, Nuclear Medicine and Imaging",
-                "topic": "Radiopharmaceutical Chemistry and Applications"
-              }
+              "Radiation Therapy and Dosimetry",
+              "Advanced Radiotherapy Techniques",
+              "Radiopharmaceutical Chemistry and Applications"
             ],
             "abstract": "PURPOSE: Intensity modulated proton therapy (IMPT) is highly sensitive to range uncertainties and uncertainties caused by setup variation. The conventional inverse treatment planning of IMPT optimized based on the planning target volume (PTV) is not often sufficient to ensure robustness of treatment plans. In this paper, a method that takes the uncertainties into account during plan optimization is used to…"
           },
           {
-            "id": "https://openalex.org/W4401149865",
+            "id": "W4401149865",
             "doi": "https://doi.org/10.1007/978-3-031-65223-3_22",
             "title": "Robust Optimization for IMPT: Introducing and Comparing Different Automated Approaches",
             "publication_year": 2024,
@@ -594,83 +768,44 @@
             "cited_by_count": 0,
             "primary_topic": "Radiation Therapy and Dosimetry",
             "topics": [
-              {
-                "id": "T11176",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Radiation",
-                "topic": "Radiation Therapy and Dosimetry"
-              },
-              {
-                "id": "T10358",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Radiation",
-                "topic": "Advanced Radiotherapy Techniques"
-              },
-              {
-                "id": "T11395",
-                "domain": "Health Sciences",
-                "field": "Medicine",
-                "subfield": "Radiology, Nuclear Medicine and Imaging",
-                "topic": "Radiopharmaceutical Chemistry and Applications"
-              }
+              "Radiation Therapy and Dosimetry",
+              "Advanced Radiotherapy Techniques",
+              "Radiopharmaceutical Chemistry and Applications"
             ],
             "abstract": null
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W2591892707",
-      "doi": "https://doi.org/10.1161/circulationaha.116.026318",
-      "title": "Optimizing a Drone Network to Deliver Automated External Defibrillators",
-      "publication_year": 2017,
-      "authors": [
-        "Justin J. Boutilier",
-        "Steven C. Brooks",
-        "Alyf Janmohamed",
-        "Adam Byers",
-        "Jason E. Buick"
-      ],
-      "authors_count": 10,
-      "journal": "Circulation",
-      "volume": "135",
-      "issue": "25",
-      "first_page": "2454",
-      "last_page": "2465",
-      "oa_url": "https://europepmc.org/articles/PMC5516537",
-      "cited_by_count": 316,
-      "primary_topic": "Facility Location and Emergency Management",
-      "topics": [
-        {
-          "id": "T11502",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Facility Location and Emergency Management"
-        },
-        {
-          "id": "T10645",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Emergency Medicine",
-          "topic": "Cardiac Arrest and Resuscitation"
-        },
-        {
-          "id": "T11133",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Aerospace Engineering",
-          "topic": "UAV Applications and Optimization"
-        }
-      ],
-      "abstract": "BACKGROUND: Public access defibrillation programs can improve survival after out-of-hospital cardiac arrest, but automated external defibrillators (AEDs) are rarely available for bystander use at the scene. Drones are an emerging technology that can deliver an AED to the scene of an out-of-hospital cardiac arrest for bystander use. We hypothesize that a drone network designed with the aid of a mathematical…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2591892707",
-        "most_related": [
+      },
+      {
+        "id": "W2591892707",
+        "doi": "https://doi.org/10.1161/circulationaha.116.026318",
+        "title": "Optimizing a Drone Network to Deliver Automated External Defibrillators",
+        "publication_year": 2017,
+        "authors": [
+          "Justin J. Boutilier",
+          "Steven C. Brooks",
+          "Alyf Janmohamed",
+          "Adam Byers",
+          "Jason E. Buick"
+        ],
+        "authors_count": 10,
+        "journal": "Circulation",
+        "volume": "135",
+        "issue": "25",
+        "first_page": "2454",
+        "last_page": "2465",
+        "oa_url": "https://europepmc.org/articles/PMC5516537",
+        "cited_by_count": 317,
+        "primary_topic": "Facility Location and Emergency Management",
+        "topics": [
+          "Facility Location and Emergency Management",
+          "Cardiac Arrest and Resuscitation",
+          "UAV Applications and Optimization"
+        ],
+        "abstract": "BACKGROUND: Public access defibrillation programs can improve survival after out-of-hospital cardiac arrest, but automated external defibrillators (AEDs) are rarely available for bystander use at the scene. Drones are an emerging technology that can deliver an AED to the scene of an out-of-hospital cardiac arrest for bystander use. We hypothesize that a drone network designed with the aid of a mathematical…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W4214951305",
+            "id": "W4214951305",
             "doi": "https://doi.org/10.1287/msom.2022.1092",
             "title": "Drone Network Design for Cardiac Arrest Response",
             "publication_year": 2022,
@@ -688,32 +823,14 @@
             "cited_by_count": 85,
             "primary_topic": "Facility Location and Emergency Management",
             "topics": [
-              {
-                "id": "T11502",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "Management Science and Operations Research",
-                "topic": "Facility Location and Emergency Management"
-              },
-              {
-                "id": "T10567",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Industrial and Manufacturing Engineering",
-                "topic": "Vehicle Routing Optimization Methods"
-              },
-              {
-                "id": "T10645",
-                "domain": "Health Sciences",
-                "field": "Medicine",
-                "subfield": "Emergency Medicine",
-                "topic": "Cardiac Arrest and Resuscitation"
-              }
+              "Facility Location and Emergency Management",
+              "Vehicle Routing Optimization Methods",
+              "Cardiac Arrest and Resuscitation"
             ],
             "abstract": "Problem definition: Our objective is to design a defibrillator-enabled drone network that augments the existing emergency medical services (EMS) system to rapidly respond to out-of-hospital cardiac arrest (OHCA). Academic/practical relevance: OHCA claims more than 400,000 lives each year in North America and is one of the most time-sensitive medical emergencies. Drone-delivered automated external defibrillators (AEDs) have the potential to be…"
           },
           {
-            "id": "https://openalex.org/W2965918706",
+            "id": "W2965918706",
             "doi": "https://doi.org/10.48550/arxiv.1908.00149",
             "title": "Response time optimization for drone-delivered automated external defibrillators",
             "publication_year": 2019,
@@ -731,32 +848,14 @@
             "cited_by_count": 7,
             "primary_topic": "Facility Location and Emergency Management",
             "topics": [
-              {
-                "id": "T11502",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "Management Science and Operations Research",
-                "topic": "Facility Location and Emergency Management"
-              },
-              {
-                "id": "T10567",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Industrial and Manufacturing Engineering",
-                "topic": "Vehicle Routing Optimization Methods"
-              },
-              {
-                "id": "T10645",
-                "domain": "Health Sciences",
-                "field": "Medicine",
-                "subfield": "Emergency Medicine",
-                "topic": "Cardiac Arrest and Resuscitation"
-              }
+              "Facility Location and Emergency Management",
+              "Vehicle Routing Optimization Methods",
+              "Cardiac Arrest and Resuscitation"
             ],
             "abstract": "Out-of-hospital cardiac arrest (OHCA) claims over 400,000 lives each year in North America and is one of the most time-sensitive medical emergencies. Drone-delivered automated external defibrillators (AEDs) have the potential to be a transformative innovation in the provision of emergency care for OHCA. In this paper, we propose a simulation-optimization framework to minimize the total number of drones required to…"
           },
           {
-            "id": "https://openalex.org/W2953423431",
+            "id": "W2953423431",
             "doi": "https://doi.org/10.18043/ncm.80.4.204",
             "title": "The Case for Drone-assisted Emergency Response to Cardiac Arrest: An Optimized Statewide Deployment Approach",
             "publication_year": 2019,
@@ -776,730 +875,47 @@
             "cited_by_count": 85,
             "primary_topic": "Cardiac Arrest and Resuscitation",
             "topics": [
-              {
-                "id": "T10645",
-                "domain": "Health Sciences",
-                "field": "Medicine",
-                "subfield": "Emergency Medicine",
-                "topic": "Cardiac Arrest and Resuscitation"
-              },
-              {
-                "id": "T11502",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "Management Science and Operations Research",
-                "topic": "Facility Location and Emergency Management"
-              },
-              {
-                "id": "T11133",
-                "domain": "Physical Sciences",
-                "field": "Engineering",
-                "subfield": "Aerospace Engineering",
-                "topic": "UAV Applications and Optimization"
-              }
+              "Cardiac Arrest and Resuscitation",
+              "Facility Location and Emergency Management",
+              "UAV Applications and Optimization"
             ],
             "abstract": "BACKGROUND Despite evidence linking rapid defibrillation to out-of-hospital cardiac arrest (OHCA) survival, bystander use of automatic external defibrillators (AEDs) remains low, due in part to AED placement and accessibility. AED-equipped drones may improve time-to-defibrillation, yet the benefits and costs are unknown. METHODS We designed drone deployment networks for the state of North Carolina using mathematical optimization models to select drone…"
           }
         ]
       }
-    },
-    {
-      "id": "https://openalex.org/W2092515499",
-      "doi": "https://doi.org/10.1088/0031-9155/52/10/009",
-      "title": "Accounting for range uncertainties in the optimization of intensity modulated proton therapy",
-      "publication_year": 2007,
-      "authors": [
-        "Jan Unkelbach",
-        "Timothy C. Y. Chan",
-        "Thomas R Bortfeld"
-      ],
-      "authors_count": 3,
-      "journal": "Physics in Medicine and Biology",
-      "volume": "52",
-      "issue": "10",
-      "first_page": "2755",
-      "last_page": "2773",
-      "oa_url": null,
-      "cited_by_count": 280,
-      "primary_topic": "Radiation Therapy and Dosimetry",
-      "topics": [
-        {
-          "id": "T11176",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Radiation",
-          "topic": "Radiation Therapy and Dosimetry"
-        },
-        {
-          "id": "T10358",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Radiation",
-          "topic": "Advanced Radiotherapy Techniques"
-        },
-        {
-          "id": "T12055",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Radiology, Nuclear Medicine and Imaging",
-          "topic": "Boron Compounds in Chemistry"
-        }
-      ],
-      "abstract": "Treatment plans optimized for intensity modulated proton therapy (IMPT) may be sensitive to range variations. The dose distribution may deteriorate substantially when the actual range of a pencil beam does not match the assumed range. We present two treatment planning concepts for IMPT which incorporate range uncertainties into the optimization. The first method is a probabilistic approach. The range of…"
-    },
-    {
-      "id": "https://openalex.org/W1987744899",
-      "doi": "https://doi.org/10.1016/j.renene.2013.10.023",
-      "title": "A new mathematical programming approach to optimize wind farm layouts",
-      "publication_year": 2013,
-      "authors": [
-        "Sarina D. O. Turner",
-        "David A. Romero",
-        "Peter Yun Zhang",
-        "Cristina H. Amon",
-        "Timothy C. Y. Chan"
-      ],
-      "authors_count": 5,
-      "journal": "Renewable Energy",
-      "volume": "63",
-      "issue": null,
-      "first_page": "674",
-      "last_page": "680",
-      "oa_url": null,
-      "cited_by_count": 227,
-      "primary_topic": "Wind Energy Research and Development",
-      "topics": [
-        {
-          "id": "T10680",
-          "domain": "Physical Sciences",
-          "field": "Energy",
-          "subfield": "Renewable Energy, Sustainability and the Environment",
-          "topic": "Wind Energy Research and Development"
-        },
-        {
-          "id": "T10424",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Electrical and Electronic Engineering",
-          "topic": "Electric Power System Optimization"
-        },
-        {
-          "id": "T10740",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Electrical and Electronic Engineering",
-          "topic": "Wind Turbine Control Systems"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W3197777288",
-      "doi": "https://doi.org/10.1287/opre.2022.0382",
-      "title": "Inverse Optimization: Theory and Applications",
-      "publication_year": 2023,
-      "authors": [
-        "Timothy C. Y. Chan",
-        "Rafid Mahmood",
-        "Ian Yihang Zhu"
-      ],
-      "authors_count": 3,
-      "journal": "Operations Research",
-      "volume": "73",
-      "issue": "2",
-      "first_page": "1046",
-      "last_page": "1074",
-      "oa_url": "https://arxiv.org/pdf/2109.03920",
-      "cited_by_count": 225,
-      "primary_topic": "Advanced Optimization Algorithms Research",
-      "topics": [
-        {
-          "id": "T10963",
-          "domain": "Physical Sciences",
-          "field": "Mathematics",
-          "subfield": "Numerical Analysis",
-          "topic": "Advanced Optimization Algorithms Research"
-        },
-        {
-          "id": "T10545",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computational Theory and Mathematics",
-          "topic": "Optimization and Variational Analysis"
-        },
-        {
-          "id": "T12709",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Optimization and Mathematical Programming"
-        }
-      ],
-      "abstract": "A Review of Inverse Optimization In recent years, there has been an explosion of interest in the mathematics and applications of inverse optimization. Unlike traditional optimization, which seeks to compute optimal decisions given an objective and constraints, inverse optimization takes decisions as input and determines an objective and/or constraints that render these decisions approximately or exactly optimal. In “Inverse Optimization:…"
-    },
-    {
-      "id": "https://openalex.org/W3108244608",
-      "doi": "https://doi.org/10.1002/mp.14845",
-      "title": "OpenKBP: The open‐access knowledge‐based planning grand challenge and dataset",
-      "publication_year": 2021,
-      "authors": [
-        "Aaron Babier",
-        "Binghao Zhang",
-        "Rafid Mahmood",
-        "Kevin L. Moore",
-        "Thomas G. Purdie"
-      ],
-      "authors_count": 7,
-      "journal": "Medical Physics",
-      "volume": "48",
-      "issue": "9",
-      "first_page": "5549",
-      "last_page": "5561",
-      "oa_url": "https://arxiv.org/pdf/2011.14076",
-      "cited_by_count": 191,
-      "primary_topic": "Advanced Radiotherapy Techniques",
-      "topics": [
-        {
-          "id": "T10358",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Radiation",
-          "topic": "Advanced Radiotherapy Techniques"
-        },
-        {
-          "id": "T11636",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Health Informatics",
-          "topic": "Artificial Intelligence in Healthcare and Education"
-        },
-        {
-          "id": "T10052",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Medical Image Segmentation Techniques"
-        }
-      ],
-      "abstract": "PURPOSE: To advance fair and consistent comparisons of dose prediction methods for knowledge-based planning (KBP) in radiation therapy research. METHODS: We hosted OpenKBP, a 2020 AAPM Grand Challenge, and challenged participants to develop the best method for predicting the dose of contoured computed tomography (CT) images. The models were evaluated according to two separate scores: (a) dose score, which evaluates…"
-    },
-    {
-      "id": "https://openalex.org/W2031813555",
-      "doi": "https://doi.org/10.1161/circulationaha.113.001953",
-      "title": "Identifying Locations for Public Access Defibrillators Using Mathematical Optimization",
-      "publication_year": 2013,
-      "authors": [
-        "Timothy C. Y. Chan",
-        "Heyse Li",
-        "Gerald Lebovic",
-        "Sabrina K. Tang",
-        "Joyce Y.T. Chan"
-      ],
-      "authors_count": 8,
-      "journal": "Circulation",
-      "volume": "127",
-      "issue": "17",
-      "first_page": "1801",
-      "last_page": "1809",
-      "oa_url": "https://utoronto.scholaris.ca/bitstreams/90f6939d-ed6c-4ed9-bc3c-c4faa1c7746c/download",
-      "cited_by_count": 165,
-      "primary_topic": "Cardiac Arrest and Resuscitation",
-      "topics": [
-        {
-          "id": "T10645",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Emergency Medicine",
-          "topic": "Cardiac Arrest and Resuscitation"
-        },
-        {
-          "id": "T11502",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Facility Location and Emergency Management"
-        },
-        {
-          "id": "T10598",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Cardiology and Cardiovascular Medicine",
-          "topic": "Cardiac pacing and defibrillation studies"
-        }
-      ],
-      "abstract": "BACKGROUND: Geospatial methods using mathematical optimization to identify clusters of cardiac arrests and prioritize public locations for defibrillator deployment have not been studied. Our objective was to develop such a method and test its performance against a population-guided approach. METHODS AND RESULTS: All public location cardiac arrests in Toronto, Ontario, Canada, from December 16, 2005, to July 15, 2010, and…"
-    },
-    {
-      "id": "https://openalex.org/W2906336674",
-      "doi": "https://doi.org/10.1002/mp.13896",
-      "title": "Knowledge‐based automated planning with three‐dimensional generative adversarial networks",
-      "publication_year": 2019,
-      "authors": [
-        "Aaron Babier",
-        "Rafid Mahmood",
-        "Andrea McNiven",
-        "Adam Diamant",
-        "Timothy C. Y. Chan"
-      ],
-      "authors_count": 5,
-      "journal": "Medical Physics",
-      "volume": "47",
-      "issue": "2",
-      "first_page": "297",
-      "last_page": "306",
-      "oa_url": "https://arxiv.org/pdf/1812.09309",
-      "cited_by_count": 162,
-      "primary_topic": "Advanced Radiotherapy Techniques",
-      "topics": [
-        {
-          "id": "T10358",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Radiation",
-          "topic": "Advanced Radiotherapy Techniques"
-        },
-        {
-          "id": "T11636",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Health Informatics",
-          "topic": "Artificial Intelligence in Healthcare and Education"
-        },
-        {
-          "id": "T11176",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Radiation",
-          "topic": "Radiation Therapy and Dosimetry"
-        }
-      ],
-      "abstract": "PURPOSE: To develop a knowledge-based automated planning pipeline that generates treatment plans without feature engineering, using deep neural network architectures for predicting three-dimensional (3D) dose. METHODS: Our knowledge-based automated planning (KBAP) pipeline consisted of a knowledge-based planning (KBP) method that predicts dose for a contoured computed tomography (CT) image followed by two optimization models that learn objective function weights and…"
-    },
-    {
-      "id": "https://openalex.org/W2020562184",
-      "doi": "https://doi.org/10.1287/opre.2014.1267",
-      "title": "Generalized Inverse Multiobjective Optimization with Application to Cancer Therapy",
-      "publication_year": 2014,
-      "authors": [
-        "Timothy C. Y. Chan",
-        "Tim Craig",
-        "Taewoo Lee",
-        "Michael B. Sharpe"
-      ],
-      "authors_count": 4,
-      "journal": "Operations Research",
-      "volume": "62",
-      "issue": "3",
-      "first_page": "680",
-      "last_page": "695",
-      "oa_url": "https://utoronto.scholaris.ca/bitstreams/3935ea3b-8caa-4a72-9ab6-5db1643206f1/download",
-      "cited_by_count": 162,
-      "primary_topic": "Optimization and Mathematical Programming",
-      "topics": [
-        {
-          "id": "T12709",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Optimization and Mathematical Programming"
-        },
-        {
-          "id": "T10848",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computational Theory and Mathematics",
-          "topic": "Advanced Multi-Objective Optimization Algorithms"
-        },
-        {
-          "id": "T10963",
-          "domain": "Physical Sciences",
-          "field": "Mathematics",
-          "subfield": "Numerical Analysis",
-          "topic": "Advanced Optimization Algorithms Research"
-        }
-      ],
-      "abstract": "We generalize the standard method of solving inverse optimization problems to allow for the solution of inverse problems that would otherwise be ill posed or infeasible. In multiobjective linear optimization, given a solution that is not a weakly efficient solution to the forward problem, our method generates objective function weights that make the given solution a near-weakly efficient solution. Our…"
-    },
-    {
-      "id": "https://openalex.org/W2108454087",
-      "doi": "https://doi.org/10.1088/0031-9155/51/10/014",
-      "title": "A robust approach to IMRT optimization",
-      "publication_year": 2006,
-      "authors": [
-        "Timothy C. Y. Chan",
-        "Thomas R Bortfeld",
-        "John N. Tsitsiklis"
-      ],
-      "authors_count": 3,
-      "journal": "Physics in Medicine and Biology",
-      "volume": "51",
-      "issue": "10",
-      "first_page": "2567",
-      "last_page": "2583",
-      "oa_url": null,
-      "cited_by_count": 162,
-      "primary_topic": "Advanced Radiotherapy Techniques",
-      "topics": [
-        {
-          "id": "T10358",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Radiation",
-          "topic": "Advanced Radiotherapy Techniques"
-        },
-        {
-          "id": "T11176",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Radiation",
-          "topic": "Radiation Therapy and Dosimetry"
-        },
-        {
-          "id": "T10844",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Radiology, Nuclear Medicine and Imaging",
-          "topic": "Radiation Dose and Imaging"
-        }
-      ],
-      "abstract": "Managing uncertainty is a major challenge in radiation therapy treatment planning, including uncertainty induced by intrafraction motion, which is particularly important for tumours in the thorax and abdomen. Common methods to account for motion are to introduce a margin or to convolve the static dose distribution with a motion probability density function. Unlike previous work in this area, our development…"
-    },
-    {
-      "id": "https://openalex.org/W2883922768",
-      "doi": "https://doi.org/10.48550/arxiv.1807.06489",
-      "title": "Automated Treatment Planning in Radiation Therapy using Generative Adversarial Networks",
-      "publication_year": 2018,
-      "authors": [
-        "Rafid Mahmood",
-        "Aaron Babier",
-        "Andrea McNiven",
-        "Adam Diamant",
-        "Timothy C. Y. Chan"
-      ],
-      "authors_count": 5,
-      "journal": "arXiv",
-      "volume": null,
-      "issue": null,
-      "first_page": "484",
-      "last_page": "499",
-      "oa_url": "https://arxiv.org/pdf/1807.06489",
-      "cited_by_count": 161,
-      "primary_topic": "Advanced Radiotherapy Techniques",
-      "topics": [
-        {
-          "id": "T10358",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Radiation",
-          "topic": "Advanced Radiotherapy Techniques"
-        },
-        {
-          "id": "T11636",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Health Informatics",
-          "topic": "Artificial Intelligence in Healthcare and Education"
-        },
-        {
-          "id": "T12422",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Radiology, Nuclear Medicine and Imaging",
-          "topic": "Radiomics and Machine Learning in Medical Imaging"
-        }
-      ],
-      "abstract": "Knowledge-based planning (KBP) is an automated approach to radiation therapy treatment planning that involves predicting desirable treatment plans before they are then corrected to deliverable ones. We propose a generative adversarial network (GAN) approach for predicting desirable 3D dose distributions that eschews the previous paradigms of site-specific feature engineering and predicting low-dimensional representations of the plan. Experiments on a dataset…"
-    },
-    {
-      "id": "https://openalex.org/W3038920242",
-      "doi": "https://doi.org/10.1161/jaha.120.016687",
-      "title": "Improving Access to Automated External Defibrillators in Rural and Remote Settings: A Drone Delivery Feasibility Study",
-      "publication_year": 2020,
-      "authors": [
-        "Sheldon Cheskes",
-        "Shelley L. McLeod",
-        "Michael J. Nolan",
-        "Paul J. Snobelen",
-        "Christian Vaillancourt"
-      ],
-      "authors_count": 9,
-      "journal": "Journal of the American Heart Association",
-      "volume": "9",
-      "issue": "14",
-      "first_page": "e016687",
-      "last_page": "e016687",
-      "oa_url": "https://doi.org/10.1161/jaha.120.016687",
-      "cited_by_count": 147,
-      "primary_topic": "Cardiac Arrest and Resuscitation",
-      "topics": [
-        {
-          "id": "T10645",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Emergency Medicine",
-          "topic": "Cardiac Arrest and Resuscitation"
-        },
-        {
-          "id": "T11467",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Emergency Medicine",
-          "topic": "Trauma and Emergency Care Studies"
-        },
-        {
-          "id": "T11133",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Aerospace Engineering",
-          "topic": "UAV Applications and Optimization"
-        }
-      ],
-      "abstract": "Background Time to treatment is critical for survival from sudden cardiac arrest. Every minute delay in defibrillation results in a 7% to 10% reduction in survival. This is particularly problematic in rural and remote regions, where emergency medical service response is prolonged and automated external defibrillators (AEDs) are often not available. Our primary objective was to examine the feasibility of…"
-    },
-    {
-      "id": "https://openalex.org/W2914425100",
-      "doi": "https://doi.org/10.1002/lary.27850",
-      "title": "A contemporary review of machine learning in otolaryngology–head and neck surgery",
-      "publication_year": 2019,
-      "authors": [
-        "Matthew Gordon Crowson",
-        "Jonathan Ranisau",
-        "Antoine E. Eskander",
-        "Aaron Babier",
-        "Bin Xu"
-      ],
-      "authors_count": 8,
-      "journal": "The Laryngoscope",
-      "volume": "130",
-      "issue": "1",
-      "first_page": "45",
-      "last_page": "51",
-      "oa_url": null,
-      "cited_by_count": 140,
-      "primary_topic": "Artificial Intelligence in Healthcare",
-      "topics": [
-        {
-          "id": "T11396",
-          "domain": "Health Sciences",
-          "field": "Health Professions",
-          "subfield": "Health Information Management",
-          "topic": "Artificial Intelligence in Healthcare"
-        },
-        {
-          "id": "T11636",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Health Informatics",
-          "topic": "Artificial Intelligence in Healthcare and Education"
-        },
-        {
-          "id": "T13702",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Machine Learning in Healthcare"
-        }
-      ],
-      "abstract": "One of the key challenges with big data is leveraging the complex network of information to yield useful clinical insights. The confluence of massive amounts of health data and a desire to make inferences and insights on these data has produced a substantial amount of interest in machine-learning analytic methods. There has been a drastic increase in the otolaryngology literature…"
-    },
-    {
-      "id": "https://openalex.org/W2784052864",
-      "doi": "https://doi.org/10.1287/opre.2019.1969",
-      "title": "Ambulance Emergency Response Optimization in Developing Countries",
-      "publication_year": 2020,
-      "authors": [
-        "Justin J. Boutilier",
-        "Timothy C. Y. Chan"
-      ],
-      "authors_count": 2,
-      "journal": "Operations Research",
-      "volume": "68",
-      "issue": "5",
-      "first_page": "1315",
-      "last_page": "1334",
-      "oa_url": "https://arxiv.org/pdf/1801.05402",
-      "cited_by_count": 130,
-      "primary_topic": "Facility Location and Emergency Management",
-      "topics": [
-        {
-          "id": "T11502",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Facility Location and Emergency Management"
-        },
-        {
-          "id": "T10567",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Industrial and Manufacturing Engineering",
-          "topic": "Vehicle Routing Optimization Methods"
-        },
-        {
-          "id": "T14410",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Safety Research",
-          "topic": "Safety and Risk Management"
-        }
-      ],
-      "abstract": "Improving Ambulance Response Times in Developing Urban Centers"
-    }
-  ],
-  "openalex_topics": [
-    {
-      "id": "T10358",
-      "domain": "Physical Sciences",
-      "field": "Physics and Astronomy",
-      "subfield": "Radiation",
-      "topic": "Advanced Radiotherapy Techniques"
-    },
-    {
-      "id": "T10645",
-      "domain": "Health Sciences",
-      "field": "Medicine",
-      "subfield": "Emergency Medicine",
-      "topic": "Cardiac Arrest and Resuscitation"
-    },
-    {
-      "id": "T11502",
-      "domain": "Social Sciences",
-      "field": "Decision Sciences",
-      "subfield": "Management Science and Operations Research",
-      "topic": "Facility Location and Emergency Management"
-    },
-    {
-      "id": "T11176",
-      "domain": "Physical Sciences",
-      "field": "Physics and Astronomy",
-      "subfield": "Radiation",
-      "topic": "Radiation Therapy and Dosimetry"
-    },
-    {
-      "id": "T11773",
-      "domain": "Social Sciences",
-      "field": "Decision Sciences",
-      "subfield": "Management Science and Operations Research",
-      "topic": "Healthcare Operations and Scheduling Optimization"
-    }
-  ],
-  "tags": [
-    "Advanced Radiotherapy Techniques",
+    ]
+  },
+  "research_interests": [
     "Cardiac Arrest and Resuscitation",
+    "Advanced Radiotherapy Techniques",
     "Facility Location and Emergency Management",
     "Radiation Therapy and Dosimetry",
-    "Healthcare Operations and Scheduling Optimization"
+    "Trauma and Emergency Care Studies"
   ],
-  "related_ttw_events": [
+  "ttw": [
     {
-      "url": "https://luma.com/jm4i8q2f",
-      "slug": "jm4i8q2f",
-      "title": "AI in Retail (AiR) Meetup @ Toronto Tech Week",
-      "description": "The AI in Retail (AiR) Meetup is a curated gathering of retail leaders, AI innovators, founders, and investors exploring how artificial intelligence is reshaping the future of commerce.\nPresented by RETHINK Retail in partnership with the University of Toronto’s Schwartz Reisman Innovation Campus, the event takes place during Toronto Tech Week and connects the global retail industry with one of North America’s fastest growing technology ecosystems.\n\n\n\nThe program brings together leaders from retail, AI, venture, and enterprise technology for an evening of strategic content and high-intent networking designed to accelerate collaboration across the commerce and technology sectors.\nThe AiR Conference & Reception is part of a series of events presented by RETHINK Retail, a global community advancing practical AI adoption across the retail industry. The largest of its kind AI in Retail (AiR) Conference & Reception has been held annually for 5 years now in New York City during the Retail Big Show Event via a direct partnership with the National Retail Federation.\nFEATURED SPEAKERS:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAGENDA:\n4:00 PM – 6:00 PM\nA fast-paced series of panels and keynotes featuring retail operators and technology leaders discussing how AI is being deployed across commerce.\n\n\n\nIndustry Reception\n6:00 PM – 8:00 PM\nA networking reception connecting speakers, attendees, founders, investors, and members of the Toronto commerce & tech ecosystem.\n\n\nIS THIS FOR ME?\nThis event is designed for retail executives, commerce innovators and AI enthusiasts who are actively contributing to the future of retail and commerce.\n\n\nPRESENTED BY:\nRETHINK Retail\nRETHINK Retail is the global community and intelligence platform shaping the future of commerce. We bring together retail leaders, technology innovators, and industry partners through trusted communities, research, events, and media. By connecting decision-makers with emerging ideas, technologies, and each other, RETHINK Retail helps the industry move faster, make smarter decisions, and build the next generation of retail.\nUniversity of Toronto’s Schwartz Reisman Innovation Campus\nThe new Schwartz Reisman Innovation Campus at the University of Toronto is turbocharging the next wave of Canadian innovation, creating unparalleled opportunities for research, partnerships, idea-sharing and brilliant new enterprises.\nIN PARTNERSHIP WITH:\nZeroStone AI\nZeroStone is a Toronto-based AI transformation firm that helps mid-market organizations find where AI creates real value, then builds production-grade systems and hands off the capability to run them independently. Founded by operators and engineers who have built and scaled companies, ZeroStone combines technical depth with a human-centered approach to make transformation last. ZeroStone works with Canadian retailers to transform how they create demand and convert customers, with custom AI built on their brand, data and workflows.\n\n\n\n“Toronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com”",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T10838",
-          "domain": "Life Sciences",
-          "field": "Agricultural and Biological Sciences",
-          "subfield": "Animal Science and Zoology",
-          "topic": "Animal Behavior and Welfare Studies"
-        }
-      ]
+      "url": "https://luma.com/gi9pffc5",
+      "slug": "gi9pffc5",
+      "title": "Anchored in Innovation: Australia Canada Case Study - Catalyzing Clinical AI",
+      "description": "What happens when frontline clinical reality meets AI innovation, national leadership, and global collaboration?\nAnchoram Canada is pleased to host an executive roundtable featuring Dr. Simon Kos, Global Chief Medical Officer at Heidi Health, and Dr. Rashaad Bhyat, Senior Clinical Leader at Canada Health Infoway, for a focused discussion on the future of AI in healthcare.\nBringing together perspectives from Australia and Canada, this session will explore how leading global practices can be translated into scalable impact within the Canadian healthcare system.\nDr. Kos shares the perspective of a physician leader who has practiced critical care medicine in Australia and led global digital health initiatives at Microsoft and other international organizations over the past two decades. \nDr. Bhyat offers a national view, advancing digital health adoption across Canada and shaping interoperability, clinician engagement, and system-wide innovation.\nAmong our discussion topics, we’ll explore:\nHow AI is moving from pilot to real-world clinical impact\nWhat it takes to drive clinician adoption at scale\nPatient impact of AI\nThe role of interoperability, data quality, and workflow integration\nHow global lessons from Australia can be applied in Canada\nDesigned for senior clinical, technology and policy leaders, this executive roundtable focuses on moving beyond experimentation to measurable transformation.\nSpace is limited and there will be a waitlist for this highly anticipated event.\nExpect a dynamic exchange of practical insights and peer perspectives, centered on one key question:\nHow do we turn global AI innovation into everyday clinical reality for clinicians and patients in Canada?\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
-      "url": "https://luma.com/vswmg1ip",
-      "slug": "vswmg1ip",
-      "title": "Interactive Viewing Party: Desjardins Speaker Series: How to Build a $100B Company, Brick by Brick",
-      "description": "Overview\nJoin your fellow innovators, founders, and curious minds for our interactive viewing party at the Schwartz Reisman Innovation Campus! Come for the live viewing of the Desjardins Speaker Series: How to Build a $100B Company, Brick by Brick, featuring Databricks Co-founder Reynold Xin; stay for the great food, networking, and interactive activities.\nThe celebration will continue after with the University of Toronto Lawn Party. Meet Toronto’s community of tech innovators, discover startups at the edge of innovation, and enjoy snacks offered by U of T’s startup community.\nPlease note: This event, offered in partnership with U of T Entrepreneurship, is an in-person viewing party of the Speaker Series. If you are looking to view the keynote address in person at Convocation Hall, please register for the Desjardins Speaker Series event separately.\n\nAbout the Keynote\nJoin Reynold Xin, Co-founder of Databricks, a San Francsico-based data and AI infrastructure startup valued at over $130B and one of the fastest growing tech startups in history. Reynold is a proud U of T alumnus (BASc in Engineering Science) who will share his story of a founding team that turned a research project into a business with a global footprint, over 8,000 employees and thousands of enterprise customers.\nThis signature Desjardins Speakers Series celebrating Toronto Tech Week will discuss:\nOrigin story of the company and advice for young founders\nTrends, opportunities, and threats in the field of big data and artificial intelligence\nWhat Canadian business leaders, innovators, investors, and government need to do to compete\nHow to effectively commercialize research and what has changed since 2013 when Databricks was founded\nLessons learned from a life spent in Silicon Valley\n\nEvent Details\nDate: Tuesday, May 26 \nTime: 11:30 AM – 2:00 PM \nLocation: Schwartz Reisman Innovation Campus\n\nRegister\nJoin us at the Schwartz Reisman Innovation Campus to watch, connect, and be part of the conversation.\nSpots are limited. Register now.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        }
-      ]
+      "url": "https://luma.com/ik7e50rf",
+      "slug": "ik7e50rf",
+      "title": "Built for Her: Women's Health, AI & the Future of Care",
+      "description": "89% of women feel dismissed by their healthcare providers. Half the population. Centuries of data gaps. One question: what happens when AI finally listens?\nJoin HerSay for an evening of bold conversation, community, and connection at the intersection of women's health and technology. Featuring a keynote from HerSay Founder & CEO Rebecca Lyons, a curated panel of femtech founders, clinicians, and investors, and an open networking hour with a live app demo — this is the room where the women building the future of health come together.\nThis is not a panel about women. It's a panel by them.\nDrinks, dialogue, and a demo. Come ready to connect.\n\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
-      "url": "https://luma.com/ttw-uoft-lawnparty-2026",
-      "slug": "ttw-uoft-lawnparty-2026",
-      "title": "U of T x Toronto Tech Week Lawn Party",
-      "description": "Join us at the University of Toronto’s front campus for a lawn party following the Desjardins Speaker Series — equal parts science fair and carnival with a healthy dose of networking!\nConnect with innovators, learn about startups driving Toronto’s tech growth, and enjoy light snacks from our very own U of T-affiliated companies.\nThis event is open to:\nFounders and entrepreneurs in tech\nCorporate innovation leaders and investors\nTech researchers and practitioners\nStudents and professionals interested in tech careers\nIndustry partners seeking tech collaboration opportunities\nPlease note that registration is required.\nThe event will take place rain or shine, so be prepared for the elements. If severe weather occurs, we will reach out to you via the email provided during registration.\nCelebrating Toronto Tech Week:\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.",
-      "openalex_topics": [
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        },
-        {
-          "id": "T14306",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Technology Assessment and Management"
-        }
-      ]
+      "url": "https://luma.com/sqjb7cy0",
+      "slug": "sqjb7cy0",
+      "title": "Beyond the Baseline: Women's Health x AI",
+      "description": "About Event\n\nBeyond the Baseline: Women’s Health x AI\nA curated evening spotlighting women founders building at the intersection of health and AI as part of the Toronto Tech Week.\nThis session brings together founders working across biomedical AI, FemTech, and data-driven care to share how they are building solutions in Fertility, PCOS, and Menopause.\nFeaturing:\nSuze & Mindy — Sprout Family \nJulie — July Health\nMore speakers to come!\nIf you’ve ever thought,\n“Why does it feel like women’s health is an afterthought in innovation? What is being done about this?”\nThis room is for you.\n\nWhat You’ll Experience\n✨ A high-impact founder panel at the frontier of health + AI\n✨ Honest conversations on building in under-researched spaces\n✨ Interactive breakout activity\n✨ Live audience Q&A\n✨ Curated goodies + giveaway\n✨ A room full of builders, thinkers, and future shapers of care\n\n📘 What We’ll Explore\nAI in Women’s Health\nHow founders are applying AI to real-world challenges across fertility, PCOS, menopause, and beyond.\nBuilding Where Data is Missing\nWhat it actually takes to create in spaces that have been historically ignored.\nThe Next Wave of Innovation\nWhere capital, talent, and technology are moving, and what’s still being overlooked.\nFrom Conversation to Creation\nTurning insights into action through interactive group discussions.\n\n📖 Agenda\n6:30 – 7:00 PM — Guest Arrival + Mingle\nSettle in, grab a drink, and connect with others in the room.\n7:00 – 7:10 PM — Opening Remarks\n7:10 – 8:00 PM — Founder Panel\nA moderated conversation with Suze, Mindy, Julie, and other powerful builders on building at the edge of women's health + AI.\n8:00 – 8:10 PM — Audience Q&A\n8:10 – 8:30 PM — Interactive Case Study Session\nSmall-group case study where you get to:\nAddress one real gap our founders are working to solve in women’s health today\nShowcase, would you address this problem if constraints didn’t exist?\nPotentially win a prize as a team!\n8:30 – 8:40 PM — Group Sharebacks + Closing Reflections\nKey insights, final thoughts, and takeaways.\n8:40 – 9:30 PM — Networking + Giveaway\nStay, connect, and continue the conversation.\n\n✋ Format\nIn-person. Interactive. Thought-provoking.\n\n🎙️ About Your Host\nAkanksha Yeola is building at the intersection of women’s health, community, and commercialization. With a background in health tech and consumer growth, she is passionate about closing systemic gaps in care and bringing women’s health conversations into the spotlight.\n🔗 LinkedIn: https://www.linkedin.com/in/akankshayeola/\n📸 Instagram: https://www.instagram.com/akankshayeola/\n\n🤝 Co-hosted with Toronto Tech Week\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
     },
     {
-      "url": "https://luma.com/tiequest-2026",
-      "slug": "tiequest-2026",
-      "title": "TiEQuest Summit 2026",
-      "description": "TiEQuest Summit 2026 brings together founders, operators, investors, and builders for a lively morning of big ideas, honest conversations, and fresh momentum around building in Canada for the world.\n\nSet at the U of T Schwartz Reisman Innovation Campus, the summit will spotlight the challenges and opportunities of scaling ambitious companies from Toronto and beyond, with a focus on what it really takes to turn local talent and bold thinking into global impact.\n\nExpect an energizing mix of sharp talks, practical insights, and plenty of room to connect with people who are actively shaping the future of tech and entrepreneurship in Canada.\n\nWhether you are launching your first company, growing something meaningful, or looking for your next spark, this is a great chance to learn, meet interesting people, and leave feeling fired up for what comes next.\n\n\nTechTO is Canada’s largest community of tech builders - connecting 60,000+ founders, operators, and investors through year-round meetups, curated dinners, peer tables, and media storytelling. Interested in learning more? techto.org. For sponsorship inquiries, reach out to partnerships@techto.org.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com\n\nAll tickets are final sale and may not be transferred or refunded. By attending the event, you consent to being photographed and recorded on video, and to receiving communications from us, including our newsletter.",
-      "openalex_topics": [
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        },
-        {
-          "id": "T14306",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Technology Assessment and Management"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/6ikrrqk9",
-      "slug": "6ikrrqk9",
-      "title": "Backing Breakthroughs: Building and Investing in Deep Tech Companies",
-      "description": "Overview\nDeep tech investing requires more than capital. It demands conviction in science, sharp judgment on timing, and the ability to navigate uncertainty long before markets are obvious.\nPresented by Torys LLP and the Schwartz Reisman Innovation Campus Ecosystem team, this investor lunch and fireside chat bring together leading voices across the deep tech investment spectrum—from formation-stage company builders to institutional Seed and Series A investors.\nThrough a candid fireside conversation, we’ll unpack how investors evaluate breakthrough technologies, where risk truly sits, and what it takes to turn scientific potential into venture-scale outcomes. This session is designed to surface how decisions are made before traction is visible—and what signals matter most along the way.\n\nWho Should Attend\nFounders building or exploring deep tech ventures\nResearchers and scientists interested in commercialization\nOperators working within technical or R&D-driven companies\nInvestors looking to better understand early-stage deep tech dynamics\n\nKey Takeaways\nYou’ll leave with:\nA clearer understanding of how investors assess technical risk vs. market risk\nInsight into when to build a company vs. invest in one\nA breakdown of what differentiates deep tech from traditional venture\nPerspective on how formation rounds compare to institutional Series A\nClarity on the signals that matter most at different stages of company building\nWhen a company should stay in university vs when it is ready to spin out\nHow to show customer traction when the tech isn’t ready for prime-time\nThe session includes a live panel and Q&A, followed by networking over lunch.\n\nSpeakers\nInnovobot (IRV Fund): Neha Khera, Managing Partner\nNeha Khera is the Managing Partner of IRV, Innovobot's deep tech fund, with over a decade of experience backing global success stories like ApplyBoard and Mejuri. A former co-founder of 500 Startups Canada and Partner at 2048 Ventures, she has a proven track record of scaling high-impact startups across North America. Beyond investing, Neha is a dedicated mentor and advocate for diversity in tech, holding engineering and MBA degrees from the University of Waterloo and Richard Ivey Business School.\nWittington Ventures: Zeeshan Ali, Partner\nZeeshan is a Partner at Wittington Ventures, where he leads the Innovation Fund, backing early-stage deep tech startups in healthcare and climate. Previously, he was Managing Director of the MaRS Investment Accelerator Fund (IAF), one of Canada’s most active seed-stage funds. At IAF, he led investments across enterprise software, healthcare, climate, and deep tech — working closely with founders to scale their companies, sharpen go-to-market strategies, and bring breakthrough technologies to market.\nCelesta VC: Charles Lesperance, Investor\nCharles Lespérance is a deep tech investor with more than 15 years of experience spanning venture capital, private equity, structured finance, and strategy. Before joining Celesta, he co-founded BDC’s $200 million Deep Tech Venture Fund, backing early-stage companies in quantum, AI, semiconductors, and robotics, with prior experience at PSP Investments and McKinsey & Company. He holds an MBA from Harvard and a mechanical engineering degree from McGill.\nMultiverse Computing: Samuel Mugel, Chief Technology Officer (Moderator)\nExpert in quantum computing and quantum machine learning. PhD jointly awarded by ICFO (Spain) and the University of Southampton (UK). Formerly Computational physicist at Cortirio (UK), Technical Director at The Quantum Revolution Fund, and Founder and CTO at Groundstate Consulting. Advisor for the McKinsey Tech Council and the Forbes Tech Council, and Mentor at the Creative Destruction Lab\n\nEvent Details\nDate: May 25, 2026 \nTime: 12:30 PM – 3:00 PM\nLocation: Schwartz Reisman Innovation Campus\nAgenda: \n12:30 PM – 1:30 PM: Registration and networking lunch \n1:30 PM – 1:35 PM: Welcome remarks \n1:35 PM – 2:30 PM: Panel + Q&A \n2:30 PM – 3:00 PM: Networking\n\nRegister\nDeep tech opportunities are shaped long before they’re obvious.\nJoin us for an inside look at how investors think, decide, and act at the earliest stages, and what it means for how you build or back the next generation of companies.\nSpots are limited. Register now.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T11285",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Developmental and Educational Psychology",
-          "topic": "Hearing Impairment and Communication"
-        },
-        {
-          "id": "T14306",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Technology Assessment and Management"
-        }
-      ]
+      "url": "https://luma.com/fcwtjp0f",
+      "slug": "fcwtjp0f",
+      "title": "HaloHealth Live! 31st Investment Event",
+      "description": "HaloHealth is pleased to welcome physicians, dentists, institutional, and accredited investors to our exclusive investment event featuring pitches from cutting-edge HaloHealth-selected healthcare startups advancing healthcare. This is your chance to meet and invest in HaloHealth-vetted healthcare startups that you can adopt in your own practice. Speak with the founders of the HaloHealth-selected healthcare startups and network with like-minded HaloHealth physician and dentist investor-advisor members, institutional, and accredited investors.\nWhat to Expect\nExciting pitches from HaloHealth-selected healthcare ventures that you can use and invest in\nNetworking with like-minded physicians, dentists, VCs, investors, and healthcare innovation ecosystem stakeholders\nHors d'oeuvres (vegetarian & vegan options available) and alcohol\nAgenda\n5:00-6:30 PM ET: Welcome & Networking\n6:30-8:00 PM ET: Startup Pitches (Live or Virtual)\n8:00-10:00 PM ET: Networking\nImportant\nAttendance in person or virtually is strictly restricted to HaloHealth physician and dentist members, institutional, and accredited investors . If you want to become a member, please email membership@halohealth.ca or sign up here.\nIf attending virtually, the webinar link will be shared with you through email shortly after registration approval.\nPlease feel free to contact us if you have any questions or require further information about the event.\nFederal Economic Development Agency for Southern Ontario | Agence fédérale de ... || Alberta Innovates || National Research Council Canada / Conseil national de recherches Canada || Innovation Factory || OBIO || Sandbox Centre || Mintz\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     }
   ]
 }

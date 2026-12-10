@@ -314,19 +314,33 @@
         }
 
         .portrait-box {
-            width: 72px;
+            height: 72px;
+            width: auto;
+            min-width: 72px;
+            max-width: 112px;
             margin-top: 0.14rem;
             background: var(--paper-chrome);
             border: 1px solid var(--tui-border);
             border-radius: 3px;
             overflow: hidden;
             flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .portrait-box img {
-            width: 100%;
-            height: auto;
+            height: 100%;
+            width: auto;
             display: block;
+        }
+
+        .portrait-initials {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.06em;
+            user-select: none;
         }
 
         .identity-info {
@@ -422,15 +436,16 @@
                         </div>
                     </div>
 
-                    <!-- Pane: Research Areas -->
+                    <!-- Pane: Research Interests -->
                     <div class="tui-pane">
-                        <span class="pane-title">TOPICS</span>
+                        <span class="pane-title">RESEARCH_INTERESTS</span>
                         <div class="tag-grid">
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Ethics and Social Impacts of AI</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Merger and Competition Analysis</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Digital Platforms and Economics</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Game Theory and Applications</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Consumer Market Behavior and Pricing</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Media studies (except social media and digital media)</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Communication technology and digital media studies</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Economics</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Economics of development and growth</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Economics, n.e.c.</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Industry economics and industrial organization</span></span>
                         </div>
                     </div>
 
@@ -449,9 +464,7 @@
                     <a href="https://discover.research.utoronto.ca/23808-joshua-gans" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/23808-joshua-gans">
                         Profile ↗
                     </a>
-                    <a href="mailto:" class="footer-link secondary" title="">
-                        Contact ↗
-                    </a>
+
                 </footer>
 
             </section>
@@ -475,6 +488,22 @@
                         <span class="pane-title">RELATED_TTW_EVENTS</span>
                         <div class="record-list">
                             <article class="record-item">
+                                <span class="record-title">Compute costs: Accounting for AI’s hidden energy bill</span>
+                                <p class="record-body">This panel explores how energy prices, data centres and infrastructure constraints are reshaping AI economics and how innovators are tackling AI’s energy issues. We…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/MaRSTTW-ComputeCostsAI" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">From Signal to Execution: The AI Trading Frontier</span>
+                                <p class="record-body">Moomoo Trade will host an exclusive, high-impact session at its Bloor Street flagship store, bringing together advanced traders, technologists, and media for a first…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/cfu15o75" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
                                 <span class="record-title">Hype versus reality: Valuation in the age of AI</span>
                                 <p class="record-body">The investment decisions VCs make today are influencing the technologies of tomorrow. But how are investors assessing early-stage AI companies and their solutions? Hear…</p>
                                 <div class="record-footer">
@@ -483,26 +512,10 @@
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">Backing Breakthroughs: Building and Investing in Deep Tech Companies</span>
-                                <p class="record-body">Overview Deep tech investing requires more than capital. It demands conviction in science, sharp judgment on timing, and the ability to navigate uncertainty long…</p>
+                                <span class="record-title">CVC Leaders Happy Hour</span>
+                                <p class="record-body">Join us for an exclusive evening of connection and collaboration at our CVC Leaders Happy Hour — a curated gathering designed for corporate venture…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/6ikrrqk9" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
-                                <span class="record-title">TiEQuest Summit 2026</span>
-                                <p class="record-body">TiEQuest Summit 2026 brings together founders, operators, investors, and builders for a lively morning of big ideas, honest conversations, and fresh momentum around building…</p>
-                                <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/tiequest-2026" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
-                                <span class="record-title">U of T x Toronto Tech Week Lawn Party</span>
-                                <p class="record-body">Join us at the University of Toronto’s front campus for a lawn party following the Desjardins Speaker Series — equal parts science fair and…</p>
-                                <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/ttw-uoft-lawnparty-2026" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/qf57nkqn" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
@@ -573,17 +586,6 @@
                                             <div class="record-links">
                                                 
                                                 <a class="action-link" href="https://openalex.org/W2412052207" target="_blank" rel="noopener noreferrer">Read ↗</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <hr class="record-sep">
-                                    <div class="record-item">
-                                        <div class="record-title sub">Machinery of the mind : inside the new science of artificial intelligence</div>
-                                        <div class="record-meta">Johnson, G. (1987). Monograph / Archive.</div>
-                                        <div class="record-footer">
-                                            <div class="record-links">
-                                                
-                                                <a class="action-link" href="https://openalex.org/W149636725" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>

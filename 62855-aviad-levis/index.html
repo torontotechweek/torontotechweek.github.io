@@ -314,19 +314,33 @@
         }
 
         .portrait-box {
-            width: 72px;
+            height: 72px;
+            width: auto;
+            min-width: 72px;
+            max-width: 112px;
             margin-top: 0.14rem;
             background: var(--paper-chrome);
             border: 1px solid var(--tui-border);
             border-radius: 3px;
             overflow: hidden;
             flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .portrait-box img {
-            width: 100%;
-            height: auto;
+            height: 100%;
+            width: auto;
             display: block;
+        }
+
+        .portrait-initials {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.06em;
+            user-select: none;
         }
 
         .identity-info {
@@ -422,15 +436,15 @@
                         </div>
                     </div>
 
-                    <!-- Pane: Research Areas -->
+                    <!-- Pane: Research Interests -->
                     <div class="tui-pane">
-                        <span class="pane-title">TOPICS</span>
+                        <span class="pane-title">RESEARCH_INTERESTS</span>
                         <div class="tag-grid">
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Astrophysical Phenomena and Observations</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Pulsars and Gravitational Waves Research</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Astrophysics and Cosmic Phenomena</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Atmospheric aerosols and clouds</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Radio Astronomy Observations and Technology</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Remote sensing applications (except remote sensing in geomatics and photogrammetry)</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Classical physics</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Computer and information sciences</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Astronomical and space sciences</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Artificial intelligence (AI)</span></span>
                         </div>
                     </div>
 
@@ -449,9 +463,7 @@
                     <a href="https://discover.research.utoronto.ca/62855-aviad-levis" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/62855-aviad-levis">
                         Profile ↗
                     </a>
-                    <a href="mailto:" class="footer-link secondary" title="">
-                        Contact ↗
-                    </a>
+
                 </footer>
 
             </section>
@@ -475,10 +487,10 @@
                         <span class="pane-title">RELATED_TTW_EVENTS</span>
                         <div class="record-list">
                             <article class="record-item">
-                                <span class="record-title">Commercializing quantum: Early insights for builders, users, and investors</span>
-                                <p class="record-body">On May 26th, join us 26 floors above Toronto for cocktails, light bites and sharp conversation. This is Quantum 201 — a lively, practical…</p>
+                                <span class="record-title">Mapping the Pulse of the Grid: Space, Time, and Physics. ⚡🌍</span>
+                                <p class="record-body">Mapping the Pulse of the Grid: Space, Time, and Physics. ⚡🌍 Join Kraftgene AI for a Toronto Tech Week deep-dive into the &quot;Big Three&quot;…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/xr6wk30c" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/wiupfm5m" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                         </div>

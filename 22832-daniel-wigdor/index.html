@@ -314,19 +314,33 @@
         }
 
         .portrait-box {
-            width: 72px;
+            height: 72px;
+            width: auto;
+            min-width: 72px;
+            max-width: 112px;
             margin-top: 0.14rem;
             background: var(--paper-chrome);
             border: 1px solid var(--tui-border);
             border-radius: 3px;
             overflow: hidden;
             flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .portrait-box img {
-            width: 100%;
-            height: auto;
+            height: 100%;
+            width: auto;
             display: block;
+        }
+
+        .portrait-initials {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.06em;
+            user-select: none;
         }
 
         .identity-info {
@@ -422,15 +436,14 @@
                         </div>
                     </div>
 
-                    <!-- Pane: Research Areas -->
+                    <!-- Pane: Research Interests -->
                     <div class="tui-pane">
-                        <span class="pane-title">TOPICS</span>
+                        <span class="pane-title">RESEARCH_INTERESTS</span>
                         <div class="tag-grid">
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Interactive and Immersive Displays</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Usability and User Interface Design</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Hand Gesture Recognition Systems</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Innovative Human-Technology Interaction</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Data Visualization and Analytics</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Ubiquitous and mobile computing</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Human-computer systems and interface</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Computing systems</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Brain-computer interface</span></span>
                         </div>
                     </div>
 
@@ -440,9 +453,7 @@
                     <a href="https://discover.research.utoronto.ca/22832-daniel-wigdor" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/22832-daniel-wigdor">
                         Profile ↗
                     </a>
-                    <a href="mailto:" class="footer-link secondary" title="">
-                        Contact ↗
-                    </a>
+
                 </footer>
 
             </section>
@@ -466,10 +477,10 @@
                         <span class="pane-title">RELATED_TTW_EVENTS</span>
                         <div class="record-list">
                             <article class="record-item">
-                                <span class="record-title">Build with AI: A hands-on lab for product, design, and innovation teams</span>
-                                <p class="record-body">Build with AI: A hands-on lab for product , design, and innovation teams Toronto Tech Week · OCAD Waterfront Campus AI is already changing…</p>
+                                <span class="record-title">MVCC: Gibberish - Mini Hackathon</span>
+                                <p class="record-body">Most people consume music. This room is for the people who want to shape what comes next. During Toronto Tech Week, we’re bringing together…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/qfew5x5v" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/1ad33o6p" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
@@ -478,30 +489,6 @@
                                 <p class="record-body">Invisible Friends is a hands on workshop and gathering for artists, designers, and builders who want to use AI tools with more clarity, taste,…</p>
                                 <div class="record-footer">
                                     <a class="action-link" href="https://luma.com/cortjpyg" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
-                                <span class="record-title">Devtools Toronto #7 • Toronto Tech Week</span>
-                                <p class="record-body">DevTools Toronto is a community of software development tool builders, entrepreneurs, and enthusiasts. For Demo Night, we&#x27;ve asked select community members to come and…</p>
-                                <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/v2hcabxq" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
-                                <span class="record-title">Ship an AI Integration in 2 Hours: React + Apollo + MCP Apps</span>
-                                <p class="record-body">You&#x27;ve built a React app. It has data, logic, and real functionality. Now imagine letting an AI agent actually use it, displaying your UI…</p>
-                                <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/h5d8uvn1" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
-                                <span class="record-title">Shopify Tech Talks</span>
-                                <p class="record-body">Making the Impossible Possible: How Shopify goes beyond step change to redefine commerce intelligence Step inside Shopify for a day made for engineers, by…</p>
-                                <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/7wuig10w" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                         </div>

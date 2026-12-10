@@ -44,6 +44,111 @@
       "displayName": "English"
     }
   ],
+  "linkedObjectIds": {
+    "publications": [
+      137165,
+      137168,
+      149333,
+      255852,
+      293900,
+      293901,
+      293902,
+      293903,
+      293904,
+      293905,
+      293906,
+      293907,
+      293908,
+      293909,
+      293910,
+      293912,
+      293913,
+      442172,
+      442173,
+      442186,
+      443839,
+      443840,
+      452590,
+      529866,
+      534866,
+      534868,
+      576137,
+      576138,
+      576139,
+      534869,
+      973872,
+      1109396,
+      1109397,
+      1109398,
+      1569877,
+      1571960,
+      2343093
+    ],
+    "grants": [
+      668777,
+      671570,
+      671571,
+      672039,
+      677353,
+      680966,
+      683654,
+      692375,
+      701086,
+      707619,
+      678364
+    ],
+    "professionalActivities": [
+      635754,
+      635755,
+      635757,
+      635758,
+      635759,
+      635760,
+      635761,
+      635762,
+      635764,
+      635765,
+      635766,
+      635768,
+      635769,
+      635773,
+      635801,
+      635802,
+      635803,
+      635804,
+      635805,
+      635806,
+      635807,
+      635808,
+      635809,
+      635811,
+      635812,
+      635814,
+      635815,
+      635816,
+      635818,
+      635819,
+      635820,
+      635821,
+      635822,
+      967993,
+      967994,
+      967995,
+      967996,
+      967997,
+      967998
+    ],
+    "teachingActivities": [
+      967999,
+      968000,
+      968003,
+      968004,
+      968005,
+      968006,
+      968007,
+      968008
+    ]
+  },
   "customFilterThree": [
     "Media enquiries",
     "Industry Projects",
@@ -214,13 +319,48 @@
     "projects": false,
     "groups": false
   },
-  "tags": [
-    "Intellectual Property and Patents",
-    "Firm Innovation and Growth",
-    "Law, Economics, and Judicial Systems",
-    "Intellectual Property Law",
-    "Innovation and Knowledge Management"
-  ],
+  "tags": {
+    "explicit": [
+      {
+        "value": "Business policy"
+      },
+      {
+        "value": "Competitiveness and innovation"
+      },
+      {
+        "value": "Economics"
+      },
+      {
+        "value": "Economics and business administration"
+      },
+      {
+        "value": "Economics of innovation and technical change"
+      },
+      {
+        "value": "Entrepreneurship"
+      },
+      {
+        "value": "Intellectual property law"
+      },
+      {
+        "value": "Management and trade"
+      },
+      {
+        "value": "Critical studies of technology"
+      }
+    ],
+    "implicit": [
+      "Business policy",
+      "Competitiveness and innovation",
+      "Economics",
+      "Economics and business administration",
+      "Economics of innovation and technical change",
+      "Entrepreneurship",
+      "Intellectual property law",
+      "Management and trade",
+      "Critical studies of technology"
+    ]
+  },
   "labels": [
     {
       "schemeDisplayName": "Availability",
@@ -280,55 +420,45 @@
   ],
   "showAISummarisationButton": true,
   "hasCollaborationData": true,
-  "openalex_author_id": "A5020570297",
-  "publications": [
-    {
-      "id": "https://openalex.org/W2138389645",
-      "doi": "https://doi.org/10.1287/mnsc.1110.1374",
-      "title": "CEO Overconfidence and Innovation",
-      "publication_year": 2011,
-      "authors": [
-        "Alberto Galasso",
-        "Timothy S. Simcoe"
-      ],
-      "authors_count": 2,
-      "journal": "Management Science",
-      "volume": "57",
-      "issue": "8",
-      "first_page": "1469",
-      "last_page": "1484",
-      "oa_url": "https://utoronto.scholaris.ca/bitstreams/67362d91-03dd-4492-8936-75edadd19e78/download",
-      "cited_by_count": 1074,
-      "primary_topic": "Corporate Finance and Governance",
-      "topics": [
-        {
-          "id": "T10019",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Corporate Finance and Governance"
-        },
-        {
-          "id": "T12851",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Firm Innovation and Growth"
-        },
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        }
-      ],
-      "abstract": "Are the attitudes and beliefs of chief executive officers (CEOs) linked to their firms' innovative performance? This paper uses a measure of overconfidence, based on CEO stock-option exercise, to study the relationship between a CEO's “revealed beliefs” about future performance and standard measures of corporate innovation. We begin by developing a career concern model where CEOs innovate to provide evidence…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2138389645",
-        "most_related": [
+  "slug": "17420-alberto-galasso",
+  "profile_url": "https://discover.research.utoronto.ca/17420-alberto-galasso",
+  "openalex": {
+    "id": "A5020570297",
+    "topics": [
+      "Intellectual Property and Patents",
+      "Intellectual Property Law",
+      "Firm Innovation and Growth",
+      "Law, Economics, and Judicial Systems",
+      "Innovation and Knowledge Management"
+    ],
+    "top_publications": [
+      {
+        "id": "W2138389645",
+        "doi": "https://doi.org/10.1287/mnsc.1110.1374",
+        "title": "CEO Overconfidence and Innovation",
+        "publication_year": 2011,
+        "authors": [
+          "Alberto Galasso",
+          "Timothy S. Simcoe"
+        ],
+        "authors_count": 2,
+        "journal": "Management Science",
+        "volume": "57",
+        "issue": "8",
+        "first_page": "1469",
+        "last_page": "1484",
+        "oa_url": "https://utoronto.scholaris.ca/bitstreams/67362d91-03dd-4492-8936-75edadd19e78/download",
+        "cited_by_count": 1086,
+        "primary_topic": "Corporate Finance and Governance",
+        "topics": [
+          "Corporate Finance and Governance",
+          "Firm Innovation and Growth",
+          "Entrepreneurship Studies and Influences"
+        ],
+        "abstract": "Are the attitudes and beliefs of chief executive officers (CEOs) linked to their firms' innovative performance? This paper uses a measure of overconfidence, based on CEO stock-option exercise, to study the relationship between a CEO's “revealed beliefs” about future performance and standard measures of corporate innovation. We begin by developing a career concern model where CEOs innovate to provide evidence…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W2759159205",
+            "id": "W2759159205",
             "doi": "https://doi.org/10.31234/osf.io/jpbmh",
             "title": "Are Overconfident CEOs Better Innovators?",
             "publication_year": 2018,
@@ -344,35 +474,43 @@
             "first_page": null,
             "last_page": null,
             "oa_url": null,
-            "cited_by_count": 16,
+            "cited_by_count": 15,
             "primary_topic": "Corporate Finance and Governance",
             "topics": [
-              {
-                "id": "T10019",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Finance",
-                "topic": "Corporate Finance and Governance"
-              },
-              {
-                "id": "T12851",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Firm Innovation and Growth"
-              },
-              {
-                "id": "T10058",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Management of Technology and Innovation",
-                "topic": "Entrepreneurship Studies and Influences"
-              }
+              "Corporate Finance and Governance",
+              "Firm Innovation and Growth",
+              "Entrepreneurship Studies and Influences"
             ],
             "abstract": "Previous empirical work on adverse consequences of CEO overconfidence raises the question of why firms would hire overconfident managers. Theoretical research suggests a reason, that overconfidence can sometimes benefit shareholders by increasing investment in risky projects. Using options- and press-based proxies for CEO overconfidence, we find that over the 1993-2003 period, firms with overconfident CEOs have greater return volatility, invest…"
           },
           {
-            "id": "https://openalex.org/W4210279840",
+            "id": "W3125538792",
+            "doi": "https://doi.org/10.1111/j.1540-6261.2012.01753.x",
+            "title": "Are Overconfident CEOs Better Innovators?",
+            "publication_year": 2012,
+            "authors": [
+              "David A. Hirshleifer",
+              "Angie Low",
+              "Siew Hong Teoh"
+            ],
+            "authors_count": 3,
+            "journal": "The Journal of Finance",
+            "volume": "67",
+            "issue": "4",
+            "first_page": "1457",
+            "last_page": "1498",
+            "oa_url": null,
+            "cited_by_count": 2095,
+            "primary_topic": "Corporate Finance and Governance",
+            "topics": [
+              "Corporate Finance and Governance",
+              "Firm Innovation and Growth",
+              "Financial Markets and Investment Strategies"
+            ],
+            "abstract": "Previous empirical work on adverse consequences of CEO overconfidence raises the question of why firms hire overconfident managers. Theoretical research suggests a reason: overconfidence can benefit shareholders by increasing investment in risky projects. Using options‐ and press‐based proxies for CEO overconfidence, we find that over the 1993–2003 period, firms with overconfident CEOs have greater return volatility, invest more in innovation,…"
+          },
+          {
+            "id": "W4210279840",
             "doi": "https://doi.org/10.3389/fpsyg.2022.760102",
             "title": "CEO Overconfidence and Corporate Innovation Outcomes: Evidence From China",
             "publication_year": 2022,
@@ -390,122 +528,41 @@
             "cited_by_count": 43,
             "primary_topic": "Corporate Finance and Governance",
             "topics": [
-              {
-                "id": "T10019",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Finance",
-                "topic": "Corporate Finance and Governance"
-              },
-              {
-                "id": "T12851",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Firm Innovation and Growth"
-              },
-              {
-                "id": "T10058",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Management of Technology and Innovation",
-                "topic": "Entrepreneurship Studies and Influences"
-              }
+              "Corporate Finance and Governance",
+              "Firm Innovation and Growth",
+              "Entrepreneurship Studies and Influences"
             ],
             "abstract": "This study examines how chief executive officer (CEO) overconfidence can influence the quantity, quality and direction of corporate innovation using Chinese firms for the period 2009-2016. Our results suggest that overall, CEO overconfidence has a positive impact on firm innovation productivity. Furthermore, this effect is significant for Chinese non-SOEs but not for Chinese SOEs. Specifically, an overconfident CEO can facilitate…"
-          },
-          {
-            "id": "https://openalex.org/W2835063611",
-            "doi": null,
-            "title": "CEO overconfidence and the influence on firm innovation: s study about well-established multinationals during 2008-2016",
-            "publication_year": 2018,
-            "authors": [
-              "David Vermaut"
-            ],
-            "authors_count": 1,
-            "journal": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
-            "volume": null,
-            "issue": null,
-            "first_page": null,
-            "last_page": null,
-            "oa_url": "https://run.unl.pt/bitstreams/0149e3d0-e158-4afe-a049-99c48142e927/download",
-            "cited_by_count": 1,
-            "primary_topic": "Corporate Finance and Governance",
-            "topics": [
-              {
-                "id": "T10019",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Finance",
-                "topic": "Corporate Finance and Governance"
-              },
-              {
-                "id": "T12851",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Firm Innovation and Growth"
-              },
-              {
-                "id": "T10003",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Strategy and Management",
-                "topic": "Innovation and Knowledge Management"
-              }
-            ],
-            "abstract": "Previous research has mainly investigated the effect of CEO overconfidence on financial outcomes. However, only little research has been conducted about the influence of CEO overconfidence on firm innovation. Moreover, no studies have examined when CEO background characteristics such as tenure and power distance, influence the latter relationship. Consequently, the purpose of this master’s thesis is to analyze the impact…"
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W2116398574",
-      "doi": "https://doi.org/10.1093/qje/qju029",
-      "title": "Patents and Cumulative Innovation: Causal Evidence from the Courts *",
-      "publication_year": 2014,
-      "authors": [
-        "Alberto Galasso",
-        "Mark A. Schankerman"
-      ],
-      "authors_count": 2,
-      "journal": "The Quarterly Journal of Economics",
-      "volume": "130",
-      "issue": "1",
-      "first_page": "317",
-      "last_page": "369",
-      "oa_url": "https://academic.oup.com/qje/article-pdf/130/1/317/30629643/qju029.pdf",
-      "cited_by_count": 530,
-      "primary_topic": "Intellectual Property and Patents",
-      "topics": [
-        {
-          "id": "T10856",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Intellectual Property and Patents"
-        },
-        {
-          "id": "T12851",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Firm Innovation and Growth"
-        },
-        {
-          "id": "T13842",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Law",
-          "topic": "Intellectual Property Law"
-        }
-      ],
-      "abstract": "Cumulative innovation is central to economic growth. Do patent rights facilitate or impede follow-on innovation? We study the causal effect of removing patent rights by court invalidation on subsequent research related to the focal patent, as measured by later citations. We exploit random allocation of judges at the U.S. Court of Appeals for the Federal Circuit to control for endogeneity…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2116398574",
-        "most_related": [
+      },
+      {
+        "id": "W2116398574",
+        "doi": "https://doi.org/10.1093/qje/qju029",
+        "title": "Patents and Cumulative Innovation: Causal Evidence from the Courts *",
+        "publication_year": 2014,
+        "authors": [
+          "Alberto Galasso",
+          "Mark A. Schankerman"
+        ],
+        "authors_count": 2,
+        "journal": "The Quarterly Journal of Economics",
+        "volume": "130",
+        "issue": "1",
+        "first_page": "317",
+        "last_page": "369",
+        "oa_url": "https://academic.oup.com/qje/article-pdf/130/1/317/30629643/qju029.pdf",
+        "cited_by_count": 535,
+        "primary_topic": "Intellectual Property and Patents",
+        "topics": [
+          "Intellectual Property and Patents",
+          "Firm Innovation and Growth",
+          "Intellectual Property Law"
+        ],
+        "abstract": "Cumulative innovation is central to economic growth. Do patent rights facilitate or impede follow-on innovation? We study the causal effect of removing patent rights by court invalidation on subsequent research related to the focal patent, as measured by later citations. We exploit random allocation of judges at the U.S. Court of Appeals for the Federal Circuit to control for endogeneity…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W2978102137",
+            "id": "W2978102137",
             "doi": "https://doi.org/10.2139/ssrn.3444203",
             "title": "Bargaining Failure and Freedom to Operate: Re-Evaluating the Effect of Patents on Cumulative Innovation",
             "publication_year": 2019,
@@ -524,32 +581,14 @@
             "cited_by_count": 13,
             "primary_topic": "Intellectual Property and Patents",
             "topics": [
-              {
-                "id": "T10856",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Management of Technology and Innovation",
-                "topic": "Intellectual Property and Patents"
-              },
-              {
-                "id": "T13842",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Law",
-                "topic": "Intellectual Property Law"
-              },
-              {
-                "id": "T12851",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Firm Innovation and Growth"
-              }
+              "Intellectual Property and Patents",
+              "Intellectual Property Law",
+              "Firm Innovation and Growth"
             ],
             "abstract": null
           },
           {
-            "id": "https://openalex.org/W2765893048",
+            "id": "W2765893048",
             "doi": "https://doi.org/10.5465/ambpp.2017.302",
             "title": "Patents and Cumulative Innovation – Evidence from Post-Grant Patent Oppositions",
             "publication_year": 2017,
@@ -568,32 +607,14 @@
             "cited_by_count": 8,
             "primary_topic": "Intellectual Property and Patents",
             "topics": [
-              {
-                "id": "T10856",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Management of Technology and Innovation",
-                "topic": "Intellectual Property and Patents"
-              },
-              {
-                "id": "T12851",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Firm Innovation and Growth"
-              },
-              {
-                "id": "T13842",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Law",
-                "topic": "Intellectual Property Law"
-              }
+              "Intellectual Property and Patents",
+              "Firm Innovation and Growth",
+              "Intellectual Property Law"
             ],
             "abstract": "Using large-scale data on opposition to patents at the European Patent Office (EPO), we investigate the causal effect of a patent’s invalidation on follow-on inventions. We introduce a new instrumental variable exploiting the participation or absence of the patent examiner in the opposition proceeding. According to our baseline model, patent invalidation leads to a highly significant and sizable increase of…"
           },
           {
-            "id": "https://openalex.org/W2173231472",
+            "id": "W2173231472",
             "doi": "https://doi.org/10.2139/ssrn.2694725",
             "title": "Patent Rights and Innovation by Small and Large Firms",
             "publication_year": 2015,
@@ -608,84 +629,45 @@
             "first_page": null,
             "last_page": null,
             "oa_url": "https://doi.org/10.2139/ssrn.2694725",
-            "cited_by_count": 9,
+            "cited_by_count": 11,
             "primary_topic": "Intellectual Property and Patents",
             "topics": [
-              {
-                "id": "T10856",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Management of Technology and Innovation",
-                "topic": "Intellectual Property and Patents"
-              },
-              {
-                "id": "T12851",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Firm Innovation and Growth"
-              },
-              {
-                "id": "T13842",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Law",
-                "topic": "Intellectual Property Law"
-              }
+              "Intellectual Property and Patents",
+              "Firm Innovation and Growth",
+              "Intellectual Property Law"
             ],
             "abstract": null
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W3123547264",
-      "doi": "https://doi.org/10.1162/rest_a_00619",
-      "title": "Roads and Innovation",
-      "publication_year": 2016,
-      "authors": [
-        "Ajay K. Agrawal",
-        "Alberto Galasso",
-        "Alexander Oettl"
-      ],
-      "authors_count": 3,
-      "journal": "The Review of Economics and Statistics",
-      "volume": "99",
-      "issue": "3",
-      "first_page": "417",
-      "last_page": "434",
-      "oa_url": "https://doi.org/10.2139/ssrn.2478752",
-      "cited_by_count": 406,
-      "primary_topic": "Agglomeration and Urban Systems",
-      "topics": [
-        {
-          "id": "T11014",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Agglomeration and Urban Systems"
-        },
-        {
-          "id": "T10393",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Economic Growth and Productivity"
-        },
-        {
-          "id": "T11770",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Fiscal Policy and Economic Growth"
-        }
-      ],
-      "abstract": "We study the interplay between transportation infrastructure, knowledge flows, and innovation. Exploiting historical data on planned portions of the interstate highway system, railroads, and exploration routes as sources of exogenous variation, we estimate the effect of U.S. interstate highways on regional innovation. We find that a 10% increase in a region's stock of highways causes a 1.7% increase in regional…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W3123547264",
-        "most_related": [
+      },
+      {
+        "id": "W3123547264",
+        "doi": "https://doi.org/10.1162/rest_a_00619",
+        "title": "Roads and Innovation",
+        "publication_year": 2016,
+        "authors": [
+          "Ajay K. Agrawal",
+          "Alberto Galasso",
+          "Alexander Oettl"
+        ],
+        "authors_count": 3,
+        "journal": "The Review of Economics and Statistics",
+        "volume": "99",
+        "issue": "3",
+        "first_page": "417",
+        "last_page": "434",
+        "oa_url": "https://doi.org/10.2139/ssrn.2478752",
+        "cited_by_count": 359,
+        "primary_topic": "Agglomeration and Urban Systems",
+        "topics": [
+          "Agglomeration and Urban Systems",
+          "Economic Growth and Productivity",
+          "Fiscal Policy and Economic Growth"
+        ],
+        "abstract": "We study the interplay between transportation infrastructure, knowledge flows, and innovation. Exploiting historical data on planned portions of the interstate highway system, railroads, and exploration routes as sources of exogenous variation, we estimate the effect of U.S. interstate highways on regional innovation. We find that a 10% increase in a region's stock of highways causes a 1.7% increase in regional…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W7203699066",
+            "id": "W7203699066",
             "doi": "https://doi.org/10.2139/ssrn.7308354",
             "title": "Transportation Infrastructure and the Quality of Regional Innovation",
             "publication_year": 2026,
@@ -702,32 +684,14 @@
             "cited_by_count": 0,
             "primary_topic": "Agglomeration and Urban Systems",
             "topics": [
-              {
-                "id": "T11014",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Agglomeration and Urban Systems"
-              },
-              {
-                "id": "T10393",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Economic Growth and Productivity"
-              },
-              {
-                "id": "T12961",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Political Science and International Relations",
-                "topic": "Regional Development and Policy"
-              }
+              "Agglomeration and Urban Systems",
+              "Economic Growth and Productivity",
+              "Regional Development and Policy"
             ],
             "abstract": null
           },
           {
-            "id": "https://openalex.org/W3115956923",
+            "id": "W3115956923",
             "doi": "https://doi.org/10.1111/jors.12583",
             "title": "Roads to innovation: Evidence from Italy",
             "publication_year": 2022,
@@ -747,32 +711,14 @@
             "cited_by_count": 27,
             "primary_topic": "Agglomeration and Urban Systems",
             "topics": [
-              {
-                "id": "T11014",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Agglomeration and Urban Systems"
-              },
-              {
-                "id": "T12961",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Political Science and International Relations",
-                "topic": "Regional Development and Policy"
-              },
-              {
-                "id": "T12636",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Development",
-                "topic": "Regional Development and Innovation"
-              }
+              "Agglomeration and Urban Systems",
+              "Regional Development and Policy",
+              "Regional Development and Innovation"
             ],
             "abstract": "In this study, we leverage on the ancient Roman roads network as a source of exogenous variation to identify the causal effect of the modern highways network on innovative performance of Italian NUTS‐3 regions. Empirical findings suggest that a 10% increase in the highways stock in a region generates an increase in the number of patents of about 3%–4%, over…"
           },
           {
-            "id": "https://openalex.org/W3008388669",
+            "id": "W3008388669",
             "doi": "https://doi.org/10.1162/rest_a_01067",
             "title": "Making a Market: Infrastructure, Integration, and the Rise of Innovation",
             "publication_year": 2023,
@@ -791,705 +737,57 @@
             "cited_by_count": 71,
             "primary_topic": "Agglomeration and Urban Systems",
             "topics": [
-              {
-                "id": "T11014",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Agglomeration and Urban Systems"
-              },
-              {
-                "id": "T10605",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Historical Economic and Social Studies"
-              },
-              {
-                "id": "T10856",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Management of Technology and Innovation",
-                "topic": "Intellectual Property and Patents"
-              }
+              "Agglomeration and Urban Systems",
+              "Historical Economic and Social Studies",
+              "Intellectual Property and Patents"
             ],
             "abstract": "We exploit exogenous variation arising from the historical rollout of the Swedish railroad network across municipalities to identify the impacts of improved transport infrastructure on innovative activity. A network connection led to a local surge in patenting due to an increased entry and productivity of inventors. As the railroad network expanded, inventors in connected areas began to develop ideas with…"
           }
         ]
       }
-    },
-    {
-      "id": "https://openalex.org/W2007790706",
-      "doi": "https://doi.org/10.1111/j.1756-2171.2010.00108.x",
-      "title": "Patent thickets, courts, and the market for innovation",
-      "publication_year": 2010,
-      "authors": [
-        "Alberto Galasso",
-        "Mark A. Schankerman"
-      ],
-      "authors_count": 2,
-      "journal": "The RAND Journal of Economics",
-      "volume": "41",
-      "issue": "3",
-      "first_page": "472",
-      "last_page": "503",
-      "oa_url": null,
-      "cited_by_count": 227,
-      "primary_topic": "Intellectual Property and Patents",
-      "topics": [
-        {
-          "id": "T10856",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Intellectual Property and Patents"
-        },
-        {
-          "id": "T11762",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Law, Economics, and Judicial Systems"
-        },
-        {
-          "id": "T13842",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Law",
-          "topic": "Intellectual Property Law"
-        }
-      ],
-      "abstract": "We study how fragmentation of patent rights and the formation of the Court of Appeals for the Federal Circuit (CAFC) affected the duration of patent disputes, and thus the speed of technology diffusion through licensing. We develop a model of patent litigation which predicts faster settlement when patent rights are fragmented and when there is less uncertainty about court outcomes,…"
-    },
-    {
-      "id": "https://openalex.org/W3024454328",
-      "doi": "https://doi.org/10.1111/1756-2171.12020",
-      "title": "Trading and Enforcing Patent Rights",
-      "publication_year": 2011,
-      "authors": [
-        "Alberto Galasso",
-        "Mark A. Schankerman",
-        "Carlos Javier Serrano"
-      ],
-      "authors_count": 3,
-      "journal": "The RAND Journal of Economics",
-      "volume": "44",
-      "issue": "2",
-      "first_page": "275",
-      "last_page": "312",
-      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1756-2171.12020",
-      "cited_by_count": 177,
-      "primary_topic": "Intellectual Property and Patents",
-      "topics": [
-        {
-          "id": "T10856",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Intellectual Property and Patents"
-        },
-        {
-          "id": "T11762",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Law, Economics, and Judicial Systems"
-        },
-        {
-          "id": "T13842",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Law",
-          "topic": "Intellectual Property Law"
-        }
-      ],
-      "abstract": "We study how the market for innovation affects enforcement of patent rights. We show that patent transactions arising from comparative advantages in commercialization increase litigation, but trades driven by advantages in patent enforcement reduce it. Using data on trade and litigation of individually owned patents in the United States, we exploit variation in capital gains tax rates across states as…"
-    },
-    {
-      "id": "https://openalex.org/W2055459527",
-      "doi": "https://doi.org/10.1016/j.jue.2014.03.003",
-      "title": "Why are some regions more innovative than others? The role of small firms in the presence of large labs",
-      "publication_year": 2014,
-      "authors": [
-        "Ajay K. Agrawal",
-        "Iain Cockburn",
-        "Alberto Galasso",
-        "Alexander Oettl"
-      ],
-      "authors_count": 4,
-      "journal": "Journal of Urban Economics",
-      "volume": "81",
-      "issue": null,
-      "first_page": "149",
-      "last_page": "165",
-      "oa_url": null,
-      "cited_by_count": 164,
-      "primary_topic": "Firm Innovation and Growth",
-      "topics": [
-        {
-          "id": "T12851",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Firm Innovation and Growth"
-        },
-        {
-          "id": "T11014",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Agglomeration and Urban Systems"
-        },
-        {
-          "id": "T12636",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Development",
-          "topic": "Regional Development and Innovation"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W2017330514",
-      "doi": "https://doi.org/10.1007/s11002-012-9183-4",
-      "title": "Behavioral models of managerial decision-making",
-      "publication_year": 2012,
-      "authors": [
-        "Avi Goldfarb",
-        "Teck‐Hua Ho",
-        "Wilfred Amaldoss",
-        "Alexander L. Brown",
-        "Yan Chen"
-      ],
-      "authors_count": 12,
-      "journal": "Marketing Letters",
-      "volume": "23",
-      "issue": "2",
-      "first_page": "405",
-      "last_page": "421",
-      "oa_url": "https://utoronto.scholaris.ca/bitstreams/87cee6a4-6c27-43ac-8b6d-eaa88e633f6e/download",
-      "cited_by_count": 82,
-      "primary_topic": "Decision-Making and Behavioral Economics",
-      "topics": [
-        {
-          "id": "T10315",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "General Decision Sciences",
-          "topic": "Decision-Making and Behavioral Economics"
-        },
-        {
-          "id": "T10646",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Experimental Behavioral Economics Studies"
-        },
-        {
-          "id": "T14465",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Leadership, Behavior, and Decision-Making Studies"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W2474353785",
-      "doi": "https://doi.org/10.1111/1756-2171.12219",
-      "title": "Patent rights, innovation, and firm exit",
-      "publication_year": 2018,
-      "authors": [
-        "Alberto Galasso",
-        "Mark A. Schankerman"
-      ],
-      "authors_count": 2,
-      "journal": "The RAND Journal of Economics",
-      "volume": "49",
-      "issue": "1",
-      "first_page": "64",
-      "last_page": "86",
-      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1756-2171.12219",
-      "cited_by_count": 60,
-      "primary_topic": "Intellectual Property and Patents",
-      "topics": [
-        {
-          "id": "T10856",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Intellectual Property and Patents"
-        },
-        {
-          "id": "T12851",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Firm Innovation and Growth"
-        },
-        {
-          "id": "T13842",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Law",
-          "topic": "Intellectual Property Law"
-        }
-      ],
-      "abstract": "We study the causal impact of patent invalidation on subsequent innovation and exit by patent holders. The analysis uses patent litigation data from the US Federal Circuit Court and exploits random allocation of judges to control for endogeneity of the decision. Invalidation causes patent holders to reduce patenting over a five‐year window by 50% on average, but the effect is…"
-    },
-    {
-      "id": "https://openalex.org/W2260169277",
-      "doi": "https://doi.org/10.1086/694337",
-      "title": "Tort Reform and Innovation",
-      "publication_year": 2017,
-      "authors": [
-        "Alberto Galasso",
-        "Hong Luo"
-      ],
-      "authors_count": 2,
-      "journal": "The Journal of Law and Economics",
-      "volume": "60",
-      "issue": "3",
-      "first_page": "385",
-      "last_page": "412",
-      "oa_url": "https://utoronto.scholaris.ca/bitstreams/7656ce28-bdcb-48a4-a6fd-778154ec7262/download",
-      "cited_by_count": 51,
-      "primary_topic": "Medical Malpractice and Liability Issues",
-      "topics": [
-        {
-          "id": "T12339",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Law",
-          "topic": "Medical Malpractice and Liability Issues"
-        },
-        {
-          "id": "T11762",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Law, Economics, and Judicial Systems"
-        },
-        {
-          "id": "T10856",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Intellectual Property and Patents"
-        }
-      ],
-      "abstract": "Current academic and policy debates focus on the impact of tort reforms on physicians’ behavior and medical costs. This paper examines whether these reforms also affect incentives to develop new technologies. We develop a theoretical model that predicts that the impact of reducing liability risks for physicians on innovation may be positive or negative, depending on the characteristics of the…"
-    },
-    {
-      "id": "https://openalex.org/W3137329133",
-      "doi": "https://doi.org/10.3386/w28545",
-      "title": "Licensing Life-Saving Drugs for Developing Countries: Evidence from the Medicines Patent Pool",
-      "publication_year": 2021,
-      "authors": [
-        "Alberto Galasso",
-        "Mark A. Schankerman"
-      ],
-      "authors_count": 2,
-      "journal": "National Bureau of Economic Research",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://doi.org/10.3386/w28545",
-      "cited_by_count": 44,
-      "primary_topic": "Pharmaceutical Economics and Policy",
-      "topics": [
-        {
-          "id": "T11792",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Pharmaceutical Economics and Policy"
-        },
-        {
-          "id": "T10856",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Intellectual Property and Patents"
-        },
-        {
-          "id": "T13842",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Law",
-          "topic": "Intellectual Property Law"
-        }
-      ],
-      "abstract": "We study the effects of an institution that pools patents across geographical markets on the licensing and adoption of life-saving drugs in low-and middle-income countries. Using data on licensing and sales for HIV, hepatitis C and tuberculosis drugs, we show that there is an immediate and large increase in licensing by generic firms when a patent is included in the…"
-    },
-    {
-      "id": "https://openalex.org/W3121505759",
-      "doi": "https://doi.org/10.1111/j.1530-9134.2012.00348.x",
-      "title": "Broad Cross‐License Negotiations",
-      "publication_year": 2012,
-      "authors": [
-        "Alberto Galasso"
-      ],
-      "authors_count": 1,
-      "journal": "Journal of Economics & Management Strategy",
-      "volume": "21",
-      "issue": "4",
-      "first_page": "873",
-      "last_page": "911",
-      "oa_url": "https://utoronto.scholaris.ca/bitstreams/5bbda2b7-f603-4bd0-8237-2584b728833d/download",
-      "cited_by_count": 41,
-      "primary_topic": "Intellectual Property and Patents",
-      "topics": [
-        {
-          "id": "T10856",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Intellectual Property and Patents"
-        },
-        {
-          "id": "T11762",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Law, Economics, and Judicial Systems"
-        },
-        {
-          "id": "T11043",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Merger and Competition Analysis"
-        }
-      ],
-      "abstract": "In many industries, broad cross‐license agreements are considered a useful method to obtain freedom to operate and to avoid patent litigation. In this paper, I study firm incentives to sign a broad cross‐license as well as the duration of broad cross‐license negotiations. I develop a model of bargaining with learning, which predicts that two firms will enter a broad cross‐license…"
-    },
-    {
-      "id": "https://openalex.org/W3143095439",
-      "doi": "https://doi.org/10.1257/pol.20190757",
-      "title": "When Does Product Liability Risk Chill Innovation? Evidence from Medical Implants",
-      "publication_year": 2022,
-      "authors": [
-        "Alberto Galasso",
-        "Hong Luo"
-      ],
-      "authors_count": 2,
-      "journal": "American Economic Journal Economic Policy",
-      "volume": "14",
-      "issue": "2",
-      "first_page": "366",
-      "last_page": "401",
-      "oa_url": "https://utoronto.scholaris.ca/bitstreams/20b09ad0-2acd-403a-9583-dd4ee5365dbc/download",
-      "cited_by_count": 39,
-      "primary_topic": "Intellectual Property and Patents",
-      "topics": [
-        {
-          "id": "T10856",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Intellectual Property and Patents"
-        },
-        {
-          "id": "T11762",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Law, Economics, and Judicial Systems"
-        },
-        {
-          "id": "T12339",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Law",
-          "topic": "Medical Malpractice and Liability Issues"
-        }
-      ],
-      "abstract": "Liability laws designed to compensate for harms caused by defective products may also affect innovation. We examine this issue by exploiting a major quasi-exogenous increase in liability risk faced by US suppliers of polymers used to manufacture medical implants. Difference-in-difference analyses show that this surge in suppliers’ liability risk had a large and negative impact on downstream innovation in medical…"
-    },
-    {
-      "id": "https://openalex.org/W1590173878",
-      "doi": "https://doi.org/10.3386/w17793",
-      "title": "Why are Some Regions More Innovative than Others? The Role of Firm Size Diversity",
-      "publication_year": 2012,
-      "authors": [
-        "Ajay Agrawal",
-        "Iain Cockburn",
-        "Alberto Galasso",
-        "Alexander Oettl"
-      ],
-      "authors_count": 4,
-      "journal": "National Bureau of Economic Research",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://doi.org/10.3386/w17793",
-      "cited_by_count": 34,
-      "primary_topic": "Agglomeration and Urban Systems",
-      "topics": [
-        {
-          "id": "T11014",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Agglomeration and Urban Systems"
-        },
-        {
-          "id": "T12851",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Firm Innovation and Growth"
-        },
-        {
-          "id": "T12636",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Development",
-          "topic": "Regional Development and Innovation"
-        }
-      ],
-      "abstract": "Large labs may spawn spin-outs caused by innovations deemed unrelated to the firm's overall business. Small labs generate demand for specialized services that lower entry costs for others. We develop a theoretical framework to study the interplay of these two localized externalities and their impact on regional innovation. We examine MSA-level patent data during the period 1975-2000 and find that…"
-    },
-    {
-      "id": "https://openalex.org/W2591238594",
-      "doi": "https://doi.org/10.1016/j.respol.2017.11.009",
-      "title": "A theory of grand innovation prizes",
-      "publication_year": 2017,
-      "authors": [
-        "Alberto Galasso",
-        "Matthew F. Mitchell",
-        "Gábor Virág"
-      ],
-      "authors_count": 3,
-      "journal": "Research Policy",
-      "volume": "47",
-      "issue": "2",
-      "first_page": "343",
-      "last_page": "362",
-      "oa_url": "https://utoronto.scholaris.ca/bitstreams/81438161-9fa9-4014-aa5d-1e922a6ad3c3/download",
-      "cited_by_count": 28,
-      "primary_topic": "Intellectual Property and Patents",
-      "topics": [
-        {
-          "id": "T10856",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Intellectual Property and Patents"
-        },
-        {
-          "id": "T12722",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Innovation Policy and R&D"
-        },
-        {
-          "id": "T10003",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Strategy and Management",
-          "topic": "Innovation and Knowledge Management"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W2948971216",
-      "doi": "https://doi.org/10.1287/mnsc.2020.3634",
-      "title": "Risk-Mitigating Technologies: The Case of Radiation Diagnostic Devices",
-      "publication_year": 2020,
-      "authors": [
-        "Alberto Galasso",
-        "Hong Luo"
-      ],
-      "authors_count": 2,
-      "journal": "Management Science",
-      "volume": "67",
-      "issue": "5",
-      "first_page": "3022",
-      "last_page": "3040",
-      "oa_url": "https://utoronto.scholaris.ca/bitstreams/8a092a62-180c-4424-ac69-6613490c0a0b/download",
-      "cited_by_count": 25,
-      "primary_topic": "Intellectual Property and Patents",
-      "topics": [
-        {
-          "id": "T10856",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Intellectual Property and Patents"
-        },
-        {
-          "id": "T12851",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Firm Innovation and Growth"
-        },
-        {
-          "id": "T10003",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Strategy and Management",
-          "topic": "Innovation and Knowledge Management"
-        }
-      ],
-      "abstract": "We study the impact of consumers’ risk perception on firm innovation. Our analysis exploits a major surge in the perceived risk of radiation diagnostic devices following extensive media coverage of a set of overradiation accidents involving computed tomography (CT) scanners in late 2009. Using data on radiation diagnostic device patents and Food and Drug Administration (FDA) product clearances, we find…"
-    }
+    ]
+  },
+  "research_interests": [
+    "Business policy",
+    "Competitiveness and innovation",
+    "Economics",
+    "Economics and business administration",
+    "Economics of innovation and technical change",
+    "Entrepreneurship",
+    "Intellectual property law",
+    "Management and trade",
+    "Critical studies of technology"
   ],
-  "openalex_topics": [
+  "ttw": [
     {
-      "id": "T10856",
-      "domain": "Social Sciences",
-      "field": "Business, Management and Accounting",
-      "subfield": "Management of Technology and Innovation",
-      "topic": "Intellectual Property and Patents"
+      "url": "https://luma.com/dbyusoao",
+      "slug": "dbyusoao",
+      "title": "BCCC PowerTech Roundtable 2026",
+      "description": "Event Overview\nCanada and Brazil share strong innovation ecosystems and growing opportunities for collaboration across technology, research and entrepreneurship.\nThe BCCC PowerTech Roundtable 2026 brings together senior leaders from government, academia and industry to explore how the two countries can further strengthen bilateral ties in applied research, technology commercialization, talent integration and intellectual property governance.\nHosted during Toronto Tech Week at Toronto Metropolitan University, this executive-level dialogue will focus on practical pathways for cross-border expansion, nearshore innovation and strategic market diversification.\nAttendees\nThis event welcomes professionals, executives, entrepreneurs, investors, academics, and institutions from the Technology and Education sectors, as well as organizations whose business activities connect with innovation, digital transformation, talent development, research, or international collaboration.\nIt is also an excellent opportunity for those interested in learning more about how the Brazil-Canada Chamber of Commerce (BCCC) is helping strengthen the bilateral innovation and education ecosystem between Brazil and Canada.\nOrganizer\nPromoted by the Brazil-Canada Chamber of Commerce (BCCC), and supported by Toronto Metropolitan University, Science Discovery Zone, Canada Starthub and Prima IP, the roundtable is designed to foster meaningful executive dialogue and strengthen long-term bilateral alignment.\nRegistrations\nApply now to attend the event as an Observer. Attendance is curated to ensure a high-level, focused exchange.\nToronto Tech Week\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
     },
     {
-      "id": "T12851",
-      "domain": "Social Sciences",
-      "field": "Economics, Econometrics and Finance",
-      "subfield": "Economics and Econometrics",
-      "topic": "Firm Innovation and Growth"
+      "url": "https://luma.com/MaRSTTW-NewWorldOrder",
+      "slug": "MaRSTTW-NewWorldOrder",
+      "title": "New world order: Scaling globally in an era of “middle power” ties",
+      "description": "Tariffs and market uncertainty have had detrimental effects on Canadian startups. Amid the upheaval, however, new opportunities are emerging. This panel will explore how Canadian startups can scale internationally amid trade friction and shifting geopolitical alliances.\n\nAgenda\n9:00 a.m. - Registration \n9:15 a.m. - Opening remarks\n9:20 a.m. - Panel discussion\n10:00 a.m. - Networking\n\nPanelists:\nElena Balkos, Partner, Blake, Cassels & Graydon LLP\nMona Minhas, Managing Partner, BDC Thrive Venture Fund & Women in Tech Venture Fund\nWill Ma, Managing Director, MaRS IAF (moderator)\n\nAttend MaRS Mornings during Toronto Tech Week for networking and insights from tech and innovation leaders. Whether you are scaling a startup, managing a fund, or seeking new opportunities this is your \"daily stand-up\" with the innovation community.\nAttendees include:\nFounders from pre-seed to IPO.\nInvestors scouting the next signal in the noise.\nPolicy-makers shaping the regulatory landscape.\nCorporate partners seeking innovation.\nTech media telling the stories of the ecosystem.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
     },
     {
-      "id": "T11762",
-      "domain": "Social Sciences",
-      "field": "Economics, Econometrics and Finance",
-      "subfield": "Economics and Econometrics",
-      "topic": "Law, Economics, and Judicial Systems"
+      "url": "https://luma.com/le804uri",
+      "slug": "le804uri",
+      "title": "Capital Without Dilution: The Global Incentive Stack for AI & Tech Growth",
+      "description": "Toronto Tech Week 2026 | Hosted by NovaForge AI Venture Lab\nFor AI and technology companies, growth is no longer funded from one market, one program, or one financing round.\nThe most strategic companies are learning how to combine local innovation incentives, global market-entry programs, export and trade support, jurisdictional partnerships, institutional capital, and non-dilutive funding into one expansion strategy.\nCapital Without Dilution: The Global Incentive Stack for AI & Tech Growth is a curated Toronto Tech Week gathering for founders, operators, investors, funders, jurisdictional partners, and ecosystem leaders exploring how high-growth companies can fund R&D, commercialization, and international expansion without giving up ownership too early.\nMost events separate these conversations: grants in one room, venture capital in another, export support somewhere else, and global expansion in a completely different setting. - This event brings them together.\nHow can AI and technology companies stack capital across markets to accelerate innovation, enter new regions, extend runway, and unlock global growth?\nBuilt as the Toronto continuation of NovaForge AI Venture Lab’s international engagement around AFF 2026, this event convenes a focused room of up to 200 founders, operators, investors, funders, and ecosystem partners for serious fireside chats, high-value panels, and curated networking.\nThis is not a generic startup mixer or a grant workshop and is not an expo floor.  It is a practical, high-value room for people building, funding, advising, and attracting the next generation of global AI and technology companies.\nExplore how companies can combine:\nLocal & global incentives to support R&D, product development, hiring, commercialization, and market entry\nNon-dilutive funding pathways to extend runway and reduce unnecessary financing pressure\nJurisdictional and soft-landing programs to access new markets, customers, partners, talent, and operating environments\nStackable capital strategies that sequence grants, credits, institutional support, strategic partnerships, and equity at the right stage\nFounders: This is a practical playbook for funding growth more intelligently.\nInvestors: A sharper view of how non-dilutive capital can support portfolio expansion and reduce financing pressure.\nThe companies that win the next decade will not simply be the ones that raise the most capital. They will be the ones that know how to combine capital intelligently across markets.\nCapital Without Dilution is for the stakeholders who want to understand that full stack.\nPresented by: NovaForge AI Venture Lab — an Ontario non-profit organization building and shaping a world-class incubator/accelerator and AI/Tech Hub within a 50,000-sq-ft building. NovaFoge is actively building and advancing efforts to shape a globally focused, Canadian Innovation Hub & Co-working Centre, that will ultimately pair mentorship, capital access, and deep resources that turn bold ideas into enduring businesses. https://novaforge.ca\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
-      "id": "T13842",
-      "domain": "Social Sciences",
-      "field": "Social Sciences",
-      "subfield": "Law",
-      "topic": "Intellectual Property Law"
+      "url": "https://luma.com/mars-edc-torontoworld",
+      "slug": "mars-edc-torontoworld",
+      "title": "Toronto takes on the world: Winning strategies for global growth",
+      "description": "Global expansion is one of the biggest steps a company can make, but navigating legal requirements, regulatory hurdles and ongoing economic and geopolitical tensions means this journey has never been more complex.\nToronto Takes on the World brings together local founders and who have done exactly that. You’ll hear how Toronto-based ventures approached international expansion, what worked, what did not and how you can get it right — the first time.\nFrom leveraging the city’s diverse talent and globally-connected ecosystem to identifying the correct markets to expand into, this conversation focuses on the decisions behind scaling beyond Canada. Learn how Export Development Canada and the Trade Commissioner Service can support your growth.\nJoin us after the discussion to connect with founders, experts and peers going global.\n\nSpeakers\nOrion Buske, CEO, PhenoTips\nJason Robinson, CEO & Co-Founder, Evoco\nZinnia Jamshed, Trade Commissioner with Global Affairs Canada\nRohit Sethi, CEO, Security Compass\nLindsay Whiston-Babcock, Senior Relationship Manager, Mid-Market Business, Export Development Canada (moderator)\n\nThe product you are registering for is the result of a collaboration between MaRS and EDC. You understand that the information I submit as part of the above registration form will be shared between MaRS and EDC and processed by each party according to their respective Privacy Notices (found here and here). By completing the above registration form I accept the Terms and Conditions for MaRS and the Terms and Conditions for EDC.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
     },
     {
-      "id": "T10003",
-      "domain": "Social Sciences",
-      "field": "Business, Management and Accounting",
-      "subfield": "Strategy and Management",
-      "topic": "Innovation and Knowledge Management"
-    }
-  ],
-  "related_ttw_events": [
-    {
-      "url": "https://luma.com/0878kiu9",
-      "slug": "0878kiu9",
-      "title": "Discovery Feels Human Again",
-      "description": "As Toronto’s tech ecosystem converges this May, Trndzy is opening its doors: \n\nReal Talk. Real Trust. Real Discovery. 🚀\nTired of the endless scroll of \"sponsored\" ads and fake reviews? So are we.\nJoin Trndzy during Toronto Tech Week for a look at the future of how we shop, share, and connect. We’re cutting through the algorithmic noise to build something better: Human Infrastructure.\nTrndzy is the community-vetted platform that turns digital social and e-commerce chaos into confident decisions and buys. We’re replacing all the noise with peer-vetted proof, creating a space where:\n·       Shoppers find certainty (no more guessing!).\n·       Creators find their true value.\n·       Brands find real margins.\nThe goal? To make \"discovery\" feel human again.\nExperience the Movement\nThis isn’t just a presentation, it’s an invitation to get involved. During the event, we will host a live interactive session where you can:\nConnect with a community of shoppers, founders, creators, and brands who are tired of the status quo.\nExperience the app firsthand and see how we’re making discovery feel human again.\nCollaborate on building a global infrastructure of trust.\nWhether you’re a shopper, a creator, a brand, a founder or just someone tired of the \"pay-to-play\" internet, come hang out with us. Let’s cancel the noise and build a global infrastructure of trust, together.\n\nPS: Obsessed with beauty and wellness ? This event is made for you. Don't miss out!\nSee you there! ✨\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/0a5czvfw",
-      "slug": "0a5czvfw",
-      "title": "JOIN 24-Hour Creator Challenge",
-      "description": "Toronto Tech Week 2026 - kicks off with the JOIN 24 Challenge  — a high-energy, 24-hour creator competition powered by JOIN (Just One Incredible Network).\nOn May 25, 2026, creators will gather at the Canvas & Code Gallery (1pm to 5pm) to register and unlock five surprise content categories inspired by the City of Toronto. Once revealed, participants will have just 24 hours to conceptualize, produce, and post a 90-second vertical video pitch.\nJudging & Awards\nWinners will be determined by:\n·       An expert jury of leaders in tech, media, and digital content creation.\n·       Fan engagement, with audience likes driving the top Fan Favorite prizes.\nThe top three creators in each category will receive sponsored prizes. One overall Grand Prize winner will earn a production deal to develop their pitch into a full Vertical Video Series. Developed, Produced & Distributed by JOIN Entertainment.\nWinners will be announced on May 27, 2026, during the official Toronto Tech Week / JOIN - Afterglow Awards & Event Night.\nJOIN 24 is more than a competition — it’s a creative sprint, a live social experiment, and a launchpad for the next generation of Vertical Video content creators.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        },
-        {
-          "id": "T14306",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Technology Assessment and Management"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/0cfc368x",
-      "slug": "0cfc368x",
-      "title": "🚨 ALERT: Overdraft, A Fintech North event.",
-      "description": "🚨 *** TRANSACTION ALERT *** 🚨\nCard ending in ****\nMerchant: WVRST\nAmount: One Wednesday night\nDate: May 27, 9PM til late\nLocation: 609 King St W\nStatus: Pending review\nThis transaction has been flagged.\nReasons include:\nCardholder attended their third event this week.\nCardholder has an 8AM tomorrow.\nCardholder said “early night” on Monday.\nCardholder said “early night” on Tuesday.\nPattern suggests cardholder is lying to themselves.\n━━━━━━━━━━━━━━━━━━━━\nAPPROVE THIS TRANSACTION?\n━━━━━━━━━━━━━━━━━━━━\n✅ YES\nA bar. A room. People worth talking to.\n❌ NO\nA panel. A pitch night. A name tag situation.\nCash Only wraps at 9. Overdraft picks up where it left off. Same crowd, looser format, dimmer lighting, fewer LinkedIn summaries in real time.\nBalance after approval: OVERDRAFT\nPowered by Fintech North. Approval required.\n\nSpace is limited. Approval required.\nCo-Hosted With:\n\nATB Financial\nAs the largest financial institution headquartered in Western Canada, ATB Financial offers a comprehensive suite of products and services to our clients across our Personal and Business Banking, ATB Wealth Management, and ATB Capital Markets businesses. We empower our clients with expert advice and solutions across our extensive branch network, dedicated Client Care Centre, and digital banking options.\nUniquely in Canada, ATB Financial provides comprehensive crypto and fintech financial advisory. Our experts specialize in payment and liquidity solutions, corporate and investment banking, market research, and FX & fixed income, all tailored for crypto and fintech businesses and their ecosystems. We offer industry-leading expertise, actively advising regulators and governments across Canada and in Alberta.\n\n\nSokin\nSokin was founded in 2019 with a simple vision to remove borders, barriers and burdens associated with international payments. Today it enables global businesses to send and exchange more than 70 currencies and hold balances in 26 currencies with its multi-currency IBAN and local currency accounts — all through one comprehensive platform that streamlines cross-border accounts payable, receivable, and treasury operations. Headquartered in the United Kingdom, the company has offices in the United States, Canada, United Arab Emirates, Singapore, Mexico, Norway and India. For more information, visit www.sokin.com.\n\nEvent Partners:\n\n\nCentral1\nTrusted by more than 280 credit unions, fintechs and challenger financial institutions across Canada, Central 1 is a leading payments and banking infrastructure partner. We securely move money every day through end‑to‑end payments, clearing and settlement, and treasury services that help clients scale faster, reduce complexity and improve cost efficiency—backed by a non‑competing model that puts your priorities first.\n\n\nTriyo\nTRIYO enables financial institutions to modernize legacy AML infrastructure, integrating with existing core banking systems and workflows without rip-and-replace disruption. By capturing investigator workflows and structuring every case, transaction, and filing into an audit-ready data foundation, TRIYO delivers 360° visibility across the client lifecycle, automated regulatory reporting, and measurable efficiency gains across your compliance function while building the AI-ready data layer your institution needs for what comes next.\n\nTruly Financial\nTruly Financial is a financial technology company that provides an all-in-one global banking platform designed for small businesses and startups. It allows users to open local multi-currency accounts in the US, Canada, UK, and Europe, enabling them to receive payments and manage foreign exchange without traditional international wire fees. Additionally, the platform simplifies global operations by offering corporate Visa cards and integrating with tools like Stripe and Gusto to streamline team payments and payroll.\n\n\nMidas Labs\nMidas Labs is a forward-deployed AI engineering and product studio that accelerates zero-to-one product builds by acting as a technical co-founder rather than a traditional vendor. They utilize an AI-native delivery model where artificial intelligence handles the heavy lifting of coding, while their team of senior engineers provides the critical judgment, context, and decision-making. The company specializes in rapidly shipping AI-native infrastructure, data systems, and highly scalable platforms for heavily regulated markets such as banking and fintech.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T13346",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "General Economics, Econometrics and Finance",
-          "topic": "Digital Transformation in Financial Services"
-        },
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/0ql14kth",
-      "slug": "0ql14kth",
-      "title": "Building the Future",
-      "description": "Let's talk about the real challenges of building.\nGrab a marker, grab a Post-it, and help us turn challenges into solutions.\nThe evening will be geared toward thinking through and working on the challenges of starting a company.\nThere will be three discussion groups led by NationGraph:\nProduct and Data\nGrowth and Customer Success\nFounder and Operations\nProject Atlas is all about supporting each other as builders. We are going to NationGraph's office to learn from the best.\nHosted by Project Atlas & NationGraph.\nNationGraph is transforming public sector sales by unlocking a single source of truth for every government purchase decision. We empower sales teams with real-time insights - covering purchase orders, meeting minutes, procurement rules, and more - so they can bypass endless spreadsheets and focus on building genuine relationships. they are backed by Menlo Ventures and XYZ Capital.\nProject Atlas is on a mission to unite the youth of entrepreneurship. This May, we’re bringing 20 of Canada’s most ambitious student builders to Toronto Tech Week (TTW). This initiative is brought to you by McGill Ventures.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.",
-      "openalex_topics": [
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        },
-        {
-          "id": "T10006",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Organizational Behavior and Human Resource Management",
-          "topic": "Job Satisfaction and Organizational Behavior"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/0w34hn3q",
-      "slug": "0w34hn3q",
-      "title": "Run the Loop",
-      "description": "Run the Loop\nToronto Tech Week Edition\nA casual, community-led run and walk for people building and investing in real-world systems.\nWe’ll meet at Trinity Bellwoods Park for an easy-paced jog or walk through the neighbourhood, with an optional plogging component for anyone who wants to pick up litter along the way.\nOpen to founders, engineers, operators, investors, students, and anyone working at the intersection of technology, energy, infrastructure, waste, mobility, and the real economy.\nNo race. No pressure. Just movement and meaningful conversations. \n\nNote: Toronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.",
-      "openalex_topics": [
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        },
-        {
-          "id": "T12377",
-          "domain": "Social Sciences",
-          "field": "Arts and Humanities",
-          "subfield": "Literature and Literary Theory",
-          "topic": "Digital Humanities and Scholarship"
-        }
-      ]
+      "url": "https://luma.com/tariffedge",
+      "slug": "tariffedge",
+      "title": "From Tariff Chaos to Clarity: The New Era of AI-Driven Trade Compliance",
+      "description": "Global trade rules are shifting faster than ever, and growing businesses are feeling the pressure. Tariff volatility, complex HTS classification, and rising compliance costs directly impact margins, especially for SMEs.\n\nIn this session, we’ll break down the latest trends in tariff & trade policy and explore how AI is transforming the way businesses approach classification, duty forecasting, and compliance workflows. \n\nYou’ll also see a demo of our new AI-powered platform, TariffEdge. It helps companies classify products accurately without relying on brokers, models tariff scenarios with generative AI, and helps make smarter operational and financial decisions in trade compliance.\n\nDesigned for founders, operators, finance leaders, and anyone responsible for navigating the realities of global trade in today’s dynamic environment.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     }
   ]
 }

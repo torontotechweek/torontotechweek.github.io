@@ -314,19 +314,33 @@
         }
 
         .portrait-box {
-            width: 72px;
+            height: 72px;
+            width: auto;
+            min-width: 72px;
+            max-width: 112px;
             margin-top: 0.14rem;
             background: var(--paper-chrome);
             border: 1px solid var(--tui-border);
             border-radius: 3px;
             overflow: hidden;
             flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .portrait-box img {
-            width: 100%;
-            height: auto;
+            height: 100%;
+            width: auto;
             display: block;
+        }
+
+        .portrait-initials {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.06em;
+            user-select: none;
         }
 
         .identity-info {
@@ -422,15 +436,15 @@
                         </div>
                     </div>
 
-                    <!-- Pane: Research Areas -->
+                    <!-- Pane: Research Interests -->
                     <div class="tui-pane">
-                        <span class="pane-title">TOPICS</span>
+                        <span class="pane-title">RESEARCH_INTERESTS</span>
                         <div class="tag-grid">
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Adversarial Robustness in Machine Learning</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Security and Verification in Computing</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Privacy-Preserving Technologies in Data</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Cryptography and Data Security</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Stochastic Gradient Optimization Techniques</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Machine learning</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Artificial intelligence (AI)</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Hardware and software for computer security</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Cybersecurity and privacy technologies</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Information privacy</span></span>
                         </div>
                     </div>
 
@@ -449,9 +463,7 @@
                     <a href="https://discover.research.utoronto.ca/12183-nicolas-papernot" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/12183-nicolas-papernot">
                         Profile ↗
                     </a>
-                    <a href="mailto:" class="footer-link secondary" title="">
-                        Contact ↗
-                    </a>
+
                 </footer>
 
             </section>
@@ -475,18 +487,10 @@
                         <span class="pane-title">RELATED_TTW_EVENTS</span>
                         <div class="record-list">
                             <article class="record-item">
-                                <span class="record-title">KindLogic Presents: Shadow AI vs. The Secure Stack - Grounding the 98% Reality of Unsanctioned AI</span>
-                                <p class="record-body">While leadership teams debate AI policy, their employees have already moved ahead. Recent data shows that 98% of organizations face &quot;Shadow AI&quot; which is…</p>
+                                <span class="record-title">Anchored In Innovation - Agentic AI, Data Architecture &amp; Governance</span>
+                                <p class="record-body">This ‘Anchored In Innovation Executive Session’ is designed for senior technology leaders responsible for enabling AI-driven transformation while maintaining operational stability, trust, and control.…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/p6cicmzq" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
-                                <span class="record-title">Unlock Grants for Automation, Cybersecurity &amp; AI Growth</span>
-                                <p class="record-body">Join CyberCare Pro and Fair Grant Writing for an exclusive Toronto Tech Week session designed for growing companies (5+ employees) ready to scale through…</p>
-                                <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/gp8iq5ro" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/4eciyuzk" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
@@ -495,6 +499,14 @@
                                 <p class="record-body">Join us for an evening in Toronto with Haider Zaidi, Deployed Engineer @ LangChain, and Jasen Mackie, Senior Principal AI Engineer @ Questrade. Most…</p>
                                 <div class="record-footer">
                                     <a class="action-link" href="https://luma.com/axp0tudp" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">The RAG Blueprint: Hands-On Retrieval-Augmented Generation (RAG) Lab</span>
+                                <p class="record-body">Most AI tutorials teach you how to call an API. They don’t teach you how to build systems that return reliable answers from your…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/3429l8ir" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                         </div>
@@ -588,6 +600,17 @@
                                     <div class="sub-label">RELATED</div>
                                     <div class="record-list compact">
                                     <div class="record-item">
+                                        <div class="record-title sub">Practical Black-Box Attacks against Machine Learning</div>
+                                        <div class="record-meta">Papernot, N. et al. (2016). <em>arXiv</em>.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://arxiv.org/pdf/1602.02697" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.48550/arxiv.1602.02697" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
                                         <div class="record-title sub">AutoAttacker: A reinforcement learning approach for black-box adversarial attacks</div>
                                         <div class="record-meta">Tsingenopoulos, I., Preuveneers, D., &amp; Joosen, W. (2019). <em>IEEE European Symposium on Security and Privacy Workshops (EuroS&amp;PW)</em>, 229–237.</div>
                                         <div class="record-footer">
@@ -605,17 +628,6 @@
                                             <div class="record-links">
                                                 <a class="action-link" href="https://dl.acm.org/doi/pdf/10.1145/3385003.3410925" target="_blank" rel="noopener noreferrer">PDF ↗</a>
                                                 <a class="action-link" href="https://doi.org/10.1145/3385003.3410925" target="_blank" rel="noopener noreferrer">Read ↗</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <hr class="record-sep">
-                                    <div class="record-item">
-                                        <div class="record-title sub">Black-Box Adversarial Attack by Evolution Strategy with Binary Search</div>
-                                        <div class="record-meta">Cheng, H., Li, Z., &amp; Cai, X. (2021). <em>International Conference on Computational Intelligence and Security (CIS)</em>, 469–473.</div>
-                                        <div class="record-footer">
-                                            <div class="record-links">
-                                                
-                                                <a class="action-link" href="https://doi.org/10.1109/cis54983.2021.00103" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>

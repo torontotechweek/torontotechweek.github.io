@@ -4,6 +4,136 @@
     "value": "<p>Aviad Levis is an Assistant Professor in the Department of Computer Science at the University of Toronto.</p>\n<p>&#160;</p>\n<p>His work focuses on developing computational imaging tools for scientific discovery. After completing his PhD at the Technion in 2020, he joined Caltech as a postdoc working on imaging black holes with the Event Horizon Telescope. His research lies at the intersection of artificial intelligence and physics, working on interdisciplinary inverse problems in diverse fields, from astrophysics to climate.&#160;</p>",
     "htmlStripped": "Aviad Levis is an Assistant Professor in the Department of Computer Science at the University of Toronto.\n&nbsp;\nHis work focuses on developing computational imaging tools for scientific discovery. After completing his PhD at the Technion in 2020, he joined Caltech as a postdoc working on imaging black holes with the Event Horizon Telescope. His research lies at the intersection of artificial intelligence and physics, working on interdisciplinary inverse problems in diverse fields, from astrophysics to climate.&nbsp;"
   },
+  "linkedObjectIds": {
+    "publications": [
+      475524,
+      475525,
+      476767,
+      497695,
+      502049,
+      502240,
+      559435,
+      588535,
+      612655,
+      612656,
+      612657,
+      612663,
+      612664,
+      612665,
+      612666,
+      612667,
+      612668,
+      612669,
+      748520,
+      821664,
+      961357,
+      1020303,
+      1020304,
+      1033978,
+      1045949,
+      1050165,
+      1078346,
+      1078347,
+      1135991,
+      1135992,
+      1135993,
+      1135994,
+      1135995,
+      1135996,
+      1135997,
+      1135998,
+      1135999,
+      1136000,
+      1136001,
+      1136002,
+      1136003,
+      1136004,
+      1136005,
+      1136006,
+      1136007,
+      1136058,
+      1136062,
+      1136064,
+      1136067,
+      1136069,
+      1136072,
+      1136073,
+      1136074,
+      1136075,
+      1136056,
+      1136055,
+      1136049,
+      1136034,
+      1136033,
+      1136032,
+      1136029,
+      1136028,
+      1136026,
+      1136024,
+      1136023,
+      1136022,
+      1136021,
+      1136020,
+      1136019,
+      1136018,
+      1140597,
+      1351334,
+      1372140,
+      1378524,
+      1382356,
+      1382672,
+      1384839,
+      1565952,
+      1577589,
+      1581383,
+      1710897,
+      1721059,
+      1839732,
+      2106669,
+      2124370,
+      2128063,
+      2137716,
+      2137717,
+      2266182,
+      2288323,
+      2358892,
+      2359221,
+      2360196,
+      2363794,
+      2363986,
+      2364535,
+      2395867
+    ],
+    "grants": [
+      1836462,
+      2088778,
+      2088880,
+      2088907
+    ],
+    "professionalActivities": [
+      1136107,
+      1136108,
+      1136109,
+      1136110,
+      1136111,
+      1136112,
+      1136113,
+      1136106,
+      1136105,
+      1136102,
+      1136100,
+      1136098,
+      1136097,
+      1136095,
+      1136092,
+      1136090,
+      1136083,
+      1136081
+    ],
+    "teachingActivities": [
+      1136078
+    ]
+  },
   "customFilterThree": [
     "Collaborative projects"
   ],
@@ -167,13 +297,32 @@
     "projects": false,
     "groups": false
   },
-  "tags": [
-    "Astrophysical Phenomena and Observations",
-    "Pulsars and Gravitational Waves Research",
-    "Astrophysics and Cosmic Phenomena",
-    "Atmospheric aerosols and clouds",
-    "Radio Astronomy Observations and Technology"
-  ],
+  "tags": {
+    "explicit": [
+      {
+        "value": "Remote sensing applications (except remote sensing in geomatics and photogrammetry)"
+      },
+      {
+        "value": "Classical physics"
+      },
+      {
+        "value": "Computer and information sciences"
+      },
+      {
+        "value": "Astronomical and space sciences"
+      },
+      {
+        "value": "Artificial intelligence (AI)"
+      }
+    ],
+    "implicit": [
+      "Remote sensing applications (except remote sensing in geomatics and photogrammetry)",
+      "Classical physics",
+      "Computer and information sciences",
+      "Astronomical and space sciences",
+      "Artificial intelligence (AI)"
+    ]
+  },
   "labels": [
     {
       "schemeDisplayName": "Availability",
@@ -233,58 +382,48 @@
   ],
   "showAISummarisationButton": true,
   "hasCollaborationData": true,
-  "openalex_author_id": "A5039735978",
-  "publications": [
-    {
-      "id": "https://openalex.org/W4280589633",
-      "doi": "https://doi.org/10.3847/2041-8213/ac6674",
-      "title": "First Sagittarius A* Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole in the Center of the Milky Way",
-      "publication_year": 2022,
-      "authors": [
-        "Kazunori Akiyama",
-        "A. Alberdi",
-        "W. Alef",
-        "Juan Carlos Algaba",
-        "Richard Anantua"
-      ],
-      "authors_count": 100,
-      "journal": "The Astrophysical Journal Letters",
-      "volume": "930",
-      "issue": "2",
-      "first_page": "L12",
-      "last_page": "L12",
-      "oa_url": "https://iopscience.iop.org/article/10.3847/2041-8213/ac6674/pdf",
-      "cited_by_count": 3144,
-      "primary_topic": "Astrophysical Phenomena and Observations",
-      "topics": [
-        {
-          "id": "T10744",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Astrophysical Phenomena and Observations"
-        },
-        {
-          "id": "T10463",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Pulsars and Gravitational Waves Research"
-        },
-        {
-          "id": "T10025",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Nuclear and High Energy Physics",
-          "topic": "Black Holes and Theoretical Physics"
-        }
-      ],
-      "abstract": "We present the first Event Horizon Telescope (EHT) observations of Sagittarius A* (Sgr A*), the Galactic center source associated with a supermassive black hole. These observations were conducted in 2017 using a global interferometric array of eight telescopes operating at a wavelength of λ = 1.3 mm. The EHT data resolve a compact emission region with intrahour variability. A variety…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W4280589633",
-        "most_related": [
+  "slug": "62855-aviad-levis",
+  "profile_url": "https://discover.research.utoronto.ca/62855-aviad-levis",
+  "openalex": {
+    "id": "A5039735978",
+    "topics": [
+      "Astrophysical Phenomena and Observations",
+      "Astrophysics and Cosmic Phenomena",
+      "Pulsars and Gravitational Waves Research",
+      "Atmospheric aerosols and clouds",
+      "Radio Astronomy Observations and Technology"
+    ],
+    "top_publications": [
+      {
+        "id": "W4280589633",
+        "doi": "https://doi.org/10.3847/2041-8213/ac6674",
+        "title": "First Sagittarius A* Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole in the Center of the Milky Way",
+        "publication_year": 2022,
+        "authors": [
+          "Kazunori Akiyama",
+          "A. Alberdi",
+          "W. Alef",
+          "Juan Carlos Algaba",
+          "Richard Anantua"
+        ],
+        "authors_count": 100,
+        "journal": "The Astrophysical Journal Letters",
+        "volume": "930",
+        "issue": "2",
+        "first_page": "L12",
+        "last_page": "L12",
+        "oa_url": "https://iopscience.iop.org/article/10.3847/2041-8213/ac6674/pdf",
+        "cited_by_count": 3166,
+        "primary_topic": "Astrophysical Phenomena and Observations",
+        "topics": [
+          "Astrophysical Phenomena and Observations",
+          "Pulsars and Gravitational Waves Research",
+          "Black Holes and Theoretical Physics"
+        ],
+        "abstract": "We present the first Event Horizon Telescope (EHT) observations of Sagittarius A* (Sgr A*), the Galactic center source associated with a supermassive black hole. These observations were conducted in 2017 using a global interferometric array of eight telescopes operating at a wavelength of λ = 1.3 mm. The EHT data resolve a compact emission region with intrahour variability. A variety…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W4280608520",
+            "id": "W4280608520",
             "doi": "https://doi.org/10.3847/2041-8213/ac6429",
             "title": "First Sagittarius A* Event Horizon Telescope Results. III. Imaging of the Galactic Center Supermassive Black Hole",
             "publication_year": 2022,
@@ -302,35 +441,17 @@
             "first_page": "L14",
             "last_page": "L14",
             "oa_url": "https://iopscience.iop.org/article/10.3847/2041-8213/ac6429/pdf",
-            "cited_by_count": 691,
+            "cited_by_count": 693,
             "primary_topic": "Astrophysical Phenomena and Observations",
             "topics": [
-              {
-                "id": "T10744",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Astronomy and Astrophysics",
-                "topic": "Astrophysical Phenomena and Observations"
-              },
-              {
-                "id": "T10463",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Astronomy and Astrophysics",
-                "topic": "Pulsars and Gravitational Waves Research"
-              },
-              {
-                "id": "T12450",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Astronomy and Astrophysics",
-                "topic": "Radio Astronomy Observations and Technology"
-              }
+              "Astrophysical Phenomena and Observations",
+              "Pulsars and Gravitational Waves Research",
+              "Radio Astronomy Observations and Technology"
             ],
             "abstract": "We present the first event-horizon-scale images and spatiotemporal analysis of Sgr A* taken with the Event Horizon Telescope in 2017 April at a wavelength of 1.3 mm. Imaging of Sgr A* has been conducted through surveys over a wide range of imaging assumptions using the classical CLEAN algorithm, regularized maximum likelihood methods, and a Bayesian posterior sampling method. Different prescriptions…"
           },
           {
-            "id": "https://openalex.org/W2936349953",
+            "id": "W2936349953",
             "doi": "https://doi.org/10.3847/2041-8213/ab0ec7",
             "title": "First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole",
             "publication_year": 2019,
@@ -348,35 +469,17 @@
             "first_page": "L1",
             "last_page": "L1",
             "oa_url": "https://doi.org/10.3847/2041-8213/ab0ec7",
-            "cited_by_count": 6544,
+            "cited_by_count": 6587,
             "primary_topic": "Astrophysical Phenomena and Observations",
             "topics": [
-              {
-                "id": "T10744",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Astronomy and Astrophysics",
-                "topic": "Astrophysical Phenomena and Observations"
-              },
-              {
-                "id": "T10463",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Astronomy and Astrophysics",
-                "topic": "Pulsars and Gravitational Waves Research"
-              },
-              {
-                "id": "T10025",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Nuclear and High Energy Physics",
-                "topic": "Black Holes and Theoretical Physics"
-              }
+              "Astrophysical Phenomena and Observations",
+              "Pulsars and Gravitational Waves Research",
+              "Black Holes and Theoretical Physics"
             ],
             "abstract": "When surrounded by a transparent emission region, black holes are expected to reveal a dark shadow caused by gravitational light bending and photon capture at the event horizon. To image and study this phenomenon, we have assembled the Event Horizon Telescope, a global very long baseline interferometry array observing at a wavelength of 1.3 mm. This allows us to reconstruct…"
           },
           {
-            "id": "https://openalex.org/W4409346031",
+            "id": "W4409346031",
             "doi": "https://doi.org/10.1093/mnrasl/slaf033",
             "title": "Modelling the shadow of Sgr A* through an eclipsing black hole",
             "publication_year": 2025,
@@ -396,83 +499,44 @@
             "cited_by_count": 1,
             "primary_topic": "Astrophysical Phenomena and Observations",
             "topics": [
-              {
-                "id": "T10744",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Astronomy and Astrophysics",
-                "topic": "Astrophysical Phenomena and Observations"
-              },
-              {
-                "id": "T10025",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Nuclear and High Energy Physics",
-                "topic": "Black Holes and Theoretical Physics"
-              },
-              {
-                "id": "T10463",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Astronomy and Astrophysics",
-                "topic": "Pulsars and Gravitational Waves Research"
-              }
+              "Astrophysical Phenomena and Observations",
+              "Black Holes and Theoretical Physics",
+              "Pulsars and Gravitational Waves Research"
             ],
             "abstract": "The Event Horizon Telescope (EHT) observations of Sgr A* resolved the shadow image and emission ring-like structure, which is associated to the photon ring of the supermassive black hole, at the Galactic Centre, revealing a diameter of $51.8~\\mu \\text{as}$. The ring-like structure is consistent with that of a Kerr black hole. However, the source of the high bright regions in…"
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W4280631862",
-      "doi": "https://doi.org/10.3847/2041-8213/ac6756",
-      "title": "First Sagittarius A* Event Horizon Telescope Results. VI. Testing the Black Hole Metric",
-      "publication_year": 2022,
-      "authors": [
-        "Kazunori Akiyama",
-        "A. Alberdi",
-        "W. Alef",
-        "Juan Carlos Algaba",
-        "Richard Anantua"
-      ],
-      "authors_count": 100,
-      "journal": "The Astrophysical Journal Letters",
-      "volume": "930",
-      "issue": "2",
-      "first_page": "L17",
-      "last_page": "L17",
-      "oa_url": "https://iopscience.iop.org/article/10.3847/2041-8213/ac6756/pdf",
-      "cited_by_count": 1173,
-      "primary_topic": "Astrophysical Phenomena and Observations",
-      "topics": [
-        {
-          "id": "T10744",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Astrophysical Phenomena and Observations"
-        },
-        {
-          "id": "T10025",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Nuclear and High Energy Physics",
-          "topic": "Black Holes and Theoretical Physics"
-        },
-        {
-          "id": "T10463",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Pulsars and Gravitational Waves Research"
-        }
-      ],
-      "abstract": "Astrophysical black holes are expected to be described by the Kerr metric. This is the only stationary, vacuum, axisymmetric metric, without electromagnetic charge, that satisfies Einstein’s equations and does not have pathologies outside of the event horizon. We present new constraints on potential deviations from the Kerr prediction based on 2017 EHT observations of Sagittarius A* (Sgr A*). We calibrate…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W4280631862",
-        "most_related": [
+      },
+      {
+        "id": "W4280631862",
+        "doi": "https://doi.org/10.3847/2041-8213/ac6756",
+        "title": "First Sagittarius A* Event Horizon Telescope Results. VI. Testing the Black Hole Metric",
+        "publication_year": 2022,
+        "authors": [
+          "Kazunori Akiyama",
+          "A. Alberdi",
+          "W. Alef",
+          "Juan Carlos Algaba",
+          "Richard Anantua"
+        ],
+        "authors_count": 100,
+        "journal": "The Astrophysical Journal Letters",
+        "volume": "930",
+        "issue": "2",
+        "first_page": "L17",
+        "last_page": "L17",
+        "oa_url": "https://iopscience.iop.org/article/10.3847/2041-8213/ac6756/pdf",
+        "cited_by_count": 1180,
+        "primary_topic": "Astrophysical Phenomena and Observations",
+        "topics": [
+          "Astrophysical Phenomena and Observations",
+          "Black Holes and Theoretical Physics",
+          "Pulsars and Gravitational Waves Research"
+        ],
+        "abstract": "Astrophysical black holes are expected to be described by the Kerr metric. This is the only stationary, vacuum, axisymmetric metric, without electromagnetic charge, that satisfies Einstein’s equations and does not have pathologies outside of the event horizon. We present new constraints on potential deviations from the Kerr prediction based on 2017 EHT observations of Sagittarius A* (Sgr A*). We calibrate…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W4308576888",
+            "id": "W4308576888",
             "doi": "https://doi.org/10.3847/1538-4357/ac9623",
             "title": "Testing Rotating Regular Metrics with EHT Results of Sgr A*",
             "publication_year": 2022,
@@ -488,35 +552,17 @@
             "first_page": "77",
             "last_page": null,
             "oa_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ac9623/pdf",
-            "cited_by_count": 124,
+            "cited_by_count": 125,
             "primary_topic": "Astrophysical Phenomena and Observations",
             "topics": [
-              {
-                "id": "T10744",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Astronomy and Astrophysics",
-                "topic": "Astrophysical Phenomena and Observations"
-              },
-              {
-                "id": "T10025",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Nuclear and High Energy Physics",
-                "topic": "Black Holes and Theoretical Physics"
-              },
-              {
-                "id": "T10463",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Astronomy and Astrophysics",
-                "topic": "Pulsars and Gravitational Waves Research"
-              }
+              "Astrophysical Phenomena and Observations",
+              "Black Holes and Theoretical Physics",
+              "Pulsars and Gravitational Waves Research"
             ],
             "abstract": "The Event Horizon Telescope (EHT) observation unveiled the first image of supermassive black hole Sgr A* showing a shadow of diameter θ sh = 48.7 ± 7 μ as with fractional deviation from the Schwarzschild black hole shadow diameter δ = − 0.08 − 0.09 + 0.09 (VLTI), − 0.04 − 0.10 + 0.09 (Keck). The Sgr A* shadow size…"
           },
           {
-            "id": "https://openalex.org/W2009568911",
+            "id": "W2009568911",
             "doi": "https://doi.org/10.1088/0004-637x/784/1/7",
             "title": "TESTING THE NO-HAIR THEOREM WITH EVENT HORIZON TELESCOPE OBSERVATIONS OF SAGITTARIUS A*",
             "publication_year": 2014,
@@ -533,35 +579,17 @@
             "first_page": "7",
             "last_page": null,
             "oa_url": "https://iopscience.iop.org/article/10.1088/0004-637X/784/1/7/pdf",
-            "cited_by_count": 260,
+            "cited_by_count": 262,
             "primary_topic": "Astrophysical Phenomena and Observations",
             "topics": [
-              {
-                "id": "T10744",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Astronomy and Astrophysics",
-                "topic": "Astrophysical Phenomena and Observations"
-              },
-              {
-                "id": "T10025",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Nuclear and High Energy Physics",
-                "topic": "Black Holes and Theoretical Physics"
-              },
-              {
-                "id": "T10463",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Astronomy and Astrophysics",
-                "topic": "Pulsars and Gravitational Waves Research"
-              }
+              "Astrophysical Phenomena and Observations",
+              "Black Holes and Theoretical Physics",
+              "Pulsars and Gravitational Waves Research"
             ],
             "abstract": "The advent of the Event Horizon Telescope (EHT), a millimeter-wave very long baseline interferometric array, has enabled spatially resolved studies of the subhorizon-scale structure for a handful of supermassive black holes. Among these, the supermassive black hole at the center of the Milky Way, Sagittarius A* (Sgr A*), presents the largest angular cross section. Thus far, these studies have focused…"
           },
           {
-            "id": "https://openalex.org/W4375851792",
+            "id": "W4375851792",
             "doi": "https://doi.org/10.1093/mnras/stad1383",
             "title": "Testing black hole mimickers with the Event Horizon Telescope image of Sagittarius A*",
             "publication_year": 2023,
@@ -578,83 +606,44 @@
             "cited_by_count": 68,
             "primary_topic": "Astrophysical Phenomena and Observations",
             "topics": [
-              {
-                "id": "T10744",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Astronomy and Astrophysics",
-                "topic": "Astrophysical Phenomena and Observations"
-              },
-              {
-                "id": "T10025",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Nuclear and High Energy Physics",
-                "topic": "Black Holes and Theoretical Physics"
-              },
-              {
-                "id": "T10463",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Astronomy and Astrophysics",
-                "topic": "Pulsars and Gravitational Waves Research"
-              }
+              "Astrophysical Phenomena and Observations",
+              "Black Holes and Theoretical Physics",
+              "Pulsars and Gravitational Waves Research"
             ],
             "abstract": "The Event Horizon Telescope (EHT) has recently observed the image and shadow of the supermassive compact object Sagittarius A* (Sgr A*). According to the EHT collaboration, the observed image is consistent with the expected appearance of a Kerr black hole. However, it is well-known that some non-Kerr objects may mimic many of the properties of the Kerr black hole, and…"
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W3137038733",
-      "doi": "https://doi.org/10.3847/2041-8213/abe4de",
-      "title": "First M87 Event Horizon Telescope Results. VIII. Magnetic Field Structure near The Event Horizon",
-      "publication_year": 2021,
-      "authors": [
-        "Kazunori Akiyama",
-        "Juan Carlos Algaba",
-        "A. Alberdi",
-        "W. Alef",
-        "Richard Anantua"
-      ],
-      "authors_count": 100,
-      "journal": "The Astrophysical Journal Letters",
-      "volume": "910",
-      "issue": "1",
-      "first_page": "L13",
-      "last_page": "L13",
-      "oa_url": "https://iopscience.iop.org/article/10.3847/2041-8213/abe4de/pdf",
-      "cited_by_count": 899,
-      "primary_topic": "Astrophysical Phenomena and Observations",
-      "topics": [
-        {
-          "id": "T10744",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Astrophysical Phenomena and Observations"
-        },
-        {
-          "id": "T10818",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Nuclear and High Energy Physics",
-          "topic": "Astrophysics and Cosmic Phenomena"
-        },
-        {
-          "id": "T10463",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Pulsars and Gravitational Waves Research"
-        }
-      ],
-      "abstract": "Event Horizon Telescope (EHT) observations at 230 GHz have now imaged polarized emission around the supermassive black hole in M87 on event-horizon scales. This polarized synchrotron radiation probes the structure of magnetic fields and the plasma properties near the black hole. Here we compare the resolved polarization structure observed by the EHT, along with simultaneous unresolved observations with the Atacama…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W3137038733",
-        "most_related": [
+      },
+      {
+        "id": "W3137038733",
+        "doi": "https://doi.org/10.3847/2041-8213/abe4de",
+        "title": "First M87 Event Horizon Telescope Results. VIII. Magnetic Field Structure near The Event Horizon",
+        "publication_year": 2021,
+        "authors": [
+          "Kazunori Akiyama",
+          "Juan Carlos Algaba",
+          "A. Alberdi",
+          "W. Alef",
+          "Richard Anantua"
+        ],
+        "authors_count": 100,
+        "journal": "The Astrophysical Journal Letters",
+        "volume": "910",
+        "issue": "1",
+        "first_page": "L13",
+        "last_page": "L13",
+        "oa_url": "https://iopscience.iop.org/article/10.3847/2041-8213/abe4de/pdf",
+        "cited_by_count": 905,
+        "primary_topic": "Astrophysical Phenomena and Observations",
+        "topics": [
+          "Astrophysical Phenomena and Observations",
+          "Astrophysics and Cosmic Phenomena",
+          "Pulsars and Gravitational Waves Research"
+        ],
+        "abstract": "Event Horizon Telescope (EHT) observations at 230 GHz have now imaged polarized emission around the supermassive black hole in M87 on event-horizon scales. This polarized synchrotron radiation probes the structure of magnetic fields and the plasma properties near the black hole. Here we compare the resolved polarization structure observed by the EHT, along with simultaneous unresolved observations with the Atacama…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W4388500442",
+            "id": "W4388500442",
             "doi": "https://doi.org/10.3847/2041-8213/acff70",
             "title": "First M87 Event Horizon Telescope Results. IX. Detection of Near-horizon Circular Polarization",
             "publication_year": 2023,
@@ -672,35 +661,17 @@
             "first_page": "L20",
             "last_page": "L20",
             "oa_url": "https://iopscience.iop.org/article/10.3847/2041-8213/acff70/pdf",
-            "cited_by_count": 143,
+            "cited_by_count": 147,
             "primary_topic": "Astrophysical Phenomena and Observations",
             "topics": [
-              {
-                "id": "T10744",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Astronomy and Astrophysics",
-                "topic": "Astrophysical Phenomena and Observations"
-              },
-              {
-                "id": "T10463",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Astronomy and Astrophysics",
-                "topic": "Pulsars and Gravitational Waves Research"
-              },
-              {
-                "id": "T10818",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Nuclear and High Energy Physics",
-                "topic": "Astrophysics and Cosmic Phenomena"
-              }
+              "Astrophysical Phenomena and Observations",
+              "Pulsars and Gravitational Waves Research",
+              "Astrophysics and Cosmic Phenomena"
             ],
             "abstract": "Event Horizon Telescope (EHT) observations have revealed a bright ring of emission around the supermassive black hole at the center of the M87 galaxy. EHT images in linear polarization have further identified a coherent spiral pattern around the black hole, produced from ordered magnetic fields threading the emitting plasma. Here we present the first analysis of circular polarization using EHT…"
           },
           {
-            "id": "https://openalex.org/W3139022070",
+            "id": "W3139022070",
             "doi": "https://doi.org/10.3847/2041-8213/abe71d",
             "title": "First M87 Event Horizon Telescope Results. VII. Polarization of the Ring",
             "publication_year": 2021,
@@ -718,35 +689,17 @@
             "first_page": "L12",
             "last_page": "L12",
             "oa_url": "https://iopscience.iop.org/article/10.3847/2041-8213/abe71d/pdf",
-            "cited_by_count": 668,
+            "cited_by_count": 674,
             "primary_topic": "Astrophysical Phenomena and Observations",
             "topics": [
-              {
-                "id": "T10744",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Astronomy and Astrophysics",
-                "topic": "Astrophysical Phenomena and Observations"
-              },
-              {
-                "id": "T10463",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Astronomy and Astrophysics",
-                "topic": "Pulsars and Gravitational Waves Research"
-              },
-              {
-                "id": "T10818",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Nuclear and High Energy Physics",
-                "topic": "Astrophysics and Cosmic Phenomena"
-              }
+              "Astrophysical Phenomena and Observations",
+              "Pulsars and Gravitational Waves Research",
+              "Astrophysics and Cosmic Phenomena"
             ],
             "abstract": "In 2017 April, the Event Horizon Telescope (EHT) observed the near-horizon region around the supermassive black hole at the core of the M87 galaxy. These 1.3 mm wavelength observations revealed a compact asymmetric ring-like source morphology. This structure originates from synchrotron emission produced by relativistic plasma located in the immediate vicinity of the black hole. Here we present the corresponding…"
           },
           {
-            "id": "https://openalex.org/W3004450536",
+            "id": "W3004450536",
             "doi": "https://doi.org/10.1093/pasj/psaa008",
             "title": "Polarization imaging of M 87 jets by general relativistic radiative transfer calculation based on GRMHD simulations",
             "publication_year": 2020,
@@ -767,645 +720,29 @@
             "cited_by_count": 25,
             "primary_topic": "Astrophysical Phenomena and Observations",
             "topics": [
-              {
-                "id": "T10744",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Astronomy and Astrophysics",
-                "topic": "Astrophysical Phenomena and Observations"
-              },
-              {
-                "id": "T10463",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Astronomy and Astrophysics",
-                "topic": "Pulsars and Gravitational Waves Research"
-              },
-              {
-                "id": "T10818",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Nuclear and High Energy Physics",
-                "topic": "Astrophysics and Cosmic Phenomena"
-              }
+              "Astrophysical Phenomena and Observations",
+              "Pulsars and Gravitational Waves Research",
+              "Astrophysics and Cosmic Phenomena"
             ],
             "abstract": "The spectacular images of the M 87 black hole taken by the Event Horizon Telescope (EHT) have opened a new era of black hole research. One of the next issues is to take polarization images around the central black hole (BH). Since radio emission is produced by synchrotron process, polarization properties should vividly reflect the magnetic field structures at the…"
           }
         ]
       }
-    },
-    {
-      "id": "https://openalex.org/W4280598936",
-      "doi": "https://doi.org/10.3847/2041-8213/ac6672",
-      "title": "First Sagittarius A* Event Horizon Telescope Results. V. Testing Astrophysical Models of the Galactic Center Black Hole",
-      "publication_year": 2022,
-      "authors": [
-        "Kazunori Akiyama",
-        "A. Alberdi",
-        "W. Alef",
-        "Juan Carlos Algaba",
-        "Richard Anantua"
-      ],
-      "authors_count": 100,
-      "journal": "The Astrophysical Journal Letters",
-      "volume": "930",
-      "issue": "2",
-      "first_page": "L16",
-      "last_page": "L16",
-      "oa_url": "https://iopscience.iop.org/article/10.3847/2041-8213/ac6672/pdf",
-      "cited_by_count": 808,
-      "primary_topic": "Astrophysical Phenomena and Observations",
-      "topics": [
-        {
-          "id": "T10744",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Astrophysical Phenomena and Observations"
-        },
-        {
-          "id": "T10818",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Nuclear and High Energy Physics",
-          "topic": "Astrophysics and Cosmic Phenomena"
-        },
-        {
-          "id": "T10463",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Pulsars and Gravitational Waves Research"
-        }
-      ],
-      "abstract": "In this paper we provide a first physical interpretation for the Event Horizon Telescope's (EHT) 2017 observations of Sgr A*. Our main approach is to compare resolved EHT data at 230 GHz and unresolved non-EHT observations from radio to X-ray wavelengths to predictions from a library of models based on time-dependent general relativistic magnetohydrodynamics simulations, including aligned, tilted, and stellar-wind-fed…"
-    },
-    {
-      "id": "https://openalex.org/W4280608520",
-      "doi": "https://doi.org/10.3847/2041-8213/ac6429",
-      "title": "First Sagittarius A* Event Horizon Telescope Results. III. Imaging of the Galactic Center Supermassive Black Hole",
-      "publication_year": 2022,
-      "authors": [
-        "Kazunori Akiyama",
-        "A. Alberdi",
-        "W. Alef",
-        "Juan Carlos Algaba",
-        "Richard Anantua"
-      ],
-      "authors_count": 100,
-      "journal": "The Astrophysical Journal Letters",
-      "volume": "930",
-      "issue": "2",
-      "first_page": "L14",
-      "last_page": "L14",
-      "oa_url": "https://iopscience.iop.org/article/10.3847/2041-8213/ac6429/pdf",
-      "cited_by_count": 691,
-      "primary_topic": "Astrophysical Phenomena and Observations",
-      "topics": [
-        {
-          "id": "T10744",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Astrophysical Phenomena and Observations"
-        },
-        {
-          "id": "T10463",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Pulsars and Gravitational Waves Research"
-        },
-        {
-          "id": "T12450",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Radio Astronomy Observations and Technology"
-        }
-      ],
-      "abstract": "We present the first event-horizon-scale images and spatiotemporal analysis of Sgr A* taken with the Event Horizon Telescope in 2017 April at a wavelength of 1.3 mm. Imaging of Sgr A* has been conducted through surveys over a wide range of imaging assumptions using the classical CLEAN algorithm, regularized maximum likelihood methods, and a Bayesian posterior sampling method. Different prescriptions…"
-    },
-    {
-      "id": "https://openalex.org/W3139022070",
-      "doi": "https://doi.org/10.3847/2041-8213/abe71d",
-      "title": "First M87 Event Horizon Telescope Results. VII. Polarization of the Ring",
-      "publication_year": 2021,
-      "authors": [
-        "Kazunori Akiyama",
-        "Juan Carlos Algaba",
-        "A. Alberdi",
-        "W. Alef",
-        "Richard Anantua"
-      ],
-      "authors_count": 100,
-      "journal": "The Astrophysical Journal Letters",
-      "volume": "910",
-      "issue": "1",
-      "first_page": "L12",
-      "last_page": "L12",
-      "oa_url": "https://iopscience.iop.org/article/10.3847/2041-8213/abe71d/pdf",
-      "cited_by_count": 668,
-      "primary_topic": "Astrophysical Phenomena and Observations",
-      "topics": [
-        {
-          "id": "T10744",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Astrophysical Phenomena and Observations"
-        },
-        {
-          "id": "T10463",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Pulsars and Gravitational Waves Research"
-        },
-        {
-          "id": "T10818",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Nuclear and High Energy Physics",
-          "topic": "Astrophysics and Cosmic Phenomena"
-        }
-      ],
-      "abstract": "In 2017 April, the Event Horizon Telescope (EHT) observed the near-horizon region around the supermassive black hole at the core of the M87 galaxy. These 1.3 mm wavelength observations revealed a compact asymmetric ring-like source morphology. This structure originates from synchrotron emission produced by relativistic plasma located in the immediate vicinity of the black hole. Here we present the corresponding…"
-    },
-    {
-      "id": "https://openalex.org/W4281555333",
-      "doi": "https://doi.org/10.3847/2041-8213/ac6675",
-      "title": "First Sagittarius A* Event Horizon Telescope Results. II. EHT and Multiwavelength Observations, Data Processing, and Calibration",
-      "publication_year": 2022,
-      "authors": [
-        "Kazunori Akiyama",
-        "A. Alberdi",
-        "W. Alef",
-        "Juan Carlos Algaba",
-        "Richard Anantua"
-      ],
-      "authors_count": 100,
-      "journal": "The Astrophysical Journal Letters",
-      "volume": "930",
-      "issue": "2",
-      "first_page": "L13",
-      "last_page": "L13",
-      "oa_url": "https://iopscience.iop.org/article/10.3847/2041-8213/ac6675/pdf",
-      "cited_by_count": 587,
-      "primary_topic": "Astrophysical Phenomena and Observations",
-      "topics": [
-        {
-          "id": "T10744",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Astrophysical Phenomena and Observations"
-        },
-        {
-          "id": "T10818",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Nuclear and High Energy Physics",
-          "topic": "Astrophysics and Cosmic Phenomena"
-        },
-        {
-          "id": "T10463",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Pulsars and Gravitational Waves Research"
-        }
-      ],
-      "abstract": "We present Event Horizon Telescope (EHT) 1.3 mm measurements of the radio source located at the position of the supermassive black hole Sagittarius A* (Sgr A*), collected during the 2017 April 5–11 campaign. The observations were carried out with eight facilities at six locations across the globe. Novel calibration methods are employed to account for Sgr A*'s flux variability. The…"
-    },
-    {
-      "id": "https://openalex.org/W4280648529",
-      "doi": "https://doi.org/10.3847/2041-8213/ac6736",
-      "title": "First Sagittarius A* Event Horizon Telescope Results. IV. Variability, Morphology, and Black Hole Mass",
-      "publication_year": 2022,
-      "authors": [
-        "Kazunori Akiyama",
-        "A. Alberdi",
-        "W. Alef",
-        "Juan Carlos Algaba",
-        "Richard Anantua"
-      ],
-      "authors_count": 100,
-      "journal": "The Astrophysical Journal Letters",
-      "volume": "930",
-      "issue": "2",
-      "first_page": "L15",
-      "last_page": "L15",
-      "oa_url": "https://iopscience.iop.org/article/10.3847/2041-8213/ac6736/pdf",
-      "cited_by_count": 564,
-      "primary_topic": "Astrophysical Phenomena and Observations",
-      "topics": [
-        {
-          "id": "T10744",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Astrophysical Phenomena and Observations"
-        },
-        {
-          "id": "T10463",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Pulsars and Gravitational Waves Research"
-        },
-        {
-          "id": "T10818",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Nuclear and High Energy Physics",
-          "topic": "Astrophysics and Cosmic Phenomena"
-        }
-      ],
-      "abstract": "In this paper we quantify the temporal variability and image morphology of the horizon-scale emission from Sgr A*, as observed by the EHT in 2017 April at a wavelength of 1.3 mm. We find that the Sgr A* data exhibit variability that exceeds what can be explained by the uncertainties in the data or by the effects of interstellar scattering.…"
-    },
-    {
-      "id": "https://openalex.org/W3161957533",
-      "doi": "https://doi.org/10.1103/physrevd.103.104047",
-      "title": "Constraints on black-hole charges with the 2017 EHT observations of M87*",
-      "publication_year": 2021,
-      "authors": [
-        "Prashant Kocherlakota",
-        "Luciano Rezzolla",
-        "Heino D. Falcke",
-        "Christian M. Fromm",
-        "M. Krämer"
-      ],
-      "authors_count": 100,
-      "journal": "Physical review. D/Physical review. D.",
-      "volume": "103",
-      "issue": "10",
-      "first_page": "104047",
-      "last_page": null,
-      "oa_url": "https://link.aps.org/pdf/10.1103/PhysRevD.103.104047",
-      "cited_by_count": 468,
-      "primary_topic": "Black Holes and Theoretical Physics",
-      "topics": [
-        {
-          "id": "T10025",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Nuclear and High Energy Physics",
-          "topic": "Black Holes and Theoretical Physics"
-        },
-        {
-          "id": "T10744",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Astrophysical Phenomena and Observations"
-        },
-        {
-          "id": "T10463",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Pulsars and Gravitational Waves Research"
-        }
-      ],
-      "abstract": "Our understanding of strong gravity near supermassive compact objects has recently improved thanks to the measurements made by the Event Horizon Telescope (EHT). We use here the M87* shadow size to infer constraints on the physical charges of a large variety of nonrotating or rotating black holes. For example, we show that the quality of the measurements is already sufficient…"
-    },
-    {
-      "id": "https://openalex.org/W4366990670",
-      "doi": "https://doi.org/10.3390/galaxies11030061",
-      "title": "Key Science Goals for the Next-Generation Event Horizon Telescope",
-      "publication_year": 2023,
-      "authors": [
-        "Michael D. Johnson",
-        "Kazunori Akiyama",
-        "Lindy Blackburn",
-        "Katherine L. Bouman",
-        "Avery E. Broderick"
-      ],
-      "authors_count": 45,
-      "journal": "Galaxies",
-      "volume": "11",
-      "issue": "3",
-      "first_page": "61",
-      "last_page": null,
-      "oa_url": "https://www.mdpi.com/2075-4434/11/3/61/pdf?version=1682495245",
-      "cited_by_count": 223,
-      "primary_topic": "Astrophysical Phenomena and Observations",
-      "topics": [
-        {
-          "id": "T10744",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Astrophysical Phenomena and Observations"
-        },
-        {
-          "id": "T10463",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Pulsars and Gravitational Waves Research"
-        },
-        {
-          "id": "T10026",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Galaxies: Formation, Evolution, Phenomena"
-        }
-      ],
-      "abstract": "The Event Horizon Telescope (EHT) has led to the first images of a supermassive black hole, revealing the central compact objects in the elliptical galaxy M87 and the Milky Way. Proposed upgrades to this array through the next-generation EHT (ngEHT) program would sharply improve the angular resolution, dynamic range, and temporal coverage of the existing EHT observations. These improvements will…"
-    },
-    {
-      "id": "https://openalex.org/W4393221670",
-      "doi": "https://doi.org/10.3847/2041-8213/ad2df0",
-      "title": "First Sagittarius A* Event Horizon Telescope Results. VII. Polarization of the Ring",
-      "publication_year": 2024,
-      "authors": [
-        "Kazunori Akiyama",
-        "A. Alberdi",
-        "W. Alef",
-        "Juan Carlos Algaba",
-        "Richard Anantua"
-      ],
-      "authors_count": 100,
-      "journal": "The Astrophysical Journal Letters",
-      "volume": "964",
-      "issue": "2",
-      "first_page": "L25",
-      "last_page": "L25",
-      "oa_url": "https://iopscience.iop.org/article/10.3847/2041-8213/ad2df0/pdf",
-      "cited_by_count": 220,
-      "primary_topic": "Astrophysical Phenomena and Observations",
-      "topics": [
-        {
-          "id": "T10744",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Astrophysical Phenomena and Observations"
-        },
-        {
-          "id": "T10463",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Pulsars and Gravitational Waves Research"
-        },
-        {
-          "id": "T10818",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Nuclear and High Energy Physics",
-          "topic": "Astrophysics and Cosmic Phenomena"
-        }
-      ],
-      "abstract": "The Event Horizon Telescope observed the horizon-scale synchrotron emission region around the Galactic center supermassive black hole, Sagittarius A* (Sgr A*), in 2017. These observations revealed a bright, thick ring morphology with a diameter of 51.8 ± 2.3 μ as and modest azimuthal brightness asymmetry, consistent with the expected appearance of a black hole with mass M ≈ 4 ×…"
-    },
-    {
-      "id": "https://openalex.org/W4393221715",
-      "doi": "https://doi.org/10.3847/2041-8213/ad2df1",
-      "title": "First Sagittarius A* Event Horizon Telescope Results. VIII. Physical Interpretation of the Polarized Ring",
-      "publication_year": 2024,
-      "authors": [
-        "Kazunori Akiyama",
-        "A. Alberdi",
-        "W. Alef",
-        "Juan Carlos Algaba",
-        "Richard Anantua"
-      ],
-      "authors_count": 100,
-      "journal": "The Astrophysical Journal Letters",
-      "volume": "964",
-      "issue": "2",
-      "first_page": "L26",
-      "last_page": "L26",
-      "oa_url": "https://iopscience.iop.org/article/10.3847/2041-8213/ad2df1/pdf",
-      "cited_by_count": 207,
-      "primary_topic": "Astrophysical Phenomena and Observations",
-      "topics": [
-        {
-          "id": "T10744",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Astrophysical Phenomena and Observations"
-        },
-        {
-          "id": "T10463",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Pulsars and Gravitational Waves Research"
-        },
-        {
-          "id": "T10818",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Nuclear and High Energy Physics",
-          "topic": "Astrophysics and Cosmic Phenomena"
-        }
-      ],
-      "abstract": "In a companion paper, we present the first spatially resolved polarized image of Sagittarius A* on event horizon scales, captured using the Event Horizon Telescope, a global very long baseline interferometric array operating at a wavelength of 1.3 mm. Here we interpret this image using both simple analytic models and numerical general relativistic magnetohydrodynamic (GRMHD) simulations. The large spatially resolved…"
-    },
-    {
-      "id": "https://openalex.org/W3184367703",
-      "doi": "https://doi.org/10.1038/s41550-021-01417-w",
-      "title": "Event Horizon Telescope observations of the jet launching and collimation in Centaurus A",
-      "publication_year": 2021,
-      "authors": [
-        "Michael Janssen",
-        "Heino D. Falcke",
-        "Matthias Kadler",
-        "Eduardo Ros",
-        "Maciek Wielgus"
-      ],
-      "authors_count": 100,
-      "journal": "Nature Astronomy",
-      "volume": "5",
-      "issue": "10",
-      "first_page": "1017",
-      "last_page": "1028",
-      "oa_url": "https://www.nature.com/articles/s41550-021-01417-w.pdf",
-      "cited_by_count": 190,
-      "primary_topic": "Astrophysical Phenomena and Observations",
-      "topics": [
-        {
-          "id": "T10744",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Astrophysical Phenomena and Observations"
-        },
-        {
-          "id": "T10818",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Nuclear and High Energy Physics",
-          "topic": "Astrophysics and Cosmic Phenomena"
-        },
-        {
-          "id": "T10026",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Galaxies: Formation, Evolution, Phenomena"
-        }
-      ],
-      "abstract": "Very-long-baseline interferometry (VLBI) observations of active galactic nuclei at millimetre wavelengths have the power to reveal the launching and initial collimation region of extragalactic radio jets, down to 10–100 gravitational radii (r g ≡ G M / c 2) scales in nearby sources 1. Centaurus A is the closest radio-loud source to Earth 2. It bridges the gap in mass…"
-    },
-    {
-      "id": "https://openalex.org/W4390988414",
-      "doi": "https://doi.org/10.1051/0004-6361/202347932",
-      "title": "The persistent shadow of the supermassive black hole of M 87: I. Observations, calibration, imaging, and analysis",
-      "publication_year": 2024,
-      "authors": [
-        "Kazunori Akiyama",
-        "A. Alberdi",
-        "W. Alef",
-        "Juan Carlos Algaba",
-        "Richard Anantua"
-      ],
-      "authors_count": 100,
-      "journal": "Astronomy and Astrophysics",
-      "volume": "681",
-      "issue": null,
-      "first_page": "A79",
-      "last_page": "A79",
-      "oa_url": "https://www.aanda.org/articles/aa/pdf/2024/01/aa47932-23.pdf",
-      "cited_by_count": 164,
-      "primary_topic": "Astrophysical Phenomena and Observations",
-      "topics": [
-        {
-          "id": "T10744",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Astrophysical Phenomena and Observations"
-        },
-        {
-          "id": "T10463",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Pulsars and Gravitational Waves Research"
-        },
-        {
-          "id": "T10026",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Galaxies: Formation, Evolution, Phenomena"
-        }
-      ],
-      "abstract": "In April 2019, the Event Horizon Telescope (EHT) Collaboration reported the first-ever event-horizon-scale images of a black hole, resolving the central compact radio source in the giant elliptical galaxy M 87. These images reveal a ring with a southerly brightness distribution and a diameter of ∼42 μas, consistent with the predicted size and shape of a shadow produced by the…"
-    },
-    {
-      "id": "https://openalex.org/W3154721784",
-      "doi": "https://doi.org/10.3847/2041-8213/abef71",
-      "title": "Broadband Multi-wavelength Properties of M87 during the 2017 Event Horizon Telescope Campaign",
-      "publication_year": 2021,
-      "authors": [
-        "The EHT MWL Science Working Group",
-        "Juan Carlos Algaba",
-        "J. Anczarski",
-        "K. Asada",
-        "Mislav Baloković"
-      ],
-      "authors_count": 100,
-      "journal": "The Astrophysical Journal Letters",
-      "volume": "911",
-      "issue": "1",
-      "first_page": "L11",
-      "last_page": "L11",
-      "oa_url": "https://iopscience.iop.org/article/10.3847/2041-8213/abef71/pdf",
-      "cited_by_count": 161,
-      "primary_topic": "Astrophysical Phenomena and Observations",
-      "topics": [
-        {
-          "id": "T10744",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Astrophysical Phenomena and Observations"
-        },
-        {
-          "id": "T10818",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Nuclear and High Energy Physics",
-          "topic": "Astrophysics and Cosmic Phenomena"
-        },
-        {
-          "id": "T10026",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Astronomy and Astrophysics",
-          "topic": "Galaxies: Formation, Evolution, Phenomena"
-        }
-      ],
-      "abstract": "In 2017, the Event Horizon Telescope (EHT) Collaboration succeeded in capturing the first direct image of the center of the M87 galaxy. The asymmetric ring morphology and size are consistent with theoretical expectations for a weakly accreting supermassive black hole of mass ∼6.5 × 10 9 M ⊙. The EHTC also partnered with several international facilities in space and on…"
-    }
+    ]
+  },
+  "research_interests": [
+    "Remote sensing applications (except remote sensing in geomatics and photogrammetry)",
+    "Classical physics",
+    "Computer and information sciences",
+    "Astronomical and space sciences",
+    "Artificial intelligence (AI)"
   ],
-  "openalex_topics": [
+  "ttw": [
     {
-      "id": "T10744",
-      "domain": "Physical Sciences",
-      "field": "Physics and Astronomy",
-      "subfield": "Astronomy and Astrophysics",
-      "topic": "Astrophysical Phenomena and Observations"
-    },
-    {
-      "id": "T10463",
-      "domain": "Physical Sciences",
-      "field": "Physics and Astronomy",
-      "subfield": "Astronomy and Astrophysics",
-      "topic": "Pulsars and Gravitational Waves Research"
-    },
-    {
-      "id": "T10818",
-      "domain": "Physical Sciences",
-      "field": "Physics and Astronomy",
-      "subfield": "Nuclear and High Energy Physics",
-      "topic": "Astrophysics and Cosmic Phenomena"
-    },
-    {
-      "id": "T10347",
-      "domain": "Physical Sciences",
-      "field": "Environmental Science",
-      "subfield": "Global and Planetary Change",
-      "topic": "Atmospheric aerosols and clouds"
-    },
-    {
-      "id": "T12450",
-      "domain": "Physical Sciences",
-      "field": "Physics and Astronomy",
-      "subfield": "Astronomy and Astrophysics",
-      "topic": "Radio Astronomy Observations and Technology"
-    }
-  ],
-  "related_ttw_events": [
-    {
-      "url": "https://luma.com/xr6wk30c",
-      "slug": "xr6wk30c",
-      "title": "Commercializing quantum: Early insights for builders, users, and investors",
-      "description": "On May 26th, join us 26 floors above Toronto for cocktails, light bites and sharp conversation. This is Quantum 201 — a lively, practical look at what’s actually happening in quantum right now. Think crisp insights, bold perspectives and a crowd that moves fast and thinks even faster.\nWe’ll explore what’s real, now: early commercialization, buyer readiness and where capital is actually landing.\nThis summit pulls together builders, early adopters and investors for a session on moving quantum from the lab into the world. Expect stories from leaders inside the ecosystem, candid lessons on scaling and a peek at the near‑term opportunities that are starting to shine through.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T11648",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Demography",
-          "topic": "Diaspora, migration, transnational identity"
-        },
-        {
-          "id": "T11285",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Developmental and Educational Psychology",
-          "topic": "Hearing Impairment and Communication"
-        }
-      ]
+      "url": "https://luma.com/wiupfm5m",
+      "slug": "wiupfm5m",
+      "title": "Mapping the Pulse of the Grid: Space, Time, and Physics. ⚡🌍",
+      "description": "Mapping the Pulse of the Grid: Space, Time, and Physics. ⚡🌍\nJoin Kraftgene AI for a Toronto Tech Week deep-dive into the \"Big Three\" of Energy AI. See how we’re building the universal intelligence layer for a decentralized future using GNNs, LSTMs/Transformers, and Physics-Informed Learning.\nAs the global energy transition accelerates, our aging power grids are facing unprecedented stress. Kraftgene AI is at the forefront of this challenge, developing \"EnergyEminence\"—an AI-native platform designed as a comprehensive framework for orchestrating stability across the entire energy ecosystem.\nIn this intimate, high-level technical workshop, our founding team will pull back the curtain on:\nSpatial Intelligence (GNNs): Why Graph Neural Networks are the superior architecture for mapping complex energy networks, from Microgrids to EV charging.\nTemporal Forecasting (LSTMs/Transformers): Mastering the \"Time\" element—predicting the exact timing and propagation paths of cascade failures before they occur to enable proactive de-energization.\nPhysics-Informed Learning: Bridging the gap between \"Black Box\" AI and power engineering to ensure industrial-grade reliability.\nInteractive Demo: A live, real-time look at our models simulating and mitigating grid risks.\nWho should attend? Whether you are a utility professional, an AI researcher, or an investor interested in the \"AI for Sustainability\" movement, join us to see how we are leveraging the Toronto tech ecosystem to build a more resilient global energy infrastructure.\nEvent Details:\n\n📅 Date/Time: May 26, 2026 | 3:00 PM – 5:00 PM EDT\n\n🎟️ Tickets: $20 CAD (Includes complimentary coffee/tea and snacks)\n\n(Note: Capacity is limited to 40 guests. Registration is subject to host approval to ensure a high-quality networking environment.)\n\n\nAbout Toronto Tech Week\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
     }
   ]
 }

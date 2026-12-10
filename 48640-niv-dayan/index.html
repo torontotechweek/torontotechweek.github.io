@@ -314,19 +314,33 @@
         }
 
         .portrait-box {
-            width: 72px;
+            height: 72px;
+            width: auto;
+            min-width: 72px;
+            max-width: 112px;
             margin-top: 0.14rem;
             background: var(--paper-chrome);
             border: 1px solid var(--tui-border);
             border-radius: 3px;
             overflow: hidden;
             flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .portrait-box img {
-            width: 100%;
-            height: auto;
+            height: 100%;
+            width: auto;
             display: block;
+        }
+
+        .portrait-initials {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.06em;
+            user-select: none;
         }
 
         .identity-info {
@@ -422,15 +436,13 @@
                         </div>
                     </div>
 
-                    <!-- Pane: Research Areas -->
+                    <!-- Pane: Research Interests -->
                     <div class="tui-pane">
-                        <span class="pane-title">TOPICS</span>
+                        <span class="pane-title">RESEARCH_INTERESTS</span>
                         <div class="tag-grid">
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Advanced Database Systems and Queries</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Advanced Data Storage Technologies</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Algorithms and Data Compression</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Data Management and Algorithms</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Parallel Computing and Optimization Techniques</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Algorithms and data structures</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Database management</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Computer memory systems and storage</span></span>
                         </div>
                     </div>
 
@@ -440,9 +452,7 @@
                     <a href="https://discover.research.utoronto.ca/48640-niv-dayan" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/48640-niv-dayan">
                         Profile ↗
                     </a>
-                    <a href="mailto:" class="footer-link secondary" title="">
-                        Contact ↗
-                    </a>
+
                 </footer>
 
             </section>
@@ -466,26 +476,34 @@
                         <span class="pane-title">RELATED_TTW_EVENTS</span>
                         <div class="record-list">
                             <article class="record-item">
-                                <span class="record-title">commonsku x Rootly AI: Scaling Engineering After Product-Market Fit</span>
-                                <p class="record-body">Join commonsku and Rootly AI for a look at how we navigated the next stage of growth - what we kept, what we scrapped,…</p>
+                                <span class="record-title">Carta: Engineering the Future of Private Markets (Tech Talk and Happy Hour)</span>
+                                <p class="record-body">Join us at our brand-new Toronto office for an evening of deep-tech discussions, tactical AI applications, and a first look at how Carta is…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/07kl9jqe" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/pxxqxcfy" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">PagerDuty User Group Toronto</span>
-                                <p class="record-body">Calling out all real-time ops enthusiasts in the Toronto area! Join this PagerDuty User Group and connect with PagerDuty users, share your experiences, and…</p>
+                                <span class="record-title">LangChain Meetup: Building Deep Agents and Deploying to Production (Toronto)</span>
+                                <p class="record-body">Join us for an evening in Toronto with Haider Zaidi, Deployed Engineer @ LangChain, and Jasen Mackie, Senior Principal AI Engineer @ Questrade. Most…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/8dadw5ek" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/axp0tudp" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">Bits &amp; Bikes: Scaling Infrastructure in the Cloud and on the Streets</span>
-                                <p class="record-body">The Digital: Josh and Gabe will cover the evolution of a massive-scale metrics platform and the migration strategies used to modernize the stack. This…</p>
+                                <span class="record-title">The RAG Blueprint: Hands-On Retrieval-Augmented Generation (RAG) Lab</span>
+                                <p class="record-body">Most AI tutorials teach you how to call an API. They don’t teach you how to build systems that return reliable answers from your…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/8fdz95s0" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/3429l8ir" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Robinhood Toronto - Engineering The Future of Finance Information Session &amp; Networking Event</span>
+                                <p class="record-body">Back by popular demand, we’re thrilled to invite you to Robinhood Markets’ first event of 2026 - an Engineering Information Session &amp; Networking Event…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/hup7oglg" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                         </div>
@@ -542,23 +560,23 @@
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">Dostoevsky: Better Space-Time Trade-Offs for LSM-Tree Based Key-Value Stores via Adaptive Removal of Superfluous Merging</div>
-                                        <div class="record-meta">Dayan, N. &amp; Idreos, S. (2018). <em>ACM SIGMOD International Conference on Management of Data (SIGMOD)</em>, 505–520.</div>
-                                        <div class="record-footer">
-                                            <div class="record-links">
-                                                <a class="action-link" href="https://dl.acm.org/doi/pdf/10.1145/3183713.3196927" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.1145/3183713.3196927" target="_blank" rel="noopener noreferrer">Read ↗</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <hr class="record-sep">
-                                    <div class="record-item">
                                         <div class="record-title sub">A Performance Optimization Method for Key-Value Store Based on LSM-tree</div>
                                         <div class="record-meta">Wang, H. et al. (2019). <em>Journal of Computer Research and Development</em>, <em>56</em>(8), 1792.</div>
                                         <div class="record-footer">
                                             <div class="record-links">
                                                 
                                                 <a class="action-link" href="https://doi.org/10.7544/issn1000-1239.2019.20190110" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Optimization of LSM-Tree for Key-Value Stores</div>
+                                        <div class="record-meta">Wu, S., Xie, J., &amp; Wang, Y. (2020). <em>Journal of Computer Research and Development</em>, <em>57</em>(11), 2432.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.7544/issn1000-1239.2020.20190551" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
@@ -580,17 +598,6 @@
                                     <div class="sub-label">RELATED</div>
                                     <div class="record-list compact">
                                     <div class="record-item">
-                                        <div class="record-title sub">Monkey: Optimal Navigable Key-Value Store</div>
-                                        <div class="record-meta">Dayan, N., Athanassoulis, M., &amp; Idreos, S. (2017). <em>ACM SIGMOD International Conference on Management of Data (SIGMOD)</em>, 79–94.</div>
-                                        <div class="record-footer">
-                                            <div class="record-links">
-                                                
-                                                <a class="action-link" href="https://doi.org/10.1145/3035918.3064054" target="_blank" rel="noopener noreferrer">Read ↗</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <hr class="record-sep">
-                                    <div class="record-item">
                                         <div class="record-title sub">Optimal Bloom Filters and Adaptive Merging for LSM-Trees</div>
                                         <div class="record-meta">Dayan, N., Athanassoulis, M., &amp; Idreos, S. (2018). <em>ACM Transactions on Database Systems</em>, <em>43</em>(4), 1–48.</div>
                                         <div class="record-footer">
@@ -608,6 +615,17 @@
                                             <div class="record-links">
                                                 
                                                 <a class="action-link" href="https://doi.org/10.1145/3183713.3183723" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Structural Designs Meet Optimality: Exploring Optimized LSM-tree Structures in a Colossal Configuration Space</div>
+                                        <div class="record-meta">Liu, J. et al. (2024). <em>Proceedings of the ACM on Management of Data</em>, <em>2</em>(3), 1–26.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1145/3654978" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>

@@ -314,19 +314,33 @@
         }
 
         .portrait-box {
-            width: 72px;
+            height: 72px;
+            width: auto;
+            min-width: 72px;
+            max-width: 112px;
             margin-top: 0.14rem;
             background: var(--paper-chrome);
             border: 1px solid var(--tui-border);
             border-radius: 3px;
             overflow: hidden;
             flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .portrait-box img {
-            width: 100%;
-            height: auto;
+            height: 100%;
+            width: auto;
             display: block;
+        }
+
+        .portrait-initials {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.06em;
+            user-select: none;
         }
 
         .identity-info {
@@ -422,15 +436,13 @@
                         </div>
                     </div>
 
-                    <!-- Pane: Research Areas -->
+                    <!-- Pane: Research Interests -->
                     <div class="tui-pane">
-                        <span class="pane-title">TOPICS</span>
+                        <span class="pane-title">RESEARCH_INTERESTS</span>
                         <div class="tag-grid">
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Private Equity and Venture Capital</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Corporate Finance and Governance</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Entrepreneurship Studies and Influences</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>FinTech, Crowdfunding, Digital Finance</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Innovation and Knowledge Management</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Finance</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Entrepreneurship</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Gender studies</span></span>
                         </div>
                     </div>
 
@@ -440,9 +452,7 @@
                     <a href="https://discover.research.utoronto.ca/19219-camille-hebert" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/19219-camille-hebert">
                         Profile ↗
                     </a>
-                    <a href="mailto:" class="footer-link secondary" title="">
-                        Contact ↗
-                    </a>
+
                 </footer>
 
             </section>
@@ -466,10 +476,10 @@
                         <span class="pane-title">RELATED_TTW_EVENTS</span>
                         <div class="record-list">
                             <article class="record-item">
-                                <span class="record-title">Unscripted: How Bias Shapes Investor Decisions — and How We Change It (Panel discussion)</span>
-                                <p class="record-body">Women and Gender-Diverse founders are asked different questions — and it costs them millions in lost investment. Join the Canadian Women&#x27;s Chamber of Commerce…</p>
+                                <span class="record-title">Robinhood Toronto - Engineering The Future of Finance Information Session &amp; Networking Event</span>
+                                <p class="record-body">Back by popular demand, we’re thrilled to invite you to Robinhood Markets’ first event of 2026 - an Engineering Information Session &amp; Networking Event…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/clnick63" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/hup7oglg" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
@@ -482,18 +492,26 @@
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">Women in Venture: Panel + Mentorship Mixer | Toronto Tech Week 2026</span>
-                                <p class="record-body">Venture can feel like a world with invisible gates. So come rewire your network and your trajectory alongside powerhouse investors from top North American…</p>
+                                <span class="record-title">Finnovation Day @ Toronto Tech Week – The Ultimate Startup &amp; Investor Experience!</span>
+                                <p class="record-body">Hey Toronto, get ready for open pitch competitions, panels and networking happening alongside Tech Week! &quot;Finnovation Day: Real-Time Payments, Real-Time Fraud. Can Risk Keep…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/u1kuyz79" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/Toronto_April26" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">TTW 2026: Fundraising in 2026 — Panel &amp; Mixer</span>
-                                <p class="record-body">💵 Toronto Tech Week 2026: Fundraising in 2026 — Panel &amp; Mixer Join Startup Grind Toronto on May 28th at Startuptive for a tactical…</p>
+                                <span class="record-title">Market Mindfulness and Finliti&#x27;s Game of Gains</span>
+                                <p class="record-body">Market Mindfulness is a beginner-friendly board game about investing, designed to make the stock market fun, social, and easy to understand. At the Finliti…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/thfqbozd" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/ss16uemv" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Mantle&#x27;s AI Showcase: Fintech Agents</span>
+                                <p class="record-body">Join us at Mantle HQ for an afternoon of deep-dive technical demos, networking, and a look into the future of AI in financial technology.…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/4oig8vtj" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                         </div>
@@ -625,46 +643,46 @@
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <h2 class="record-title">Are Investors Aware of Ownership Connections?</h2>
-                                <div class="record-meta">Ginglinger, É., Hébert, C., &amp; Renneboog, L. D. R. (2018). <em>SSRN Electronic Journal</em>.</div>
+                                <h2 class="record-title">Build or Buy? Human Capital and Corporate Diversification</h2>
+                                <div class="record-meta">Beaumont, P., Hébert, C., &amp; Lyonnet, V. (2019). <em>SSRN Electronic Journal</em>.</div>
                                 <div class="record-footer">
                                     <div class="record-links">
-                                    <a class="action-link" href="https://doi.org/10.2139/ssrn.3184965" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                        <a class="action-link" href="https://doi.org/10.2139/ssrn.3184965" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    <a class="action-link" href="https://doi.org/10.2139/ssrn.3444992" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                        <a class="action-link" href="https://doi.org/10.2139/ssrn.3444992" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                     </div>
                                 </div>
                                 <div class="sub-section" aria-label="Related OpenAlex papers">
                                     <div class="sub-label">RELATED</div>
                                     <div class="record-list compact">
                                     <div class="record-item">
-                                        <div class="record-title sub">Connected Firms and Investor Myopia</div>
-                                        <div class="record-meta">Ginglinger, É., Hébert, C., &amp; Renneboog, L. D. R. (2017). <em>SSRN Electronic Journal</em>.</div>
+                                        <div class="record-title sub">Human Capital and Regional Entry of Firms</div>
+                                        <div class="record-meta">Berglund, E. (2000). <em>SSRN Electronic Journal</em>.</div>
                                         <div class="record-footer">
                                             <div class="record-links">
-                                                <a class="action-link" href="https://doi.org/10.2139/ssrn.3040576" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.2139/ssrn.3040576" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.2139/ssrn.239871" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.2139/ssrn.239871" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">Parent and Subsidiary Earnings Announcements and Parent and Subsidiary Valuation</div>
-                                        <div class="record-meta">Graham, R. C. &amp; Lefanowicz, C. E. (1997). <em>Accounting and Business Research</em>, <em>28</em>(1), 3–17.</div>
+                                        <div class="record-title sub">Slack to Hire Rookies: Firm Resources to Build or Buy Human Capital</div>
+                                        <div class="record-meta">Chauradia, A. J., Peat, D. M., &amp; Chatterjee, A. (2024). <em>SSRN Electronic Journal</em>.</div>
                                         <div class="record-footer">
                                             <div class="record-links">
-                                                
-                                                <a class="action-link" href="https://doi.org/10.1080/00014788.1997.9728896" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="http://dx.doi.org/10.2139/ssrn.4894164" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.2139/ssrn.4894164" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
-                                        <div class="record-title sub">The Effects of Investor Informativeness and Earnings Persistence on the Japanese Subsidiary Earnings Anomaly</div>
-                                        <div class="record-meta">Herrmann, D., Inoue, T., &amp; Thomas, W. B. (2002). <em>Journal of International Accounting Research</em>, <em>1</em>(1), 45–59.</div>
+                                        <div class="record-title sub">Sectoral shifts with industry-specific human capital</div>
+                                        <div class="record-meta">Weinberg, B. A. (1996). Monograph / Archive.</div>
                                         <div class="record-footer">
                                             <div class="record-links">
                                                 
-                                                <a class="action-link" href="https://doi.org/10.2308/jiar.2002.1.1.45" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                                <a class="action-link" href="https://openalex.org/W586621987" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>

@@ -314,19 +314,33 @@
         }
 
         .portrait-box {
-            width: 72px;
+            height: 72px;
+            width: auto;
+            min-width: 72px;
+            max-width: 112px;
             margin-top: 0.14rem;
             background: var(--paper-chrome);
             border: 1px solid var(--tui-border);
             border-radius: 3px;
             overflow: hidden;
             flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .portrait-box img {
-            width: 100%;
-            height: auto;
+            height: 100%;
+            width: auto;
             display: block;
+        }
+
+        .portrait-initials {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.06em;
+            user-select: none;
         }
 
         .identity-info {
@@ -422,14 +436,14 @@
                         </div>
                     </div>
 
-                    <!-- Pane: Research Areas -->
+                    <!-- Pane: Research Interests -->
                     <div class="tui-pane">
-                        <span class="pane-title">TOPICS</span>
+                        <span class="pane-title">RESEARCH_INTERESTS</span>
                         <div class="tag-grid">
                             <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Advanced Neural Network Applications</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Robotics and Sensor-Based Localization</span></span>
                             <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Autonomous Vehicle Technology and Safety</span></span>
                             <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Advanced Vision and Imaging</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Robotics and Sensor-Based Localization</span></span>
                             <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>3D Surveying and Cultural Heritage</span></span>
                         </div>
                     </div>
@@ -449,9 +463,7 @@
                     <a href="https://discover.research.utoronto.ca/9832-steven-waslander" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/9832-steven-waslander">
                         Profile ↗
                     </a>
-                    <a href="mailto:" class="footer-link secondary" title="">
-                        Contact ↗
-                    </a>
+
                 </footer>
 
             </section>
@@ -475,14 +487,6 @@
                         <span class="pane-title">RELATED_TTW_EVENTS</span>
                         <div class="record-list">
                             <article class="record-item">
-                                <span class="record-title">Toronto Robotics Community Event</span>
-                                <p class="record-body">Join us at our inaugural Robotics Networking &amp; Innovation Event in Toronto! Worldwide Robotics Hub (WWRH) invites you to an exclusive evening of insight,…</p>
-                                <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/tron5yd9" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
                                 <span class="record-title">Grand Opening: Canada&#x27;s First and Largest Neighbourhood Built with Onsite Robotics</span>
                                 <p class="record-body">Start your afternoon with a community BBQ and open house at Horizon Legacy’s Gananoque project site — home to Canada’s first and largest neighbourhood…</p>
                                 <div class="record-footer">
@@ -491,18 +495,18 @@
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">The Business Case for Safe Autonomy: Efficiency, Accountability, and Remote Oversight</span>
-                                <p class="record-body">Autonomy can deliver real efficiency , lower operating costs, better utilization, and more consistent service , but only when deployments are designed with clear…</p>
-                                <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/jxj32nm2" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
                                 <span class="record-title">Tested in Toronto: TTC Partnerships Driving Transit Innovation</span>
                                 <p class="record-body">The TTC is forging new partnerships with Toronto’s brightest innovators – start‑ups, academic institutions, and industry trailblazers. This collaboration model is a win‑win for…</p>
                                 <div class="record-footer">
                                     <a class="action-link" href="https://luma.com/v907d7rc" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Toronto Robotics Community Event</span>
+                                <p class="record-body">Join us at our inaugural Robotics Networking &amp; Innovation Event in Toronto! Worldwide Robotics Hub (WWRH) invites you to an exclusive evening of insight,…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/tron5yd9" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                         </div>

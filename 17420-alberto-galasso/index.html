@@ -314,19 +314,33 @@
         }
 
         .portrait-box {
-            width: 72px;
+            height: 72px;
+            width: auto;
+            min-width: 72px;
+            max-width: 112px;
             margin-top: 0.14rem;
             background: var(--paper-chrome);
             border: 1px solid var(--tui-border);
             border-radius: 3px;
             overflow: hidden;
             flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .portrait-box img {
-            width: 100%;
-            height: auto;
+            height: 100%;
+            width: auto;
             display: block;
+        }
+
+        .portrait-initials {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.06em;
+            user-select: none;
         }
 
         .identity-info {
@@ -422,15 +436,19 @@
                         </div>
                     </div>
 
-                    <!-- Pane: Research Areas -->
+                    <!-- Pane: Research Interests -->
                     <div class="tui-pane">
-                        <span class="pane-title">TOPICS</span>
+                        <span class="pane-title">RESEARCH_INTERESTS</span>
                         <div class="tag-grid">
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Intellectual Property and Patents</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Firm Innovation and Growth</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Law, Economics, and Judicial Systems</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Intellectual Property Law</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Innovation and Knowledge Management</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Business policy</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Competitiveness and innovation</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Economics</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Economics and business administration</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Economics of innovation and technical change</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Entrepreneurship</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Intellectual property law</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Management and trade</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Critical studies of technology</span></span>
                         </div>
                     </div>
 
@@ -440,9 +458,7 @@
                     <a href="https://discover.research.utoronto.ca/17420-alberto-galasso" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/17420-alberto-galasso">
                         Profile ↗
                     </a>
-                    <a href="mailto:" class="footer-link secondary" title="">
-                        Contact ↗
-                    </a>
+
                 </footer>
 
             </section>
@@ -466,42 +482,42 @@
                         <span class="pane-title">RELATED_TTW_EVENTS</span>
                         <div class="record-list">
                             <article class="record-item">
-                                <span class="record-title">Discovery Feels Human Again</span>
-                                <p class="record-body">As Toronto’s tech ecosystem converges this May, Trndzy is opening its doors: Real Talk. Real Trust. Real Discovery. 🚀 Tired of the endless scroll…</p>
+                                <span class="record-title">BCCC PowerTech Roundtable 2026</span>
+                                <p class="record-body">Event Overview Canada and Brazil share strong innovation ecosystems and growing opportunities for collaboration across technology, research and entrepreneurship. The BCCC PowerTech Roundtable 2026…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/0878kiu9" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/dbyusoao" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">JOIN 24-Hour Creator Challenge</span>
-                                <p class="record-body">Toronto Tech Week 2026 - kicks off with the JOIN 24 Challenge — a high-energy, 24-hour creator competition powered by JOIN (Just One Incredible…</p>
+                                <span class="record-title">New world order: Scaling globally in an era of “middle power” ties</span>
+                                <p class="record-body">Tariffs and market uncertainty have had detrimental effects on Canadian startups. Amid the upheaval, however, new opportunities are emerging. This panel will explore how…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/0a5czvfw" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/MaRSTTW-NewWorldOrder" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">🚨 ALERT: Overdraft, A Fintech North event.</span>
-                                <p class="record-body">🚨 TRANSACTION ALERT 🚨 Card ending in Merchant: WVRST Amount: One Wednesday night Date: May 27, 9PM til late Location: 609 King St W…</p>
+                                <span class="record-title">Capital Without Dilution: The Global Incentive Stack for AI &amp; Tech Growth</span>
+                                <p class="record-body">Toronto Tech Week 2026 | Hosted by NovaForge AI Venture Lab For AI and technology companies, growth is no longer funded from one market,…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/0cfc368x" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/le804uri" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">Building the Future</span>
-                                <p class="record-body">Let&#x27;s talk about the real challenges of building. Grab a marker, grab a Post-it, and help us turn challenges into solutions. The evening will…</p>
+                                <span class="record-title">Toronto takes on the world: Winning strategies for global growth</span>
+                                <p class="record-body">Global expansion is one of the biggest steps a company can make, but navigating legal requirements, regulatory hurdles and ongoing economic and geopolitical tensions…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/0ql14kth" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/mars-edc-torontoworld" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">Run the Loop</span>
-                                <p class="record-body">Run the Loop Toronto Tech Week Edition A casual, community-led run and walk for people building and investing in real-world systems. We’ll meet at…</p>
+                                <span class="record-title">From Tariff Chaos to Clarity: The New Era of AI-Driven Trade Compliance</span>
+                                <p class="record-body">Global trade rules are shifting faster than ever, and growing businesses are feeling the pressure. Tariff volatility, complex HTS classification, and rising compliance costs…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/0w34hn3q" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/tariffedge" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                         </div>
@@ -559,23 +575,23 @@
                                     </div>
                                     <hr class="record-sep">
                                     <div class="record-item">
+                                        <div class="record-title sub">Are Overconfident CEOs Better Innovators?</div>
+                                        <div class="record-meta">Hirshleifer, D. A., Low, A., &amp; Teoh, S. H. (2012). <em>The Journal of Finance</em>, <em>67</em>(4), 1457–1498.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1111/j.1540-6261.2012.01753.x" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
                                         <div class="record-title sub">CEO Overconfidence and Corporate Innovation Outcomes: Evidence From China</div>
                                         <div class="record-meta">Li, Z. &amp; Zhang, Y. (2022). <em>Frontiers in Psychology</em>, <em>13</em>, 760102.</div>
                                         <div class="record-footer">
                                             <div class="record-links">
                                                 <a class="action-link" href="https://www.frontiersin.org/articles/10.3389/fpsyg.2022.760102/pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
                                                 <a class="action-link" href="https://doi.org/10.3389/fpsyg.2022.760102" target="_blank" rel="noopener noreferrer">Read ↗</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <hr class="record-sep">
-                                    <div class="record-item">
-                                        <div class="record-title sub">CEO overconfidence and the influence on firm innovation: s study about well-established multinationals during 2008-2016</div>
-                                        <div class="record-meta">Vermaut, D. (2018). <em>Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)</em>.</div>
-                                        <div class="record-footer">
-                                            <div class="record-links">
-                                                <a class="action-link" href="https://run.unl.pt/bitstreams/0149e3d0-e158-4afe-a049-99c48142e927/download" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://openalex.org/W2835063611" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>

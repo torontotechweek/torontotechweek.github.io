@@ -64,6 +64,164 @@
       "displayName": "French"
     }
   ],
+  "linkedObjectIds": {
+    "publications": [
+      146418,
+      180627,
+      338064,
+      448446,
+      471172,
+      498393,
+      498763,
+      517883,
+      517884,
+      517885,
+      517886,
+      517887,
+      517888,
+      517889,
+      517890,
+      517891,
+      517892,
+      517893,
+      517894,
+      517895,
+      517896,
+      517897,
+      517898,
+      517899,
+      517900,
+      517901,
+      517902,
+      517903,
+      517904,
+      528462,
+      528475,
+      528477,
+      528491,
+      543238,
+      547608,
+      548292,
+      548293,
+      550956,
+      551363,
+      553541,
+      569931,
+      575931,
+      591645,
+      591647,
+      632435,
+      638304,
+      639216,
+      751118,
+      759252,
+      787780,
+      789700,
+      789920,
+      803064,
+      809496,
+      809497,
+      926464,
+      929994,
+      930245,
+      930246,
+      930247,
+      930248,
+      930249,
+      949169,
+      968914,
+      972376,
+      972377,
+      972378,
+      972379,
+      972380,
+      985271,
+      985272,
+      985273,
+      992414,
+      994825,
+      996338,
+      1005220,
+      1020694,
+      1031350,
+      1046263,
+      1057624,
+      1057695,
+      1086752,
+      1086753,
+      1086754,
+      1094306,
+      1102820,
+      1125406,
+      1127769,
+      1128360,
+      1129758,
+      1133639,
+      1135841,
+      1146696,
+      1296396,
+      1296397,
+      1333943,
+      1333944,
+      1378477,
+      1382648,
+      1581229,
+      1581230,
+      1581231,
+      1581232,
+      1582542,
+      1585622,
+      1585623,
+      1710169,
+      1710170,
+      1714201,
+      1719852,
+      1723677,
+      1839619,
+      1839620,
+      1839621,
+      1840055,
+      2121123,
+      2132443,
+      2132597,
+      2132598,
+      2132599,
+      2132600,
+      2132601,
+      2132969,
+      2137017,
+      2157093,
+      2157240,
+      2338354,
+      2342353,
+      2350917,
+      2354338,
+      2359243,
+      2359244,
+      2367904,
+      2403758,
+      2403759
+    ],
+    "grants": [
+      941618,
+      944948
+    ],
+    "professionalActivities": [
+      641842,
+      641843,
+      641844,
+      641845,
+      641846,
+      641847,
+      641848,
+      641849,
+      641850,
+      641851,
+      772582,
+      1336377,
+      2362883
+    ]
+  },
   "customFilterThree": [
     "Media enquiries"
   ],
@@ -186,13 +344,32 @@
     "projects": false,
     "groups": false
   },
-  "tags": [
-    "Adversarial Robustness in Machine Learning",
-    "Security and Verification in Computing",
-    "Privacy-Preserving Technologies in Data",
-    "Cryptography and Data Security",
-    "Stochastic Gradient Optimization Techniques"
-  ],
+  "tags": {
+    "explicit": [
+      {
+        "value": "Machine learning"
+      },
+      {
+        "value": "Artificial intelligence (AI)"
+      },
+      {
+        "value": "Hardware and software for computer security"
+      },
+      {
+        "value": "Cybersecurity and privacy technologies"
+      },
+      {
+        "value": "Information privacy"
+      }
+    ],
+    "implicit": [
+      "Machine learning",
+      "Artificial intelligence (AI)",
+      "Hardware and software for computer security",
+      "Cybersecurity and privacy technologies",
+      "Information privacy"
+    ]
+  },
   "labels": [
     {
       "schemeDisplayName": "Availability",
@@ -236,58 +413,48 @@
   ],
   "showAISummarisationButton": true,
   "hasCollaborationData": true,
-  "openalex_author_id": "A5018809423",
-  "publications": [
-    {
-      "id": "https://openalex.org/W2180612164",
-      "doi": "https://doi.org/10.1109/eurosp.2016.36",
-      "title": "The Limitations of Deep Learning in Adversarial Settings",
-      "publication_year": 2016,
-      "authors": [
-        "Nicolas Papernot",
-        "Patrick Drew McDaniel",
-        "Somesh Jha",
-        "Matt Fredrikson",
-        "Z. Berkay Celik"
-      ],
-      "authors_count": 6,
-      "journal": "IEEE European Symposium on Security and Privacy",
-      "volume": null,
-      "issue": null,
-      "first_page": "372",
-      "last_page": "387",
-      "oa_url": null,
-      "cited_by_count": 4860,
-      "primary_topic": "Adversarial Robustness in Machine Learning",
-      "topics": [
-        {
-          "id": "T11689",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Adversarial Robustness in Machine Learning"
-        },
-        {
-          "id": "T12357",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Digital Media Forensic Detection"
-        },
-        {
-          "id": "T11424",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Hardware and Architecture",
-          "topic": "Security and Verification in Computing"
-        }
-      ],
-      "abstract": "Deep learning takes advantage of large datasets and computationally efficient training algorithms to outperform other approaches at various machine learning tasks. However, imperfections in the training phase of deep neural networks make them vulnerable to adversarial samples: inputs crafted by adversaries with the intent of causing deep neural networks to misclassify. In this work, we formalize the space of adversaries…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2180612164",
-        "most_related": [
+  "slug": "12183-nicolas-papernot",
+  "profile_url": "https://discover.research.utoronto.ca/12183-nicolas-papernot",
+  "openalex": {
+    "id": "A5018809423",
+    "topics": [
+      "Adversarial Robustness in Machine Learning",
+      "Privacy-Preserving Technologies in Data",
+      "Security and Verification in Computing",
+      "Stochastic Gradient Optimization Techniques",
+      "Cryptography and Data Security"
+    ],
+    "top_publications": [
+      {
+        "id": "W2180612164",
+        "doi": "https://doi.org/10.1109/eurosp.2016.36",
+        "title": "The Limitations of Deep Learning in Adversarial Settings",
+        "publication_year": 2016,
+        "authors": [
+          "Nicolas Papernot",
+          "Patrick Drew McDaniel",
+          "Somesh Jha",
+          "Matt Fredrikson",
+          "Z. Berkay Celik"
+        ],
+        "authors_count": 6,
+        "journal": "IEEE European Symposium on Security and Privacy",
+        "volume": null,
+        "issue": null,
+        "first_page": "372",
+        "last_page": "387",
+        "oa_url": null,
+        "cited_by_count": 4889,
+        "primary_topic": "Adversarial Robustness in Machine Learning",
+        "topics": [
+          "Adversarial Robustness in Machine Learning",
+          "Digital Media Forensic Detection",
+          "Security and Verification in Computing"
+        ],
+        "abstract": "Deep learning takes advantage of large datasets and computationally efficient training algorithms to outperform other approaches at various machine learning tasks. However, imperfections in the training phase of deep neural networks make them vulnerable to adversarial samples: inputs crafted by adversaries with the intent of causing deep neural networks to misclassify. In this work, we formalize the space of adversaries…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W2755252132",
+            "id": "W2755252132",
             "doi": null,
             "title": "On The Integrity Of Deep Learning Systems In Adversarial Settings",
             "publication_year": 2016,
@@ -304,32 +471,14 @@
             "cited_by_count": 3,
             "primary_topic": "Adversarial Robustness in Machine Learning",
             "topics": [
-              {
-                "id": "T11689",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Adversarial Robustness in Machine Learning"
-              },
-              {
-                "id": "T12357",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Vision and Pattern Recognition",
-                "topic": "Digital Media Forensic Detection"
-              },
-              {
-                "id": "T11424",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Hardware and Architecture",
-                "topic": "Security and Verification in Computing"
-              }
+              "Adversarial Robustness in Machine Learning",
+              "Digital Media Forensic Detection",
+              "Security and Verification in Computing"
             ],
             "abstract": "Deep learning takes advantage of large datasets and computationally efficient training algorithms to outperform other approaches at various machine learning tasks. However, imperfections in the training phase of deep neural networks make them, like other machine learning techniques, vulnerable to adversarial samples: inputs crafted by adversaries with the intent of causing machine learning algorithms to misclassify. In this work, we…"
           },
           {
-            "id": "https://openalex.org/W2174868984",
+            "id": "W2174868984",
             "doi": "https://doi.org/10.1109/sp.2016.41",
             "title": "Distillation as a Defense to Adversarial Perturbations Against Deep Neural Networks",
             "publication_year": 2016,
@@ -347,35 +496,17 @@
             "first_page": "582",
             "last_page": "597",
             "oa_url": "https://arxiv.org/pdf/1511.04508",
-            "cited_by_count": 3937,
+            "cited_by_count": 3946,
             "primary_topic": "Adversarial Robustness in Machine Learning",
             "topics": [
-              {
-                "id": "T11689",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Adversarial Robustness in Machine Learning"
-              },
-              {
-                "id": "T11424",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Hardware and Architecture",
-                "topic": "Security and Verification in Computing"
-              },
-              {
-                "id": "T12357",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Vision and Pattern Recognition",
-                "topic": "Digital Media Forensic Detection"
-              }
+              "Adversarial Robustness in Machine Learning",
+              "Security and Verification in Computing",
+              "Digital Media Forensic Detection"
             ],
             "abstract": "Deep learning algorithms have been shown to perform extremely well on many classical machine learning problems. However, recent studies have shown that deep learning, like other machine learning techniques, is vulnerable to adversarial samples: inputs crafted to force a deep neural network (DNN) to provide adversary-selected outputs. Such attacks can seriously undermine the security of the system supported by the…"
           },
           {
-            "id": "https://openalex.org/W2963566318",
+            "id": "W2963566318",
             "doi": "https://doi.org/10.48550/arxiv.1803.00404",
             "title": "Deep Defense: Training DNNs with Improved Adversarial Robustness",
             "publication_year": 2018,
@@ -391,86 +522,75 @@
             "first_page": "419",
             "last_page": "428",
             "oa_url": "https://proceedings.neurips.cc/paper_files/paper/2018/file/8f121ce07d74717e0b1f21d122e04521-Paper.pdf",
-            "cited_by_count": 123,
+            "cited_by_count": 124,
             "primary_topic": "Adversarial Robustness in Machine Learning",
             "topics": [
-              {
-                "id": "T11689",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Adversarial Robustness in Machine Learning"
-              },
-              {
-                "id": "T12357",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Vision and Pattern Recognition",
-                "topic": "Digital Media Forensic Detection"
-              },
-              {
-                "id": "T11424",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Hardware and Architecture",
-                "topic": "Security and Verification in Computing"
-              }
+              "Adversarial Robustness in Machine Learning",
+              "Digital Media Forensic Detection",
+              "Security and Verification in Computing"
             ],
             "abstract": "Despite the efficacy on a variety of computer vision tasks, deep neural networks (DNNs) are vulnerable to adversarial attacks, limiting their applications in security-critical systems. Recent works have shown the possibility of generating imperceptibly perturbed image inputs (a.k.a., adversarial examples) to fool well-trained DNN classifiers into making arbitrary predictions. To address this problem, we propose a training recipe named \"deep…"
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W2603766943",
-      "doi": "https://doi.org/10.1145/3052973.3053009",
-      "title": "Practical Black-Box Attacks against Machine Learning",
-      "publication_year": 2017,
-      "authors": [
-        "Nicolas Papernot",
-        "Patrick Drew McDaniel",
-        "Ian Goodfellow",
-        "Somesh Jha",
-        "Z. Berkay Celik"
-      ],
-      "authors_count": 6,
-      "journal": "ACM Asia Conference on Computer and Communications Security (ASIA CCS)",
-      "volume": null,
-      "issue": null,
-      "first_page": "506",
-      "last_page": "519",
-      "oa_url": null,
-      "cited_by_count": 4503,
-      "primary_topic": "Adversarial Robustness in Machine Learning",
-      "topics": [
-        {
-          "id": "T11689",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Adversarial Robustness in Machine Learning"
-        },
-        {
-          "id": "T11424",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Hardware and Architecture",
-          "topic": "Security and Verification in Computing"
-        },
-        {
-          "id": "T10743",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Software",
-          "topic": "Software Testing and Debugging Techniques"
-        }
-      ],
-      "abstract": "Machine learning (ML) models, e.g., deep neural networks (DNNs), are vulnerable to adversarial examples: malicious inputs modified to yield erroneous model outputs, while appearing unmodified to human observers. Potential attacks include having malicious content like malware identified as legitimate or controlling vehicle behavior. Yet, all existing adversarial example attacks require knowledge of either the model internals or its training data.…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2603766943",
-        "most_related": [
+      },
+      {
+        "id": "W2603766943",
+        "doi": "https://doi.org/10.1145/3052973.3053009",
+        "title": "Practical Black-Box Attacks against Machine Learning",
+        "publication_year": 2017,
+        "authors": [
+          "Nicolas Papernot",
+          "Patrick Drew McDaniel",
+          "Ian Goodfellow",
+          "Somesh Jha",
+          "Z. Berkay Celik"
+        ],
+        "authors_count": 6,
+        "journal": "ACM Asia Conference on Computer and Communications Security (ASIA CCS)",
+        "volume": null,
+        "issue": null,
+        "first_page": "506",
+        "last_page": "519",
+        "oa_url": null,
+        "cited_by_count": 4517,
+        "primary_topic": "Adversarial Robustness in Machine Learning",
+        "topics": [
+          "Adversarial Robustness in Machine Learning",
+          "Security and Verification in Computing",
+          "Software Testing and Debugging Techniques"
+        ],
+        "abstract": "Machine learning (ML) models, e.g., deep neural networks (DNNs), are vulnerable to adversarial examples: malicious inputs modified to yield erroneous model outputs, while appearing unmodified to human observers. Potential attacks include having malicious content like malware identified as legitimate or controlling vehicle behavior. Yet, all existing adversarial example attacks require knowledge of either the model internals or its training data.…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W2969866298",
+            "id": "W2951807304",
+            "doi": "https://doi.org/10.48550/arxiv.1602.02697",
+            "title": "Practical Black-Box Attacks against Machine Learning",
+            "publication_year": 2016,
+            "authors": [
+              "Nicolas Papernot",
+              "Patrick Drew McDaniel",
+              "Ian Goodfellow",
+              "Somesh Jha",
+              "Z. Berkay Celik"
+            ],
+            "authors_count": 6,
+            "journal": "arXiv",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://arxiv.org/pdf/1602.02697",
+            "cited_by_count": 562,
+            "primary_topic": "Adversarial Robustness in Machine Learning",
+            "topics": [
+              "Adversarial Robustness in Machine Learning",
+              "Security and Verification in Computing",
+              "Software Testing and Debugging Techniques"
+            ],
+            "abstract": "Machine learning (ML) models, e.g., deep neural networks (DNNs), are vulnerable to adversarial examples: malicious inputs modified to yield erroneous model outputs, while appearing unmodified to human observers. Potential attacks include having malicious content like malware identified as legitimate or controlling vehicle behavior. Yet, all existing adversarial example attacks require knowledge of either the model internals or its training data.…"
+          },
+          {
+            "id": "W2969866298",
             "doi": "https://doi.org/10.1109/eurospw.2019.00032",
             "title": "AutoAttacker: A reinforcement learning approach for black-box adversarial attacks",
             "publication_year": 2019,
@@ -489,32 +609,14 @@
             "cited_by_count": 23,
             "primary_topic": "Adversarial Robustness in Machine Learning",
             "topics": [
-              {
-                "id": "T11689",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Adversarial Robustness in Machine Learning"
-              },
-              {
-                "id": "T11424",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Hardware and Architecture",
-                "topic": "Security and Verification in Computing"
-              },
-              {
-                "id": "T10743",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Software",
-                "topic": "Software Testing and Debugging Techniques"
-              }
+              "Adversarial Robustness in Machine Learning",
+              "Security and Verification in Computing",
+              "Software Testing and Debugging Techniques"
             ],
             "abstract": "Recent research has shown that machine learning models are susceptible to adversarial examples, allowing attackers to trick a machine learning model into making a mistake and producing an incorrect output. Adversarial examples are commonly constructed or discovered by using gradient-based methods that require white-box access to the model. In most real-world AI system deployments, having complete access to the machine…"
           },
           {
-            "id": "https://openalex.org/W3091857398",
+            "id": "W3091857398",
             "doi": "https://doi.org/10.1145/3385003.3410925",
             "title": "Stateful Detection of Black-Box Adversarial Attacks",
             "publication_year": 2020,
@@ -530,130 +632,47 @@
             "first_page": "30",
             "last_page": "39",
             "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3385003.3410925",
-            "cited_by_count": 180,
+            "cited_by_count": 182,
             "primary_topic": "Adversarial Robustness in Machine Learning",
             "topics": [
-              {
-                "id": "T11689",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Adversarial Robustness in Machine Learning"
-              },
-              {
-                "id": "T11424",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Hardware and Architecture",
-                "topic": "Security and Verification in Computing"
-              },
-              {
-                "id": "T12357",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Vision and Pattern Recognition",
-                "topic": "Digital Media Forensic Detection"
-              }
+              "Adversarial Robustness in Machine Learning",
+              "Security and Verification in Computing",
+              "Digital Media Forensic Detection"
             ],
             "abstract": "The problem of adversarial examples, evasion attacks on machine learning classifiers, has proven extremely difficult to solve. This is true even in the black-box threat model, as is the case in many practical settings. Here, the classifier is hosted as a remote service and the adversary does not have direct access to the model parameters. This paper argues that in…"
-          },
-          {
-            "id": "https://openalex.org/W4211139308",
-            "doi": "https://doi.org/10.1109/cis54983.2021.00103",
-            "title": "Black-Box Adversarial Attack by Evolution Strategy with Binary Search",
-            "publication_year": 2021,
-            "authors": [
-              "Huilin Cheng",
-              "Zhenhua Li",
-              "Xinye Cai"
-            ],
-            "authors_count": 3,
-            "journal": "International Conference on Computational Intelligence and Security (CIS)",
-            "volume": null,
-            "issue": null,
-            "first_page": "469",
-            "last_page": "473",
-            "oa_url": null,
-            "cited_by_count": 0,
-            "primary_topic": "Adversarial Robustness in Machine Learning",
-            "topics": [
-              {
-                "id": "T11689",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Adversarial Robustness in Machine Learning"
-              },
-              {
-                "id": "T11424",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Hardware and Architecture",
-                "topic": "Security and Verification in Computing"
-              },
-              {
-                "id": "T10743",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Software",
-                "topic": "Software Testing and Debugging Techniques"
-              }
-            ],
-            "abstract": "Recent work has demonstrated that deep neural networks are vulnerable to adversarial examples which will cause fateful consequences in real-world applications with security-sensitive purposes. In the black-box setting, when attacking the deployed machine learning service, attackers can only acquire the input-output correspondences of the target model. The major drawback of existing black-box attacks is the need for expensive model queries.…"
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W2943865428",
-      "doi": "https://doi.org/10.48550/arxiv.1905.02249",
-      "title": "MixMatch: A Holistic Approach to Semi-Supervised Learning",
-      "publication_year": 2019,
-      "authors": [
-        "David Berthelot",
-        "Nicholas Carlini",
-        "Ian Goodfellow",
-        "Nicolas Papernot",
-        "Avital Oliver"
-      ],
-      "authors_count": 6,
-      "journal": "neural information processing systems",
-      "volume": "32",
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://proceedings.neurips.cc/paper_files/paper/2019/file/1cd138d0499a68f4bb72bee04bbec2d7-Paper.pdf",
-      "cited_by_count": 4100,
-      "primary_topic": "Machine Learning and Algorithms",
-      "topics": [
-        {
-          "id": "T12072",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Machine Learning and Algorithms"
-        },
-        {
-          "id": "T11307",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Domain Adaptation and Few-Shot Learning"
-        },
-        {
-          "id": "T12535",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Machine Learning and Data Classification"
-        }
-      ],
-      "abstract": "Semi-supervised learning has proven to be a powerful paradigm for leveraging unlabeled data to mitigate the reliance on large labeled datasets. In this work, we unify the current dominant approaches for semi-supervised learning to produce a new algorithm, MixMatch, that works by guessing low-entropy labels for data-augmented unlabeled examples and mixing labeled and unlabeled data using MixUp. We show that…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2943865428",
-        "most_related": [
+      },
+      {
+        "id": "W2943865428",
+        "doi": "https://doi.org/10.48550/arxiv.1905.02249",
+        "title": "MixMatch: A Holistic Approach to Semi-Supervised Learning",
+        "publication_year": 2019,
+        "authors": [
+          "David Berthelot",
+          "Nicholas Carlini",
+          "Ian Goodfellow",
+          "Nicolas Papernot",
+          "Avital Oliver"
+        ],
+        "authors_count": 6,
+        "journal": "neural information processing systems",
+        "volume": "32",
+        "issue": null,
+        "first_page": null,
+        "last_page": null,
+        "oa_url": "https://proceedings.neurips.cc/paper_files/paper/2019/file/1cd138d0499a68f4bb72bee04bbec2d7-Paper.pdf",
+        "cited_by_count": 4118,
+        "primary_topic": "Machine Learning and Algorithms",
+        "topics": [
+          "Machine Learning and Algorithms",
+          "Domain Adaptation and Few-Shot Learning",
+          "Machine Learning and Data Classification"
+        ],
+        "abstract": "Semi-supervised learning has proven to be a powerful paradigm for leveraging unlabeled data to mitigate the reliance on large labeled datasets. In this work, we unify the current dominant approaches for semi-supervised learning to produce a new algorithm, MixMatch, that works by guessing low-entropy labels for data-augmented unlabeled examples and mixing labeled and unlabeled data using MixUp. We show that…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W2989700832",
+            "id": "W2989700832",
             "doi": "https://doi.org/10.48550/arxiv.1911.09785",
             "title": "ReMixMatch: Semi-Supervised Learning with Distribution Alignment and Augmentation Anchoring",
             "publication_year": 2019,
@@ -671,35 +690,17 @@
             "first_page": null,
             "last_page": null,
             "oa_url": "https://arxiv.org/pdf/1911.09785",
-            "cited_by_count": 1454,
+            "cited_by_count": 1460,
             "primary_topic": "Domain Adaptation and Few-Shot Learning",
             "topics": [
-              {
-                "id": "T11307",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Domain Adaptation and Few-Shot Learning"
-              },
-              {
-                "id": "T12072",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Machine Learning and Algorithms"
-              },
-              {
-                "id": "T12535",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Machine Learning and Data Classification"
-              }
+              "Domain Adaptation and Few-Shot Learning",
+              "Machine Learning and Algorithms",
+              "Machine Learning and Data Classification"
             ],
             "abstract": "We improve the recently-proposed \"MixMatch\" semi-supervised learning algorithm by introducing two new techniques: distribution alignment and augmentation anchoring. Distribution alignment encourages the marginal distribution of predictions on unlabeled data to be close to the marginal distribution of ground-truth labels. Augmentation anchoring feeds multiple strongly augmented versions of an input into the model and encourages each output to be close to…"
           },
           {
-            "id": "https://openalex.org/W2990329344",
+            "id": "W2990329344",
             "doi": "https://doi.org/10.48550/arxiv.1912.00594",
             "title": "Combining MixMatch and Active Learning for Better Accuracy with Fewer Labels",
             "publication_year": 2019,
@@ -718,32 +719,14 @@
             "cited_by_count": 36,
             "primary_topic": "Machine Learning and Algorithms",
             "topics": [
-              {
-                "id": "T12072",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Machine Learning and Algorithms"
-              },
-              {
-                "id": "T11307",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Domain Adaptation and Few-Shot Learning"
-              },
-              {
-                "id": "T12535",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Machine Learning and Data Classification"
-              }
+              "Machine Learning and Algorithms",
+              "Domain Adaptation and Few-Shot Learning",
+              "Machine Learning and Data Classification"
             ],
             "abstract": "We propose using active learning based techniques to further improve the state-of-the-art semi-supervised learning MixMatch algorithm. We provide a thorough empirical evaluation of several active-learning and baseline methods, which successfully demonstrate a significant improvement on the benchmark CIFAR-10, CIFAR-100, and SVHN datasets (as much as 1.5% in absolute accuracy). We also provide an empirical analysis of the cost trade-off between…"
           },
           {
-            "id": "https://openalex.org/W4200007872",
+            "id": "W4200007872",
             "doi": "https://doi.org/10.1109/icftic54370.2021.9647353",
             "title": "Aggressive Growing Mixup: A Faster and Better Semi-Supervised Learning Approach",
             "publication_year": 2021,
@@ -762,686 +745,41 @@
             "cited_by_count": 2,
             "primary_topic": "Machine Learning and Algorithms",
             "topics": [
-              {
-                "id": "T12072",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Machine Learning and Algorithms"
-              },
-              {
-                "id": "T11307",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Domain Adaptation and Few-Shot Learning"
-              },
-              {
-                "id": "T12535",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Machine Learning and Data Classification"
-              }
+              "Machine Learning and Algorithms",
+              "Domain Adaptation and Few-Shot Learning",
+              "Machine Learning and Data Classification"
             ],
             "abstract": "Semi-supervised learning has proven to be a powerful paradigm to avoid overfitting small labeled training sets. In this work, we propose a more robust algorithm to make better leverage unlabeled samples for generalization models compared to the latest semi-supervised learning approaches. Our method, named Aggressive Growing Mixup or AGMixup, works for mixing labeled and unlabeled samples using Mixup-the batch size…"
           }
         ]
       }
-    },
-    {
-      "id": "https://openalex.org/W2174868984",
-      "doi": "https://doi.org/10.1109/sp.2016.41",
-      "title": "Distillation as a Defense to Adversarial Perturbations Against Deep Neural Networks",
-      "publication_year": 2016,
-      "authors": [
-        "Nicolas Papernot",
-        "Patrick Drew McDaniel",
-        "Xi Wu",
-        "Somesh Jha",
-        "Ananthram Swami"
-      ],
-      "authors_count": 5,
-      "journal": "IEEE Symposium on Security and Privacy (S&P)",
-      "volume": "2016",
-      "issue": null,
-      "first_page": "582",
-      "last_page": "597",
-      "oa_url": "https://arxiv.org/pdf/1511.04508",
-      "cited_by_count": 3937,
-      "primary_topic": "Adversarial Robustness in Machine Learning",
-      "topics": [
-        {
-          "id": "T11689",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Adversarial Robustness in Machine Learning"
-        },
-        {
-          "id": "T11424",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Hardware and Architecture",
-          "topic": "Security and Verification in Computing"
-        },
-        {
-          "id": "T12357",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Digital Media Forensic Detection"
-        }
-      ],
-      "abstract": "Deep learning algorithms have been shown to perform extremely well on many classical machine learning problems. However, recent studies have shown that deep learning, like other machine learning techniques, is vulnerable to adversarial samples: inputs crafted to force a deep neural network (DNN) to provide adversary-selected outputs. Such attacks can seriously undermine the security of the system supported by the…"
-    },
-    {
-      "id": "https://openalex.org/W2620038827",
-      "doi": "https://doi.org/10.48550/arxiv.1705.07204",
-      "title": "Ensemble Adversarial Training: Attacks and Defenses",
-      "publication_year": 2017,
-      "authors": [
-        "Florian Tramèr",
-        "Alexey Kurakin",
-        "Nicolas Papernot",
-        "Ian Goodfellow",
-        "Dan Boneh"
-      ],
-      "authors_count": 6,
-      "journal": "arXiv",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://arxiv.org/pdf/1705.07204",
-      "cited_by_count": 3246,
-      "primary_topic": "Adversarial Robustness in Machine Learning",
-      "topics": [
-        {
-          "id": "T11689",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Adversarial Robustness in Machine Learning"
-        },
-        {
-          "id": "T11424",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Hardware and Architecture",
-          "topic": "Security and Verification in Computing"
-        },
-        {
-          "id": "T12357",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Digital Media Forensic Detection"
-        }
-      ],
-      "abstract": "Adversarial examples are perturbed inputs designed to fool machine learning models. Adversarial training injects such examples into training data to increase robustness. To scale this technique to large datasets, perturbations are crafted using fast single-step methods that maximize a linear approximation of the model's loss. We show that this form of adversarial training converges to a degenerate global minimum, wherein…"
-    },
-    {
-      "id": "https://openalex.org/W4400949264",
-      "doi": "https://doi.org/10.1038/s41586-024-07566-y",
-      "title": "AI models collapse when trained on recursively generated data",
-      "publication_year": 2024,
-      "authors": [
-        "Ilia Shumailov",
-        "Zakhar Shumaylov",
-        "Yiren Zhao",
-        "Nicolas Papernot",
-        "Ross Anderson"
-      ],
-      "authors_count": 6,
-      "journal": "Nature",
-      "volume": "631",
-      "issue": "8022",
-      "first_page": "755",
-      "last_page": "759",
-      "oa_url": "https://www.nature.com/articles/s41586-024-07566-y.pdf",
-      "cited_by_count": 2716,
-      "primary_topic": "Topic Modeling",
-      "topics": [
-        {
-          "id": "T10028",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Topic Modeling"
-        },
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T11689",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Adversarial Robustness in Machine Learning"
-        }
-      ],
-      "abstract": "Stable diffusion revolutionized image creation from descriptive text. GPT-2 (ref. 1), GPT-3(.5) (ref. 2) and GPT-4 (ref. 3) demonstrated high performance across a variety of language tasks. ChatGPT introduced such language models to the public. It is now clear that generative artificial intelligence (AI) such as large language models (LLMs) is here to stay and will substantially change the ecosystem…"
-    },
-    {
-      "id": "https://openalex.org/W2408141691",
-      "doi": "https://doi.org/10.48550/arxiv.1605.07277",
-      "title": "Transferability in Machine Learning: from Phenomena to Black-Box Attacks using Adversarial Samples",
-      "publication_year": 2016,
-      "authors": [
-        "Nicolas Papernot",
-        "Patrick Drew McDaniel",
-        "Ian Goodfellow"
-      ],
-      "authors_count": 3,
-      "journal": "arXiv",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://arxiv.org/pdf/1605.07277",
-      "cited_by_count": 2280,
-      "primary_topic": "Adversarial Robustness in Machine Learning",
-      "topics": [
-        {
-          "id": "T11689",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Adversarial Robustness in Machine Learning"
-        },
-        {
-          "id": "T11424",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Hardware and Architecture",
-          "topic": "Security and Verification in Computing"
-        },
-        {
-          "id": "T10743",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Software",
-          "topic": "Software Testing and Debugging Techniques"
-        }
-      ],
-      "abstract": "Many machine learning models are vulnerable to adversarial examples: inputs that are specially crafted to cause a machine learning model to produce an incorrect output. Adversarial examples that affect one model often affect another model, even if the two models have different architectures or were trained on different training sets, so long as both models were trained to perform the…"
-    },
-    {
-      "id": "https://openalex.org/W3154155772",
-      "doi": "https://doi.org/10.1109/sp40001.2021.00019",
-      "title": "Machine Unlearning",
-      "publication_year": 2021,
-      "authors": [
-        "Lucas Bourtoule",
-        "Varun Chandrasekaran",
-        "Christopher A. Choquette-Choo",
-        "Hengrui Jia",
-        "Adelin Travers"
-      ],
-      "authors_count": 8,
-      "journal": "IEEE Symposium on Security and Privacy (S&P)",
-      "volume": null,
-      "issue": null,
-      "first_page": "141",
-      "last_page": "159",
-      "oa_url": "https://arxiv.org/pdf/1912.03817",
-      "cited_by_count": 2228,
-      "primary_topic": "Privacy-Preserving Technologies in Data",
-      "topics": [
-        {
-          "id": "T10764",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Privacy-Preserving Technologies in Data"
-        },
-        {
-          "id": "T11045",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Privacy, Security, and Data Protection"
-        },
-        {
-          "id": "T11614",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Information Systems",
-          "topic": "Cloud Data Security Solutions"
-        }
-      ],
-      "abstract": "Once users have shared their data online, it is generally difficult for them to revoke access and ask for the data to be deleted. Machine learning (ML) exacerbates this problem because any model trained with said data may have memorized it, putting users at risk of a successful privacy attack exposing their information. Yet, having models unlearn is notoriously difficult.…"
-    },
-    {
-      "id": "https://openalex.org/W2532781556",
-      "doi": "https://doi.org/10.48550/arxiv.1610.05755",
-      "title": "Semi-supervised Knowledge Transfer for Deep Learning from Private Training Data",
-      "publication_year": 2016,
-      "authors": [
-        "Nicolas Papernot",
-        "Martín Abadi",
-        "Úlfar Erlingsson",
-        "Ian Goodfellow",
-        "Kunal Talwar"
-      ],
-      "authors_count": 5,
-      "journal": "arXiv",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://arxiv.org/pdf/1610.05755",
-      "cited_by_count": 1295,
-      "primary_topic": "Privacy-Preserving Technologies in Data",
-      "topics": [
-        {
-          "id": "T10764",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Privacy-Preserving Technologies in Data"
-        },
-        {
-          "id": "T11689",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Adversarial Robustness in Machine Learning"
-        },
-        {
-          "id": "T10237",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Networks and Communications",
-          "topic": "Cryptography and Data Security"
-        }
-      ],
-      "abstract": "Some machine learning applications involve training data that is sensitive, such as the medical histories of patients in a clinical trial. A model may inadvertently and implicitly store some of its training data; careful analysis of the model may therefore reveal sensitive information. To address this problem, we demonstrate a generally applicable approach to providing strong privacy guarantees for training…"
-    },
-    {
-      "id": "https://openalex.org/W2913848079",
-      "doi": "https://doi.org/10.48550/arxiv.1902.06705",
-      "title": "On Evaluating Adversarial Robustness",
-      "publication_year": 2019,
-      "authors": [
-        "Nicholas Carlini",
-        "Anish Athalye",
-        "Nicolas Papernot",
-        "Wieland Brendel",
-        "Jonas Rauber"
-      ],
-      "authors_count": 9,
-      "journal": "arXiv",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://arxiv.org/pdf/1902.06705",
-      "cited_by_count": 1216,
-      "primary_topic": "Adversarial Robustness in Machine Learning",
-      "topics": [
-        {
-          "id": "T11689",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Adversarial Robustness in Machine Learning"
-        },
-        {
-          "id": "T11424",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Hardware and Architecture",
-          "topic": "Security and Verification in Computing"
-        },
-        {
-          "id": "T10743",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Software",
-          "topic": "Software Testing and Debugging Techniques"
-        }
-      ],
-      "abstract": "Correctly evaluating defenses against adversarial examples has proven to be extremely difficult. Despite the significant amount of recent work attempting to design defenses that withstand adaptive attacks, few have succeeded; most papers that propose defenses are quickly shown to be incorrect. We believe a large contributing factor is the difficulty of performing security evaluations. In this paper, we discuss the…"
-    },
-    {
-      "id": "https://openalex.org/W2586751528",
-      "doi": "https://doi.org/10.48550/arxiv.1702.02284",
-      "title": "Adversarial Attacks on Neural Network Policies",
-      "publication_year": 2017,
-      "authors": [
-        "Huang, Sandy",
-        "Nicolas Papernot",
-        "Ian Goodfellow",
-        "Yan Duan",
-        "Pieter Abbeel"
-      ],
-      "authors_count": 5,
-      "journal": "arXiv",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://arxiv.org/pdf/1702.02284",
-      "cited_by_count": 1152,
-      "primary_topic": "Adversarial Robustness in Machine Learning",
-      "topics": [
-        {
-          "id": "T11689",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Adversarial Robustness in Machine Learning"
-        },
-        {
-          "id": "T11424",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Hardware and Architecture",
-          "topic": "Security and Verification in Computing"
-        },
-        {
-          "id": "T10743",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Software",
-          "topic": "Software Testing and Debugging Techniques"
-        }
-      ],
-      "abstract": "Machine learning classifiers are known to be vulnerable to inputs maliciously constructed by adversaries to force misclassification. Such adversarial examples have been extensively studied in the context of computer vision applications. In this work, we show adversarial attacks are also effective when targeting neural network policies in reinforcement learning. Specifically, we show existing adversarial example crafting techniques can be used…"
-    },
-    {
-      "id": "https://openalex.org/W2590523583",
-      "doi": "https://doi.org/10.48550/arxiv.1702.06280",
-      "title": "On the (Statistical) Detection of Adversarial Examples",
-      "publication_year": 2017,
-      "authors": [
-        "Kathrin Grosse",
-        "Praveen Manoharan",
-        "Nicolas Papernot",
-        "Michael Backes",
-        "Patrick Drew McDaniel"
-      ],
-      "authors_count": 5,
-      "journal": "arXiv",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://arxiv.org/pdf/1702.06280",
-      "cited_by_count": 905,
-      "primary_topic": "Adversarial Robustness in Machine Learning",
-      "topics": [
-        {
-          "id": "T11689",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Adversarial Robustness in Machine Learning"
-        },
-        {
-          "id": "T12357",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Digital Media Forensic Detection"
-        },
-        {
-          "id": "T11424",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Hardware and Architecture",
-          "topic": "Security and Verification in Computing"
-        }
-      ],
-      "abstract": "Machine Learning (ML) models are applied in a variety of tasks such as network intrusion detection or Malware classification. Yet, these models are vulnerable to a class of malicious inputs known as adversarial examples. These are slightly perturbed inputs that are classified incorrectly by the ML model. The mitigation of these adversarial inputs remains an open problem. As a step…"
-    },
-    {
-      "id": "https://openalex.org/W2810611310",
-      "doi": "https://doi.org/10.48550/arxiv.1610.00768",
-      "title": "Technical Report on the CleverHans v2.1.0 Adversarial Examples Library",
-      "publication_year": 2016,
-      "authors": [
-        "Nicolas Papernot",
-        "Fartash Faghri",
-        "Nicholas Carlini",
-        "Ian Goodfellow",
-        "Reuben Feinman"
-      ],
-      "authors_count": 26,
-      "journal": "arXiv",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://arxiv.org/pdf/1610.00768",
-      "cited_by_count": 904,
-      "primary_topic": "Adversarial Robustness in Machine Learning",
-      "topics": [
-        {
-          "id": "T11689",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Adversarial Robustness in Machine Learning"
-        },
-        {
-          "id": "T11424",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Hardware and Architecture",
-          "topic": "Security and Verification in Computing"
-        },
-        {
-          "id": "T10743",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Software",
-          "topic": "Software Testing and Debugging Techniques"
-        }
-      ],
-      "abstract": "CleverHans is a software library that provides standardized reference implementations of adversarial example construction techniques and adversarial training. The library may be used to develop more robust machine learning models and to provide standardized benchmarks of models' performance in the adversarial setting. Benchmarks constructed without a standardized implementation of adversarial example construction are not comparable to each other, because a…"
-    },
-    {
-      "id": "https://openalex.org/W2572504188",
-      "doi": "https://doi.org/10.1109/eurosp.2018.00035",
-      "title": "SoK: Security and Privacy in Machine Learning",
-      "publication_year": 2018,
-      "authors": [
-        "Nicolas Papernot",
-        "Patrick Drew McDaniel",
-        "Arunesh Sinha",
-        "Michael P. Wellman"
-      ],
-      "authors_count": 4,
-      "journal": "IEEE European Symposium on Security and Privacy",
-      "volume": null,
-      "issue": null,
-      "first_page": "399",
-      "last_page": "414",
-      "oa_url": "https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=5793&context=sis_research",
-      "cited_by_count": 899,
-      "primary_topic": "Adversarial Robustness in Machine Learning",
-      "topics": [
-        {
-          "id": "T11689",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Adversarial Robustness in Machine Learning"
-        },
-        {
-          "id": "T10764",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Privacy-Preserving Technologies in Data"
-        },
-        {
-          "id": "T11424",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Hardware and Architecture",
-          "topic": "Security and Verification in Computing"
-        }
-      ],
-      "abstract": "Advances in machine learning (ML) in recent years have enabled a dizzying array of applications such as data analytics, autonomous systems, and security diagnostics. ML is now pervasive-new systems and models are being deployed in every domain imaginable, leading to widespread deployment of software based inference and decision making. There is growing recognition that ML exposes new vulnerabilities in software…"
-    },
-    {
-      "id": "https://openalex.org/W2785361959",
-      "doi": "https://doi.org/10.48550/arxiv.1802.08908",
-      "title": "Scalable Private Learning with PATE",
-      "publication_year": 2018,
-      "authors": [
-        "Nicolas Papernot",
-        "Shuang Song",
-        "Ilya Mironov",
-        "Ananth Raghunathan",
-        "Kunal Talwar"
-      ],
-      "authors_count": 6,
-      "journal": "arXiv",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://arxiv.org/pdf/1802.08908",
-      "cited_by_count": 873,
-      "primary_topic": "Privacy-Preserving Technologies in Data",
-      "topics": [
-        {
-          "id": "T10764",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Privacy-Preserving Technologies in Data"
-        },
-        {
-          "id": "T10237",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Networks and Communications",
-          "topic": "Cryptography and Data Security"
-        },
-        {
-          "id": "T11614",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Information Systems",
-          "topic": "Cloud Data Security Solutions"
-        }
-      ],
-      "abstract": "The rapid adoption of machine learning has increased concerns about the privacy implications of machine learning models trained on sensitive data, such as medical records or other personal information. To address those concerns, one promising approach is Private Aggregation of Teacher Ensembles, or PATE, which transfers to a \"student\" model the knowledge of an ensemble of \"teacher\" models, with intuitive…"
-    }
+    ]
+  },
+  "research_interests": [
+    "Machine learning",
+    "Artificial intelligence (AI)",
+    "Hardware and software for computer security",
+    "Cybersecurity and privacy technologies",
+    "Information privacy"
   ],
-  "openalex_topics": [
+  "ttw": [
     {
-      "id": "T11689",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Artificial Intelligence",
-      "topic": "Adversarial Robustness in Machine Learning"
-    },
-    {
-      "id": "T11424",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Hardware and Architecture",
-      "topic": "Security and Verification in Computing"
-    },
-    {
-      "id": "T10764",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Artificial Intelligence",
-      "topic": "Privacy-Preserving Technologies in Data"
-    },
-    {
-      "id": "T10237",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Computer Networks and Communications",
-      "topic": "Cryptography and Data Security"
-    },
-    {
-      "id": "T11612",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Artificial Intelligence",
-      "topic": "Stochastic Gradient Optimization Techniques"
-    }
-  ],
-  "related_ttw_events": [
-    {
-      "url": "https://luma.com/p6cicmzq",
-      "slug": "p6cicmzq",
-      "title": "KindLogic Presents: Shadow AI vs. The Secure Stack - Grounding the 98% Reality of Unsanctioned AI",
-      "description": "While leadership teams debate AI policy, their employees have already moved ahead. Recent data shows that 98% of organizations face \"Shadow AI\" which is unauthorized usage of public LLMs and unvetted tools that boost individual productivity but create massive governance, security, and data leakage risks. In this executive working session, Kind Logic’s co-facilitators Jordan Loewen-Colón, PhD (Queen's University) and Alonso Gutierrez (Systems Engineer, ex-Twitter/Huawei) strip away the theatrical jargon to address the reality of the modern workforce. What we will cover:  \n- The Signal in the Shadow: Why your team is bypassing IT and what those \"Shadow\" tools tell you about your organization’s actual needs.  \n- The Systems Reality: A technical look at how personal accounts and unvetted APIs interact with proprietary data, and why \"blocking\" is rarely the solution.  \n- Building the Secure Stack: Practical frameworks for transitioning from \"Ghost\" usage to an institutional AI infrastructure that is both empowering and governed. \n- Beyond the Vibe Check: How to replace vague AI principles with rigorous, programmatic assessments that hold up in a real institution.   \n\nThis is a practical session for leaders who need to manage the AI that is already inside their building today. Hosted by KindLogic AI Labs: Bringing practical signal to executive decision-making.\n\nhttps://kindlogic.ai/\n\n------\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T12328",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Dermatology",
-          "topic": "Autoimmune and Inflammatory Disorders"
-        },
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/gp8iq5ro",
-      "slug": "gp8iq5ro",
-      "title": "Unlock Grants for Automation, Cybersecurity & AI Growth",
-      "description": "Join CyberCare Pro and Fair Grant Writing for an exclusive Toronto Tech Week session designed for growing companies (5+ employees) ready to scale through funding.\nThis event will show you how to access government grants and funding programs that support cybersecurity upgrades, AI implementation, workforce training, hiring, and business expansion. Learn how to position your company to secure funding while strengthening your digital infrastructure and competitive edge.\nWhether you're planning a cybersecurity compliance initiative, exploring AI integration, or looking to offset hiring and training costs, this session will provide practical strategies, real funding opportunities, and expert guidance to help you move forward with confidence.\nIdeal for founders, executives, and operations leaders who want to turn innovation plans into funded projects.\nHosts\nMarguerite Fleming - CyberCare Pro - www.cybercarepro.com\nIgor Chigrin - Fair Grant Writing - www.fairgrantwriting.ca\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T12328",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Dermatology",
-          "topic": "Autoimmune and Inflammatory Disorders"
-        }
-      ]
+      "url": "https://luma.com/4eciyuzk",
+      "slug": "4eciyuzk",
+      "title": "Anchored In Innovation - Agentic AI, Data Architecture & Governance",
+      "description": "This ‘Anchored In Innovation Executive Session’ is designed for senior technology leaders responsible for enabling AI-driven transformation while maintaining operational stability, trust, and control.\nAs organizations move beyond experimentation into AI systems that can plan, decide, and act, technology executives sit at the center of a rapidly expanding mandate—balancing innovation velocity with security, governance, and enterprise risk.\nThis executive technology briefing session provides a practical, executive‑level forum to explore how Agentic AI, modern data architecture, and AI governance must evolve together to support scalable, defensible adoption.\nThis session is deliberately non‑vendor, non‑theoretical, and grounded in real operating environments.\nThis session is deliberately non vendor, non theoretical, and grounded in real operating environments.\nAgentic AI in Practice\r\n• What distinguishes Agentic AI from GenAI, RPA, and traditional automation\r\n• Where enterprises are realistically deploying agents today\r\n• Early signals that indicate whether an initiative can scale safely\nData Architecture as an Enabler (and Governor)\r\nTechnology executives will explore:\r\n• Why agentic systems are only as reliable as their underlying data architecture\r\n• Architectural controls for:\r\no Data quality and validation\r\no Lineage, traceability, and explainability\r\no Context management and grounding\r\n• Patterns that allow innovation without sacrificing operability or auditability\nEngineering Governance into the Stack\r\nMoving governance “left” into solution design, including:\r\n• Embedding guardrails into platforms rather than relying on downstream controls\r\n• Integrating AI governance with existing SDLC, platform, and risk practices\r\n• Defining clear ownership for agent behaviour, outcomes, and failures\r\n• Designing for human in the loop and human on the loop oversight where it matters\nSecurity, Resilience & Trust\r\n• How agentic AI expands the attack surface across data pipelines and orchestration layers\r\n• Risks introduced by tool calling agents and autonomous decision flows\r\n• Practical controls to preserve trust without slowing teams down\nFormat\r\n• Closed door, peer level executive session\r\n• Facilitated discussion with shared problem solving\r\n• Designed to surface patterns, pitfalls, and pragmatic solutions\r\nThe session prioritizes technology leader realities—budget pressure, constrained talent, legacy platforms, and rising expectations from boards and regulators.\nOutcomes for Technology Executives\r\nParticipants will leave with:\r\n• A clearer mental model of where Agentic AI belongs (and doesn’t)\r\n• Reference architecture patterns for enabling autonomous systems safely\r\n• Practical governance models aligned to engineering and platform teams\r\n• Better questions to ask vendors, architects, and delivery teams\r\n• Peer validated insights from leaders facing similar challenges\nWhy Anchoram Consulting / Harry Cheema\r\nAnchoram Consulting works with organizations operating in regulated, security sensitive, and mission critical environments, specializing in:\r\n• AI governance and responsible AI implementation\r\n• Data architecture and digital strategy\r\n• Cybersecurity and enterprise risk\r\n• Complex transformation under operational constraints\nHarpreet (Harry) Cheema brings hands on experience advising technology leaders where failure is not an option, translating governance and risk into architectural and operational decisions that teams can actually implement.\nThis session is particularly well suited for:\r\n• CIOs, CTOs, and CDOs\r\n• Heads of Engineering, Architecture, and Platforms\r\n• CISOs and technology risk leaders\r\n• Digital and transformation executives preparing for AI scale\nSpace is limited and there will be a waitlist for this highly anticipated event.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
       "url": "https://luma.com/axp0tudp",
       "slug": "axp0tudp",
       "title": "LangChain Meetup: Building Deep Agents and Deploying to Production (Toronto)",
-      "description": "Join us for an evening in Toronto with Haider Zaidi, Deployed Engineer @ LangChain, and Jasen Mackie, Senior Principal AI Engineer @ Questrade.\nMost teams can build agents, but far fewer have the infrastructure or know-how to run them reliably in production. In this meetup, Haider Zaidi will walk through what it actually takes to deploy long-running agents and the runtime capabilities that make it possible. We'll cover how to:\nDeploy agents with durable execution so runs survive crashes, deploys, and long waits for human input\nUse checkpoints and memory stores\nAdd human-in-the-loop gates for consequential decisions\nWe'll also discuss how teams operationalize this in practice, from sandboxed code execution to scheduled runs and open integrations via MCP and A2A.\nThen, see deep agents in practice with Jasen! Jasen will share his journey partnering with LangChain, and using LangSmith and deep agents at Questrade.\nFeaturing:\nHaider Zaidi, Deployed Engineer @ LangChain\nJasen Mackie, Senior Principal AI Engineer @ Questrade\nAgenda ⏰\n5:15 PM: Doors Open + Refreshments + Pizza\n6:00 PM: Presentation with Haider Zaidi (LangChain) - Building Deep Agents and Deploying to Production\n6:20 PM: Presentation with Jasen Mackie (Questrade) -Deep Agents: See them in Practice!\n6:40 PM: Q&A Session\n6:55 PM: Networking + Pizza + Refreshments\n8:30 PM: Event Ends\n🎤 Please note this event is fully in-person in Toronto and will not be live-streamed online\n📍 Location: Financial District – address provided upon approval.\n🎟️ We can only admit guests with approved registrations. If you’re still on the waitlist or haven’t received a confirmation yet, please stay tuned for future events—but please sit this one out.\n\nAbout LangChain:\nLangChain provides the agent engineering platform used by millions of developers globally. LangSmith brings observability, evaluation, and deployment together in one platform so teams can iterate and improve production agents. LangSmith works with any stack, including our open source frameworks like Deep Agents and custom code.\n\nLangSmith powers top AI teams, from startups to global enterprises -- including Cloudflare, Toyota, Rippling, and Clay. Learn more: https://www.langchain.com/\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com”",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T11500",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Safety Research",
-          "topic": "Evacuation and Crowd Dynamics"
-        }
-      ]
+      "description": "Join us for an evening in Toronto with Haider Zaidi, Deployed Engineer @ LangChain, and Jasen Mackie, Senior Principal AI Engineer @ Questrade.\nMost teams can build agents, but far fewer have the infrastructure or know-how to run them reliably in production. In this meetup, Haider Zaidi will walk through what it actually takes to deploy long-running agents and the runtime capabilities that make it possible. We'll cover how to:\nDeploy agents with durable execution so runs survive crashes, deploys, and long waits for human input\nUse checkpoints and memory stores\nAdd human-in-the-loop gates for consequential decisions\nWe'll also discuss how teams operationalize this in practice, from sandboxed code execution to scheduled runs and open integrations via MCP and A2A.\nThen, see deep agents in practice with Jasen! Jasen will share his journey partnering with LangChain, and using LangSmith and deep agents at Questrade.\nFeaturing:\nHaider Zaidi, Deployed Engineer @ LangChain\nJasen Mackie, Senior Principal AI Engineer @ Questrade\nAgenda ⏰\n5:15 PM: Doors Open + Refreshments + Pizza\n6:00 PM: Presentation with Haider Zaidi (LangChain) - Building Deep Agents and Deploying to Production\n6:20 PM: Presentation with Jasen Mackie (Questrade) -Deep Agents: See them in Practice!\n6:40 PM: Q&A Session\n6:55 PM: Networking + Pizza + Refreshments\n8:30 PM: Event Ends\n🎤 Please note this event is fully in-person in Toronto and will not be live-streamed online\n📍 Location: Financial District – address provided upon approval.\n🎟️ We can only admit guests with approved registrations. If you’re still on the waitlist or haven’t received a confirmation yet, please stay tuned for future events—but please sit this one out.\n\nAbout LangChain:\nLangChain provides the agent engineering platform used by millions of developers globally. LangSmith brings observability, evaluation, and deployment together in one platform so teams can iterate and improve production agents. LangSmith works with any stack, including our open source frameworks like Deep Agents and custom code.\n\nLangSmith powers top AI teams, from startups to global enterprises -- including Cloudflare, Toyota, Rippling, and Clay. Learn more: https://www.langchain.com/\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com”"
+    },
+    {
+      "url": "https://luma.com/3429l8ir",
+      "slug": "3429l8ir",
+      "title": "The RAG Blueprint: Hands-On Retrieval-Augmented Generation (RAG) Lab",
+      "description": "Most AI tutorials teach you how to call an API.\nThey don’t teach you how to build systems that return reliable answers from your own data.\nThis workshop is different.\nWe’ll go beyond “chat with your docs” demos and build a production-grade Retrieval-Augmented Generation (RAG) system—one you can actually debug, evaluate, and improve.\nThis is a hands-on, high-intensity session for developers and architects who want to understand how these systems really work.\n\n🛠 What You’ll Learn (and Build)\nWe’ll break down RAG into the core components that actually matter:\nEnd-to-End Architecture\nFrom ingestion → chunking → retrieval → generation → evaluation\nSmart Chunking\nWhy naive chunking fails—and how to structure data for better retrieval\nAdvanced Retrieval Strategies\nMove beyond “top-k similarity” to get relevant, grounded answers\nEvaluation That Isn’t Guesswork\nHow to measure answer quality instead of relying on vibes\nObservability & Debugging\nHow to see where your pipeline breaks—and fix it\nHands-On Implementation\nBuild a working RAG pipeline step-by-step\n\n🎯 Who This Is For\nFrustrated Builders\nYour RAG app works… sometimes\nEngineers & Developers\nYou know Python/JS and LLM basics, but want real systems thinking\nSolution Architects\nYou need to evaluate trade-offs across vector DBs, embeddings, and retrieval\nCareer Pivoters\nMove from prompt engineering → building full AI pipelines\n\n📦 What You’ll Walk Away With\nA working RAG boilerplate you can reuse\nA reference architecture you can explain and defend\nA mental model for debugging poor outputs\nA framework for improving answer quality and performance\n\nBring your laptop.\nLet’s stop “chatting” with AI—and start building systems that actually work.\n\n“Toronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com”"
     }
   ]
 }

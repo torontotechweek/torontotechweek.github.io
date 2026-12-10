@@ -76,6 +76,70 @@
       "displayName": "German"
     }
   ],
+  "linkedObjectIds": {
+    "publications": [
+      171997,
+      255871,
+      255872,
+      255883,
+      255885,
+      255887,
+      255888,
+      255882,
+      255873,
+      255874,
+      255877,
+      255878,
+      255879,
+      441633,
+      468428,
+      468431,
+      468432,
+      468433,
+      468429,
+      468430,
+      550429,
+      573009,
+      937418,
+      971701,
+      1359460,
+      2127994,
+      2141145,
+      2141146,
+      2347138,
+      2395961
+    ],
+    "grants": [
+      657300,
+      662938,
+      670732,
+      671051,
+      673915,
+      674860,
+      675050,
+      677323,
+      681658,
+      684682,
+      684683,
+      684756,
+      688319,
+      688762,
+      692533,
+      693182,
+      697710,
+      702723,
+      711314,
+      711556,
+      712257,
+      722781,
+      731784
+    ],
+    "professionalActivities": [
+      640187,
+      640188,
+      640189
+    ]
+  },
   "customFilterThree": [
     "Media enquiries",
     "Industry Projects",
@@ -298,13 +362,40 @@
     "projects": false,
     "groups": false
   },
-  "tags": [
-    "Financial Markets and Investment Strategies",
-    "Blockchain Technology Applications and Security",
-    "Stochastic processes and financial applications",
-    "FinTech, Crowdfunding, Digital Finance",
-    "Experimental Behavioral Economics Studies"
-  ],
+  "tags": {
+    "explicit": [
+      {
+        "value": "Financial systems and banking"
+      },
+      {
+        "value": "Financial economics"
+      },
+      {
+        "value": "Financial management"
+      },
+      {
+        "value": "Finance"
+      },
+      {
+        "value": "Stock markets"
+      },
+      {
+        "value": "Economics"
+      },
+      {
+        "value": "Economics and business administration"
+      }
+    ],
+    "implicit": [
+      "Financial systems and banking",
+      "Financial economics",
+      "Financial management",
+      "Finance",
+      "Stock markets",
+      "Economics",
+      "Economics and business administration"
+    ]
+  },
   "labels": [
     {
       "schemeDisplayName": "Availability",
@@ -383,58 +474,48 @@
     }
   ],
   "hasCollaborationData": true,
-  "openalex_author_id": "A5001823971",
-  "publications": [
-    {
-      "id": "https://openalex.org/W4394881644",
-      "doi": "https://doi.org/10.1111/jofi.13337",
-      "title": "Nonstandard Errors",
-      "publication_year": 2024,
-      "authors": [
-        "Albert J. Menkveld",
-        "Anna Dreber",
-        "Felix Holzmeister",
-        "Jürgen Huber",
-        "Magnus Johannesson"
-      ],
-      "authors_count": 100,
-      "journal": "The Journal of Finance",
-      "volume": "79",
-      "issue": "3",
-      "first_page": "2339",
-      "last_page": "2390",
-      "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jofi.13337",
-      "cited_by_count": 158,
-      "primary_topic": "Meta-analysis and systematic reviews",
-      "topics": [
-        {
-          "id": "T10206",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Statistics, Probability and Uncertainty",
-          "topic": "Meta-analysis and systematic reviews"
-        },
-        {
-          "id": "T10102",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Library and Information Sciences",
-          "topic": "scientometrics and bibliometrics research"
-        },
-        {
-          "id": "T13607",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Library and Information Sciences",
-          "topic": "Academic Publishing and Open Access"
-        }
-      ],
-      "abstract": "In statistics, samples are drawn from a population in a data‐generating process (DGP). Standard errors measure the uncertainty in estimates of population parameters. In science, evidence is generated to test hypotheses in an evidence‐generating process (EGP). We claim that EGP variation across researchers adds uncertainty—nonstandard errors (NSEs). We study NSEs by letting 164 teams test the same hypotheses on the…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W4394881644",
-        "most_related": [
+  "slug": "8684-andreas-park",
+  "profile_url": "https://discover.research.utoronto.ca/8684-andreas-park",
+  "openalex": {
+    "id": "A5001823971",
+    "topics": [
+      "Financial Markets and Investment Strategies",
+      "Stochastic processes and financial applications",
+      "Blockchain Technology Applications and Security",
+      "Experimental Behavioral Economics Studies",
+      "FinTech, Crowdfunding, Digital Finance"
+    ],
+    "top_publications": [
+      {
+        "id": "W4394881644",
+        "doi": "https://doi.org/10.1111/jofi.13337",
+        "title": "Nonstandard Errors",
+        "publication_year": 2024,
+        "authors": [
+          "Albert J. Menkveld",
+          "Anna Dreber",
+          "Felix Holzmeister",
+          "Jürgen Huber",
+          "Magnus Johannesson"
+        ],
+        "authors_count": 100,
+        "journal": "The Journal of Finance",
+        "volume": "79",
+        "issue": "3",
+        "first_page": "2339",
+        "last_page": "2390",
+        "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jofi.13337",
+        "cited_by_count": 159,
+        "primary_topic": "Meta-analysis and systematic reviews",
+        "topics": [
+          "Meta-analysis and systematic reviews",
+          "scientometrics and bibliometrics research",
+          "Academic Publishing and Open Access"
+        ],
+        "abstract": "In statistics, samples are drawn from a population in a data‐generating process (DGP). Standard errors measure the uncertainty in estimates of population parameters. In science, evidence is generated to test hypotheses in an evidence‐generating process (EGP). We claim that EGP variation across researchers adds uncertainty—nonstandard errors (NSEs). We study NSEs by letting 164 teams test the same hypotheses on the…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W4236827512",
+            "id": "W4236827512",
             "doi": "https://doi.org/10.1201/9781315180700-9",
             "title": "Common Problems",
             "publication_year": 2017,
@@ -451,32 +532,14 @@
             "cited_by_count": 0,
             "primary_topic": "Statistical Methods and Bayesian Inference",
             "topics": [
-              {
-                "id": "T10243",
-                "domain": "Physical Sciences",
-                "field": "Mathematics",
-                "subfield": "Statistics and Probability",
-                "topic": "Statistical Methods and Bayesian Inference"
-              },
-              {
-                "id": "T11911",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Spatial and Panel Data Analysis"
-              },
-              {
-                "id": "T13141",
-                "domain": "Physical Sciences",
-                "field": "Mathematics",
-                "subfield": "Statistics and Probability",
-                "topic": "Statistical Methods and Applications"
-              }
+              "Statistical Methods and Bayesian Inference",
+              "Spatial and Panel Data Analysis",
+              "Statistical Methods and Applications"
             ],
             "abstract": "This chapter addresses some of the vexing problems and the most challenging conceptual errors that applied researchers face. It considers that the phrase \"standard error\" is meaningful solely in terms of capturing a consequence of a data generating process. The chapter interprets the standard error as reflecting the variation in a statistic due to the possibility of obtaining different data…"
           },
           {
-            "id": "https://openalex.org/W2515626589",
+            "id": "W2515626589",
             "doi": "https://doi.org/10.20982/tqmp.10.2.p107",
             "title": "Standard errors: A review and evaluation of standard error estimators using Monte Carlo simulations",
             "publication_year": 2014,
@@ -492,35 +555,17 @@
             "first_page": "107",
             "last_page": "123",
             "oa_url": "https://www.tqmp.org/RegularArticles/vol10-2/p107/p107.pdf",
-            "cited_by_count": 125,
+            "cited_by_count": 124,
             "primary_topic": "Probability and Statistical Research",
             "topics": [
-              {
-                "id": "T13500",
-                "domain": "Physical Sciences",
-                "field": "Mathematics",
-                "subfield": "Statistics and Probability",
-                "topic": "Probability and Statistical Research"
-              },
-              {
-                "id": "T13030",
-                "domain": "Physical Sciences",
-                "field": "Mathematics",
-                "subfield": "Statistics and Probability",
-                "topic": "Survey Sampling and Estimation Techniques"
-              },
-              {
-                "id": "T10968",
-                "domain": "Physical Sciences",
-                "field": "Mathematics",
-                "subfield": "Statistics and Probability",
-                "topic": "Statistical Distribution Estimation and Applications"
-              }
+              "Probability and Statistical Research",
+              "Survey Sampling and Estimation Techniques",
+              "Statistical Distribution Estimation and Applications"
             ],
             "abstract": "Characteristics of a population are often unknown. To estimate such characteristics, random sampling must be used. Sampling is the process by which a subgroup of a population is examined in order to infer the values of the population's true characteristics. Estimates based on samples are approximations of the population's true value; therefore, it is often useful to know the reliability…"
           },
           {
-            "id": "https://openalex.org/W4407872118",
+            "id": "W4407872118",
             "doi": "https://doi.org/10.2139/ssrn.5124127",
             "title": "Non-standard errors: some theory",
             "publication_year": 2025,
@@ -537,79 +582,40 @@
             "cited_by_count": 2,
             "primary_topic": "Decision-Making and Behavioral Economics",
             "topics": [
-              {
-                "id": "T10315",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "General Decision Sciences",
-                "topic": "Decision-Making and Behavioral Economics"
-              },
-              {
-                "id": "T13500",
-                "domain": "Physical Sciences",
-                "field": "Mathematics",
-                "subfield": "Statistics and Probability",
-                "topic": "Probability and Statistical Research"
-              },
-              {
-                "id": "T13141",
-                "domain": "Physical Sciences",
-                "field": "Mathematics",
-                "subfield": "Statistics and Probability",
-                "topic": "Statistical Methods and Applications"
-              }
+              "Decision-Making and Behavioral Economics",
+              "Probability and Statistical Research",
+              "Statistical Methods and Applications"
             ],
             "abstract": null
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W4386602928",
-      "doi": "https://doi.org/10.1287/mnsc.2021.02802",
-      "title": "The Conceptual Flaws of Decentralized Automated Market Making",
-      "publication_year": 2023,
-      "authors": [
-        "Andreas Park"
-      ],
-      "authors_count": 1,
-      "journal": "Management Science",
-      "volume": "69",
-      "issue": "11",
-      "first_page": "6731",
-      "last_page": "6751",
-      "oa_url": "https://doi.org/10.2139/ssrn.3805750",
-      "cited_by_count": 152,
-      "primary_topic": "Blockchain Technology Applications and Security",
-      "topics": [
-        {
-          "id": "T10270",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Information Systems",
-          "topic": "Blockchain Technology Applications and Security"
-        },
-        {
-          "id": "T10047",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Financial Markets and Investment Strategies"
-        },
-        {
-          "id": "T11995",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management Information Systems",
-          "topic": "FinTech, Crowdfunding, Digital Finance"
-        }
-      ],
-      "abstract": "Decentralized exchanges (DEXs) are an essential component of the nascent decentralized finance (DeFi) ecosystem. The most common DEXs are so-called automated market makers (AMMs): smart contracts that pool liquidity and process trades as atomic swaps of tokens. AMMs price transactions with a deterministic liquidity invariance rule that only uses the AMM’s token deposits as inputs and that has no precedent…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W4386602928",
-        "most_related": [
+      },
+      {
+        "id": "W4386602928",
+        "doi": "https://doi.org/10.1287/mnsc.2021.02802",
+        "title": "The Conceptual Flaws of Decentralized Automated Market Making",
+        "publication_year": 2023,
+        "authors": [
+          "Andreas Park"
+        ],
+        "authors_count": 1,
+        "journal": "Management Science",
+        "volume": "69",
+        "issue": "11",
+        "first_page": "6731",
+        "last_page": "6751",
+        "oa_url": "https://doi.org/10.2139/ssrn.3805750",
+        "cited_by_count": 152,
+        "primary_topic": "Blockchain Technology Applications and Security",
+        "topics": [
+          "Blockchain Technology Applications and Security",
+          "Financial Markets and Investment Strategies",
+          "FinTech, Crowdfunding, Digital Finance"
+        ],
+        "abstract": "Decentralized exchanges (DEXs) are an essential component of the nascent decentralized finance (DeFi) ecosystem. The most common DEXs are so-called automated market makers (AMMs): smart contracts that pool liquidity and process trades as atomic swaps of tokens. AMMs price transactions with a deterministic liquidity invariance rule that only uses the AMM’s token deposits as inputs and that has no precedent…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W3137707325",
+            "id": "W3137707325",
             "doi": "https://doi.org/10.1145/3570639",
             "title": "SoK: Decentralized Exchanges (DEX) with Automated Market Maker (AMM) Protocols",
             "publication_year": 2023,
@@ -626,35 +632,17 @@
             "first_page": "1",
             "last_page": "50",
             "oa_url": "https://arxiv.org/pdf/2103.12732",
-            "cited_by_count": 409,
+            "cited_by_count": 416,
             "primary_topic": "Blockchain Technology Applications and Security",
             "topics": [
-              {
-                "id": "T10270",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Information Systems",
-                "topic": "Blockchain Technology Applications and Security"
-              },
-              {
-                "id": "T10047",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Finance",
-                "topic": "Financial Markets and Investment Strategies"
-              },
-              {
-                "id": "T11995",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Management Information Systems",
-                "topic": "FinTech, Crowdfunding, Digital Finance"
-              }
+              "Blockchain Technology Applications and Security",
+              "Financial Markets and Investment Strategies",
+              "FinTech, Crowdfunding, Digital Finance"
             ],
             "abstract": "As an integral part of the decentralized finance (DeFi) ecosystem, decentralized exchanges (DEXs) with automated market maker (AMM) protocols have gained massive traction with the recently revived interest in blockchain and distributed ledger technology (DLT) in general. Instead of matching the buy and sell sides, automated market makers (AMMs) employ a peer-to-pool method and determine asset price algorithmically through a…"
           },
           {
-            "id": "https://openalex.org/W4392175394",
+            "id": "W4392175394",
             "doi": "https://doi.org/10.1109/globecom54140.2023.10437668",
             "title": "DCAMM: Dynamic Curve-Based Automated Market Maker",
             "publication_year": 2023,
@@ -675,32 +663,14 @@
             "cited_by_count": 3,
             "primary_topic": "Blockchain Technology Applications and Security",
             "topics": [
-              {
-                "id": "T10270",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Information Systems",
-                "topic": "Blockchain Technology Applications and Security"
-              },
-              {
-                "id": "T10047",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Finance",
-                "topic": "Financial Markets and Investment Strategies"
-              },
-              {
-                "id": "T11995",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Management Information Systems",
-                "topic": "FinTech, Crowdfunding, Digital Finance"
-              }
+              "Blockchain Technology Applications and Security",
+              "Financial Markets and Investment Strategies",
+              "FinTech, Crowdfunding, Digital Finance"
             ],
             "abstract": "Decentralized Exchanges (DEX) allow cryptocurrencies to trade autonomously with each other without involving any centralized financial intermediaries. Among these DEX models, Automated Market Maker (AMM) is most commonly used by major platforms like Uniswap and Curve. However, a typical AMM suffers three main challenges. First, arbitrage trading may cause AMM-based liquidity providers to lose liquidity in assets. Second, adversaries extract…"
           },
           {
-            "id": "https://openalex.org/W4226209105",
+            "id": "W4226209105",
             "doi": "https://doi.org/10.1186/s40854-021-00314-5",
             "title": "Automated market makers and decentralized exchanges: a DeFi primer",
             "publication_year": 2022,
@@ -714,83 +684,44 @@
             "first_page": "20",
             "last_page": null,
             "oa_url": "https://jfin-swufe.springeropen.com/track/pdf/10.1186/s40854-021-00314-5",
-            "cited_by_count": 223,
+            "cited_by_count": 224,
             "primary_topic": "Blockchain Technology Applications and Security",
             "topics": [
-              {
-                "id": "T10270",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Information Systems",
-                "topic": "Blockchain Technology Applications and Security"
-              },
-              {
-                "id": "T11995",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Management Information Systems",
-                "topic": "FinTech, Crowdfunding, Digital Finance"
-              },
-              {
-                "id": "T10047",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Finance",
-                "topic": "Financial Markets and Investment Strategies"
-              }
+              "Blockchain Technology Applications and Security",
+              "FinTech, Crowdfunding, Digital Finance",
+              "Financial Markets and Investment Strategies"
             ],
             "abstract": "Recent advancements in decentralized finance (DeFi) have resulted in a rapid increase in the use of Automated Market Makers (AMMs) for creating decentralized exchanges (DEXs). In this paper, we organize these developments by treating an AMM as a neoclassical black-box characterized by the conversion of inputs (tokens) to outputs (prices). The conversion is governed by the technology of the AMM…"
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W2527797060",
-      "doi": "https://doi.org/10.2139/ssrn.2785626",
-      "title": "Market Design with Blockchain Technology",
-      "publication_year": 2016,
-      "authors": [
-        "Katya Malinova",
-        "Andreas Park"
-      ],
-      "authors_count": 2,
-      "journal": "SSRN Electronic Journal",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://doi.org/10.2139/ssrn.2785626",
-      "cited_by_count": 147,
-      "primary_topic": "Blockchain Technology Applications and Security",
-      "topics": [
-        {
-          "id": "T10270",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Information Systems",
-          "topic": "Blockchain Technology Applications and Security"
-        },
-        {
-          "id": "T10047",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Financial Markets and Investment Strategies"
-        },
-        {
-          "id": "T11995",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management Information Systems",
-          "topic": "FinTech, Crowdfunding, Digital Finance"
-        }
-      ],
-      "abstract": null,
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2527797060",
-        "most_related": [
+      },
+      {
+        "id": "W2527797060",
+        "doi": "https://doi.org/10.2139/ssrn.2785626",
+        "title": "Market Design with Blockchain Technology",
+        "publication_year": 2016,
+        "authors": [
+          "Katya Malinova",
+          "Andreas Park"
+        ],
+        "authors_count": 2,
+        "journal": "SSRN Electronic Journal",
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null,
+        "oa_url": "https://doi.org/10.2139/ssrn.2785626",
+        "cited_by_count": 148,
+        "primary_topic": "Blockchain Technology Applications and Security",
+        "topics": [
+          "Blockchain Technology Applications and Security",
+          "Financial Markets and Investment Strategies",
+          "FinTech, Crowdfunding, Digital Finance"
+        ],
+        "abstract": null,
+        "related_publications": [
           {
-            "id": "https://openalex.org/W7163550242",
+            "id": "W7163550242",
             "doi": "https://doi.org/10.36871/u.i.k.2026.05.03.014",
             "title": "FINTECH EVOLUTION: THE IMPACT OF BLOCKCHAIN TECHNOLOGY ON THE TRANSPARENCY OF INVESTMENT TRANSACTIONS",
             "publication_year": 2026,
@@ -809,32 +740,14 @@
             "cited_by_count": 0,
             "primary_topic": "Blockchain Technology Applications and Security",
             "topics": [
-              {
-                "id": "T10270",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Information Systems",
-                "topic": "Blockchain Technology Applications and Security"
-              },
-              {
-                "id": "T11995",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Management Information Systems",
-                "topic": "FinTech, Crowdfunding, Digital Finance"
-              },
-              {
-                "id": "T13346",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "General Economics, Econometrics and Finance",
-                "topic": "Digital Transformation in Financial Services"
-              }
+              "Blockchain Technology Applications and Security",
+              "FinTech, Crowdfunding, Digital Finance",
+              "Digital Transformation in Financial Services"
             ],
             "abstract": "The article explores the transformation of financial technologies under the influence of blockchain, focusing on changing the transparency of investment transactions. Based on the analysis of theoretical approaches to trust and empirical studies of the practices of using distributed ledgers in asset management, crowdfunding and syndicated lending, three key mechanisms for increasing transparency have been identified: cryptographic verification, smart contract…"
           },
           {
-            "id": "https://openalex.org/W2889288141",
+            "id": "W2889288141",
             "doi": "https://doi.org/10.3905/pa.6.2.294",
             "title": "Practical Applications of Footprints on a Blockchain: Trading and Information Leakage in Distributed Ledgers",
             "publication_year": 2018,
@@ -854,32 +767,14 @@
             "cited_by_count": 1,
             "primary_topic": "Blockchain Technology Applications and Security",
             "topics": [
-              {
-                "id": "T10270",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Information Systems",
-                "topic": "Blockchain Technology Applications and Security"
-              },
-              {
-                "id": "T10047",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Finance",
-                "topic": "Financial Markets and Investment Strategies"
-              },
-              {
-                "id": "T13913",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Information Systems",
-                "topic": "Blockchain Technology in Education and Learning"
-              }
+              "Blockchain Technology Applications and Security",
+              "Financial Markets and Investment Strategies",
+              "Blockchain Technology in Education and Learning"
             ],
             "abstract": "Practical Applications Summary In Footprints on a Blockchain: Trading and Information Leakage in Distributed Ledgers, from the Summer 2017 issue of The Journal of Trading, authors Rune Tevasvold Aune, Adam Krellenstein (both of Symbiont) Maureen O’Hara (Cornell University School of Management) and Ouziel Slama (formerly of Symbiont and now with Legolas), describe a creative solution to a potential limitation to…"
           },
           {
-            "id": "https://openalex.org/W2137018945",
+            "id": "W2137018945",
             "doi": "https://doi.org/10.2139/ssrn.2022612",
             "title": "Can Investors Benefit from Market Transparency? - An Asset Allocation Perspective",
             "publication_year": 2012,
@@ -898,703 +793,55 @@
             "cited_by_count": 0,
             "primary_topic": "Financial Markets and Investment Strategies",
             "topics": [
-              {
-                "id": "T10047",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Finance",
-                "topic": "Financial Markets and Investment Strategies"
-              },
-              {
-                "id": "T10282",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Finance",
-                "topic": "Financial Risk and Volatility Modeling"
-              },
-              {
-                "id": "T10067",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Finance",
-                "topic": "Stochastic processes and financial applications"
-              }
+              "Financial Markets and Investment Strategies",
+              "Financial Risk and Volatility Modeling",
+              "Stochastic processes and financial applications"
             ],
             "abstract": null
           }
         ]
       }
-    },
-    {
-      "id": "https://openalex.org/W2330858953",
-      "doi": "https://doi.org/10.1111/jofi.12230",
-      "title": "Subsidizing Liquidity: The Impact of Make/Take Fees on Market Quality",
-      "publication_year": 2015,
-      "authors": [
-        "Katya Malinova",
-        "Andreas Park"
-      ],
-      "authors_count": 2,
-      "journal": "The Journal of Finance",
-      "volume": "70",
-      "issue": "2",
-      "first_page": "509",
-      "last_page": "536",
-      "oa_url": "https://doi.org/10.2139/ssrn.1823600",
-      "cited_by_count": 136,
-      "primary_topic": "Financial Markets and Investment Strategies",
-      "topics": [
-        {
-          "id": "T10047",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Financial Markets and Investment Strategies"
-        },
-        {
-          "id": "T10019",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Corporate Finance and Governance"
-        },
-        {
-          "id": "T10067",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Stochastic processes and financial applications"
-        }
-      ],
-      "abstract": "Facing increased competition over the last decade, many stock exchanges changed their trading fees to maker‐taker pricing, an incentive scheme that rewards liquidity suppliers and charges liquidity demanders. Using a change in trading fees on the Toronto Stock Exchange, we study whether and why the breakdown of trading fees between liquidity demanders and suppliers matters. Posted quotes adjust after the…"
-    },
-    {
-      "id": "https://openalex.org/W4386865006",
-      "doi": "https://doi.org/10.1287/mnsc.2023.4882",
-      "title": "Tokenomics: When Tokens Beat Equity",
-      "publication_year": 2023,
-      "authors": [
-        "Katya Malinova",
-        "Andreas Park"
-      ],
-      "authors_count": 2,
-      "journal": "Management Science",
-      "volume": "69",
-      "issue": "11",
-      "first_page": "6568",
-      "last_page": "6583",
-      "oa_url": "https://doi.org/10.2139/ssrn.3286825",
-      "cited_by_count": 123,
-      "primary_topic": "FinTech, Crowdfunding, Digital Finance",
-      "topics": [
-        {
-          "id": "T11995",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management Information Systems",
-          "topic": "FinTech, Crowdfunding, Digital Finance"
-        },
-        {
-          "id": "T11903",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Private Equity and Venture Capital"
-        },
-        {
-          "id": "T10270",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Information Systems",
-          "topic": "Blockchain Technology Applications and Security"
-        }
-      ],
-      "abstract": "In a token offering, investors fund a venture in exchange for tokens that grant rights to future economic output. To many financial industry insiders, tokens have no intrinsic merit and exist only as a way to evade regulations. We demonstrate that generic revenue-based token contracts are indeed economically inferior to equity and lead to over- or underproduction. However, an optimally…"
-    },
-    {
-      "id": "https://openalex.org/W2782704674",
-      "doi": "https://doi.org/10.2139/ssrn.2183806",
-      "title": "Do Retail Investors Suffer from High Frequency Traders?",
-      "publication_year": 2012,
-      "authors": [
-        "Katya Malinova",
-        "Andreas Park",
-        "Ryan Riordan"
-      ],
-      "authors_count": 3,
-      "journal": "SSRN Electronic Journal",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://doi.org/10.2139/ssrn.2183806",
-      "cited_by_count": 94,
-      "primary_topic": "Financial Markets and Investment Strategies",
-      "topics": [
-        {
-          "id": "T10047",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Financial Markets and Investment Strategies"
-        },
-        {
-          "id": "T11995",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management Information Systems",
-          "topic": "FinTech, Crowdfunding, Digital Finance"
-        },
-        {
-          "id": "T10067",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Stochastic processes and financial applications"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W3125334144",
-      "doi": "https://doi.org/10.1016/j.jfineco.2018.07.002",
-      "title": "Regulating dark trading: Order flow segmentation and market quality",
-      "publication_year": 2018,
-      "authors": [
-        "Carole Comerton‐Forde",
-        "Katya Malinova",
-        "Andreas Park"
-      ],
-      "authors_count": 3,
-      "journal": "Journal of Financial Economics",
-      "volume": "130",
-      "issue": "2",
-      "first_page": "347",
-      "last_page": "366",
-      "oa_url": "https://doi.org/10.2139/ssrn.2755392",
-      "cited_by_count": 73,
-      "primary_topic": "Financial Markets and Investment Strategies",
-      "topics": [
-        {
-          "id": "T10047",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Financial Markets and Investment Strategies"
-        },
-        {
-          "id": "T10019",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Corporate Finance and Governance"
-        },
-        {
-          "id": "T14317",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Finance, Markets, and Regulation"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W4385642171",
-      "doi": "https://doi.org/10.2139/ssrn.4531670",
-      "title": "Learning from DeFi: Would Automated Market Makers Improve Equity Trading?",
-      "publication_year": 2023,
-      "authors": [
-        "Katya Malinova",
-        "Andreas Park"
-      ],
-      "authors_count": 2,
-      "journal": "SSRN Electronic Journal",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://doi.org/10.2139/ssrn.4531670",
-      "cited_by_count": 51,
-      "primary_topic": "Financial Markets and Investment Strategies",
-      "topics": [
-        {
-          "id": "T10047",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Financial Markets and Investment Strategies"
-        },
-        {
-          "id": "T10270",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Information Systems",
-          "topic": "Blockchain Technology Applications and Security"
-        },
-        {
-          "id": "T11995",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management Information Systems",
-          "topic": "FinTech, Crowdfunding, Digital Finance"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W2157860129",
-      "doi": "https://doi.org/10.1016/j.euroecorev.2012.04.006",
-      "title": "Herding, contrarianism and delay in financial market trading",
-      "publication_year": 2012,
-      "authors": [
-        "Andreas Park",
-        "Daniel Sgroi"
-      ],
-      "authors_count": 2,
-      "journal": "European Economic Review",
-      "volume": "56",
-      "issue": "6",
-      "first_page": "1020",
-      "last_page": "1037",
-      "oa_url": "https://doi.org/10.17863/cam.5257",
-      "cited_by_count": 34,
-      "primary_topic": "Financial Markets and Investment Strategies",
-      "topics": [
-        {
-          "id": "T10047",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Financial Markets and Investment Strategies"
-        },
-        {
-          "id": "T10646",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Experimental Behavioral Economics Studies"
-        },
-        {
-          "id": "T11270",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Complex Systems and Time Series Analysis"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W1597675405",
-      "doi": null,
-      "title": "Caller Number Five and Related Timing Games",
-      "publication_year": 2008,
-      "authors": [
-        "Andreas Park",
-        "Lones Smith"
-      ],
-      "authors_count": 2,
-      "journal": "RePEc: Research Papers in Economics",
-      "volume": "3",
-      "issue": "2",
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://utoronto.scholaris.ca/bitstreams/7e2a0a3c-c76f-4145-83bf-860a2c699c7d/download",
-      "cited_by_count": 30,
-      "primary_topic": "Game Theory and Applications",
-      "topics": [
-        {
-          "id": "T11031",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Game Theory and Applications"
-        },
-        {
-          "id": "T11182",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Auction Theory and Applications"
-        },
-        {
-          "id": "T11043",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Merger and Competition Analysis"
-        }
-      ],
-      "abstract": "There are two varieties of timing games in economics: wars of attrition, in which having more predecessors helps, and pre-emption games, in which having more predecessors hurts. This paper introduces and explores a spanning class with rank-order payoffs that subsumes both varieties as special cases. We assume time is continuous, actions are unobserved, and information is complete, and explore how…"
-    },
-    {
-      "id": "https://openalex.org/W2154883875",
-      "doi": "https://doi.org/10.2139/ssrn.913728",
-      "title": "Herding and Contrarian Behavior in Financial Markets",
-      "publication_year": 2006,
-      "authors": [
-        "Andreas Park",
-        "Hamid Sabourian"
-      ],
-      "authors_count": 2,
-      "journal": "SSRN Electronic Journal",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://www.repository.cam.ac.uk/bitstreams/e5f1a98f-8c2f-4c33-896b-bbdf10b19a77/download",
-      "cited_by_count": 27,
-      "primary_topic": "Financial Markets and Investment Strategies",
-      "topics": [
-        {
-          "id": "T10047",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Financial Markets and Investment Strategies"
-        },
-        {
-          "id": "T10067",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Stochastic processes and financial applications"
-        },
-        {
-          "id": "T12137",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Economic theories and models"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W3153535188",
-      "doi": "https://doi.org/10.2139/ssrn.3770024",
-      "title": "Central Bank Digital Loonie: Canadian Cash for a New Global Economy",
-      "publication_year": 2021,
-      "authors": [
-        "Andreas G. Veneris",
-        "Andreas Park",
-        "Fan Long",
-        "Poonam Puri"
-      ],
-      "authors_count": 4,
-      "journal": "SSRN Electronic Journal",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://doi.org/10.2139/ssrn.3770024",
-      "cited_by_count": 24,
-      "primary_topic": "Blockchain Technology Applications and Security",
-      "topics": [
-        {
-          "id": "T10270",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Information Systems",
-          "topic": "Blockchain Technology Applications and Security"
-        },
-        {
-          "id": "T13346",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "General Economics, Econometrics and Finance",
-          "topic": "Digital Transformation in Financial Services"
-        },
-        {
-          "id": "T11995",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management Information Systems",
-          "topic": "FinTech, Crowdfunding, Digital Finance"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W2587496688",
-      "doi": "https://doi.org/10.3982/ecta13089",
-      "title": "Rushes in Large Timing Games",
-      "publication_year": 2017,
-      "authors": [
-        "Axel Anderson",
-        "Lones Smith",
-        "Andreas Park"
-      ],
-      "authors_count": 3,
-      "journal": "Econometrica",
-      "volume": "85",
-      "issue": "3",
-      "first_page": "871",
-      "last_page": "913",
-      "oa_url": null,
-      "cited_by_count": 21,
-      "primary_topic": "Game Theory and Applications",
-      "topics": [
-        {
-          "id": "T11031",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Game Theory and Applications"
-        },
-        {
-          "id": "T10646",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Experimental Behavioral Economics Studies"
-        },
-        {
-          "id": "T11043",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Merger and Competition Analysis"
-        }
-      ],
-      "abstract": "We develop a continuum player timing game that subsumes standard wars of attrition and pre-emption games, and introduces a new rushes phenomenon. Payoffs are continuous and single-peaked functions of the stopping time and stopping quantile. We show that if payoffs are hump-shaped in the quantile, then a sudden “rush” of players stops in any Nash or subgame perfect equilibrium.\r\n\r\nFear relaxes…"
-    },
-    {
-      "id": "https://openalex.org/W1917669416",
-      "doi": "https://doi.org/10.2139/ssrn.2182839",
-      "title": "Dark Trading on Public Exchanges",
-      "publication_year": 2012,
-      "authors": [
-        "Sean Foley",
-        "Katya Malinova",
-        "Andreas Park"
-      ],
-      "authors_count": 3,
-      "journal": "SSRN Electronic Journal",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://doi.org/10.2139/ssrn.2182839",
-      "cited_by_count": 21,
-      "primary_topic": "Financial Markets and Investment Strategies",
-      "topics": [
-        {
-          "id": "T10047",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Financial Markets and Investment Strategies"
-        },
-        {
-          "id": "T10067",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Stochastic processes and financial applications"
-        },
-        {
-          "id": "T10019",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Corporate Finance and Governance"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W2033883655",
-      "doi": "https://doi.org/10.1017/s002210901000061x",
-      "title": "Trading Volume in Dealer Markets",
-      "publication_year": 2010,
-      "authors": [
-        "Katya Malinova",
-        "Andreas Park"
-      ],
-      "authors_count": 2,
-      "journal": "Journal of Financial and Quantitative Analysis",
-      "volume": "45",
-      "issue": "6",
-      "first_page": "1447",
-      "last_page": "1484",
-      "oa_url": "https://www.economics.utoronto.ca/public/workingPapers/tecipa-357.pdf",
-      "cited_by_count": 21,
-      "primary_topic": "Financial Markets and Investment Strategies",
-      "topics": [
-        {
-          "id": "T10047",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Financial Markets and Investment Strategies"
-        },
-        {
-          "id": "T10067",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Stochastic processes and financial applications"
-        },
-        {
-          "id": "T10282",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Financial Risk and Volatility Modeling"
-        }
-      ],
-      "abstract": "We develop a financial market trading model in the tradition of Glosten and Milgrom (1985) that allows us to incorporate nontrivial volume. We observe that in this model price volatility is positively related to the trading volume and to the absolute value of the net order flow (i.e., the order imbalance). Moreover, higher volume leads to higher order imbalances. These…"
-    }
+    ]
+  },
+  "research_interests": [
+    "Financial systems and banking",
+    "Financial economics",
+    "Financial management",
+    "Finance",
+    "Stock markets",
+    "Economics",
+    "Economics and business administration"
   ],
-  "openalex_topics": [
+  "ttw": [
     {
-      "id": "T10047",
-      "domain": "Social Sciences",
-      "field": "Economics, Econometrics and Finance",
-      "subfield": "Finance",
-      "topic": "Financial Markets and Investment Strategies"
+      "url": "https://luma.com/hup7oglg",
+      "slug": "hup7oglg",
+      "title": "Robinhood Toronto - Engineering The Future of Finance Information Session & Networking Event",
+      "description": "Back by popular demand, we’re thrilled to invite you to Robinhood Markets’ first event of 2026 - an Engineering Information Session & Networking Event at our Toronto Head Quarters on May 28th at 5:30pm in downtown Toronto, focused on Engineering the Future of Finance.\nWe invite you to join us for a dynamic evening where we’ll unpack the technologies engineering and how they inform what we’re building next. This is a truly unique opportunity to connect with  Senior Leadership along with Engineers from our Brokerage, Crypto, and Infrastructure teams.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
     },
     {
-      "id": "T10270",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Information Systems",
-      "topic": "Blockchain Technology Applications and Security"
-    },
-    {
-      "id": "T10067",
-      "domain": "Social Sciences",
-      "field": "Economics, Econometrics and Finance",
-      "subfield": "Finance",
-      "topic": "Stochastic processes and financial applications"
-    },
-    {
-      "id": "T11995",
-      "domain": "Social Sciences",
-      "field": "Business, Management and Accounting",
-      "subfield": "Management Information Systems",
-      "topic": "FinTech, Crowdfunding, Digital Finance"
-    },
-    {
-      "id": "T10646",
-      "domain": "Social Sciences",
-      "field": "Economics, Econometrics and Finance",
-      "subfield": "Economics and Econometrics",
-      "topic": "Experimental Behavioral Economics Studies"
-    }
-  ],
-  "related_ttw_events": [
-    {
-      "url": "https://luma.com/DASCANADA",
-      "slug": "DASCANADA",
-      "title": "DIGITAL ASSET SUMMIT | CANADA",
-      "description": "DIGITAL ASSET SUMMIT CANADA🍁\nToronto Tech Week’s Premier Digital Asset & Blockchain Event\n📍 Toronto, Canada\n📅 Tuesday May 26, 2026\n\n\n\nDigital Asset Summit Canada is one of Web3TO’s flagship 2026 events and a premier gathering for leaders across blockchain, digital assets, AI, fintech, and emerging technology during Toronto Tech Week.\nThe summit brings together government leaders, regulators, institutions, founders, investors, builders, innovators, and global industry participants to explore how Canada and the world are shaping the future of digital finance and blockchain infrastructure.\nAs Canada continues to position itself as a global hub for fintech and innovation, Digital Asset Summit Canada creates a space for meaningful conversations around:\nDigital asset regulation & policy\nStablecoins & digital payments\nTokenization & Real World Assets (RWA)\nInstitutional adoption\nCustody & settlement infrastructure\nMarket structure & onchain liquidity\nAI, blockchain & emerging technologies\nThe intersection of traditional finance and Web3\nThe event will feature insightful panels, keynote discussions, networking opportunities, ecosystem activations, and conversations focused on the next era of innovation in Canada and globally 🌎\nTaking place during Toronto Tech Week, DAS Canada connects Canada’s thriving technology ecosystem with the rapidly evolving world of digital assets, blockchain infrastructure, AI, and institutional finance.\n⚡ Whether you’re a founder, investor, institution, developer, policymaker, or technology leader . Digital Asset Summit Canada is where the future of the industry comes together.",
-      "openalex_topics": [
-        {
-          "id": "T13346",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "General Economics, Econometrics and Finance",
-          "topic": "Digital Transformation in Financial Services"
-        },
-        {
-          "id": "T12328",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Dermatology",
-          "topic": "Autoimmune and Inflammatory Disorders"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/77gsy7qj",
-      "slug": "77gsy7qj",
-      "title": "IEEE Canada Blockchain Forum 2026 (4th edition)",
-      "description": "The IEEE Blockchain Forum is returning for the fourth time as part of Toronto Tech Week. The goal of this compact one-day event is to congregate builders, researchers, academics, and engineers building blockchain protocols, infrastructure, and decentralized software applications.\nThe call for speakers is live!\nTheme\nJoin us to explore the intersection of payments and agentic AI, where stablecoins might meet OpenClaw and ERC-8004 among others...\nLunch will be provided.\nHow to register (IMPORTANT: it's not on Luma!)\n\nThis Luma page is only a façade to showcase the event. More information about the program and the registration process is provided on the official IEEE site.\nEarly bid pricing is in effect (70% off) until mid-April.\nBuilt by Toronto, for the World\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T12328",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Dermatology",
-          "topic": "Autoimmune and Inflammatory Disorders"
-        },
-        {
-          "id": "T13346",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "General Economics, Econometrics and Finance",
-          "topic": "Digital Transformation in Financial Services"
-        }
-      ]
+      "url": "https://luma.com/4oig8vtj",
+      "slug": "4oig8vtj",
+      "title": "Mantle's AI Showcase: Fintech Agents",
+      "description": "Join us at Mantle HQ for an afternoon of deep-dive technical demos, networking, and a look into the future of AI in financial technology.\n\n🎙️ Featured Presentation: Cap Table Copilot\nTo kick things off, Jarrett Quan-Hin (co-founder of Mantle) will be showcasing Mantle's Cap Table Copilot. Mantle Copilot is an AI collaborator that encodes decades of operational equity expertise to help founders manage complex ownership scenarios without needing to be cap table experts.\n\n🚀 Call for Demos: Show Us What You’re Building\nAre you building something cool in the AI space? We want to see it! We are specifically looking for demos that touch on:\nAI in Fintech: Risk modeling, automated compliance, agentic workflows for finance, personalized banking, etc.\nInfrastructure: Unique ways you’re deploying, monitoring, or optimizing LLMs.\nDeveloper Tools: Utilities that make the AI dev experience better.\n\n👉 Submit your demo here\nOur team will review demo submissions on a rolling basis, and you'll be notified by May 15th to confirm your demo slot.\n\nAGENDA\n4:00 PM — Doors Open & Networking (pizza + drinks provided)\n4:30 PM — Welcome & Intros\n4:35 PM — Feature Presentation: Jarrett Quan-Hin\n5:00 PM — Community Lightning Demos\n6:00 PM — Post-Demo Mingling\n\nAn RSVP via Luma is required for entry. Capacity is limited to ensure a high-quality environment for builders.\n\nAbout Mantle\nMantle is a Toronto-based startup offering a modern, founder-friendly cap table management platform for startups and high-growth companies. The company is backed by a host of investors, including the Leaders Fund, Eniac Ventures, Craft Ventures, Sierra Ventures, and Vaynerfund.\nWe're giving away free cap table management to founders with our Mantle Starter plan.\nSign up for your free account or a demo at withmantle.com.\n\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
       "url": "https://luma.com/oo2s8i1i",
       "slug": "oo2s8i1i",
       "title": "CADD & Coffee: The Why Behind Canada’s Digital Dollar",
-      "description": "Tetra Digital Group is hosting a curated fintech brunch during Toronto Tech Week, bringing together leaders from financial institutions, fintech companies, investment firms and the broader tech ecosystem.\nHear firsthand how forward-thinking institutions are adapting blockchain technology and discover how Tetra Digital Group is leading Canada's digital asset revolution with the newly launched CADD, Canada's own stablecoin (backed by Wealthsimple, Purpose Unlimited, National Bank, and Shopify) and the future of the digital dollar.\nJoin us for an exclusive industry conversation on how digital assets - from stablecoins and tokenization to payments and decentralized finance, are fundamentally transforming the financial world.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T13346",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "General Economics, Econometrics and Finance",
-          "topic": "Digital Transformation in Financial Services"
-        },
-        {
-          "id": "T12328",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Dermatology",
-          "topic": "Autoimmune and Inflammatory Disorders"
-        }
-      ]
+      "description": "Tetra Digital Group is hosting a curated fintech brunch during Toronto Tech Week, bringing together leaders from financial institutions, fintech companies, investment firms and the broader tech ecosystem.\nHear firsthand how forward-thinking institutions are adapting blockchain technology and discover how Tetra Digital Group is leading Canada's digital asset revolution with the newly launched CADD, Canada's own stablecoin (backed by Wealthsimple, Purpose Unlimited, National Bank, and Shopify) and the future of the digital dollar.\nJoin us for an exclusive industry conversation on how digital assets - from stablecoins and tokenization to payments and decentralized finance, are fundamentally transforming the financial world.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
-      "url": "https://luma.com/q5kq85kx",
-      "slug": "q5kq85kx",
-      "title": "CryptoMondays Toronto x Toronto Tech Week — Startup Demo Night",
-      "description": "Join us on May 25, 2026, from 6:00 PM to 9:00 PM for a special CryptoMondays Toronto event as part of Toronto Tech Week.\nThis evening will spotlight startups building in crypto, web3, fintech, and adjacent emerging tech. Founders will have the chance to demo, pitch, and showcase their products to an engaged audience of builders, operators, investors, and community members from across Toronto’s tech ecosystem.\nWe’re also planning to feature a small group of judges and guest feedback panelists who can offer live reactions, product insight, and practical feedback to participating teams.\nWhether you’re a founder looking to share what you’re building, an investor scouting early opportunities, or simply curious about the next wave of crypto and tech innovation, this will be a great night to connect with the local community and see what’s being built.\nExpect:\nStartup demos and pitches\nProduct showcases\nLive feedback from judges/panelists\nNetworking with Toronto founders, builders, and tech professionals\nCome meet the people building the future and celebrate Toronto’s startup community during Tech Week.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T13346",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "General Economics, Econometrics and Finance",
-          "topic": "Digital Transformation in Financial Services"
-        },
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        }
-      ]
+      "url": "https://luma.com/cfu15o75",
+      "slug": "cfu15o75",
+      "title": "From Signal to Execution: The AI Trading Frontier",
+      "description": "Moomoo Trade will host an exclusive, high-impact session at its Bloor Street flagship store, bringing together advanced traders, technologists, and media for a first look at the next evolution of AI-powered investing.\nThis is not another conversation about AI-generated insights. It’s about what comes next.\nFrom Signal to Execution: The AI Trading Frontier explores the shift from information overload to intelligent action, where trading strategies can be expressed in natural language and executed with institutional-grade precision. As the first platform to bring this capability to market in Canada, moomoo is setting a new standard for how investors interact with markets—transforming intent into execution with unprecedented speed and accessibility.\nAttendees will experience how moomoo’s newly launched API Skills are redefining the interface between human intent and market execution, enabling faster, more structured decision-making without the friction of traditional coding or manual workflows.\nThrough a live demonstration and expert discussion, the session will unpack:\nHow “agentic” AI is transforming trading from reactive to systematic\nThe closing gap between retail and institutional capabilities\nPractical applications of zero-code strategy execution in real market conditions\nThe evolving role of AI as an assistive layer—enhancing, not replacing, trader control\nThis event offers media and sophisticated market participants a front-row seat to a pivotal shift in how trading decisions are made—and executed.\nSpace is limited. RSVP to secure your spot by emailing: cynthiafeng@ca.moomoo.com\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
-      "url": "https://luma.com/tr486kov",
-      "slug": "tr486kov",
-      "title": "Fixing Crypto's Trust Problem: Regulation, Lending, and What’s Next",
-      "description": "Event Overview\nAn invitation-only morning event for investors who hold or are considering significant crypto positions. \n\nHosted by APX Lending and DLA Piper during Toronto Tech, this session will bring together industry leaders to unpack what recent regulatory developments mean for digital assets. \n\nThe discussion will also explore how crypto-backed lending can serve as a sophisticated wealth management tool, and what the next chapter of compliant, institutional-grade crypto finance may look like in the Canadian market. Designed for forward-thinking investors, founders, and advisors, this event offers a practical and informed perspective on navigating opportunity and risk in a rapidly evolving landscape.\nSchedule   \n\n9:00 AM - Doors Open & Networking  \n\n9:30 AM - Fireside: Crypto's Trust Problem with Andrei Poliakov, CEO at APX + Jarrod Isfeld, Partner, DLA Piper\n\nHow regulator-approved infrastructure is rebuilding institutional confidence in crypto lending  \n\n10:15 AM - Break & Networking\n\n10:30 AM - Panel: Crypto-Backed Lending as a Wealth Tool  \nAccessing liquidity from your crypto holdings, evaluating platforms, and what sophisticated investors need to know  \n\nSpeakers: \nAndrei Poliakov (CEO and Co-founder, APX Lending), Fraser Matthews (CEO, BIGG Digital Assets; CEO, Netcoins), Jaime Leverton (CEO, ReserveOne), \nJarrod Isfeld (Partner, DLA Piper)\n\n11:15 AM - Open Q&A  Audience questions for all speakers  \n\n11:30 AM - Closing Remarks\n11:35 AM - Networking  Open networking until noon\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T13346",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "General Economics, Econometrics and Finance",
-          "topic": "Digital Transformation in Financial Services"
-        },
-        {
-          "id": "T12328",
-          "domain": "Health Sciences",
-          "field": "Medicine",
-          "subfield": "Dermatology",
-          "topic": "Autoimmune and Inflammatory Disorders"
-        }
-      ]
+      "url": "https://luma.com/ss16uemv",
+      "slug": "ss16uemv",
+      "title": "Market Mindfulness and Finliti's Game of Gains",
+      "description": "Market Mindfulness is a beginner-friendly board game about investing, designed to make the stock market fun, social, and easy to understand.\nAt the Finliti Game of Gains Fintech Tournament, players step into the role of investors and learn how emotions like fear, confidence, regret, and ambition can shape financial decisions.\nSponsored by NEXT AI and hosted by Jennifer Schell, fintech founder of Finliti, this interactive event blends financial literacy, strategy, behavioural finance, and friendly competition. Inspired by poker, blackjack, and Dungeons & Dragons, the game takes players through bull markets, downturns, surprise events, and behavioural traps that mirror real investing scenarios.\nWhether you are a founder, builder, student, finance professional, or simply curious about the markets, this is a welcoming chance to learn, play, compete for prizes, and experience investing in a whole new way.\nAbout NEXT AI\nNEXT AI is a world-class accelerator for AI-enabled startups, helping founders build and scale ambitious ventures through mentorship, education, technical support, and access to an exceptional entrepreneurial network.\nAbout Finliti\nFinliti builds behavioural finance software for the investment industry, helping advisors and investors better understand money decisions, risk, and personality. Its Game of Gains brings that mission to life through a fun investing game, first played on the floor of the New York Stock Exchange.\nAbout Toronto Tech Week:\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     }
   ]
 }

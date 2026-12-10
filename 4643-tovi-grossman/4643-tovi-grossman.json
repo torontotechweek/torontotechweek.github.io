@@ -36,6 +36,256 @@
     "value": "Tovi Grossman is an Associate Professor in the Department of Computer Science at University of Toronto. His research is in HCI, focusing on input and interaction with new technologies. Most recently, he has been exploring how emerging technologies, such as wearables, the Internet of Things, and gamification can be leveraged to enhance learning and knowledge sharing for both software applications and real-world physical tasks. His work has led to a number of technologies that are now in commercial products used by millions of users, such as Autodesk Screencast and Autodesk Sketchbook Motion - selected as Apple's 2016 iPad App of the Year .<br /><br />He received my Ph.D. in Human-Computer Interaction from the Department of Computer Science at the University of Toronto. Prior to Joining University of Toronto he was a Distinguished Research Scientist at Autodesk Research. He has authored over 140 peer-reviewed scientific articles, over 60 patents, and have received eighteen best paper awards and nominations at the ACM UIST and CHI conferences. He served as the Technical Program Co-Chair for the 2014 ACM CHI Conference on Human Factors in Computing Systems, and the Program Committee Co-Chair for the 2015 ACM UIST Symposium on User Interface Software and Technology, and the vice-chair of the ACM CHI Steering Committee from 2019 to 2022.<br /><br />For the most up to date information, please visit his webpage at: https://www.tovigrossman.com/",
     "htmlStripped": "Tovi Grossman is an Associate Professor in the Department of Computer Science at University of Toronto. His research is in HCI, focusing on input and interaction with new technologies. Most recently, he has been exploring how emerging technologies, such as wearables, the Internet of Things, and gamification can be leveraged to enhance learning and knowledge sharing for both software applications and real-world physical tasks. His work has led to a number of technologies that are now in commercial products used by millions of users, such as Autodesk Screencast and Autodesk Sketchbook Motion - selected as Apple's 2016 iPad App of the Year .He received my Ph.D. in Human-Computer Interaction from the Department of Computer Science at the University of Toronto. Prior to Joining University of Toronto he was a Distinguished Research Scientist at Autodesk Research. He has authored over 140 peer-reviewed scientific articles, over 60 patents, and have received eighteen best paper awards and nominations at the ACM UIST and CHI conferences. He served as the Technical Program Co-Chair for the 2014 ACM CHI Conference on Human Factors in Computing Systems, and the Program Committee Co-Chair for the 2015 ACM UIST Symposium on User Interface Software and Technology, and the vice-chair of the ACM CHI Steering Committee from 2019 to 2022.For the most up to date information, please visit his webpage at: https://www.tovigrossman.com/"
   },
+  "linkedObjectIds": {
+    "publications": [
+      69166,
+      69180,
+      106117,
+      105952,
+      121663,
+      121664,
+      121665,
+      121666,
+      121667,
+      121668,
+      121669,
+      121670,
+      121671,
+      121672,
+      121673,
+      121674,
+      121675,
+      121676,
+      121677,
+      121678,
+      121679,
+      121680,
+      121681,
+      121682,
+      121683,
+      121684,
+      121685,
+      121686,
+      121687,
+      121688,
+      121706,
+      121707,
+      121708,
+      121709,
+      121710,
+      121711,
+      121713,
+      121715,
+      121716,
+      121717,
+      121718,
+      121719,
+      121700,
+      121701,
+      121702,
+      121703,
+      121704,
+      121705,
+      121689,
+      121690,
+      121692,
+      121693,
+      121694,
+      121695,
+      121696,
+      121697,
+      121698,
+      121699,
+      121720,
+      121721,
+      121722,
+      306474,
+      352048,
+      352049,
+      421324,
+      440143,
+      440144,
+      440142,
+      487388,
+      487404,
+      488065,
+      487374,
+      487385,
+      488348,
+      488356,
+      488357,
+      488349,
+      488350,
+      488351,
+      488352,
+      488353,
+      488354,
+      488355,
+      488336,
+      488337,
+      488338,
+      488339,
+      488340,
+      488341,
+      488342,
+      488343,
+      488344,
+      488345,
+      488346,
+      488347,
+      488358,
+      488359,
+      488360,
+      488361,
+      488362,
+      488363,
+      488364,
+      488365,
+      498139,
+      498351,
+      498518,
+      498586,
+      498587,
+      498347,
+      513206,
+      513207,
+      513208,
+      513209,
+      513210,
+      513215,
+      513216,
+      513217,
+      513218,
+      513219,
+      513220,
+      513221,
+      513222,
+      513211,
+      513212,
+      513213,
+      513214,
+      513223,
+      513243,
+      513244,
+      513245,
+      513246,
+      513247,
+      513224,
+      513225,
+      513226,
+      513227,
+      513228,
+      513229,
+      513230,
+      513231,
+      513232,
+      513233,
+      513234,
+      513235,
+      513236,
+      513237,
+      513238,
+      513239,
+      513240,
+      513241,
+      513242,
+      521503,
+      521499,
+      521501,
+      521502,
+      530131,
+      540854,
+      556609,
+      556835,
+      544044,
+      544045,
+      570327,
+      556430,
+      557087,
+      608880,
+      608881,
+      634529,
+      759006,
+      640165,
+      787828,
+      787829,
+      787830,
+      800903,
+      822754,
+      878322,
+      937074,
+      938974,
+      938975,
+      977964,
+      980498,
+      994781,
+      1010975,
+      1012247,
+      1012310,
+      1015258,
+      1036546,
+      1037931,
+      1058571,
+      1080543,
+      1090991,
+      1091066,
+      1091855,
+      1091856,
+      1091857,
+      1091858,
+      1113010,
+      1117722,
+      1296446,
+      1335309,
+      1335310,
+      1351846,
+      857181,
+      872303,
+      1582756,
+      1584653,
+      1586715,
+      937953,
+      1700679,
+      1700802,
+      1700867,
+      1701673,
+      1701674,
+      1706867,
+      938973,
+      2106269,
+      2106270,
+      1013812,
+      2253623,
+      2254173,
+      2268492,
+      2268493,
+      1117723,
+      2373422,
+      2107004,
+      2107005
+    ],
+    "grants": [
+      712440,
+      712441,
+      712442,
+      713557,
+      713558,
+      713561,
+      716537,
+      722124,
+      722193,
+      722194,
+      723084
+    ],
+    "professionalActivities": [
+      563191,
+      564966,
+      925027,
+      925028,
+      925029,
+      925030
+    ]
+  },
   "customFilterThree": [
     "Teaching provision",
     "Masters Research or PhD student supervision",
@@ -249,13 +499,28 @@
     "projects": false,
     "groups": false
   },
-  "tags": [
-    "Interactive and Immersive Displays",
-    "Usability and User Interface Design",
-    "Data Visualization and Analytics",
-    "Innovative Human-Technology Interaction",
-    "Hand Gesture Recognition Systems"
-  ],
+  "tags": {
+    "explicit": [
+      {
+        "value": "User-adaptive and personalized systems"
+      },
+      {
+        "value": "Computer and information sciences"
+      },
+      {
+        "value": "Human computer interaction"
+      },
+      {
+        "value": "Interaction design for human-centered computing"
+      }
+    ],
+    "implicit": [
+      "User-adaptive and personalized systems",
+      "Computer and information sciences",
+      "Human computer interaction",
+      "Interaction design for human-centered computing"
+    ]
+  },
   "labels": [
     {
       "schemeDisplayName": "Availability",
@@ -293,55 +558,45 @@
   ],
   "showAISummarisationButton": true,
   "hasCollaborationData": true,
-  "openalex_author_id": "A5058485609",
-  "publications": [
-    {
-      "id": "https://openalex.org/W2112103637",
-      "doi": "https://doi.org/10.1145/1054972.1055012",
-      "title": "The bubble cursor: enhancing target acquisition by dynamic resizing of the cursor's activation area",
-      "publication_year": 2005,
-      "authors": [
-        "Tovi Grossman",
-        "Ravin Balakrishnan"
-      ],
-      "authors_count": 2,
-      "journal": "CHI Conference on Human Factors in Computing Systems",
-      "volume": null,
-      "issue": null,
-      "first_page": "281",
-      "last_page": "290",
-      "oa_url": null,
-      "cited_by_count": 701,
-      "primary_topic": "Interactive and Immersive Displays",
-      "topics": [
-        {
-          "id": "T10789",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Interactive and Immersive Displays"
-        },
-        {
-          "id": "T10470",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Usability and User Interface Design"
-        },
-        {
-          "id": "T11707",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Gaze Tracking and Assistive Technology"
-        }
-      ],
-      "abstract": "We present the bubble cursor - a new target acquisition technique based on area cursors. The bubble cursor improves upon area cursors by dynamically resizing its activation area depending on the proximity of surrounding targets, such that only one target is selectable at any time. We also present two controlled experiments that evaluate bubble cursor performance in 1D and 2D…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2112103637",
-        "most_related": [
+  "slug": "4643-tovi-grossman",
+  "profile_url": "https://discover.research.utoronto.ca/4643-tovi-grossman",
+  "openalex": {
+    "id": "A5058485609",
+    "topics": [
+      "Interactive and Immersive Displays",
+      "Usability and User Interface Design",
+      "Data Visualization and Analytics",
+      "Innovative Human-Technology Interaction",
+      "Hand Gesture Recognition Systems"
+    ],
+    "top_publications": [
+      {
+        "id": "W2112103637",
+        "doi": "https://doi.org/10.1145/1054972.1055012",
+        "title": "The bubble cursor: enhancing target acquisition by dynamic resizing of the cursor's activation area",
+        "publication_year": 2005,
+        "authors": [
+          "Tovi Grossman",
+          "Ravin Balakrishnan"
+        ],
+        "authors_count": 2,
+        "journal": "CHI Conference on Human Factors in Computing Systems",
+        "volume": null,
+        "issue": null,
+        "first_page": "281",
+        "last_page": "290",
+        "oa_url": null,
+        "cited_by_count": 735,
+        "primary_topic": "Interactive and Immersive Displays",
+        "topics": [
+          "Interactive and Immersive Displays",
+          "Usability and User Interface Design",
+          "Gaze Tracking and Assistive Technology"
+        ],
+        "abstract": "We present the bubble cursor - a new target acquisition technique based on area cursors. The bubble cursor improves upon area cursors by dynamically resizing its activation area depending on the proximity of surrounding targets, such that only one target is selectable at any time. We also present two controlled experiments that evaluate bubble cursor performance in 1D and 2D…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W2165220806",
+            "id": "W2165220806",
             "doi": "https://doi.org/10.1145/2556288.2557410",
             "title": "Beating the bubble: using kinematic triggering in the bubble lens for acquiring small, dense targets",
             "publication_year": 2014,
@@ -359,32 +614,14 @@
             "cited_by_count": 54,
             "primary_topic": "Interactive and Immersive Displays",
             "topics": [
-              {
-                "id": "T10789",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Interactive and Immersive Displays"
-              },
-              {
-                "id": "T11707",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Gaze Tracking and Assistive Technology"
-              },
-              {
-                "id": "T10470",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Usability and User Interface Design"
-              }
+              "Interactive and Immersive Displays",
+              "Gaze Tracking and Assistive Technology",
+              "Usability and User Interface Design"
             ],
             "abstract": "We present the Bubble Lens, a new target acquisition technique that remedies the limitations of the Bubble Cursor to increase the speed and accuracy of acquiring small, dense targets--precisely those targets for which the Bubble Cursor degenerates to a point cursor. When targets are large and sparse, the Bubble Lens behaves like the Bubble Cursor. But when targets are small…"
           },
           {
-            "id": "https://openalex.org/W2055526849",
+            "id": "W2055526849",
             "doi": "https://doi.org/10.1145/1357054.1357107",
             "title": "The cone and the lazy bubble: two efficient alternatives between the point cursor and the bubble cursor",
             "publication_year": 2008,
@@ -400,35 +637,17 @@
             "first_page": "309",
             "last_page": "312",
             "oa_url": null,
-            "cited_by_count": 22,
+            "cited_by_count": 24,
             "primary_topic": "Interactive and Immersive Displays",
             "topics": [
-              {
-                "id": "T10789",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Interactive and Immersive Displays"
-              },
-              {
-                "id": "T10470",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Usability and User Interface Design"
-              },
-              {
-                "id": "T11707",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Gaze Tracking and Assistive Technology"
-              }
+              "Interactive and Immersive Displays",
+              "Usability and User Interface Design",
+              "Gaze Tracking and Assistive Technology"
             ],
             "abstract": "We evaluated two cursor designs in the continuum between the traditional point cursor and the bubble cursor by Grossman and Balakrishnan. The lazy bubble cursor expanded to envelop the closest target when the ratio of the distances to the closest and the second closest target was less than 1:2. In addition to this lazy behavior the cone cursor had a…"
           },
           {
-            "id": "https://openalex.org/W2055128712",
+            "id": "W2055128712",
             "doi": "https://doi.org/10.1016/j.ijhcs.2007.05.001",
             "title": "Input techniques that dynamically change their cursor activation area: A comparison of bubble and cell cursors",
             "publication_year": 2007,
@@ -443,86 +662,47 @@
             "first_page": "833",
             "last_page": "851",
             "oa_url": null,
-            "cited_by_count": 17,
+            "cited_by_count": 19,
             "primary_topic": "Interactive and Immersive Displays",
             "topics": [
-              {
-                "id": "T10789",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Interactive and Immersive Displays"
-              },
-              {
-                "id": "T10470",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Usability and User Interface Design"
-              },
-              {
-                "id": "T11707",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Gaze Tracking and Assistive Technology"
-              }
+              "Interactive and Immersive Displays",
+              "Usability and User Interface Design",
+              "Gaze Tracking and Assistive Technology"
             ],
             "abstract": null
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W4321162272",
-      "doi": "https://doi.org/10.1145/3544548.3580919",
-      "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
-      "publication_year": 2023,
-      "authors": [
-        "Majeed Kazemitabaar",
-        "Justin Chow",
-        "Carl Ka To",
-        "Barbara Jane Ericson",
-        "David Weintrop"
-      ],
-      "authors_count": 6,
-      "journal": "CHI Conference on Human Factors in Computing Systems",
-      "volume": null,
-      "issue": null,
-      "first_page": "1",
-      "last_page": "23",
-      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3544548.3580919",
-      "cited_by_count": 660,
-      "primary_topic": "Teaching and Learning Programming",
-      "topics": [
-        {
-          "id": "T10533",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Science Applications",
-          "topic": "Teaching and Learning Programming"
-        },
-        {
-          "id": "T10260",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Information Systems",
-          "topic": "Software Engineering Research"
-        },
-        {
-          "id": "T14414",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Education",
-          "topic": "Artificial Intelligence in Education"
-        }
-      ],
-      "abstract": "AI code generators like OpenAI Codex have the potential to assist novice programmers by generating code from natural language descriptions, however, over-reliance might negatively impact learning and retention. To explore the implications that AI code generators have on introductory programming, we conducted a controlled experiment with 69 novices (ages 10-17). Learners worked on 45 Python code-authoring tasks, for which half…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W4321162272",
-        "most_related": [
+      },
+      {
+        "id": "W4321162272",
+        "doi": "https://doi.org/10.1145/3544548.3580919",
+        "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+        "publication_year": 2023,
+        "authors": [
+          "Majeed Kazemitabaar",
+          "Justin Chow",
+          "Carl Ka To",
+          "Barbara Jane Ericson",
+          "David Weintrop"
+        ],
+        "authors_count": 6,
+        "journal": "CHI Conference on Human Factors in Computing Systems",
+        "volume": null,
+        "issue": null,
+        "first_page": "1",
+        "last_page": "23",
+        "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3544548.3580919",
+        "cited_by_count": 680,
+        "primary_topic": "Teaching and Learning Programming",
+        "topics": [
+          "Teaching and Learning Programming",
+          "Software Engineering Research",
+          "Artificial Intelligence in Education"
+        ],
+        "abstract": "AI code generators like OpenAI Codex have the potential to assist novice programmers by generating code from natural language descriptions, however, over-reliance might negatively impact learning and retention. To explore the implications that AI code generators have on introductory programming, we conducted a controlled experiment with 69 novices (ages 10-17). Learners worked on 45 Python code-authoring tasks, for which half…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W4391584367",
+            "id": "W4391584367",
             "doi": "https://doi.org/10.1145/3631802.3631806",
             "title": "How Novices Use LLM-based Code Generators to Solve CS1 Coding Tasks in a Self-Paced Learning Environment",
             "publication_year": 2023,
@@ -540,35 +720,17 @@
             "first_page": "1",
             "last_page": "12",
             "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3631802.3631806",
-            "cited_by_count": 293,
+            "cited_by_count": 302,
             "primary_topic": "Teaching and Learning Programming",
             "topics": [
-              {
-                "id": "T10533",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Science Applications",
-                "topic": "Teaching and Learning Programming"
-              },
-              {
-                "id": "T10260",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Information Systems",
-                "topic": "Software Engineering Research"
-              },
-              {
-                "id": "T14414",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Education",
-                "topic": "Artificial Intelligence in Education"
-              }
+              "Teaching and Learning Programming",
+              "Software Engineering Research",
+              "Artificial Intelligence in Education"
             ],
             "abstract": "As Large Language Models (LLMs) gain in popularity, it is important to understand how novice programmers use them and the effect they have on learning to code. We present the results of a thematic analysis on a data set from 33 learners, aged 10-17, as they independently learned Python by working on 45 code-authoring tasks with access to an AI…"
           },
           {
-            "id": "https://openalex.org/W7203826086",
+            "id": "W7203826086",
             "doi": "https://doi.org/10.5120/ijca7dd144fd5d1d",
             "title": "Coding with a Co-Pilot: A Systematic Review of Generative AI's Impact on Novice Programming Education",
             "publication_year": 2026,
@@ -587,32 +749,14 @@
             "cited_by_count": 1,
             "primary_topic": "Teaching and Learning Programming",
             "topics": [
-              {
-                "id": "T10533",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Science Applications",
-                "topic": "Teaching and Learning Programming"
-              },
-              {
-                "id": "T14414",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Education",
-                "topic": "Artificial Intelligence in Education"
-              },
-              {
-                "id": "T11902",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Intelligent Tutoring Systems and Adaptive Learning"
-              }
+              "Teaching and Learning Programming",
+              "Artificial Intelligence in Education",
+              "Intelligent Tutoring Systems and Adaptive Learning"
             ],
             "abstract": "The integration of Generative Artificial Intelligence (GenAI) tools into introductory programming (CS1) education challenges established pedagogical and assessment models. This systematic review synthesizes recent empirical literature, anchored by a meta-analysis of 32 controlled studies (2020-2024), to examine what GenAI assistance does and does not do for novice learning. The evidence reveals an efficiencyunderstanding paradox: relative to unassisted instruction, GenAI use…"
           },
           {
-            "id": "https://openalex.org/W4404910426",
+            "id": "W4404910426",
             "doi": "https://doi.org/10.1145/3649165.3690111",
             "title": "Generative AI in Introductory Programming Instruction: Examining the Assistance Dilemma with LLM-Based Code Generators",
             "publication_year": 2024,
@@ -628,86 +772,47 @@
             "first_page": "186",
             "last_page": "192",
             "oa_url": null,
-            "cited_by_count": 29,
+            "cited_by_count": 30,
             "primary_topic": "Teaching and Learning Programming",
             "topics": [
-              {
-                "id": "T10533",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Science Applications",
-                "topic": "Teaching and Learning Programming"
-              },
-              {
-                "id": "T14414",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Education",
-                "topic": "Artificial Intelligence in Education"
-              },
-              {
-                "id": "T10260",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Information Systems",
-                "topic": "Software Engineering Research"
-              }
+              "Teaching and Learning Programming",
+              "Artificial Intelligence in Education",
+              "Software Engineering Research"
             ],
             "abstract": "Problem decomposition is an important skill in programming, allowing learners to break down complex tasks into manageable subgoals. However, translating these subgoals into executable code poses a significant challenge for novice programmers. In this study conducted in an introductory programming course, learners received instruction in stepwise refinement and integration of AI-generated code within their assignments. Throughout the course, learners were…"
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W4396833177",
-      "doi": "https://doi.org/10.1145/3613904.3642773",
-      "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
-      "publication_year": 2024,
-      "authors": [
-        "Majeed Kazemitabaar",
-        "Runlong Ye",
-        "X.-H. Wang",
-        "Austin Zachary Henley",
-        "Paul C. Denny"
-      ],
-      "authors_count": 7,
-      "journal": "CHI Conference on Human Factors in Computing Systems",
-      "volume": null,
-      "issue": null,
-      "first_page": "1",
-      "last_page": "20",
-      "oa_url": "https://arxiv.org/pdf/2401.11314",
-      "cited_by_count": 545,
-      "primary_topic": "Teaching and Learning Programming",
-      "topics": [
-        {
-          "id": "T10533",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Science Applications",
-          "topic": "Teaching and Learning Programming"
-        },
-        {
-          "id": "T14414",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Education",
-          "topic": "Artificial Intelligence in Education"
-        },
-        {
-          "id": "T11902",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Intelligent Tutoring Systems and Adaptive Learning"
-        }
-      ],
-      "abstract": "Timely, personalized feedback is essential for students learning programming. LLM-powered tools like ChatGPT offer instant support, but reveal direct answers with code, which may hinder deep conceptual engagement. We developed CodeAid, an LLM-powered programming assistant delivering helpful, technically correct responses, without revealing code solutions. CodeAid answers conceptual questions, generates pseudo-code with line-by-line explanations, and annotates student’s incorrect code with fix…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W4396833177",
-        "most_related": [
+      },
+      {
+        "id": "W4396833177",
+        "doi": "https://doi.org/10.1145/3613904.3642773",
+        "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+        "publication_year": 2024,
+        "authors": [
+          "Majeed Kazemitabaar",
+          "Runlong Ye",
+          "X.-H. Wang",
+          "Austin Zachary Henley",
+          "Paul C. Denny"
+        ],
+        "authors_count": 7,
+        "journal": "CHI Conference on Human Factors in Computing Systems",
+        "volume": null,
+        "issue": null,
+        "first_page": "1",
+        "last_page": "20",
+        "oa_url": "https://arxiv.org/pdf/2401.11314",
+        "cited_by_count": 556,
+        "primary_topic": "Teaching and Learning Programming",
+        "topics": [
+          "Teaching and Learning Programming",
+          "Artificial Intelligence in Education",
+          "Intelligent Tutoring Systems and Adaptive Learning"
+        ],
+        "abstract": "Timely, personalized feedback is essential for students learning programming. LLM-powered tools like ChatGPT offer instant support, but reveal direct answers with code, which may hinder deep conceptual engagement. We developed CodeAid, an LLM-powered programming assistant delivering helpful, technically correct responses, without revealing code solutions. CodeAid answers conceptual questions, generates pseudo-code with line-by-line explanations, and annotates student’s incorrect code with fix…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W4391584331",
+            "id": "W4391584331",
             "doi": "https://doi.org/10.1145/3631802.3631830",
             "title": "CodeHelp: Using Large Language Models with Guardrails for Scalable Support in Programming Classes",
             "publication_year": 2023,
@@ -724,35 +829,17 @@
             "first_page": "1",
             "last_page": "11",
             "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3631802.3631830",
-            "cited_by_count": 401,
+            "cited_by_count": 410,
             "primary_topic": "Teaching and Learning Programming",
             "topics": [
-              {
-                "id": "T10533",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Science Applications",
-                "topic": "Teaching and Learning Programming"
-              },
-              {
-                "id": "T14414",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Education",
-                "topic": "Artificial Intelligence in Education"
-              },
-              {
-                "id": "T11902",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Intelligent Tutoring Systems and Adaptive Learning"
-              }
+              "Teaching and Learning Programming",
+              "Artificial Intelligence in Education",
+              "Intelligent Tutoring Systems and Adaptive Learning"
             ],
             "abstract": "Computing educators face significant challenges in providing timely support to students, especially in large class settings. Large language models (LLMs) have emerged recently and show great promise for providing on-demand help at a large scale, but there are concerns that students may over-rely on the outputs produced by these models. In this paper, we introduce CodeHelp, a novel LLM-powered tool…"
           },
           {
-            "id": "https://openalex.org/W4390490804",
+            "id": "W4390490804",
             "doi": "https://doi.org/10.1145/3636243.3636249",
             "title": "Patterns of Student Help-Seeking When Using a Large Language Model-Powered Programming Assistant",
             "publication_year": 2024,
@@ -769,35 +856,17 @@
             "first_page": "49",
             "last_page": "57",
             "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3636243.3636249",
-            "cited_by_count": 142,
+            "cited_by_count": 146,
             "primary_topic": "Teaching and Learning Programming",
             "topics": [
-              {
-                "id": "T10533",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Science Applications",
-                "topic": "Teaching and Learning Programming"
-              },
-              {
-                "id": "T11902",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Intelligent Tutoring Systems and Adaptive Learning"
-              },
-              {
-                "id": "T14414",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Education",
-                "topic": "Artificial Intelligence in Education"
-              }
+              "Teaching and Learning Programming",
+              "Intelligent Tutoring Systems and Adaptive Learning",
+              "Artificial Intelligence in Education"
             ],
             "abstract": "Providing personalized assistance at scale is a long-standing challenge for computing educators, but a new generation of tools powered by large language models (LLMs) offers immense promise. Such tools can, in theory, provide on-demand help in large class settings and be configured with appropriate guardrails to prevent misuse and mitigate common concerns around learner over-reliance. However, the deployment of LLM-powered…"
           },
           {
-            "id": "https://openalex.org/W7147353194",
+            "id": "W7147353194",
             "doi": "https://doi.org/10.48550/arxiv.2603.28295",
             "title": "Evaluating LLMs for Answering Student Questions in Introductory Programming Courses",
             "publication_year": 2026,
@@ -816,723 +885,46 @@
             "cited_by_count": 0,
             "primary_topic": "Teaching and Learning Programming",
             "topics": [
-              {
-                "id": "T10533",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Science Applications",
-                "topic": "Teaching and Learning Programming"
-              },
-              {
-                "id": "T14414",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Education",
-                "topic": "Artificial Intelligence in Education"
-              },
-              {
-                "id": "T11902",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Intelligent Tutoring Systems and Adaptive Learning"
-              }
+              "Teaching and Learning Programming",
+              "Artificial Intelligence in Education",
+              "Intelligent Tutoring Systems and Adaptive Learning"
             ],
             "abstract": "The rapid emergence of Large Language Models (LLMs) presents both opportunities and challenges for programming education. While students increasingly use generative AI tools, direct access often hinders the learning process by providing complete solutions rather than pedagogical hints. Concurrently, educators face significant workload and scalability challenges when providing timely, personalized feedback. This study investigates the capabilities of LLMs to safely…"
           }
         ]
       }
-    },
-    {
-      "id": "https://openalex.org/W2138350998",
-      "doi": "https://doi.org/10.1145/1518701.1518803",
-      "title": "A survey of software learnability: metrics, methodologies and guidelines",
-      "publication_year": 2009,
-      "authors": [
-        "Tovi Grossman",
-        "George W. Fitzmaurice",
-        "Ramtin Attar"
-      ],
-      "authors_count": 3,
-      "journal": "CHI Conference on Human Factors in Computing Systems",
-      "volume": null,
-      "issue": null,
-      "first_page": "649",
-      "last_page": "658",
-      "oa_url": null,
-      "cited_by_count": 445,
-      "primary_topic": "Usability and User Interface Design",
-      "topics": [
-        {
-          "id": "T10470",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Usability and User Interface Design"
-        },
-        {
-          "id": "T10803",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Innovative Human-Technology Interaction"
-        },
-        {
-          "id": "T10799",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Graphics and Computer-Aided Design",
-          "topic": "Data Visualization and Analytics"
-        }
-      ],
-      "abstract": "It is well-accepted that learnability is an important aspect of usability, yet there is little agreement as to how learnability should be defined, measured, and evaluated. In this paper, we present a survey of the previous definitions, metrics, and evaluation methodologies which have been used for software learnability. Our survey of evaluation methodologies leads us to a new question-suggestion protocol,…"
-    },
-    {
-      "id": "https://openalex.org/W2142747340",
-      "doi": "https://doi.org/10.1145/2501988.2502045",
-      "title": "YouMove: enhancing movement training with an augmented reality mirror",
-      "publication_year": 2013,
-      "authors": [
-        "Fraser Anderson",
-        "Tovi Grossman",
-        "Justin Matejka",
-        "George W. Fitzmaurice"
-      ],
-      "authors_count": 4,
-      "journal": "ACM Symposium on User Interface Software and Technology (UIST)",
-      "volume": null,
-      "issue": null,
-      "first_page": "311",
-      "last_page": "320",
-      "oa_url": null,
-      "cited_by_count": 397,
-      "primary_topic": "Augmented Reality Applications",
-      "topics": [
-        {
-          "id": "T10888",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Augmented Reality Applications"
-        },
-        {
-          "id": "T10789",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Interactive and Immersive Displays"
-        },
-        {
-          "id": "T10648",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Virtual Reality Applications and Impacts"
-        }
-      ],
-      "abstract": "YouMove is a novel system that allows users to record and learn physical movement sequences. The recording system is designed to be simple, allowing anyone to create and share training content. The training system uses recorded data to train the user using a large-scale augmented reality mirror. The system trains the user through a series of stages that gradually reduce…"
-    },
-    {
-      "id": "https://openalex.org/W1995184732",
-      "doi": "https://doi.org/10.1145/2380116.2380131",
-      "title": "GamiCAD: a gamified tutorial system for first time autocad users",
-      "publication_year": 2012,
-      "authors": [
-        "Wei Li",
-        "Tovi Grossman",
-        "George W. Fitzmaurice"
-      ],
-      "authors_count": 3,
-      "journal": "ACM Symposium on User Interface Software and Technology (UIST)",
-      "volume": null,
-      "issue": null,
-      "first_page": "103",
-      "last_page": "112",
-      "oa_url": null,
-      "cited_by_count": 350,
-      "primary_topic": "Educational Games and Gamification",
-      "topics": [
-        {
-          "id": "T10731",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Developmental and Educational Psychology",
-          "topic": "Educational Games and Gamification"
-        },
-        {
-          "id": "T10470",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Usability and User Interface Design"
-        },
-        {
-          "id": "T11902",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Intelligent Tutoring Systems and Adaptive Learning"
-        }
-      ],
-      "abstract": "We present GamiCAD, a gamified in-product, interactive tutorial system for first time AutoCAD users. We introduce a software event driven finite state machine to model a user's progress through a tutorial, which allows the system to provide real-time feedback and recognize success and failures. GamiCAD provides extensive real-time visual and audio feedback that has not been explored before in the…"
-    },
-    {
-      "id": "https://openalex.org/W4387801427",
-      "doi": "https://doi.org/10.1145/3586183.3606725",
-      "title": "Promptify: Text-to-Image Generation through Interactive Prompt Exploration with Large Language Models",
-      "publication_year": 2023,
-      "authors": [
-        "Stephen Brade",
-        "Bryan K. Wang",
-        "Maurício Sousa",
-        "Sageev Oore",
-        "Tovi Grossman"
-      ],
-      "authors_count": 5,
-      "journal": "ACM Symposium on User Interface Software and Technology (UIST)",
-      "volume": null,
-      "issue": null,
-      "first_page": "1",
-      "last_page": "14",
-      "oa_url": "https://arxiv.org/pdf/2304.09337",
-      "cited_by_count": 330,
-      "primary_topic": "Generative Adversarial Networks and Image Synthesis",
-      "topics": [
-        {
-          "id": "T10775",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Generative Adversarial Networks and Image Synthesis"
-        },
-        {
-          "id": "T14254",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Graphics and Computer-Aided Design",
-          "topic": "Digital Media and Visual Art"
-        },
-        {
-          "id": "T10470",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Usability and User Interface Design"
-        }
-      ],
-      "abstract": "Text-to-image generative models have demonstrated remarkable capabilities in generating high-quality images based on textual prompts. However, crafting prompts that accurately capture the user’s creative intent remains challenging. It often involves laborious trial-and-error procedures to ensure that the model interprets the prompts in alignment with the user’s intention. To address these challenges, we present Promptify, an interactive system that supports prompt…"
-    },
-    {
-      "id": "https://openalex.org/W4391584367",
-      "doi": "https://doi.org/10.1145/3631802.3631806",
-      "title": "How Novices Use LLM-based Code Generators to Solve CS1 Coding Tasks in a Self-Paced Learning Environment",
-      "publication_year": 2023,
-      "authors": [
-        "Majeed Kazemitabaar",
-        "Xinying Hou",
-        "Austin Zachary Henley",
-        "Barbara Jane Ericson",
-        "David Weintrop"
-      ],
-      "authors_count": 6,
-      "journal": "Koli Calling International Conference on Computing Education Research",
-      "volume": null,
-      "issue": null,
-      "first_page": "1",
-      "last_page": "12",
-      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3631802.3631806",
-      "cited_by_count": 293,
-      "primary_topic": "Teaching and Learning Programming",
-      "topics": [
-        {
-          "id": "T10533",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Science Applications",
-          "topic": "Teaching and Learning Programming"
-        },
-        {
-          "id": "T10260",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Information Systems",
-          "topic": "Software Engineering Research"
-        },
-        {
-          "id": "T14414",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Education",
-          "topic": "Artificial Intelligence in Education"
-        }
-      ],
-      "abstract": "As Large Language Models (LLMs) gain in popularity, it is important to understand how novice programmers use them and the effect they have on learning to code. We present the results of a thematic analysis on a data set from 33 learners, aged 10-17, as they independently learned Python by working on 45 code-authoring tasks with access to an AI…"
-    },
-    {
-      "id": "https://openalex.org/W2107758168",
-      "doi": "https://doi.org/10.1145/1166253.1166257",
-      "title": "The design and evaluation of selection techniques for 3D volumetric displays",
-      "publication_year": 2006,
-      "authors": [
-        "Tovi Grossman",
-        "Ravin Balakrishnan"
-      ],
-      "authors_count": 2,
-      "journal": "ACM Symposium on User Interface Software and Technology (UIST)",
-      "volume": null,
-      "issue": null,
-      "first_page": "3",
-      "last_page": "12",
-      "oa_url": null,
-      "cited_by_count": 286,
-      "primary_topic": "Interactive and Immersive Displays",
-      "topics": [
-        {
-          "id": "T10789",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Interactive and Immersive Displays"
-        },
-        {
-          "id": "T11408",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Media Technology",
-          "topic": "Advanced Optical Imaging Technologies"
-        },
-        {
-          "id": "T10799",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Graphics and Computer-Aided Design",
-          "topic": "Data Visualization and Analytics"
-        }
-      ],
-      "abstract": "Volumetric displays, which display imagery in true 3D space, are a promising platform for the display and manipulation of 3D data. To fully leverage their capabilities, appropriate user interfaces and interaction techniques must be designed. In this paper, we explore 3D selection techniques for volumetric displays. In a first experiment, we find a ray cursor to be superior to a…"
-    },
-    {
-      "id": "https://openalex.org/W3206316161",
-      "doi": "https://doi.org/10.1145/3472749.3474765",
-      "title": "Screen2Words: Automatic Mobile UI Summarization with Multimodal Learning",
-      "publication_year": 2021,
-      "authors": [
-        "Bryan K. Wang",
-        "Gang Li",
-        "Xin Zhou",
-        "Zhourong Chen",
-        "Tovi Grossman"
-      ],
-      "authors_count": 6,
-      "journal": "ACM Symposium on User Interface Software and Technology (UIST)",
-      "volume": null,
-      "issue": null,
-      "first_page": "498",
-      "last_page": "510",
-      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3472749.3474765",
-      "cited_by_count": 282,
-      "primary_topic": "Usability and User Interface Design",
-      "topics": [
-        {
-          "id": "T10470",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Usability and User Interface Design"
-        },
-        {
-          "id": "T11714",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Multimodal Machine Learning Applications"
-        },
-        {
-          "id": "T10260",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Information Systems",
-          "topic": "Software Engineering Research"
-        }
-      ],
-      "abstract": "Mobile User Interface Summarization generates succinct language descriptions of mobile screens for conveying important contents and functionalities of the screen, which can be useful for many language-based application scenarios. We present Screen2Words, a novel screen summarization approach that automatically encapsulates essential information of a UI screen into a coherent language phrase. Summarizing mobile screens requires a holistic understanding of the…"
-    },
-    {
-      "id": "https://openalex.org/W2611561499",
-      "doi": "https://doi.org/10.1145/3025453.3025474",
-      "title": "Experimental Evaluation of Sketching on Surfaces in VR",
-      "publication_year": 2017,
-      "authors": [
-        "Rahul Arora",
-        "Rubaiat Habib Kazi",
-        "Fraser Anderson",
-        "Tovi Grossman",
-        "Karan S. Singh"
-      ],
-      "authors_count": 6,
-      "journal": "CHI Conference on Human Factors in Computing Systems",
-      "volume": null,
-      "issue": null,
-      "first_page": "5643",
-      "last_page": "5654",
-      "oa_url": null,
-      "cited_by_count": 270,
-      "primary_topic": "Interactive and Immersive Displays",
-      "topics": [
-        {
-          "id": "T10789",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Interactive and Immersive Displays"
-        },
-        {
-          "id": "T10648",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Virtual Reality Applications and Impacts"
-        },
-        {
-          "id": "T10799",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Graphics and Computer-Aided Design",
-          "topic": "Data Visualization and Analytics"
-        }
-      ],
-      "abstract": "Sketching in immersive 3D virtual reality (VR) environments has great potential for a variety of interactive 3D design applications. Precisely sketching the intended strokes in mid-air, however, can be a challenge. In this paper, we present a set of controlled studies to analyze the factors affecting human ability to sketch freely in a 3D VR environment. In our first study,…"
-    },
-    {
-      "id": "https://openalex.org/W2795472713",
-      "doi": "https://doi.org/10.1145/3173574.3173759",
-      "title": "SymbiosisSketch: Combining 2D & 3D Sketching for Designing Detailed 3D Objects in Situ",
-      "publication_year": 2018,
-      "authors": [
-        "Rahul Arora",
-        "Rubaiat Habib Kazi",
-        "Tovi Grossman",
-        "George W. Fitzmaurice",
-        "Karan S. Singh"
-      ],
-      "authors_count": 5,
-      "journal": "CHI Conference on Human Factors in Computing Systems",
-      "volume": null,
-      "issue": null,
-      "first_page": "1",
-      "last_page": "15",
-      "oa_url": null,
-      "cited_by_count": 249,
-      "primary_topic": "Interactive and Immersive Displays",
-      "topics": [
-        {
-          "id": "T10789",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Interactive and Immersive Displays"
-        },
-        {
-          "id": "T10888",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Augmented Reality Applications"
-        },
-        {
-          "id": "T10719",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Graphics and Computer-Aided Design",
-          "topic": "3D Shape Modeling and Analysis"
-        }
-      ],
-      "abstract": "We present SymbiosisSketch, a hybrid sketching system that combines drawing in air (3D) and on a drawing surface (2D) to create detailed 3D designs of arbitrary scale in an augmented reality (AR) setting. SymbiosisSketch leverages the complementary affordances of 3D (immersive, unconstrained, life-sized) and 2D (precise, constrained, ergonomic) interactions for in situ 3D conceptual design. A defining aspect of our…"
-    },
-    {
-      "id": "https://openalex.org/W2980895755",
-      "doi": "https://doi.org/10.1145/3332165.3347872",
-      "title": "Loki: Facilitating Remote Instruction of Physical Tasks Using Bi-Directional Mixed-Reality Telepresence",
-      "publication_year": 2019,
-      "authors": [
-        "Balasaravanan Thoravi Kumaravel",
-        "Fraser Anderson",
-        "George W. Fitzmaurice",
-        "Björn Hartmann",
-        "Tovi Grossman"
-      ],
-      "authors_count": 5,
-      "journal": "ACM Symposium on User Interface Software and Technology (UIST)",
-      "volume": null,
-      "issue": null,
-      "first_page": "161",
-      "last_page": "174",
-      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3332165.3347872",
-      "cited_by_count": 210,
-      "primary_topic": "Teleoperation and Haptic Systems",
-      "topics": [
-        {
-          "id": "T11687",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Mechanical Engineering",
-          "topic": "Teleoperation and Haptic Systems"
-        },
-        {
-          "id": "T10648",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Virtual Reality Applications and Impacts"
-        },
-        {
-          "id": "T10888",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Vision and Pattern Recognition",
-          "topic": "Augmented Reality Applications"
-        }
-      ],
-      "abstract": "Remotely instructing and guiding users in physical tasks has offered promise across a wide variety of domains. While it has been the subject of many research projects, current approaches are often limited in the communication bandwidth (lacking context, spatial information) or interactivity (unidirectional, asynchronous) between the expert and the learner. Systems that use Mixed-Reality systems for this purpose have rigid…"
-    },
-    {
-      "id": "https://openalex.org/W1989450868",
-      "doi": "https://doi.org/10.1145/1029632.1029644",
-      "title": "Multi-finger gestural interaction with 3d volumetric displays",
-      "publication_year": 2004,
-      "authors": [
-        "Tovi Grossman",
-        "Daniel Wigdor",
-        "Ravin Balakrishnan"
-      ],
-      "authors_count": 3,
-      "journal": "ACM Symposium on User Interface Software and Technology (UIST)",
-      "volume": null,
-      "issue": null,
-      "first_page": "61",
-      "last_page": "70",
-      "oa_url": null,
-      "cited_by_count": 204,
-      "primary_topic": "Interactive and Immersive Displays",
-      "topics": [
-        {
-          "id": "T10789",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Interactive and Immersive Displays"
-        },
-        {
-          "id": "T11398",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Hand Gesture Recognition Systems"
-        },
-        {
-          "id": "T11408",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Media Technology",
-          "topic": "Advanced Optical Imaging Technologies"
-        }
-      ],
-      "abstract": "Volumetric displays provide interesting opportunities and challenges for 3D interaction and visualization, particularly when used in a highly interactive manner. We explore this area through the design and implementation of techniques for interactive direct manipulation of objects with a 3D volumetric display. Motion tracking of the user's fingers provides for direct gestural interaction with the virtual objects, through manipulations on…"
-    },
-    {
-      "id": "https://openalex.org/W2766572115",
-      "doi": "https://doi.org/10.1145/3126594.3126662",
-      "title": "DreamSketch: Early Stage 3D Design Explorations with Sketching and Generative Design",
-      "publication_year": 2017,
-      "authors": [
-        "Rubaiat Habib Kazi",
-        "Tovi Grossman",
-        "Hyunmin Cheong",
-        "Ali B. Hashemi",
-        "George W. Fitzmaurice"
-      ],
-      "authors_count": 5,
-      "journal": "ACM Symposium on User Interface Software and Technology (UIST)",
-      "volume": null,
-      "issue": null,
-      "first_page": "401",
-      "last_page": "414",
-      "oa_url": null,
-      "cited_by_count": 201,
-      "primary_topic": "Architecture and Computational Design",
-      "topics": [
-        {
-          "id": "T13518",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Architecture",
-          "topic": "Architecture and Computational Design"
-        },
-        {
-          "id": "T10672",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Mechanical Engineering",
-          "topic": "Design Education and Practice"
-        },
-        {
-          "id": "T10719",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Graphics and Computer-Aided Design",
-          "topic": "3D Shape Modeling and Analysis"
-        }
-      ],
-      "abstract": "We present DreamSketch, a novel 3D design interface that combines the free-form and expressive qualities of sketching with the computational power of generative design algorithms. In DreamSketch, a user coarsely defines the problem by sketching the design context. Then, a generative design algorithm produces multiple solutions that are augmented as 3D objects in the sketched context. The user can interact…"
-    }
+    ]
+  },
+  "research_interests": [
+    "User-adaptive and personalized systems",
+    "Computer and information sciences",
+    "Human computer interaction",
+    "Interaction design for human-centered computing"
   ],
-  "openalex_topics": [
+  "ttw": [
     {
-      "id": "T10789",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Human-Computer Interaction",
-      "topic": "Interactive and Immersive Displays"
+      "url": "https://luma.com/p093zhjn",
+      "slug": "p093zhjn",
+      "title": "Creative Room — Designers & Coffee",
+      "description": "Creative Room is a curated evening for those shaping digital experiences across Toronto — designers, creatives, and brand-minded builders.\n\nHosted by Designers & Coffee during Toronto Tech Week, this gathering brings together people who care deeply about craft — from product and UX to branding, storytelling, and digital experience.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech.\n\nThe evening unfolds into a social atmosphere where conversations flow naturally — a space for perspective, taste, and connection beyond panels and typical networking.\n\nExpect good music, a curated raffle giveaway, and a few special moments and announcements throughout the evening. Drinks will be available for purchase at the bar.\n\nIf you’ve RSVP’d, we’re looking forward to having you. As plans evolve, please keep your RSVP up to date so we can shape the room accordingly."
     },
     {
-      "id": "T10470",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Human-Computer Interaction",
-      "topic": "Usability and User Interface Design"
+      "url": "https://luma.com/4eciyuzk",
+      "slug": "4eciyuzk",
+      "title": "Anchored In Innovation - Agentic AI, Data Architecture & Governance",
+      "description": "This ‘Anchored In Innovation Executive Session’ is designed for senior technology leaders responsible for enabling AI-driven transformation while maintaining operational stability, trust, and control.\nAs organizations move beyond experimentation into AI systems that can plan, decide, and act, technology executives sit at the center of a rapidly expanding mandate—balancing innovation velocity with security, governance, and enterprise risk.\nThis executive technology briefing session provides a practical, executive‑level forum to explore how Agentic AI, modern data architecture, and AI governance must evolve together to support scalable, defensible adoption.\nThis session is deliberately non‑vendor, non‑theoretical, and grounded in real operating environments.\nThis session is deliberately non vendor, non theoretical, and grounded in real operating environments.\nAgentic AI in Practice\r\n• What distinguishes Agentic AI from GenAI, RPA, and traditional automation\r\n• Where enterprises are realistically deploying agents today\r\n• Early signals that indicate whether an initiative can scale safely\nData Architecture as an Enabler (and Governor)\r\nTechnology executives will explore:\r\n• Why agentic systems are only as reliable as their underlying data architecture\r\n• Architectural controls for:\r\no Data quality and validation\r\no Lineage, traceability, and explainability\r\no Context management and grounding\r\n• Patterns that allow innovation without sacrificing operability or auditability\nEngineering Governance into the Stack\r\nMoving governance “left” into solution design, including:\r\n• Embedding guardrails into platforms rather than relying on downstream controls\r\n• Integrating AI governance with existing SDLC, platform, and risk practices\r\n• Defining clear ownership for agent behaviour, outcomes, and failures\r\n• Designing for human in the loop and human on the loop oversight where it matters\nSecurity, Resilience & Trust\r\n• How agentic AI expands the attack surface across data pipelines and orchestration layers\r\n• Risks introduced by tool calling agents and autonomous decision flows\r\n• Practical controls to preserve trust without slowing teams down\nFormat\r\n• Closed door, peer level executive session\r\n• Facilitated discussion with shared problem solving\r\n• Designed to surface patterns, pitfalls, and pragmatic solutions\r\nThe session prioritizes technology leader realities—budget pressure, constrained talent, legacy platforms, and rising expectations from boards and regulators.\nOutcomes for Technology Executives\r\nParticipants will leave with:\r\n• A clearer mental model of where Agentic AI belongs (and doesn’t)\r\n• Reference architecture patterns for enabling autonomous systems safely\r\n• Practical governance models aligned to engineering and platform teams\r\n• Better questions to ask vendors, architects, and delivery teams\r\n• Peer validated insights from leaders facing similar challenges\nWhy Anchoram Consulting / Harry Cheema\r\nAnchoram Consulting works with organizations operating in regulated, security sensitive, and mission critical environments, specializing in:\r\n• AI governance and responsible AI implementation\r\n• Data architecture and digital strategy\r\n• Cybersecurity and enterprise risk\r\n• Complex transformation under operational constraints\nHarpreet (Harry) Cheema brings hands on experience advising technology leaders where failure is not an option, translating governance and risk into architectural and operational decisions that teams can actually implement.\nThis session is particularly well suited for:\r\n• CIOs, CTOs, and CDOs\r\n• Heads of Engineering, Architecture, and Platforms\r\n• CISOs and technology risk leaders\r\n• Digital and transformation executives preparing for AI scale\nSpace is limited and there will be a waitlist for this highly anticipated event.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
-      "id": "T10799",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Computer Graphics and Computer-Aided Design",
-      "topic": "Data Visualization and Analytics"
+      "url": "https://luma.com/h5d8uvn1",
+      "slug": "h5d8uvn1",
+      "title": "Ship an AI Integration in 2 Hours: React + Apollo + MCP Apps",
+      "description": "You've built a React app. It has data, logic, and real functionality. Now imagine letting an AI agent actually use it, displaying your UI right there in the chat window for users to interact with!\nIn this 2-hour hands-on workshop, Apollo GraphQL shows frontend developers how to take an existing web app and wire it up to an AI agent end-to-end. No prior GraphQL experience required! You'll leave with working code and a pattern you can use to embed any app into any MCP Apps-compatible host (like ChatGPT, Claude, and others).\nWhat you'll do:\nExplore an existing React + GraphQL application\nExpose your app's operations as AI-callable tools\nUse MCPJam's widget emulator to test against any LLM in the playground\nWhat you'll learn:\nHow to think about your existing React app as an AI-ready product with GraphQL & MCP\nHow Apollo Skills helps you build with confidence\nWho this is for:\nThis is a frontend-first workshop. If you know React and have built or consumed a REST API before, you're ready!\nPrerequisites:\nAttendees should arrive with:\nA laptop with Node.js v18+ and npm\nA code editor\n(Optional, if you want to add your app to ChatGPT without using the MCPJam emulator) A ChatGPT Plus account with OpenAI Apps SDK access\nThe workshop will be led by Michelle Mabuyo, Developer Educator at Apollo.\nWe'll send you a reminder email prior to the workshop!\nFood and drinks will be provided.\n\n“Toronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com”"
     },
-    {
-      "id": "T10803",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Human-Computer Interaction",
-      "topic": "Innovative Human-Technology Interaction"
-    },
-    {
-      "id": "T11398",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Human-Computer Interaction",
-      "topic": "Hand Gesture Recognition Systems"
-    }
-  ],
-  "related_ttw_events": [
     {
       "url": "https://luma.com/qfew5x5v",
       "slug": "qfew5x5v",
       "title": "Build with AI: A hands-on lab for product, design, and innovation teams",
-      "description": "Build with AI: A hands-on lab for product , design, and innovation teams\nToronto Tech Week · OCAD Waterfront Campus\nAI is already changing how the best product and design teams work. Discovery is faster. Research synthesis that took days now takes minutes. Competitive intelligence runs in the background. Prototypes that used to take weeks ship in an afternoon. The practitioners who've figured this out have a real edge — and the gap is widening.\nBut speed without intention is just noise. The teams pulling ahead aren't just moving faster — they're asking better questions. Who is this designed for? What does responsibility look like when AI is doing the heavy lifting? What's the experience for the person on the other end?\nThat's what this workshop is about.\nWhat this is\nA hands-on practitioner lab — not a lecture. Momentum brings the real workflows. OCAD U CO brings the principled lens. Together, we're running a 3-hour session at OCAD's Waterfront Campus during Toronto Tech Week, designed for product managers, designers, innovation leads, and anyone bringing AI into their team's work with intention.\nYou'll see where AI is actually being used in product and design teams, which tools matter, where they break down — and then you'll try the workflows yourself with your own tools and accounts.\nWe cover the workflows that are already changing the job:\n→ Discovery & insight synthesis — turn interviews, support tickets, and research notes into usable patterns in minutes. Human judgment picks the question; AI collapses the time.\n→ Competitive intelligence — build AI-powered signal monitoring and translate insights directly into product and design strategy. A serious look at what changes when your team has this running.\n→ Prototyping & vibe coding — go from idea to working prototype in one session. A designer's eye on who experiences what you build — and what that means for the choices you make along the way.\nWe'll also address what teams do when their org restricts certain tools, how to adopt AI safely, and how to choose between tools depending on the task.\nAnd if you're actively interviewing? \"What's your AI toolkit?\" is now a first-15-minutes question from hiring managers. This workshop gives you a real answer.\nWhy this one is different\nPractitioners and principles, in the same room. Most AI workshops give you tools without a framework, or frameworks without anything you can use on Monday. This one gives you both. Momentum's practitioner-tested workflows meet OCAD U CO's human-centered design lens — so you leave with a toolkit that's not just fast, but intentional.\nBuilt for the people who ship. PMs, designers, innovation leads — this is for the people deciding what gets built and how. We've sat through the painful, time-consuming parts of the job, and we've rebuilt those workflows with AI.\nDedicated experts in the room. Momentum workshops have facilitators helping you during the session. You leave with something working.\nIn person for a reason. AI workflows click faster when you can ask questions live, experiment together, and troubleshoot in real time. And the space matters — OCAD U CO Waterfront Campus is a creative studio environment purpose-built for this kind of thinking.\nFirst in a series. Future sessions go deeper into AI-powered prototyping, vibe coding, competitive intel agents, and AI-enabled product strategy.\nAll attendees get access to the Momentum Product Community — a space for product and design folks actively building with AI and sharing what works.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T12678",
-          "domain": "Social Sciences",
-          "field": "Arts and Humanities",
-          "subfield": "Literature and Literary Theory",
-          "topic": "Themes in Literature Analysis"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/6ssgo8vw",
-      "slug": "6ssgo8vw",
-      "title": "Reimagining Education in the Age of AI",
-      "description": "Land to Innovate Presents \"Reimagining Education in the Age of AI\" Part of Toronto Tech Week Event.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.\nJoin us on May 25th 2026 to see how artificial intelligence is reshaping how we teach, learn, and prepare the next generation.\nReimagining Education in the Age of AI is a youth-driven innovation event hosted by Land to Innovate at Webtree Academy, bringing together educators, technology leaders, startups, and students to explore how AI is transforming the future of learning. Unlike traditional conferences, this event places young innovators at the center, giving youth entrepreneurs the opportunity to pitch ideas, engage with EdTech companies, and drive meaningful discussions about the future of education.\nFor Detailed Event Agenda Visit www.landtoinnovate.org\nTime Session Details\n10:00 – 11:00 Youth Startup Pitch Youth teams pitch AI + education ideas. Judged by industry & academia.\n11:00 – 12:00 Youth Inspired Talks Short talks from youth leaders and founders on AI, startups, and education.\n12:00 – 1:00 Lunch & Showcase Networking lunch + demo booths from EdTech, AI platforms & student projects.\n1:00 – 2:00 Breakout Roundtables 4 rooms: AI Classroom | EdTech Startups | Future Skills | AI Tutors.\n2:00 – 3:00 Panel Discussion \"What Should Education Look Like in 2035?\"\n3:00 – 4:00 Open Networking Connect with speakers, founders, educators, and investors.\nJoin us in reimagining education for the AI generation.",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T13034",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Information Systems",
-          "topic": "Information Systems Education and Curriculum Development"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/i0ljt9f1",
-      "slug": "i0ljt9f1",
-      "title": "The Last Skill: Self-Directed Learning in the Age of AI",
-      "description": "As AI reshapes how we access and organize knowledge, the most valuable ability may be the skill to direct your own learning. Join Diego Vera at OCAD University on May 27 for a practical session about designing a sustainable, effective personal learning system: choosing the right projects, evaluating and curating resources, setting measurable milestones, and using AI tools to accelerate understanding without losing depth.\nExpect hands-on frameworks, quick demos of helpful tools and workflows, and time to build a short, actionable learning plan you can start immediately. Bring a learning goal or problem you’re working on and leave with concrete next steps, a reading/practice roadmap, and resources to keep advancing independently.\n\nNote: Food and drinks will be available (included in your ticket)\n\nAddress: 115 McCaul St. – 3rd level\n\nThis event is supported by OCAD University’s Office of Research & Innovation. Attendees will also have the opportunity to learn more about OCAD’s “Research is Everything” initiative during the event. \n\nToronto Tech Week is a citywide celebration of the people building what's next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T12377",
-          "domain": "Social Sciences",
-          "field": "Arts and Humanities",
-          "subfield": "Literature and Literary Theory",
-          "topic": "Digital Humanities and Scholarship"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/0jwueove",
-      "slug": "0jwueove",
-      "title": "How To Use AI To Build Your Prototype",
-      "description": "Go from idea to prototype without a full technical team.\nDesigned for founders and builders at the earliest stages, you’ll learn how to use AI tools to move from concept to prototype faster, how they help to reduce development costs, and how it can support smarter product decisions from day one.\nThrough a mix of guided exercises, live building, and collaborative problem-solving, you’ll experience how AI can act as your co-founder across coding, design, and MVP development. Come with an idea or join a team and leave with the skills to turn an idea into a working prototype.\nThis workshop is offered by the Schwartz Reisman Innovation Campus Ecosystem and UTEST, in partnership with Codalio.\n\nWho Should Attend\nAspiring and early-stage founders\nNon-technical entrepreneurs who want to build products themselves\nDevelopers curious about AI-driven workflows\nInnovators interested in prototyping ideas using AI tools\n\nKey Takeaways\nHow to use AI tools to accelerate product development from idea to prototype\nPractical experience building with AI across coding, design, and MVP planning\nWays to reduce development time and costs while increasing speed to market\nA clearer understanding of how to scope and prioritize your first product\nConfidence to start building even without a technical background\n\nSpeakers\nEhsan Mirdamadi: Co-founder & CEO, Codalio\nEhsan, Bsc. CompSci,  is a serial entrepreneur with a focus around tech companies with strong IP at the core. He has built and exited multiple tech companies since 1999, in Cloud Computing & Data Centre infrastructure, Enterprise Software & AI. He is now the CEO at Codalio Inc., a GP at ArchAngel – Axion fund and an active Angel investor.\n\nEvent Details\nDate: May 28, 2026 \nTime: 12:00 PM – 3:00 PM \nLocation: Schwartz Reisman Innovation Campus\nPlease bring your laptop. Internet access will be provided.\n\nRegister\nSpots are limited. Apply to participate and build your ideas in real time.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T12678",
-          "domain": "Social Sciences",
-          "field": "Arts and Humanities",
-          "subfield": "Literature and Literary Theory",
-          "topic": "Themes in Literature Analysis"
-        }
-      ]
-    },
-    {
-      "url": "https://luma.com/11fprizv",
-      "slug": "11fprizv",
-      "title": "Cursor / Toronto Tech Week (Workshops + Hackathon)",
-      "description": "Join Canada's First Largest Cursor Event in Canada\n(Everyone gets free Cursor, Lovable, ElevenLabs & Composio credits 🥳)\nAI isn't coming. It's already building. And Toronto is showing up.\nWe're bringing together 400+ individually vetted developers, designers, product managers, and founders for a full day during Toronto Tech Week.\nThe event is about building with AI using Cursor. Whether you write code, push pixels, ship product, or run a startup, there's a track with your name on it.\n\nAgenda\n9AM - Doors open\n9 - 9:30AM - Coffee + Keynote\n9:30AM - 12PM: Workshops for PMs, Engs, Founders and Designers (Full schedule here)\n12-12:30PM: Lunch\n12:30-4PM: Hackathon with prizes (Register here) (Only open to 120 participants)\nThis is not a sit-and-watch event. We've got six rooms running at the same time with hands-on workshops, spotlight talks, fireside panels, speed networking, a multi-track hackathon, co-founder matching, and sponsor office hours.\nWe welcome software developers, AI/ML engineers, data scientists, and designers. Technical founders and startup leaders based in Toronto. AI-curious PMs, professors, sales pros, and operators. Students working on real technical projects.\nMade possible by our sponsors\nPLATINUM\n\nWispr Flow: Voice-first productivity tools that help people work faster with less typing.\nGOLD\n\nDrive Capital: A $3B AUM venture fund and the largest investor between the coasts, backing founders from day zero through scale.\n\n\nComposio: Secure tools for your AI agents\n\n\nBoardy: An AI superconnector that connects you with investors, customers, talent, deals, or job opportunities.\n\n\nCarousel Studio: Create beautiful looking social media carousels for your Instagram right inside Canva. Used by 500K+ creators.\nSILVER\n\n\nValsea.app: A developer platform focused on helping builders create products with its API.\n\nElevenLabs: Create lifelike speech with their AI voice generator and voice agents platform\n\nSquid Media: A media and creative partner helping brands tell stories through content and production.\nBRONZE\n\n\nBrainStation: The global leader in AI and digital skills training, partnering with industry leaders to deliver innovative programs for in-demand skills.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T12678",
-          "domain": "Social Sciences",
-          "field": "Arts and Humanities",
-          "subfield": "Literature and Literary Theory",
-          "topic": "Themes in Literature Analysis"
-        }
-      ]
+      "description": "Build with AI: A hands-on lab for product , design, and innovation teams\nToronto Tech Week · OCAD Waterfront Campus\nAI is already changing how the best product and design teams work. Discovery is faster. Research synthesis that took days now takes minutes. Competitive intelligence runs in the background. Prototypes that used to take weeks ship in an afternoon. The practitioners who've figured this out have a real edge — and the gap is widening.\nBut speed without intention is just noise. The teams pulling ahead aren't just moving faster — they're asking better questions. Who is this designed for? What does responsibility look like when AI is doing the heavy lifting? What's the experience for the person on the other end?\nThat's what this workshop is about.\nWhat this is\nA hands-on practitioner lab — not a lecture. Momentum brings the real workflows. OCAD U CO brings the principled lens. Together, we're running a 3-hour session at OCAD's Waterfront Campus during Toronto Tech Week, designed for product managers, designers, innovation leads, and anyone bringing AI into their team's work with intention.\nYou'll see where AI is actually being used in product and design teams, which tools matter, where they break down — and then you'll try the workflows yourself with your own tools and accounts.\nWe cover the workflows that are already changing the job:\n→ Discovery & insight synthesis — turn interviews, support tickets, and research notes into usable patterns in minutes. Human judgment picks the question; AI collapses the time.\n→ Competitive intelligence — build AI-powered signal monitoring and translate insights directly into product and design strategy. A serious look at what changes when your team has this running.\n→ Prototyping & vibe coding — go from idea to working prototype in one session. A designer's eye on who experiences what you build — and what that means for the choices you make along the way.\nWe'll also address what teams do when their org restricts certain tools, how to adopt AI safely, and how to choose between tools depending on the task.\nAnd if you're actively interviewing? \"What's your AI toolkit?\" is now a first-15-minutes question from hiring managers. This workshop gives you a real answer.\nWhy this one is different\nPractitioners and principles, in the same room. Most AI workshops give you tools without a framework, or frameworks without anything you can use on Monday. This one gives you both. Momentum's practitioner-tested workflows meet OCAD U CO's human-centered design lens — so you leave with a toolkit that's not just fast, but intentional.\nBuilt for the people who ship. PMs, designers, innovation leads — this is for the people deciding what gets built and how. We've sat through the painful, time-consuming parts of the job, and we've rebuilt those workflows with AI.\nDedicated experts in the room. Momentum workshops have facilitators helping you during the session. You leave with something working.\nIn person for a reason. AI workflows click faster when you can ask questions live, experiment together, and troubleshoot in real time. And the space matters — OCAD U CO Waterfront Campus is a creative studio environment purpose-built for this kind of thinking.\nFirst in a series. Future sessions go deeper into AI-powered prototyping, vibe coding, competitive intel agents, and AI-enabled product strategy.\nAll attendees get access to the Momentum Product Community — a space for product and design folks actively building with AI and sharing what works.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     }
   ]
 }

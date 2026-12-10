@@ -314,19 +314,33 @@
         }
 
         .portrait-box {
-            width: 72px;
+            height: 72px;
+            width: auto;
+            min-width: 72px;
+            max-width: 112px;
             margin-top: 0.14rem;
             background: var(--paper-chrome);
             border: 1px solid var(--tui-border);
             border-radius: 3px;
             overflow: hidden;
             flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .portrait-box img {
-            width: 100%;
-            height: auto;
+            height: 100%;
+            width: auto;
             display: block;
+        }
+
+        .portrait-initials {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.06em;
+            user-select: none;
         }
 
         .identity-info {
@@ -422,15 +436,15 @@
                         </div>
                     </div>
 
-                    <!-- Pane: Research Areas -->
+                    <!-- Pane: Research Interests -->
                     <div class="tui-pane">
-                        <span class="pane-title">TOPICS</span>
+                        <span class="pane-title">RESEARCH_INTERESTS</span>
                         <div class="tag-grid">
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Advanced Radiotherapy Techniques</span></span>
                             <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Cardiac Arrest and Resuscitation</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Advanced Radiotherapy Techniques</span></span>
                             <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Facility Location and Emergency Management</span></span>
                             <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Radiation Therapy and Dosimetry</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Healthcare Operations and Scheduling Optimization</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Trauma and Emergency Care Studies</span></span>
                         </div>
                     </div>
 
@@ -461,9 +475,7 @@
                     <a href="https://discover.research.utoronto.ca/13303-timothy-chan" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/13303-timothy-chan">
                         Profile ↗
                     </a>
-                    <a href="mailto:" class="footer-link secondary" title="">
-                        Contact ↗
-                    </a>
+
                 </footer>
 
             </section>
@@ -487,42 +499,34 @@
                         <span class="pane-title">RELATED_TTW_EVENTS</span>
                         <div class="record-list">
                             <article class="record-item">
-                                <span class="record-title">AI in Retail (AiR) Meetup @ Toronto Tech Week</span>
-                                <p class="record-body">The AI in Retail (AiR) Meetup is a curated gathering of retail leaders, AI innovators, founders, and investors exploring how artificial intelligence is reshaping…</p>
+                                <span class="record-title">Anchored in Innovation: Australia Canada Case Study - Catalyzing Clinical AI</span>
+                                <p class="record-body">What happens when frontline clinical reality meets AI innovation, national leadership, and global collaboration? Anchoram Canada is pleased to host an executive roundtable featuring…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/jm4i8q2f" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/gi9pffc5" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">Interactive Viewing Party: Desjardins Speaker Series: How to Build a $100B Company, Brick by Brick</span>
-                                <p class="record-body">Overview Join your fellow innovators, founders, and curious minds for our interactive viewing party at the Schwartz Reisman Innovation Campus! Come for the live…</p>
+                                <span class="record-title">Built for Her: Women&#x27;s Health, AI &amp; the Future of Care</span>
+                                <p class="record-body">89% of women feel dismissed by their healthcare providers. Half the population. Centuries of data gaps. One question: what happens when AI finally listens?…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/vswmg1ip" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/ik7e50rf" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">U of T x Toronto Tech Week Lawn Party</span>
-                                <p class="record-body">Join us at the University of Toronto’s front campus for a lawn party following the Desjardins Speaker Series — equal parts science fair and…</p>
+                                <span class="record-title">Beyond the Baseline: Women&#x27;s Health x AI</span>
+                                <p class="record-body">About Event Beyond the Baseline: Women’s Health x AI A curated evening spotlighting women founders building at the intersection of health and AI as…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/ttw-uoft-lawnparty-2026" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/sqjb7cy0" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">TiEQuest Summit 2026</span>
-                                <p class="record-body">TiEQuest Summit 2026 brings together founders, operators, investors, and builders for a lively morning of big ideas, honest conversations, and fresh momentum around building…</p>
+                                <span class="record-title">HaloHealth Live! 31st Investment Event</span>
+                                <p class="record-body">HaloHealth is pleased to welcome physicians, dentists, institutional, and accredited investors to our exclusive investment event featuring pitches from cutting-edge HaloHealth-selected healthcare startups advancing…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/tiequest-2026" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
-                                <span class="record-title">Backing Breakthroughs: Building and Investing in Deep Tech Companies</span>
-                                <p class="record-body">Overview Deep tech investing requires more than capital. It demands conviction in science, sharp judgment on timing, and the ability to navigate uncertainty long…</p>
-                                <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/6ikrrqk9" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/fcwtjp0f" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                         </div>

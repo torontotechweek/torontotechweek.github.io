@@ -60,6 +60,41 @@
       "displayName": "French"
     }
   ],
+  "linkedObjectIds": {
+    "publications": [
+      200032,
+      202027,
+      202028,
+      202029,
+      202030,
+      202031,
+      202032,
+      410537,
+      443572,
+      443573,
+      443574,
+      471536,
+      492653,
+      531147,
+      534171,
+      551035,
+      575098,
+      575685,
+      604656,
+      753439,
+      794927,
+      844730,
+      980870,
+      2255143
+    ],
+    "grants": [
+      702107,
+      723544
+    ],
+    "professionalActivities": [
+      612895
+    ]
+  },
   "customFilterThree": [
     "Industry Projects"
   ],
@@ -247,13 +282,20 @@
     "projects": false,
     "groups": false
   },
-  "tags": [
-    "Intellectual Property and Patents",
-    "Entrepreneurship Studies and Influences",
-    "Firm Innovation and Growth",
-    "Game Theory and Applications",
-    "Labor market dynamics and wage inequality"
-  ],
+  "tags": {
+    "explicit": [
+      {
+        "value": "Competitiveness and innovation"
+      },
+      {
+        "value": "Economic history and heterodox economics"
+      }
+    ],
+    "implicit": [
+      "Competitiveness and innovation",
+      "Economic history and heterodox economics"
+    ]
+  },
   "labels": [
     {
       "schemeDisplayName": "Availability",
@@ -279,56 +321,46 @@
   ],
   "showAISummarisationButton": true,
   "hasCollaborationData": true,
-  "openalex_author_id": "A5013723731",
-  "publications": [
-    {
-      "id": "https://openalex.org/W2998825458",
-      "doi": "https://doi.org/10.1257/pandp.20201034",
-      "title": "The Allocation of Decision Authority to Human and Artificial Intelligence",
-      "publication_year": 2020,
-      "authors": [
-        "Susan Carleton Athey",
-        "Kevin Bryan",
-        "Joshua S. Gans"
-      ],
-      "authors_count": 3,
-      "journal": "AEA Papers and Proceedings",
-      "volume": "110",
-      "issue": null,
-      "first_page": "80",
-      "last_page": "84",
-      "oa_url": null,
-      "cited_by_count": 134,
-      "primary_topic": "Game Theory and Applications",
-      "topics": [
-        {
-          "id": "T11031",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Game Theory and Applications"
-        },
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T10991",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Game Theory and Voting Systems"
-        }
-      ],
-      "abstract": "The allocation of decision authority by a principal to either a human agent or an artificial intelligence (AI) is examined. The principal trades off an AI's more aligned choice with the need to motivate the human agent to expend effort in learning choice payoffs. When agent effort is desired, it is shown that the principal is more likely to give…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2998825458",
-        "most_related": [
+  "slug": "15527-kevin-bryan",
+  "profile_url": "https://discover.research.utoronto.ca/15527-kevin-bryan",
+  "openalex": {
+    "id": "A5013723731",
+    "topics": [
+      "Entrepreneurship Studies and Influences",
+      "Intellectual Property and Patents",
+      "Game Theory and Applications",
+      "Firm Innovation and Growth",
+      "Labor market dynamics and wage inequality"
+    ],
+    "top_publications": [
+      {
+        "id": "W2998825458",
+        "doi": "https://doi.org/10.1257/pandp.20201034",
+        "title": "The Allocation of Decision Authority to Human and Artificial Intelligence",
+        "publication_year": 2020,
+        "authors": [
+          "Susan Carleton Athey",
+          "Kevin Bryan",
+          "Joshua S. Gans"
+        ],
+        "authors_count": 3,
+        "journal": "AEA Papers and Proceedings",
+        "volume": "110",
+        "issue": null,
+        "first_page": "80",
+        "last_page": "84",
+        "oa_url": null,
+        "cited_by_count": 134,
+        "primary_topic": "Game Theory and Applications",
+        "topics": [
+          "Game Theory and Applications",
+          "Ethics and Social Impacts of AI",
+          "Game Theory and Voting Systems"
+        ],
+        "abstract": "The allocation of decision authority by a principal to either a human agent or an artificial intelligence (AI) is examined. The principal trades off an AI's more aligned choice with the need to motivate the human agent to expend effort in learning choice payoffs. When agent effort is desired, it is shown that the principal is more likely to give…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W7152743307",
+            "id": "W7152743307",
             "doi": "https://doi.org/10.2139/ssrn.6440458",
             "title": "The Allocation of Decision Authority in Three-stage Decision Processes with Applications to Artificial Intelligence in Organizations",
             "publication_year": 2026,
@@ -346,32 +378,14 @@
             "cited_by_count": 0,
             "primary_topic": "Game Theory and Applications",
             "topics": [
-              {
-                "id": "T11031",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "Management Science and Operations Research",
-                "topic": "Game Theory and Applications"
-              },
-              {
-                "id": "T11182",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "Management Science and Operations Research",
-                "topic": "Auction Theory and Applications"
-              },
-              {
-                "id": "T10991",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Game Theory and Voting Systems"
-              }
+              "Game Theory and Applications",
+              "Auction Theory and Applications",
+              "Game Theory and Voting Systems"
             ],
             "abstract": null
           },
           {
-            "id": "https://openalex.org/W7166506606",
+            "id": "W7166506606",
             "doi": "https://doi.org/10.5281/zenodo.21043360",
             "title": "The Address of Responsibility",
             "publication_year": 2026,
@@ -388,32 +402,14 @@
             "cited_by_count": 0,
             "primary_topic": "Ethics and Social Impacts of AI",
             "topics": [
-              {
-                "id": "T10883",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Artificial Intelligence",
-                "topic": "Ethics and Social Impacts of AI"
-              },
-              {
-                "id": "T11024",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Management Information Systems",
-                "topic": "Information Systems Theories and Implementation"
-              },
-              {
-                "id": "T13308",
-                "domain": "Social Sciences",
-                "field": "Arts and Humanities",
-                "subfield": "History and Philosophy of Science",
-                "topic": "Cybernetics and Technology in Society"
-              }
+              "Ethics and Social Impacts of AI",
+              "Information Systems Theories and Implementation",
+              "Cybernetics and Technology in Society"
             ],
             "abstract": "Artificial intelligence has crossed a line that performance metrics cannot capture. It no longer only assists organizational decisions. It begins to determine where the authority to decide resides. The shift confronts organizations with a question accuracy cannot settle. Which agent should hold authority over a decision, and what warrants placing it there? Current practice answers with two heuristics. It automates…"
           },
           {
-            "id": "https://openalex.org/W7203997095",
+            "id": "W7203997095",
             "doi": "https://doi.org/10.2139/ssrn.7321300",
             "title": "Adding an AI Agent to a Principal-Agent Model: Implications for Task Assignment, Compensation, and Review",
             "publication_year": 2026,
@@ -430,80 +426,41 @@
             "cited_by_count": 0,
             "primary_topic": "Auction Theory and Applications",
             "topics": [
-              {
-                "id": "T11182",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "Management Science and Operations Research",
-                "topic": "Auction Theory and Applications"
-              },
-              {
-                "id": "T11031",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "Management Science and Operations Research",
-                "topic": "Game Theory and Applications"
-              },
-              {
-                "id": "T10991",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Game Theory and Voting Systems"
-              }
+              "Auction Theory and Applications",
+              "Game Theory and Applications",
+              "Game Theory and Voting Systems"
             ],
             "abstract": null
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W2189298796",
-      "doi": "https://doi.org/10.1016/j.jet.2017.09.005",
-      "title": "The direction of innovation",
-      "publication_year": 2017,
-      "authors": [
-        "Kevin Bryan",
-        "Jorge Lemus"
-      ],
-      "authors_count": 2,
-      "journal": "Journal of Economic Theory",
-      "volume": "172",
-      "issue": null,
-      "first_page": "247",
-      "last_page": "272",
-      "oa_url": "https://doi.org/10.2139/ssrn.2341381",
-      "cited_by_count": 116,
-      "primary_topic": "Intellectual Property and Patents",
-      "topics": [
-        {
-          "id": "T10856",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Intellectual Property and Patents"
-        },
-        {
-          "id": "T12722",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Innovation Policy and R&D"
-        },
-        {
-          "id": "T12851",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Firm Innovation and Growth"
-        }
-      ],
-      "abstract": null,
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2189298796",
-        "most_related": [
+      },
+      {
+        "id": "W2189298796",
+        "doi": "https://doi.org/10.1016/j.jet.2017.09.005",
+        "title": "The direction of innovation",
+        "publication_year": 2017,
+        "authors": [
+          "Kevin Bryan",
+          "Jorge Lemus"
+        ],
+        "authors_count": 2,
+        "journal": "Journal of Economic Theory",
+        "volume": "172",
+        "issue": null,
+        "first_page": "247",
+        "last_page": "272",
+        "oa_url": "https://doi.org/10.2139/ssrn.2341381",
+        "cited_by_count": 119,
+        "primary_topic": "Intellectual Property and Patents",
+        "topics": [
+          "Intellectual Property and Patents",
+          "Innovation Policy and R&D",
+          "Firm Innovation and Growth"
+        ],
+        "abstract": null,
+        "related_publications": [
           {
-            "id": "https://openalex.org/W1623830106",
+            "id": "W1623830106",
             "doi": "https://doi.org/10.1093/oxfordhb/9780199742998.013.0006",
             "title": "Incentives to Innovate",
             "publication_year": 2012,
@@ -521,32 +478,14 @@
             "cited_by_count": 11,
             "primary_topic": "Innovation Policy and R&D",
             "topics": [
-              {
-                "id": "T12722",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Innovation Policy and R&D"
-              },
-              {
-                "id": "T10856",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Management of Technology and Innovation",
-                "topic": "Intellectual Property and Patents"
-              },
-              {
-                "id": "T12851",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Firm Innovation and Growth"
-              }
+              "Innovation Policy and R&D",
+              "Intellectual Property and Patents",
+              "Firm Innovation and Growth"
             ],
             "abstract": "Efficient innovation policy requires decoupling of the innovator's private rewards from consumer prices, and instead tying them to the marginal social value of the invention. This is not easy to achieve, but movement toward this goal can be effected through a mix of policy instruments. This article develops this thesis by drawing on the existing theoretical and empirical literature on…"
           },
           {
-            "id": "https://openalex.org/W3130661344",
+            "id": "W3130661344",
             "doi": "https://doi.org/10.1086/714093",
             "title": "On the Direction of Innovation",
             "publication_year": 2021,
@@ -561,35 +500,17 @@
             "first_page": "1991",
             "last_page": "2022",
             "oa_url": "https://wrap.warwick.ac.uk/147066/1/WRAP-on-the-direction-innovation-Squintani-2021.pdf",
-            "cited_by_count": 73,
+            "cited_by_count": 75,
             "primary_topic": "Research, Science, and Academia",
             "topics": [
-              {
-                "id": "T14185",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Management of Technology and Innovation",
-                "topic": "Research, Science, and Academia"
-              },
-              {
-                "id": "T10785",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Economic Theory and Institutions"
-              },
-              {
-                "id": "T11031",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "Management Science and Operations Research",
-                "topic": "Game Theory and Applications"
-              }
+              "Research, Science, and Academia",
+              "Economic Theory and Institutions",
+              "Game Theory and Applications"
             ],
             "abstract": "How are resources allocated across different R&D areas (i.e., problems to be solved)? As a result of dynamic congestion externalities, the competitive market allocates excessive resources into those of high return, being those with higher private (and social) payoffs. Good problems are tackled too soon, and as a result the distribution of open research problems in the socially optimal solution…"
           },
           {
-            "id": "https://openalex.org/W599416133",
+            "id": "W599416133",
             "doi": "https://doi.org/10.18356/0969d92f-en",
             "title": "Towards an efficient innovation policy in Latin America",
             "publication_year": 2005,
@@ -604,886 +525,156 @@
             "first_page": "25",
             "last_page": "43",
             "oa_url": "https://repositorio.cepal.org/bitstream/11362/11112/1/87025043I_en.pdf",
-            "cited_by_count": 27,
+            "cited_by_count": 28,
             "primary_topic": "Innovation Policy and R&D",
             "topics": [
-              {
-                "id": "T12722",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Innovation Policy and R&D"
-              },
-              {
-                "id": "T10393",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Economic Growth and Productivity"
-              },
-              {
-                "id": "T13492",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Management of Technology and Innovation",
-                "topic": "Science, Technology, and Education in Latin America"
-              }
+              "Innovation Policy and R&D",
+              "Economic Growth and Productivity",
+              "Science, Technology, and Education in Latin America"
             ],
             "abstract": "Innovation has emerged as a central theme on the growth agenda of Latin America. This paper examines four issues. First, how can we know if Latin America really has an “innovation problem” that is behind its weak total factor productivity performance? Second, what do we mean by innovation and what are dimensions of it in which the region exhibits weaknesses?…"
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W2940404581",
-      "doi": "https://doi.org/10.1007/s11151-020-09751-5",
-      "title": "Antitrust Limits on Startup Acquisitions",
-      "publication_year": 2020,
-      "authors": [
-        "Kevin Bryan",
-        "Erik Hovenkamp"
-      ],
-      "authors_count": 2,
-      "journal": "Review of Industrial Organization",
-      "volume": "56",
-      "issue": "4",
-      "first_page": "615",
-      "last_page": "636",
-      "oa_url": "https://utoronto.scholaris.ca/bitstreams/efaf4c6f-5dbf-4e2b-a95a-461de928eea9/download",
-      "cited_by_count": 111,
-      "primary_topic": "Merger and Competition Analysis",
-      "topics": [
-        {
-          "id": "T11043",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Merger and Competition Analysis"
-        },
-        {
-          "id": "T11437",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Strategy and Management",
-          "topic": "Digital Platforms and Economics"
-        },
-        {
-          "id": "T12851",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Firm Innovation and Growth"
-        }
-      ],
-      "abstract": null,
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2940404581",
-        "most_related": [
+      },
+      {
+        "id": "W3202581213",
+        "doi": "https://doi.org/10.1016/bs.hesind.2021.11.013",
+        "title": "Innovation: market failures and public policies",
+        "publication_year": 2021,
+        "authors": [
+          "Kevin Bryan",
+          "Heidi Williams"
+        ],
+        "authors_count": 2,
+        "journal": "Handbook of Industrial Organization",
+        "volume": null,
+        "issue": null,
+        "first_page": "281",
+        "last_page": "388",
+        "oa_url": null,
+        "cited_by_count": 111,
+        "primary_topic": "Innovation Policy and R&D",
+        "topics": [
+          "Innovation Policy and R&D",
+          "Firm Innovation and Growth",
+          "Economic Growth and Productivity"
+        ],
+        "abstract": null,
+        "related_publications": [
           {
-            "id": "https://openalex.org/W2993408854",
-            "doi": null,
-            "title": "Startup Acquisitions, Error Costs, and Antitrust Policy",
-            "publication_year": 2020,
+            "id": "W4205516088",
+            "doi": "https://doi.org/10.1920/wp.ifs.2022.0822",
+            "title": "Inequality and creative destruction",
+            "publication_year": 2022,
             "authors": [
-              "Kevin Bryan",
-              "Erik Hovenkamp"
-            ],
-            "authors_count": 2,
-            "journal": "The University of Chicago Law Review",
-            "volume": "87",
-            "issue": "2",
-            "first_page": "3",
-            "last_page": null,
-            "oa_url": "https://chicagounbound.uchicago.edu/cgi/viewcontent.cgi?article=6180&context=uclrev",
-            "cited_by_count": 37,
-            "primary_topic": "Merger and Competition Analysis",
-            "topics": [
-              {
-                "id": "T11043",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Merger and Competition Analysis"
-              },
-              {
-                "id": "T14362",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Law",
-                "topic": "Diverse Legal and Medical Studies"
-              },
-              {
-                "id": "T13138",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Legal and Constitutional Studies"
-              }
-            ],
-            "abstract": "Startup acquisitions by dominant incumbents, especially in high tech, have recently attracted significant attention. Many researchers and practitioners worry about harms to competition or innovation. However, there has been very little antitrust enforcement in this area. This is emblematic of a prominent feature of modern antitrust law: a strong preference for erring on the side of nonenforcement. A leading rationale…"
-          },
-          {
-            "id": "https://openalex.org/W7172119069",
-            "doi": "https://doi.org/10.1002/mde.70133",
-            "title": "Are Start‐Up Acquisitions by Dominant Firms Driving Innovation or Killing Competition?",
-            "publication_year": 2026,
-            "authors": [
-              "Adele Whelan",
-              "Kate Hynes"
-            ],
-            "authors_count": 2,
-            "journal": "Managerial and Decision Economics",
-            "volume": "47",
-            "issue": "8",
-            "first_page": "2084",
-            "last_page": "2100",
-            "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mde.70133",
-            "cited_by_count": 0,
-            "primary_topic": "Merger and Competition Analysis",
-            "topics": [
-              {
-                "id": "T11043",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Merger and Competition Analysis"
-              },
-              {
-                "id": "T11437",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Strategy and Management",
-                "topic": "Digital Platforms and Economics"
-              },
-              {
-                "id": "T13402",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Strategy and Management",
-                "topic": "Coopetition, Strategic Alliances and Business Networks"
-              }
-            ],
-            "abstract": "This paper develops a sequential model to examine start‐up acquisitions in markets with network externalities, incorporating a pre‐entry strategic buyout option that allows the incumbent to integrate the start‐up's innovation, followed by post‐entry expenditure on coordination advertising, and defensive pricing strategies. We introduce asymmetric advertising efficiency combined with a stochastic success function to show that incumbents can utilise buyouts as…"
-          },
-          {
-            "id": "https://openalex.org/W3098721856",
-            "doi": null,
-            "title": "Start-up acquisitions and innovation strategies",
-            "publication_year": 2020,
-            "authors": [
-              "Armin Schmutzler",
-              "Igor Letina",
-              "Regina Seibel"
+              "Otto Toivanen",
+              "Xavier Jaravel",
+              "Richard W. Blundell"
             ],
             "authors_count": 3,
-            "journal": "RePEc: Research Papers in Economics",
+            "journal": null,
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://ifs.org.uk/sites/default/files/output_url_files/WP202208-Inequality-and-creative-destruction.pdf",
+            "cited_by_count": 7,
+            "primary_topic": "Economic Growth and Productivity",
+            "topics": [
+              "Economic Growth and Productivity",
+              "Income, Poverty, and Inequality",
+              "Economic Theory and Policy"
+            ],
+            "abstract": "In this article we review recent evidence showing how market forces and policies shape the rate and direction of innovation, with various implications for inequality. First, we characterize several market mechanisms whereby higher rates of innovation lead to higher inequality. Second, we highlight channels whereby inequality acts as an impediment to innovation and growth. Third, we highlight policies that can…"
+          },
+          {
+            "id": "W2903733099",
+            "doi": "https://doi.org/10.4324/9781315718415-7",
+            "title": "An introduction to policies",
+            "publication_year": 2017,
+            "authors": [
+              "Michele Capriati",
+              "Helen Bekele Lemma"
+            ],
+            "authors_count": 2,
+            "journal": "Routledge eBooks",
+            "volume": null,
+            "issue": null,
+            "first_page": "145",
+            "last_page": "155",
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Innovation Policy and R&D",
+            "topics": [
+              "Innovation Policy and R&D",
+              "Research, Science, and Academia",
+              "Public Policy and Administration Research"
+            ],
+            "abstract": "In this chapter, I briefly discuss some theoretical issues in public policy, with particular reference to policies on innovation and research. I start with the standard theory of market failure and the criticism it has received. I then discuss the approach of system failure, criticising its limited informational basis. Finally, the chapter briefly discusses the role of non-market institutions and…"
+          },
+          {
+            "id": "W2143556499",
+            "doi": null,
+            "title": "Market Failures and the Design of Innovation Policy",
+            "publication_year": 1998,
+            "authors": [
+              "Stephen Martin",
+              "John Thomas Scott"
+            ],
+            "authors_count": 2,
+            "journal": null,
             "volume": null,
             "issue": null,
             "first_page": null,
             "last_page": null,
             "oa_url": null,
-            "cited_by_count": 6,
-            "primary_topic": "Merger and Competition Analysis",
+            "cited_by_count": 16,
+            "primary_topic": "Innovation Policy and R&D",
             "topics": [
-              {
-                "id": "T11043",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Merger and Competition Analysis"
-              },
-              {
-                "id": "T12851",
-                "domain": "Social Sciences",
-                "field": "Economics, Econometrics and Finance",
-                "subfield": "Economics and Econometrics",
-                "topic": "Firm Innovation and Growth"
-              },
-              {
-                "id": "T10856",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Management of Technology and Innovation",
-                "topic": "Intellectual Property and Patents"
-              }
+              "Innovation Policy and R&D",
+              "Intellectual Property and Patents",
+              "Firm Innovation and Growth"
             ],
-            "abstract": "This paper provides a theory of strategic innovation project choice by incumbents and start-ups. We apply this theory to identify the effects of prohibiting start-up acquisitions. We differentiate between killer acquisitions (when the incumbent does not commercialize the acquired start-up's technology) and acquisitions with commercialization. A restrictive acquisition policy reduces the variety of research approaches pursued by the firms and…"
+            "abstract": null
           }
         ]
       }
-    },
-    {
-      "id": "https://openalex.org/W3202581213",
-      "doi": "https://doi.org/10.1016/bs.hesind.2021.11.013",
-      "title": "Innovation: market failures and public policies",
-      "publication_year": 2021,
-      "authors": [
-        "Kevin Bryan",
-        "Heidi Williams"
-      ],
-      "authors_count": 2,
-      "journal": "Handbook of Industrial Organization",
-      "volume": null,
-      "issue": null,
-      "first_page": "281",
-      "last_page": "388",
-      "oa_url": null,
-      "cited_by_count": 109,
-      "primary_topic": "Innovation Policy and R&D",
-      "topics": [
-        {
-          "id": "T12722",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Innovation Policy and R&D"
-        },
-        {
-          "id": "T12851",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Firm Innovation and Growth"
-        },
-        {
-          "id": "T10393",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Economic Growth and Productivity"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W3123447939",
-      "doi": "https://doi.org/10.1111/jems.12306",
-      "title": "A theory of multihoming in rideshare competition",
-      "publication_year": 2019,
-      "authors": [
-        "Kevin Bryan",
-        "Joshua S. Gans"
-      ],
-      "authors_count": 2,
-      "journal": "Journal of Economics & Management Strategy",
-      "volume": "28",
-      "issue": "1",
-      "first_page": "89",
-      "last_page": "96",
-      "oa_url": "https://doi.org/10.2139/ssrn.3208616",
-      "cited_by_count": 99,
-      "primary_topic": "Digital Platforms and Economics",
-      "topics": [
-        {
-          "id": "T11437",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Strategy and Management",
-          "topic": "Digital Platforms and Economics"
-        },
-        {
-          "id": "T11942",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Transportation",
-          "topic": "Transportation and Mobility Innovations"
-        },
-        {
-          "id": "T12501",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Digital Economy and Work Transformation"
-        }
-      ],
-      "abstract": "We examine competition among ridesharing platforms, where firms compete on both price and the wait time induced with idled drivers. We show that when consumers are the only agents who multihome, idleness is lower in duopoly than when consumers face a monopoly ridesharing platform. When drivers and consumers multihome, idleness further falls to zero as it involves costs for each…"
-    },
-    {
-      "id": "https://openalex.org/W2939900189",
-      "doi": "https://doi.org/10.1016/j.respol.2020.103946",
-      "title": "In-text patent citations: A user's guide",
-      "publication_year": 2020,
-      "authors": [
-        "Kevin Bryan",
-        "Yasin Ozcan",
-        "Bhaven N. Sampat"
-      ],
-      "authors_count": 3,
-      "journal": "Research Policy",
-      "volume": "49",
-      "issue": "4",
-      "first_page": "103946",
-      "last_page": "103946",
-      "oa_url": "https://www.nber.org/papers/w25742.pdf",
-      "cited_by_count": 77,
-      "primary_topic": "Intellectual Property and Patents",
-      "topics": [
-        {
-          "id": "T10856",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Intellectual Property and Patents"
-        },
-        {
-          "id": "T10102",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Library and Information Sciences",
-          "topic": "scientometrics and bibliometrics research"
-        },
-        {
-          "id": "T13842",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Law",
-          "topic": "Intellectual Property Law"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W3023725873",
-      "doi": "https://doi.org/10.1162/rest_a_00926",
-      "title": "The Impact of Open Access Mandates on Invention",
-      "publication_year": 2021,
-      "authors": [
-        "Kevin Bryan",
-        "Yasin Ozcan"
-      ],
-      "authors_count": 2,
-      "journal": "The Review of Economics and Statistics",
-      "volume": "103",
-      "issue": "5",
-      "first_page": "954",
-      "last_page": "967",
-      "oa_url": null,
-      "cited_by_count": 69,
-      "primary_topic": "Academic Publishing and Open Access",
-      "topics": [
-        {
-          "id": "T13607",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Library and Information Sciences",
-          "topic": "Academic Publishing and Open Access"
-        },
-        {
-          "id": "T10856",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Intellectual Property and Patents"
-        },
-        {
-          "id": "T10102",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Library and Information Sciences",
-          "topic": "scientometrics and bibliometrics research"
-        }
-      ],
-      "abstract": "How do barriers to the diffusion of academic research affect innovation? In 2008, the National Institutes of Health (NIH) mandated free online availability of funded research. This policy caused a 50 percentage point increase in free access to funded articles. We introduce a novel measure, in-text patent citations, to study how this mandate affected industry use of academic science. After…"
-    },
-    {
-      "id": "https://openalex.org/W4223889261",
-      "doi": "https://doi.org/10.1016/j.ijindorg.2022.102841",
-      "title": "R&D competition and the direction of innovation",
-      "publication_year": 2022,
-      "authors": [
-        "Kevin Bryan",
-        "Jorge Lemus",
-        "Guillermo Marshall"
-      ],
-      "authors_count": 3,
-      "journal": "International Journal of Industrial Organization",
-      "volume": "82",
-      "issue": null,
-      "first_page": "102841",
-      "last_page": "102841",
-      "oa_url": "https://doi.org/10.2139/ssrn.3587973",
-      "cited_by_count": 37,
-      "primary_topic": "Pharmaceutical Economics and Policy",
-      "topics": [
-        {
-          "id": "T11792",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Pharmaceutical Economics and Policy"
-        },
-        {
-          "id": "T10856",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Intellectual Property and Patents"
-        },
-        {
-          "id": "T11043",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Merger and Competition Analysis"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W2993408854",
-      "doi": null,
-      "title": "Startup Acquisitions, Error Costs, and Antitrust Policy",
-      "publication_year": 2020,
-      "authors": [
-        "Kevin Bryan",
-        "Erik Hovenkamp"
-      ],
-      "authors_count": 2,
-      "journal": "The University of Chicago Law Review",
-      "volume": "87",
-      "issue": "2",
-      "first_page": "3",
-      "last_page": null,
-      "oa_url": "https://chicagounbound.uchicago.edu/cgi/viewcontent.cgi?article=6180&context=uclrev",
-      "cited_by_count": 37,
-      "primary_topic": "Merger and Competition Analysis",
-      "topics": [
-        {
-          "id": "T11043",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Merger and Competition Analysis"
-        },
-        {
-          "id": "T14362",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Law",
-          "topic": "Diverse Legal and Medical Studies"
-        },
-        {
-          "id": "T13138",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Legal and Constitutional Studies"
-        }
-      ],
-      "abstract": "Startup acquisitions by dominant incumbents, especially in high tech, have recently attracted significant attention. Many researchers and practitioners worry about harms to competition or innovation. However, there has been very little antitrust enforcement in this area. This is emblematic of a prominent feature of modern antitrust law: a strong preference for erring on the side of nonenforcement. A leading rationale…"
-    },
-    {
-      "id": "https://openalex.org/W2616261644",
-      "doi": "https://doi.org/10.1257/aer.p20171010",
-      "title": "Which Entrepreneurs are Coachable and Why?",
-      "publication_year": 2017,
-      "authors": [
-        "Kevin Bryan",
-        "András Tilcsik",
-        "Brooklynn Zhu"
-      ],
-      "authors_count": 3,
-      "journal": "American Economic Review",
-      "volume": "107",
-      "issue": "5",
-      "first_page": "312",
-      "last_page": "316",
-      "oa_url": "https://zenodo.org/records/14934568",
-      "cited_by_count": 35,
-      "primary_topic": "Entrepreneurship Studies and Influences",
-      "topics": [
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        },
-        {
-          "id": "T11903",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Finance",
-          "topic": "Private Equity and Venture Capital"
-        },
-        {
-          "id": "T12851",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Firm Innovation and Growth"
-        }
-      ],
-      "abstract": "Is coachability a usable concept for startups? Using a dataset on high-growth startups in a prominent university incubator, we show that firm characteristics do predict which firms are likely to follow advice but that these “coachable” firms are not more likely to achieve positive outcomes. The reason is that advice may be rejected either because the firm is stubborn and…"
-    },
-    {
-      "id": "https://openalex.org/W2969602194",
-      "doi": "https://doi.org/10.1287/stsc.2021.0126",
-      "title": "Value Capture in the Face of Known and Unknown Unknowns",
-      "publication_year": 2022,
-      "authors": [
-        "Kevin Bryan",
-        "Michael D. Ryall",
-        "Burkhard C. Schipper"
-      ],
-      "authors_count": 3,
-      "journal": "Strategy Science",
-      "volume": "7",
-      "issue": "3",
-      "first_page": "157",
-      "last_page": "189",
-      "oa_url": "https://utoronto.scholaris.ca/bitstreams/98269560-6227-4377-ae6b-195ea1541b19/download",
-      "cited_by_count": 31,
-      "primary_topic": "Digital Platforms and Economics",
-      "topics": [
-        {
-          "id": "T11437",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Strategy and Management",
-          "topic": "Digital Platforms and Economics"
-        },
-        {
-          "id": "T13151",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Strategy and Management",
-          "topic": "Corporate Strategy and Business Model Case Studies"
-        },
-        {
-          "id": "T10003",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Strategy and Management",
-          "topic": "Innovation and Knowledge Management"
-        }
-      ],
-      "abstract": "A large theoretical literature on value capture uses cooperative games under complete information to study how and why firms earn supernormal profits. However, firms often have different information, beliefs, or creative foresight. We extend value capture theory to incomplete information (“known unknowns”) or unawareness (“unknown unknowns”) and illustrate some conceptual issues with that extension. Using the case study of Cirque…"
-    },
-    {
-      "id": "https://openalex.org/W2110909335",
-      "doi": null,
-      "title": "On the Evolution of Income Inequality in the United States",
-      "publication_year": 2008,
-      "authors": [
-        "Kevin Bryan",
-        "Leonardo Martínez"
-      ],
-      "authors_count": 2,
-      "journal": "Economic quarterly - Federal Reserve Bank of Richmond",
-      "volume": "94",
-      "issue": "2",
-      "first_page": "97",
-      "last_page": "120",
-      "oa_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2187901",
-      "cited_by_count": 19,
-      "primary_topic": "Income, Poverty, and Inequality",
-      "topics": [
-        {
-          "id": "T10446",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Income, Poverty, and Inequality"
-        },
-        {
-          "id": "T10208",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Labor market dynamics and wage inequality"
-        },
-        {
-          "id": "T11742",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "General Economics, Econometrics and Finance",
-          "topic": "Economic Theory and Policy"
-        }
-      ],
-      "abstract": "This article discusses the evolution of income inequality in the United States. We focus mainly on the evolution of inequality since the 1960s because more data are available for this period than for earlier periods. We document that income inequality rose in the United States during the period under study. Furthermore, our article documents periods characterized by a decline in…"
-    },
-    {
-      "id": "https://openalex.org/W4388190593",
-      "doi": "https://doi.org/10.1162/rest_a_01381",
-      "title": "Entrepreneurial Migration",
-      "publication_year": 2026,
-      "authors": [
-        "Kevin Bryan",
-        "Jorge Guzmán"
-      ],
-      "authors_count": 2,
-      "journal": "The Review of Economics and Statistics",
-      "volume": "108",
-      "issue": "2",
-      "first_page": "327",
-      "last_page": "343",
-      "oa_url": null,
-      "cited_by_count": 18,
-      "primary_topic": "Agglomeration and Urban Systems",
-      "topics": [
-        {
-          "id": "T11014",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Agglomeration and Urban Systems"
-        },
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        },
-        {
-          "id": "T12851",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Firm Innovation and Growth"
-        }
-      ],
-      "abstract": "We track the movement of high-potential startups using cross-state business registrations and estimate the utility of cities to moving startups using a revealed preference approach. 6.6% of these startups move across state borders during their first five years. Startup hubs like Silicon Valley and Boston tend to lose startups to other cities. Our findings show that startups prefer traditional hubs…"
-    },
-    {
-      "id": "https://openalex.org/W7154160970",
-      "doi": "https://doi.org/10.3386/w35046",
-      "title": "Forecasting the Economic Effects of AI",
-      "publication_year": 2026,
-      "authors": [
-        "Ezra Karger",
-        "Otto Kuusela",
-        "Jason Abaluck",
-        "Kevin Bryan",
-        "Basil Halperin"
-      ],
-      "authors_count": 15,
-      "journal": "National Bureau of Economic Research",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://doi.org/10.3386/w35046",
-      "cited_by_count": 16,
-      "primary_topic": "Labor market dynamics and wage inequality",
-      "topics": [
-        {
-          "id": "T10208",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Labor market dynamics and wage inequality"
-        },
-        {
-          "id": "T10393",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Economic Growth and Productivity"
-        },
-        {
-          "id": "T14260",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Impact of AI and Big Data on Business and Society"
-        }
-      ],
-      "abstract": "We elicit forecasts of how AI will affect the U.S. economy, comparing the beliefs of five groups: academic economists, employees at AI companies, policy researchers focused on AI, highly accurate forecasters, and the general public. The median respondent in each group expects substantial advances in AI capabilities by 2030, small declines in labor force participation consistent with demographic shifts, and…"
-    },
-    {
-      "id": "https://openalex.org/W2130983567",
-      "doi": null,
-      "title": "The Evolution of City Population Density in the United States",
-      "publication_year": 2007,
-      "authors": [
-        "Kevin Bryan",
-        "Brian D. Minton",
-        "Pierre-Daniel G. Sarte"
-      ],
-      "authors_count": 3,
-      "journal": "Economic quarterly - Federal Reserve Bank of Richmond",
-      "volume": "93",
-      "issue": "4",
-      "first_page": "341",
-      "last_page": "360",
-      "oa_url": null,
-      "cited_by_count": 16,
-      "primary_topic": "Agglomeration and Urban Systems",
-      "topics": [
-        {
-          "id": "T11014",
-          "domain": "Social Sciences",
-          "field": "Economics, Econometrics and Finance",
-          "subfield": "Economics and Econometrics",
-          "topic": "Agglomeration and Urban Systems"
-        },
-        {
-          "id": "T11645",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Urban, Neighborhood, and Segregation Studies"
-        },
-        {
-          "id": "T12502",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Urban Studies",
-          "topic": "Urbanization and City Planning"
-        }
-      ],
-      "abstract": "Population"
-    }
+    ]
+  },
+  "research_interests": [
+    "Competitiveness and innovation",
+    "Economic history and heterodox economics"
   ],
-  "openalex_topics": [
-    {
-      "id": "T10856",
-      "domain": "Social Sciences",
-      "field": "Business, Management and Accounting",
-      "subfield": "Management of Technology and Innovation",
-      "topic": "Intellectual Property and Patents"
-    },
-    {
-      "id": "T10058",
-      "domain": "Social Sciences",
-      "field": "Business, Management and Accounting",
-      "subfield": "Management of Technology and Innovation",
-      "topic": "Entrepreneurship Studies and Influences"
-    },
-    {
-      "id": "T12851",
-      "domain": "Social Sciences",
-      "field": "Economics, Econometrics and Finance",
-      "subfield": "Economics and Econometrics",
-      "topic": "Firm Innovation and Growth"
-    },
-    {
-      "id": "T11031",
-      "domain": "Social Sciences",
-      "field": "Decision Sciences",
-      "subfield": "Management Science and Operations Research",
-      "topic": "Game Theory and Applications"
-    },
-    {
-      "id": "T10208",
-      "domain": "Social Sciences",
-      "field": "Economics, Econometrics and Finance",
-      "subfield": "Economics and Econometrics",
-      "topic": "Labor market dynamics and wage inequality"
-    }
-  ],
-  "related_ttw_events": [
-    {
-      "url": "https://luma.com/MaRSTTW-HypeVSReality",
-      "slug": "MaRSTTW-HypeVSReality",
-      "title": "Hype versus reality: Valuation in the age of AI",
-      "description": "The investment decisions VCs make today are influencing the technologies of tomorrow. But how are investors assessing early-stage AI companies and their solutions? Hear from several seasoned AI investors as they share their decision-making strategies and how AI is changing the concept of risk in the venture capital space.\n\nAgenda\n9:00 a.m. - Registration\n9:15 a.m. - Opening remarks\n9:20 a.m. - Panel discussion\n10:00 a.m. - Networking\n\nSpeakers:\nBrandon Zhao, Partner, Two Small Fish Ventures\nParinaz Sobhani, Head of AI, Sagard Holdings\nRobbie Marks, Director of Investments, MaRS IAF\nJeanne Lam, SVP Growth & Global Marketing, Propel Holdings (moderator)\n\nAttend MaRS Mornings during Toronto Tech Week for networking and insights from tech and innovation leaders. Whether you are scaling a startup, managing a fund or seeking new opportunities this is your \"daily stand-up\" with the innovation community.\nAttendees include:\nFounders\nInvestors\nPolicy-makers\nCorporate partners\nTech media\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T11285",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Developmental and Educational Psychology",
-          "topic": "Hearing Impairment and Communication"
-        },
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        }
-      ]
-    },
+  "ttw": [
     {
       "url": "https://luma.com/MaRSTTW-NewWorldOrder",
       "slug": "MaRSTTW-NewWorldOrder",
       "title": "New world order: Scaling globally in an era of “middle power” ties",
-      "description": "Tariffs and market uncertainty have had detrimental effects on Canadian startups. Amid the upheaval, however, new opportunities are emerging. This panel will explore how Canadian startups can scale internationally amid trade friction and shifting geopolitical alliances.\n\nAgenda\n9:00 a.m. - Registration \n9:15 a.m. - Opening remarks\n9:20 a.m. - Panel discussion\n10:00 a.m. - Networking\n\nPanelists:\nElena Balkos, Partner, Blake, Cassels & Graydon LLP\nMona Minhas, Managing Partner, BDC Thrive Venture Fund & Women in Tech Venture Fund\nWill Ma, Managing Director, MaRS IAF (moderator)\n\nAttend MaRS Mornings during Toronto Tech Week for networking and insights from tech and innovation leaders. Whether you are scaling a startup, managing a fund, or seeking new opportunities this is your \"daily stand-up\" with the innovation community.\nAttendees include:\nFounders from pre-seed to IPO.\nInvestors scouting the next signal in the noise.\nPolicy-makers shaping the regulatory landscape.\nCorporate partners seeking innovation.\nTech media telling the stories of the ecosystem.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.",
-      "openalex_topics": [
-        {
-          "id": "T13369",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Political Science and International Relations",
-          "topic": "European and Russian Geopolitical Military Strategies"
-        },
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        }
-      ]
+      "description": "Tariffs and market uncertainty have had detrimental effects on Canadian startups. Amid the upheaval, however, new opportunities are emerging. This panel will explore how Canadian startups can scale internationally amid trade friction and shifting geopolitical alliances.\n\nAgenda\n9:00 a.m. - Registration \n9:15 a.m. - Opening remarks\n9:20 a.m. - Panel discussion\n10:00 a.m. - Networking\n\nPanelists:\nElena Balkos, Partner, Blake, Cassels & Graydon LLP\nMona Minhas, Managing Partner, BDC Thrive Venture Fund & Women in Tech Venture Fund\nWill Ma, Managing Director, MaRS IAF (moderator)\n\nAttend MaRS Mornings during Toronto Tech Week for networking and insights from tech and innovation leaders. Whether you are scaling a startup, managing a fund, or seeking new opportunities this is your \"daily stand-up\" with the innovation community.\nAttendees include:\nFounders from pre-seed to IPO.\nInvestors scouting the next signal in the noise.\nPolicy-makers shaping the regulatory landscape.\nCorporate partners seeking innovation.\nTech media telling the stories of the ecosystem.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
     },
     {
-      "url": "https://luma.com/betakit-mostambitious",
-      "slug": "betakit-mostambitious",
-      "title": "BetaKit Most Ambitious: Town Hall",
-      "description": "BetaKit Most Ambitious: Town Hall is the marquee opening event of Toronto Tech Week 2026.\nHosted at the iconic TIFF Lightbox, BetaKit Most Ambitious: Town Hall will bring together over 500 leaders from across Canada’s tech and innovation ecosystem for meaningful conversations about strengthening the nation’s autonomy, security, and prosperity.\n\nFeatured Speakers\nCameron Bailey - TIFF CEO\nKatheron Intson - Co-founder and CEO of Sentinel R&D\nEliot Pence - Founder and CEO of Dominion Dynamics\nChristian Weedbrook - Founder and CEO of Xanadu\nEvan Solomon - Minister of Artificial Intelligence and Digital Innovation\nOlivia Chow - Toronto Mayor\nVass Bednar - Managing Director of the Canadian Shield Institute\nRaquel Urtasun - Founder and CEO of Waabi\nMelanie Woodin - President of the University of Toronto\nJim Balsillie - Chair of the Council of Canadian Innovators\nThis special event will mark the release of the 2026 BetaKit Most Ambitious issue, presented by Uber, DMZ, and National Bank, telling stories of bold ambition in Canadian tech.\nAll attendees will receive a limited-run print edition of BetaKit Most Ambitious.\n\n\nBetaKit Most Ambitious is supported by our partners across Canada’s innovation ecosystem.\nPresenting Partners: \n• Uber  \n• DMZ\n• National Bank of Canada\nPremier Sponsors\n• Borden Ladner Gervais LLP\n• City of Toronto\n• CPA Ontario\n• Heidi Health\n• NACO\n• Small Ideas\n• Startup TNT\n• Toronto Pearson\n• University of Toronto\n• University of Waterloo\n\nProgram Sponsors\n• Bonsai\n• Fasken Emerging Tech\n• Garage Capital\n• IDEA Mississauga\n• Invest Ottawa\n• IP Ontario\n• Lemon\n• MaRS Discovery District\n• Nomad.io\n• OVHcloud\n• ventureLAB\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech.",
-      "openalex_topics": [
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        },
-        {
-          "id": "T14306",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Technology Assessment and Management"
-        }
-      ]
+      "url": "https://luma.com/le804uri",
+      "slug": "le804uri",
+      "title": "Capital Without Dilution: The Global Incentive Stack for AI & Tech Growth",
+      "description": "Toronto Tech Week 2026 | Hosted by NovaForge AI Venture Lab\nFor AI and technology companies, growth is no longer funded from one market, one program, or one financing round.\nThe most strategic companies are learning how to combine local innovation incentives, global market-entry programs, export and trade support, jurisdictional partnerships, institutional capital, and non-dilutive funding into one expansion strategy.\nCapital Without Dilution: The Global Incentive Stack for AI & Tech Growth is a curated Toronto Tech Week gathering for founders, operators, investors, funders, jurisdictional partners, and ecosystem leaders exploring how high-growth companies can fund R&D, commercialization, and international expansion without giving up ownership too early.\nMost events separate these conversations: grants in one room, venture capital in another, export support somewhere else, and global expansion in a completely different setting. - This event brings them together.\nHow can AI and technology companies stack capital across markets to accelerate innovation, enter new regions, extend runway, and unlock global growth?\nBuilt as the Toronto continuation of NovaForge AI Venture Lab’s international engagement around AFF 2026, this event convenes a focused room of up to 200 founders, operators, investors, funders, and ecosystem partners for serious fireside chats, high-value panels, and curated networking.\nThis is not a generic startup mixer or a grant workshop and is not an expo floor.  It is a practical, high-value room for people building, funding, advising, and attracting the next generation of global AI and technology companies.\nExplore how companies can combine:\nLocal & global incentives to support R&D, product development, hiring, commercialization, and market entry\nNon-dilutive funding pathways to extend runway and reduce unnecessary financing pressure\nJurisdictional and soft-landing programs to access new markets, customers, partners, talent, and operating environments\nStackable capital strategies that sequence grants, credits, institutional support, strategic partnerships, and equity at the right stage\nFounders: This is a practical playbook for funding growth more intelligently.\nInvestors: A sharper view of how non-dilutive capital can support portfolio expansion and reduce financing pressure.\nThe companies that win the next decade will not simply be the ones that raise the most capital. They will be the ones that know how to combine capital intelligently across markets.\nCapital Without Dilution is for the stakeholders who want to understand that full stack.\nPresented by: NovaForge AI Venture Lab — an Ontario non-profit organization building and shaping a world-class incubator/accelerator and AI/Tech Hub within a 50,000-sq-ft building. NovaFoge is actively building and advancing efforts to shape a globally focused, Canadian Innovation Hub & Co-working Centre, that will ultimately pair mentorship, capital access, and deep resources that turn bold ideas into enduring businesses. https://novaforge.ca\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
-      "url": "https://luma.com/tiequest-2026",
-      "slug": "tiequest-2026",
-      "title": "TiEQuest Summit 2026",
-      "description": "TiEQuest Summit 2026 brings together founders, operators, investors, and builders for a lively morning of big ideas, honest conversations, and fresh momentum around building in Canada for the world.\n\nSet at the U of T Schwartz Reisman Innovation Campus, the summit will spotlight the challenges and opportunities of scaling ambitious companies from Toronto and beyond, with a focus on what it really takes to turn local talent and bold thinking into global impact.\n\nExpect an energizing mix of sharp talks, practical insights, and plenty of room to connect with people who are actively shaping the future of tech and entrepreneurship in Canada.\n\nWhether you are launching your first company, growing something meaningful, or looking for your next spark, this is a great chance to learn, meet interesting people, and leave feeling fired up for what comes next.\n\n\nTechTO is Canada’s largest community of tech builders - connecting 60,000+ founders, operators, and investors through year-round meetups, curated dinners, peer tables, and media storytelling. Interested in learning more? techto.org. For sponsorship inquiries, reach out to partnerships@techto.org.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com\n\nAll tickets are final sale and may not be transferred or refunded. By attending the event, you consent to being photographed and recorded on video, and to receiving communications from us, including our newsletter.",
-      "openalex_topics": [
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        },
-        {
-          "id": "T14306",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Technology Assessment and Management"
-        }
-      ]
+      "url": "https://luma.com/mars-edc-torontoworld",
+      "slug": "mars-edc-torontoworld",
+      "title": "Toronto takes on the world: Winning strategies for global growth",
+      "description": "Global expansion is one of the biggest steps a company can make, but navigating legal requirements, regulatory hurdles and ongoing economic and geopolitical tensions means this journey has never been more complex.\nToronto Takes on the World brings together local founders and who have done exactly that. You’ll hear how Toronto-based ventures approached international expansion, what worked, what did not and how you can get it right — the first time.\nFrom leveraging the city’s diverse talent and globally-connected ecosystem to identifying the correct markets to expand into, this conversation focuses on the decisions behind scaling beyond Canada. Learn how Export Development Canada and the Trade Commissioner Service can support your growth.\nJoin us after the discussion to connect with founders, experts and peers going global.\n\nSpeakers\nOrion Buske, CEO, PhenoTips\nJason Robinson, CEO & Co-Founder, Evoco\nZinnia Jamshed, Trade Commissioner with Global Affairs Canada\nRohit Sethi, CEO, Security Compass\nLindsay Whiston-Babcock, Senior Relationship Manager, Mid-Market Business, Export Development Canada (moderator)\n\nThe product you are registering for is the result of a collaboration between MaRS and EDC. You understand that the information I submit as part of the above registration form will be shared between MaRS and EDC and processed by each party according to their respective Privacy Notices (found here and here). By completing the above registration form I accept the Terms and Conditions for MaRS and the Terms and Conditions for EDC.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
     },
     {
-      "url": "https://luma.com/ttw-uoft-lawnparty-2026",
-      "slug": "ttw-uoft-lawnparty-2026",
-      "title": "U of T x Toronto Tech Week Lawn Party",
-      "description": "Join us at the University of Toronto’s front campus for a lawn party following the Desjardins Speaker Series — equal parts science fair and carnival with a healthy dose of networking!\nConnect with innovators, learn about startups driving Toronto’s tech growth, and enjoy light snacks from our very own U of T-affiliated companies.\nThis event is open to:\nFounders and entrepreneurs in tech\nCorporate innovation leaders and investors\nTech researchers and practitioners\nStudents and professionals interested in tech careers\nIndustry partners seeking tech collaboration opportunities\nPlease note that registration is required.\nThe event will take place rain or shine, so be prepared for the elements. If severe weather occurs, we will reach out to you via the email provided during registration.\nCelebrating Toronto Tech Week:\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.",
-      "openalex_topics": [
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        },
-        {
-          "id": "T14306",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Technology Assessment and Management"
-        }
-      ]
+      "url": "https://luma.com/54mfg3bw",
+      "slug": "54mfg3bw",
+      "title": "Czech Tech Day",
+      "description": "Are you curious about European tech, research, and innovation?\nJoin us for an afternoon exploring research and innovation cooperation between Canada and the Czech Republic — and discover what's possible when you connect with one of Central Europe's fastest-growing innovation ecosystems.\nOrganized in collaboration by the Czech Consulate General in Toronto, CzechInvest Agency, and the South Moravian Innovation Centre, this event offers:\nTangible opportunities for research cooperation under Horizon Europe and other funding instruments\nPractical insights into the Czech innovation ecosystem\nAn overview of the thriving Czech Life Sciences and Biotech sector\nWHO WILL YOU MEET?\nNetwork over snacks and Czech beer with leading innovation and research institutions, including:\nSouth Moravian Innovation Centre\nThe City of Brno\nSouth Moravian Region\nPrague.bio\nBrno University of Technology\nMasaryk University\nUniversity of Chemistry and Technology\nUniversity Hospital Brno\nHealthMonk\nWHO IS THIS FOR?\nProfessionals interested in Central Europe's innovation landscape, research collaboration opportunities, and growth in Life Sciences and Engineering.\nBiotech: The biotech sector in the Czech Republic builds on a century-old industrial tradition, with pharmaceuticals being manufactured in Prague on an industrial scale for over 100 years, and combines that with a cutting-edge scientific inquiry supported by a robust network of over 400 companies and research institutes, a specialized talent pipeline of 12,000 students in life sciences, and a growing venture capital landscape.\nWhat makes the Czech Republic particularly attractive is its concentration of talent and output, with more than 50% of top-quality publications produced in collaboration with partners in the United States, Germany, and the United Kingdom. The country generates a high density of high-impact scientific research relative to its size.\nAdvanced manufacturing: The Czech Republic is a European leader in advanced manufacturing, combining a long-standing engineering tradition with cutting-edge innovation. Manufacturing contributes to more than 25% of the country’s gross value added, one of the highest shares in Europe, and high-tech products already make up over 20% of Czech exports. The Czech Republic also ranks 8th globally in Harvard’s Economic Complexity Index, underlining the sophistication and diversity of its industrial base. That is supported with a rapid expansion of AI adoption in the Czech Republic, with Czech startups outpacing their European counterparts with AI innovation.\nSouth Moravian Region: The South Moravian Region has emerged as one of the leading European innovation hubs. A global leader in electron microscopy, with one-third of the world's electron microscopes coming from Brno, Brno region excels also in the semiconductor, space, cybersecurity, and game development sectors. Leading the Czech Republic in knowledge intensity and high-tech employment, Brno region matches Europe's top regions. The share of expenditures on science and research relative to regional GDP, at 3.1%, is not only the highest in the Czech Republic over the long term but also reaches the level of knowledge intensity of leading European regions, especially in Germany, Austria, Belgium, or Sweden.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/ityq2j78",
+      "slug": "ityq2j78",
+      "title": "Democracy & AI at Toronto Tech Week 2026",
+      "description": "Join us during Toronto Tech Week for a panel discussion that will bring together civil society and academic perspectives to consider how advances in AI and declining transparency from social media platforms are shaping Canada's democratic culture.\nHow can citizens be equipped to navigate online spaces and engage with accurate and trustworthy political information online? How can our government respond to this moment of rapid change with effective and common-sense methods to safeguard our country’s security?\nThis event includes a 45-minute discussion with a networking reception to follow.\nThe Samara Centre for Democracy is Canada’s leading non-partisan organization focused on strengthening and protecting Canadian democracy.\nSpeakers List:\nSabreena Delhon - CEO of the Samara Centre for Democracy\nDr. Beatrice Wayne - Director of Research and Policy at the Samara Centre for Democracy\nPhilip Mai - Executive Director and Senior Researcher, Social Media Lab at Toronto Metropolitan University\nAna Brandusescu - PhD Candidate at McGill University\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech."
     }
   ]
 }

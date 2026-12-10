@@ -15,6 +15,97 @@
     "value": "I am an Assistant Professor in the Department of Computer Science at the University of Toronto. I'm broadly interested in research that bridges the gap between computer science and the social sciences.<br /><br />Media availability: TV, Radio, Print/Online",
     "htmlStripped": "I am an Assistant Professor in the Department of Computer Science at the University of Toronto. I'm broadly interested in research that bridges the gap between computer science and the social sciences.Media availability: TV, Radio, Print/Online"
   },
+  "linkedObjectIds": {
+    "publications": [
+      118695,
+      291359,
+      291360,
+      291362,
+      291363,
+      291364,
+      291365,
+      291366,
+      291367,
+      291368,
+      415260,
+      492869,
+      510515,
+      525635,
+      525636,
+      525637,
+      525638,
+      525639,
+      525640,
+      525641,
+      525642,
+      550270,
+      574116,
+      574122,
+      574123,
+      525643,
+      636845,
+      736819,
+      752498,
+      752960,
+      791288,
+      791289,
+      525644,
+      525645,
+      525646,
+      525647,
+      525648,
+      931972,
+      965954,
+      974900,
+      1011563,
+      1133072,
+      1331518,
+      1336047,
+      1336048,
+      1336049,
+      1336050,
+      1350054,
+      1572344,
+      1579288,
+      1586630,
+      1700813,
+      1702021,
+      1702022,
+      1714439,
+      2120311,
+      2123722,
+      2151554,
+      2151555,
+      2275557,
+      2277410,
+      2314082,
+      2324617,
+      2333563,
+      2370985,
+      2392672,
+      2392673,
+      2396293,
+      2399601,
+      2402233
+    ],
+    "grants": [
+      711001,
+      711002,
+      711003,
+      712249,
+      712250,
+      712251
+    ],
+    "professionalActivities": [
+      599440,
+      600820,
+      600821
+    ],
+    "teachingActivities": [
+      599442,
+      599443
+    ]
+  },
   "customFilterThree": [
     "Media enquiries"
   ],
@@ -207,57 +298,47 @@
   ],
   "showAISummarisationButton": true,
   "hasCollaborationData": true,
-  "openalex_author_id": "A5048789742",
-  "publications": [
-    {
-      "id": "https://openalex.org/W2178843456",
-      "doi": "https://doi.org/10.1287/mnsc.2015.2158",
-      "title": "The Structural Virality of Online Diffusion",
-      "publication_year": 2015,
-      "authors": [
-        "Sharad Goel",
-        "Ashton Anderson",
-        "Jake M. Hofman",
-        "Duncan J. Watts"
-      ],
-      "authors_count": 4,
-      "journal": "Management Science",
-      "volume": "62",
-      "issue": "1",
-      "first_page": "180",
-      "last_page": "196",
-      "oa_url": null,
-      "cited_by_count": 803,
-      "primary_topic": "Complex Network Analysis Techniques",
-      "topics": [
-        {
-          "id": "T10064",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Statistical and Nonlinear Physics",
-          "topic": "Complex Network Analysis Techniques"
-        },
-        {
-          "id": "T12659",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Innovation Diffusion and Forecasting"
-        },
-        {
-          "id": "T10557",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Communication",
-          "topic": "Social Media and Politics"
-        }
-      ],
-      "abstract": "Viral products and ideas are intuitively understood to grow through a person-to-person diffusion process analogous to the spread of an infectious disease; however, until recently it has been prohibitively difficult to directly observe purportedly viral events, and thus to rigorously quantify or characterize their structural properties. Here we propose a formal measure of what we label “structural virality” that interpolates…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2178843456",
-        "most_related": [
+  "slug": "16476-ashton-anderson",
+  "profile_url": "https://discover.research.utoronto.ca/16476-ashton-anderson",
+  "openalex": {
+    "id": "A5048789742",
+    "topics": [
+      "Ethics and Social Impacts of AI",
+      "Topic Modeling",
+      "Complex Network Analysis Techniques",
+      "Recommender Systems and Techniques",
+      "Explainable Artificial Intelligence (XAI)"
+    ],
+    "top_publications": [
+      {
+        "id": "W2178843456",
+        "doi": "https://doi.org/10.1287/mnsc.2015.2158",
+        "title": "The Structural Virality of Online Diffusion",
+        "publication_year": 2015,
+        "authors": [
+          "Sharad Goel",
+          "Ashton Anderson",
+          "Jake M. Hofman",
+          "Duncan J. Watts"
+        ],
+        "authors_count": 4,
+        "journal": "Management Science",
+        "volume": "62",
+        "issue": "1",
+        "first_page": "180",
+        "last_page": "196",
+        "oa_url": null,
+        "cited_by_count": 803,
+        "primary_topic": "Complex Network Analysis Techniques",
+        "topics": [
+          "Complex Network Analysis Techniques",
+          "Innovation Diffusion and Forecasting",
+          "Social Media and Politics"
+        ],
+        "abstract": "Viral products and ideas are intuitively understood to grow through a person-to-person diffusion process analogous to the spread of an infectious disease; however, until recently it has been prohibitively difficult to directly observe purportedly viral events, and thus to rigorously quantify or characterize their structural properties. Here we propose a formal measure of what we label “structural virality” that interpolates…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W4281766005",
+            "id": "W4281766005",
             "doi": "https://doi.org/10.1016/j.eswa.2022.117657",
             "title": "Structural virality estimation and maximization in diffusion networks",
             "publication_year": 2022,
@@ -275,32 +356,14 @@
             "cited_by_count": 1,
             "primary_topic": "Complex Network Analysis Techniques",
             "topics": [
-              {
-                "id": "T10064",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Statistical and Nonlinear Physics",
-                "topic": "Complex Network Analysis Techniques"
-              },
-              {
-                "id": "T12592",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Statistical and Nonlinear Physics",
-                "topic": "Opinion Dynamics and Social Influence"
-              },
-              {
-                "id": "T11896",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Networks and Communications",
-                "topic": "Opportunistic and Delay-Tolerant Networks"
-              }
+              "Complex Network Analysis Techniques",
+              "Opinion Dynamics and Social Influence",
+              "Opportunistic and Delay-Tolerant Networks"
             ],
             "abstract": null
           },
           {
-            "id": "https://openalex.org/W2746669130",
+            "id": "W2746669130",
             "doi": "https://doi.org/10.1007/978-3-319-67217-5_30",
             "title": "The Message or the Messenger? Inferring Virality and Diffusion Structure from Online Petition Signature Data",
             "publication_year": 2017,
@@ -320,32 +383,14 @@
             "cited_by_count": 6,
             "primary_topic": "Complex Network Analysis Techniques",
             "topics": [
-              {
-                "id": "T10064",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Statistical and Nonlinear Physics",
-                "topic": "Complex Network Analysis Techniques"
-              },
-              {
-                "id": "T10557",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Communication",
-                "topic": "Social Media and Politics"
-              },
-              {
-                "id": "T12592",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Statistical and Nonlinear Physics",
-                "topic": "Opinion Dynamics and Social Influence"
-              }
+              "Complex Network Analysis Techniques",
+              "Social Media and Politics",
+              "Opinion Dynamics and Social Influence"
             ],
             "abstract": null
           },
           {
-            "id": "https://openalex.org/W2853068774",
+            "id": "W2853068774",
             "doi": "https://doi.org/10.1109/infcomw.2018.8406917",
             "title": "Poster abstract: Homophily and controversy: On the role of public opinion in online viral diffusion",
             "publication_year": 2018,
@@ -366,82 +411,43 @@
             "cited_by_count": 1,
             "primary_topic": "Complex Network Analysis Techniques",
             "topics": [
-              {
-                "id": "T10064",
-                "domain": "Physical Sciences",
-                "field": "Physics and Astronomy",
-                "subfield": "Statistical and Nonlinear Physics",
-                "topic": "Complex Network Analysis Techniques"
-              },
-              {
-                "id": "T11147",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Sociology and Political Science",
-                "topic": "Misinformation and Its Impacts"
-              },
-              {
-                "id": "T10557",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Communication",
-                "topic": "Social Media and Politics"
-              }
+              "Complex Network Analysis Techniques",
+              "Misinformation and Its Impacts",
+              "Social Media and Politics"
             ],
             "abstract": "It is critical in social network analysis to understand the underlying mechanisms of online information diffusion. Although there has been much progress on the influential factors that lead to online viral diffusion, little is known about the impact by public opinion. In this paper, we examine the relations between the public opinion among information propagators and the virality of online…"
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W2051963836",
-      "doi": "https://doi.org/10.1145/2566486.2568042",
-      "title": "Engaging with massive online courses",
-      "publication_year": 2014,
-      "authors": [
-        "Ashton Anderson",
-        "Daniel P. Huttenlocher",
-        "Jon Michael Kleinberg",
-        "Jure Leskovec"
-      ],
-      "authors_count": 4,
-      "journal": "International World Wide Web Conference (WWW)",
-      "volume": null,
-      "issue": null,
-      "first_page": "687",
-      "last_page": "698",
-      "oa_url": null,
-      "cited_by_count": 685,
-      "primary_topic": "Online Learning and Analytics",
-      "topics": [
-        {
-          "id": "T11122",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Computer Science Applications",
-          "topic": "Online Learning and Analytics"
-        },
-        {
-          "id": "T10162",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Education",
-          "topic": "Online and Blended Learning"
-        },
-        {
-          "id": "T10731",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Developmental and Educational Psychology",
-          "topic": "Educational Games and Gamification"
-        }
-      ],
-      "abstract": "The Web has enabled one of the most visible recent developments in education---the deployment of massive open online courses. With their global reach and often staggering enrollments, MOOCs have the potential to become a major new mechanism for learning. Despite this early promise, however, MOOCs are still relatively unexplored and poorly understood. In a MOOC, each student's complete interaction with…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2051963836",
-        "most_related": [
+      },
+      {
+        "id": "W2051963836",
+        "doi": "https://doi.org/10.1145/2566486.2568042",
+        "title": "Engaging with massive online courses",
+        "publication_year": 2014,
+        "authors": [
+          "Ashton Anderson",
+          "Daniel P. Huttenlocher",
+          "Jon Michael Kleinberg",
+          "Jure Leskovec"
+        ],
+        "authors_count": 4,
+        "journal": "International World Wide Web Conference (WWW)",
+        "volume": null,
+        "issue": null,
+        "first_page": "687",
+        "last_page": "698",
+        "oa_url": null,
+        "cited_by_count": 690,
+        "primary_topic": "Online Learning and Analytics",
+        "topics": [
+          "Online Learning and Analytics",
+          "Online and Blended Learning",
+          "Educational Games and Gamification"
+        ],
+        "abstract": "The Web has enabled one of the most visible recent developments in education---the deployment of massive open online courses. With their global reach and often staggering enrollments, MOOCs have the potential to become a major new mechanism for learning. Despite this early promise, however, MOOCs are still relatively unexplored and poorly understood. In a MOOC, each student's complete interaction with…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W2038552715",
+            "id": "W2038552715",
             "doi": "https://doi.org/10.1080/00091383.2014.925763",
             "title": "Rules of Engagement: Strategies to Increase Online Engagement at Scale",
             "publication_year": 2014,
@@ -458,32 +464,14 @@
             "cited_by_count": 12,
             "primary_topic": "Digital Marketing and Social Media",
             "topics": [
-              {
-                "id": "T10609",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Marketing",
-                "topic": "Digital Marketing and Social Media"
-              },
-              {
-                "id": "T10162",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Education",
-                "topic": "Online and Blended Learning"
-              },
-              {
-                "id": "T14498",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Education",
-                "topic": "Educational Technology in Learning"
-              }
+              "Digital Marketing and Social Media",
+              "Online and Blended Learning",
+              "Educational Technology in Learning"
             ],
             "abstract": null
           },
           {
-            "id": "https://openalex.org/W3093203156",
+            "id": "W3093203156",
             "doi": null,
             "title": "Massive open online courses (MOOCs): Promises and pitfalls",
             "publication_year": 2013,
@@ -500,32 +488,14 @@
             "cited_by_count": 0,
             "primary_topic": "Online Learning and Analytics",
             "topics": [
-              {
-                "id": "T11122",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Science Applications",
-                "topic": "Online Learning and Analytics"
-              },
-              {
-                "id": "T10162",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Education",
-                "topic": "Online and Blended Learning"
-              },
-              {
-                "id": "T12171",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Education",
-                "topic": "Open Education and E-Learning"
-              }
+              "Online Learning and Analytics",
+              "Online and Blended Learning",
+              "Open Education and E-Learning"
             ],
             "abstract": null
           },
           {
-            "id": "https://openalex.org/W2197567512",
+            "id": "W2197567512",
             "doi": null,
             "title": "Characteristics of Massive Open Online Courses (MOOCs): A Research Review, 2009-2012.",
             "publication_year": 2014,
@@ -539,85 +509,46 @@
             "first_page": "1",
             "last_page": "16",
             "oa_url": null,
-            "cited_by_count": 249,
+            "cited_by_count": 254,
             "primary_topic": "Online Learning and Analytics",
             "topics": [
-              {
-                "id": "T11122",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Computer Science Applications",
-                "topic": "Online Learning and Analytics"
-              },
-              {
-                "id": "T10162",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Education",
-                "topic": "Online and Blended Learning"
-              },
-              {
-                "id": "T12171",
-                "domain": "Social Sciences",
-                "field": "Social Sciences",
-                "subfield": "Education",
-                "topic": "Open Education and E-Learning"
-              }
+              "Online Learning and Analytics",
+              "Online and Blended Learning",
+              "Open Education and E-Learning"
             ],
             "abstract": null
           }
         ]
-      }
-    },
-    {
-      "id": "https://openalex.org/W2148527862",
-      "doi": "https://doi.org/10.1145/2488388.2488398",
-      "title": "Steering user behavior with badges",
-      "publication_year": 2013,
-      "authors": [
-        "Ashton Anderson",
-        "Daniel P. Huttenlocher",
-        "Jon Michael Kleinberg",
-        "Jure Leskovec"
-      ],
-      "authors_count": 4,
-      "journal": "International World Wide Web Conference (WWW)",
-      "volume": null,
-      "issue": null,
-      "first_page": "95",
-      "last_page": "106",
-      "oa_url": null,
-      "cited_by_count": 482,
-      "primary_topic": "Expert finding and Q&A systems",
-      "topics": [
-        {
-          "id": "T13274",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Information Systems",
-          "topic": "Expert finding and Q&A systems"
-        },
-        {
-          "id": "T12028",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Information Systems and Management",
-          "topic": "Knowledge Management and Sharing"
-        },
-        {
-          "id": "T10803",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Human-Computer Interaction",
-          "topic": "Innovative Human-Technology Interaction"
-        }
-      ],
-      "abstract": "An increasingly common feature of online communities and social media sites is a mechanism for rewarding user achievements based on a system of badges. Badges are given to users for particular contributions to a site, such as performing a certain number of actions of a given type. They have been employed in many domains, including news sites like the Huffington…",
-      "openalex_related": {
-        "seed_id": "https://openalex.org/W2148527862",
-        "most_related": [
+      },
+      {
+        "id": "W2148527862",
+        "doi": "https://doi.org/10.1145/2488388.2488398",
+        "title": "Steering user behavior with badges",
+        "publication_year": 2013,
+        "authors": [
+          "Ashton Anderson",
+          "Daniel P. Huttenlocher",
+          "Jon Michael Kleinberg",
+          "Jure Leskovec"
+        ],
+        "authors_count": 4,
+        "journal": "International World Wide Web Conference (WWW)",
+        "volume": null,
+        "issue": null,
+        "first_page": "95",
+        "last_page": "106",
+        "oa_url": null,
+        "cited_by_count": 489,
+        "primary_topic": "Expert finding and Q&A systems",
+        "topics": [
+          "Expert finding and Q&A systems",
+          "Knowledge Management and Sharing",
+          "Innovative Human-Technology Interaction"
+        ],
+        "abstract": "An increasingly common feature of online communities and social media sites is a mechanism for rewarding user achievements based on a system of badges. Badges are given to users for particular contributions to a site, such as performing a certain number of actions of a given type. They have been employed in many domains, including news sites like the Huffington…",
+        "related_publications": [
           {
-            "id": "https://openalex.org/W2165248121",
+            "id": "W2165248121",
             "doi": "https://doi.org/10.1109/msr.2013.6624007",
             "title": "Encouraging user behaviour with achievements: An empirical study",
             "publication_year": 2013,
@@ -632,35 +563,17 @@
             "first_page": "65",
             "last_page": "68",
             "oa_url": null,
-            "cited_by_count": 151,
+            "cited_by_count": 152,
             "primary_topic": "Expert finding and Q&A systems",
             "topics": [
-              {
-                "id": "T13274",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Information Systems",
-                "topic": "Expert finding and Q&A systems"
-              },
-              {
-                "id": "T12028",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "Information Systems and Management",
-                "topic": "Knowledge Management and Sharing"
-              },
-              {
-                "id": "T10803",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Innovative Human-Technology Interaction"
-              }
+              "Expert finding and Q&A systems",
+              "Knowledge Management and Sharing",
+              "Innovative Human-Technology Interaction"
             ],
             "abstract": "Stack Overflow, a question and answer Web site, uses a reward system called badges to publicly reward users for their contributions to the community. Badges are used alongside a reputation score to reward positive behaviour by relating a user's site identity with their perceived expertise and respect in the community. A greater number of badges associated with a user profile…"
           },
           {
-            "id": "https://openalex.org/W4361867270",
+            "id": "W4361867270",
             "doi": "https://doi.org/10.5281/zenodo.7790741",
             "title": "Connections between Incentive Behavior and User Engagement: Evidence from Stack Overflow",
             "publication_year": 2023,
@@ -680,32 +593,14 @@
             "cited_by_count": 0,
             "primary_topic": "Expert finding and Q&A systems",
             "topics": [
-              {
-                "id": "T13274",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Information Systems",
-                "topic": "Expert finding and Q&A systems"
-              },
-              {
-                "id": "T12028",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "Information Systems and Management",
-                "topic": "Knowledge Management and Sharing"
-              },
-              {
-                "id": "T10609",
-                "domain": "Social Sciences",
-                "field": "Business, Management and Accounting",
-                "subfield": "Marketing",
-                "topic": "Digital Marketing and Social Media"
-              }
+              "Expert finding and Q&A systems",
+              "Knowledge Management and Sharing",
+              "Digital Marketing and Social Media"
             ],
             "abstract": "To motivate user contributions, websites that feature user-generated content often implement incentive hierarchies. Badges are awarded to users for behaviors such as completing a certain number of actions of a specific type. Yet the existing empirical literature remains largely unclear whether and how badges can influence and steer user behavior. This paper examines the impact of badges on user activities…"
           },
           {
-            "id": "https://openalex.org/W3088940318",
+            "id": "W3088940318",
             "doi": "https://doi.org/10.1002/asi.24409",
             "title": "One size does not fit all: A study of badge behavior in stack overflow",
             "publication_year": 2020,
@@ -725,727 +620,53 @@
             "cited_by_count": 19,
             "primary_topic": "Expert finding and Q&A systems",
             "topics": [
-              {
-                "id": "T13274",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Information Systems",
-                "topic": "Expert finding and Q&A systems"
-              },
-              {
-                "id": "T12028",
-                "domain": "Social Sciences",
-                "field": "Decision Sciences",
-                "subfield": "Information Systems and Management",
-                "topic": "Knowledge Management and Sharing"
-              },
-              {
-                "id": "T10803",
-                "domain": "Physical Sciences",
-                "field": "Computer Science",
-                "subfield": "Human-Computer Interaction",
-                "topic": "Innovative Human-Technology Interaction"
-              }
+              "Expert finding and Q&A systems",
+              "Knowledge Management and Sharing",
+              "Innovative Human-Technology Interaction"
             ],
             "abstract": "Badges are endemic to online interaction sites, from question and answer (Q&A) websites to ride sharing, as systems for rewarding participants for their contributions. This article studies how badge design affects people's contributions and behavior over time. Past work has shown that badges “steer” people's behavior toward substantially increasing the amount of contributions before obtaining the badge, and immediately decreasing…"
           }
         ]
       }
-    },
-    {
-      "id": "https://openalex.org/W2134406267",
-      "doi": "https://doi.org/10.1145/2339530.2339665",
-      "title": "Discovering value from community activity on focused question answering sites: a case study of stack overflow",
-      "publication_year": 2012,
-      "authors": [
-        "Ashton Anderson",
-        "Daniel P. Huttenlocher",
-        "Jon Michael Kleinberg",
-        "Jure Leskovec"
-      ],
-      "authors_count": 4,
-      "journal": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
-      "volume": null,
-      "issue": null,
-      "first_page": "850",
-      "last_page": "858",
-      "oa_url": null,
-      "cited_by_count": 465,
-      "primary_topic": "Expert finding and Q&A systems",
-      "topics": [
-        {
-          "id": "T13274",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Information Systems",
-          "topic": "Expert finding and Q&A systems"
-        },
-        {
-          "id": "T10064",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Statistical and Nonlinear Physics",
-          "topic": "Complex Network Analysis Techniques"
-        },
-        {
-          "id": "T12028",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Information Systems and Management",
-          "topic": "Knowledge Management and Sharing"
-        }
-      ],
-      "abstract": "Question answering (Q&A) websites are now large repositories of valuable knowledge. While most Q&A sites were initially aimed at providing useful answers to the question asker, there has been a marked shift towards question answering as a community-driven knowledge creation process whose end product can be of enduring value to a broad audience. As part of this shift, specific expertise…"
-    },
-    {
-      "id": "https://openalex.org/W3012950066",
-      "doi": "https://doi.org/10.1145/3366423.3380281",
-      "title": "Algorithmic Effects on the Diversity of Consumption on Spotify",
-      "publication_year": 2020,
-      "authors": [
-        "Ashton Anderson",
-        "Lucas Maystre",
-        "Ian Anderson",
-        "Rishabh Mehrotra",
-        "Mounia Lalmas"
-      ],
-      "authors_count": 5,
-      "journal": "International World Wide Web Conference (WWW)",
-      "volume": null,
-      "issue": null,
-      "first_page": "2155",
-      "last_page": "2165",
-      "oa_url": "https://doi.org/10.1145/3366423.3380281",
-      "cited_by_count": 370,
-      "primary_topic": "Recommender Systems and Techniques",
-      "topics": [
-        {
-          "id": "T10203",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Information Systems",
-          "topic": "Recommender Systems and Techniques"
-        },
-        {
-          "id": "T12101",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Advanced Bandit Algorithms Research"
-        },
-        {
-          "id": "T10286",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Information Systems",
-          "topic": "Information Retrieval and Search Behavior"
-        }
-      ],
-      "abstract": "On many online platforms, users can engage with millions of pieces of content, which they discover either organically or through algorithmically-generated recommendations. While the short-term benefits of recommender systems are well-known, their long-term impacts are less well understood. In this work, we study the user experience on Spotify, a popular music streaming service, through the lens of diversity—the coherence of…"
-    },
-    {
-      "id": "https://openalex.org/W3186178939",
-      "doi": "https://doi.org/10.1038/s41586-021-04167-x",
-      "title": "Quantifying social organization and political polarization in online platforms",
-      "publication_year": 2021,
-      "authors": [
-        "Isaac Waller",
-        "Ashton Anderson"
-      ],
-      "authors_count": 2,
-      "journal": "Nature",
-      "volume": "600",
-      "issue": "7888",
-      "first_page": "264",
-      "last_page": "268",
-      "oa_url": "https://arxiv.org/pdf/2010.00590",
-      "cited_by_count": 288,
-      "primary_topic": "Social Media and Politics",
-      "topics": [
-        {
-          "id": "T10557",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Communication",
-          "topic": "Social Media and Politics"
-        },
-        {
-          "id": "T11147",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Misinformation and Its Impacts"
-        },
-        {
-          "id": "T12592",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Statistical and Nonlinear Physics",
-          "topic": "Opinion Dynamics and Social Influence"
-        }
-      ],
-      "abstract": null
-    },
-    {
-      "id": "https://openalex.org/W3033620876",
-      "doi": "https://doi.org/10.1145/3394486.3403219",
-      "title": "Aligning Superhuman AI with Human Behavior: Chess as a Model System",
-      "publication_year": 2020,
-      "authors": [
-        "Reid McIlroy-Young",
-        "Siddhartha Sen",
-        "Jon Michael Kleinberg",
-        "Ashton Anderson"
-      ],
-      "authors_count": 4,
-      "journal": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
-      "volume": null,
-      "issue": null,
-      "first_page": "1677",
-      "last_page": "1687",
-      "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3394486.3403219",
-      "cited_by_count": 249,
-      "primary_topic": "Artificial Intelligence in Games",
-      "topics": [
-        {
-          "id": "T11574",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Artificial Intelligence in Games"
-        },
-        {
-          "id": "T13904",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Artificial Intelligence Applications"
-        },
-        {
-          "id": "T10906",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "AI-based Problem Solving and Planning"
-        }
-      ],
-      "abstract": "As artificial intelligence becomes increasingly intelligent---in some cases, achieving superhuman performance---there is growing potential for humans to learn from and collaborate with algorithms. However, the ways in which AI systems approach problems are often different from the ways people do, and thus may be uninterpretable and hard to learn from. A crucial step in bridging this gap between human and…"
-    },
-    {
-      "id": "https://openalex.org/W2963723885",
-      "doi": "https://doi.org/10.48550/arxiv.1810.03611",
-      "title": "Understanding the Origins of Bias in Word Embeddings",
-      "publication_year": 2018,
-      "authors": [
-        "Marc-Etienne Brunet",
-        "Colleen Alkalay-Houlihan",
-        "Ashton Anderson",
-        "Richard S. Zemel"
-      ],
-      "authors_count": 4,
-      "journal": "International Conference on Machine Learning",
-      "volume": null,
-      "issue": null,
-      "first_page": "803",
-      "last_page": "811",
-      "oa_url": "http://proceedings.mlr.press/v97/brunet19a/brunet19a.pdf",
-      "cited_by_count": 225,
-      "primary_topic": "Ethics and Social Impacts of AI",
-      "topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T12262",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Hate Speech and Cyberbullying Detection"
-        },
-        {
-          "id": "T10028",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Topic Modeling"
-        }
-      ],
-      "abstract": "The power of machine learning systems not only promises great technical progress, but risks societal harm. As a recent example, researchers have shown that popular word embedding algorithms exhibit stereotypical biases, such as gender bias. The widespread use of these algorithms in machine learning systems, from automated translation services to curriculum vitae scanners, can amplify stereotypes in important contexts. Although…"
-    },
-    {
-      "id": "https://openalex.org/W4409746216",
-      "doi": "https://doi.org/10.1145/3706598.3714198",
-      "title": "Human Creativity in the Age of LLMs: Randomized Experiments on Divergent and Convergent Thinking",
-      "publication_year": 2025,
-      "authors": [
-        "Harsh Kumar",
-        "Jonathan Vincentius",
-        "Ewan Jordan",
-        "Ashton Anderson"
-      ],
-      "authors_count": 4,
-      "journal": "CHI Conference on Human Factors in Computing Systems",
-      "volume": null,
-      "issue": null,
-      "first_page": "1",
-      "last_page": "18",
-      "oa_url": "https://arxiv.org/pdf/2410.03703",
-      "cited_by_count": 178,
-      "primary_topic": "Creativity in Education and Neuroscience",
-      "topics": [
-        {
-          "id": "T11079",
-          "domain": "Social Sciences",
-          "field": "Psychology",
-          "subfield": "Experimental and Cognitive Psychology",
-          "topic": "Creativity in Education and Neuroscience"
-        },
-        {
-          "id": "T10672",
-          "domain": "Physical Sciences",
-          "field": "Engineering",
-          "subfield": "Mechanical Engineering",
-          "topic": "Design Education and Practice"
-        },
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        }
-      ],
-      "abstract": "Large language models are transforming the creative process by offering unprecedented capabilities to algorithmically generate ideas. While these tools can enhance human creativity when people co-create with them, it’s unclear how this will impact unassisted human creativity. We conducted two large pre-registered parallel experiments involving 1,100 participants attempting tasks targeting the two core components of creativity, divergent and convergent thinking.…"
-    },
-    {
-      "id": "https://openalex.org/W2265595858",
-      "doi": "https://doi.org/10.1145/2872427.2883001",
-      "title": "Exploring Limits to Prediction in Complex Social Systems",
-      "publication_year": 2016,
-      "authors": [
-        "Travis Martin",
-        "Jake M. Hofman",
-        "Amit Kumar Sharma",
-        "Ashton Anderson",
-        "Duncan J. Watts"
-      ],
-      "authors_count": 5,
-      "journal": "International World Wide Web Conference (WWW)",
-      "volume": null,
-      "issue": null,
-      "first_page": "683",
-      "last_page": "694",
-      "oa_url": "https://arxiv.org/pdf/1602.01013",
-      "cited_by_count": 173,
-      "primary_topic": "Complex Network Analysis Techniques",
-      "topics": [
-        {
-          "id": "T10064",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Statistical and Nonlinear Physics",
-          "topic": "Complex Network Analysis Techniques"
-        },
-        {
-          "id": "T12659",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Innovation Diffusion and Forecasting"
-        },
-        {
-          "id": "T12592",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Statistical and Nonlinear Physics",
-          "topic": "Opinion Dynamics and Social Influence"
-        }
-      ],
-      "abstract": "How predictable is success in complex social systems? In spite of a recent profusion of prediction studies that exploit online social and information network data, this question remains unanswered, in part because it has not been adequately specified. In this paper we attempt to clarify the question by presenting a simple stylized model of success that attributes prediction error to…"
-    },
-    {
-      "id": "https://openalex.org/W2008161828",
-      "doi": "https://doi.org/10.1145/2566486.2568018",
-      "title": "The dynamics of repeat consumption",
-      "publication_year": 2014,
-      "authors": [
-        "Ashton Anderson",
-        "Ravi Kumar",
-        "Andrew Tomkins",
-        "Sergei Vassilvitskii"
-      ],
-      "authors_count": 4,
-      "journal": "International World Wide Web Conference (WWW)",
-      "volume": null,
-      "issue": null,
-      "first_page": "419",
-      "last_page": "430",
-      "oa_url": null,
-      "cited_by_count": 142,
-      "primary_topic": "Recommender Systems and Techniques",
-      "topics": [
-        {
-          "id": "T10203",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Information Systems",
-          "topic": "Recommender Systems and Techniques"
-        },
-        {
-          "id": "T12101",
-          "domain": "Social Sciences",
-          "field": "Decision Sciences",
-          "subfield": "Management Science and Operations Research",
-          "topic": "Advanced Bandit Algorithms Research"
-        },
-        {
-          "id": "T12016",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Information Systems",
-          "topic": "Web Data Mining and Analysis"
-        }
-      ],
-      "abstract": "We study the patterns by which a user consumes the same item repeatedly over time, in a wide variety domains ranging from check-ins at the same business location to re-watches of the same video. We find that recency of consumption is the strongest predictor of repeat consumption. Based on this, we develop a model by which the item from $t$…"
-    },
-    {
-      "id": "https://openalex.org/W2102127289",
-      "doi": "https://doi.org/10.1145/2124295.2124378",
-      "title": "Effects of user similarity in social media",
-      "publication_year": 2012,
-      "authors": [
-        "Ashton Anderson",
-        "Daniel P. Huttenlocher",
-        "Jon Michael Kleinberg",
-        "Jure Leskovec"
-      ],
-      "authors_count": 4,
-      "journal": "ACM International Conference on Web Search and Data Mining (WSDM)",
-      "volume": null,
-      "issue": null,
-      "first_page": "703",
-      "last_page": "712",
-      "oa_url": null,
-      "cited_by_count": 138,
-      "primary_topic": "Complex Network Analysis Techniques",
-      "topics": [
-        {
-          "id": "T10064",
-          "domain": "Physical Sciences",
-          "field": "Physics and Astronomy",
-          "subfield": "Statistical and Nonlinear Physics",
-          "topic": "Complex Network Analysis Techniques"
-        },
-        {
-          "id": "T13274",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Information Systems",
-          "topic": "Expert finding and Q&A systems"
-        },
-        {
-          "id": "T12892",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Sociology and Political Science",
-          "topic": "Social Power and Status Dynamics"
-        }
-      ],
-      "abstract": "There are many settings in which users of a social media application provide evaluations of one another. In a variety of domains, mechanisms for evaluation allow one user to say whether he or she trusts another user, or likes the content they produced, or wants to confer special levels of authority or responsibility on them. Earlier work has studied how…"
-    },
-    {
-      "id": "https://openalex.org/W4378465287",
-      "doi": "https://doi.org/10.48550/arxiv.2305.15041",
-      "title": "Generating Faithful Synthetic Data with Large Language Models: A Case Study in Computational Social Science",
-      "publication_year": 2023,
-      "authors": [
-        "Veniamin Veselovsky",
-        "Manoel Horta Ribeiro",
-        "Akhil Arora",
-        "Martin Josifoski",
-        "Ashton Anderson"
-      ],
-      "authors_count": 6,
-      "journal": "arXiv",
-      "volume": null,
-      "issue": null,
-      "first_page": null,
-      "last_page": null,
-      "oa_url": "https://arxiv.org/pdf/2305.15041",
-      "cited_by_count": 115,
-      "primary_topic": "Topic Modeling",
-      "topics": [
-        {
-          "id": "T10028",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Topic Modeling"
-        },
-        {
-          "id": "T10664",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Sentiment Analysis and Opinion Mining"
-        },
-        {
-          "id": "T10181",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Natural Language Processing Techniques"
-        }
-      ],
-      "abstract": "Large Language Models (LLMs) have democratized synthetic data generation, which in turn has the potential to simplify and broaden a wide gamut of NLP tasks. Here, we tackle a pervasive problem in synthetic data generation: its generative distribution often differs from the distribution of real-world data researchers care about (in other words, it is unfaithful). In a case study on…"
-    },
-    {
-      "id": "https://openalex.org/W4409767075",
-      "doi": "https://doi.org/10.1145/3706598.3714097",
-      "title": "To Rely or Not to Rely? Evaluating Interventions for Appropriate Reliance on Large Language Models",
-      "publication_year": 2025,
-      "authors": [
-        "Jessica Y. Bo",
-        "Sophia Wan",
-        "Ashton Anderson"
-      ],
-      "authors_count": 3,
-      "journal": "CHI Conference on Human Factors in Computing Systems",
-      "volume": null,
-      "issue": null,
-      "first_page": "1",
-      "last_page": "23",
-      "oa_url": "https://arxiv.org/pdf/2412.15584",
-      "cited_by_count": 113,
-      "primary_topic": "Human-Automation Interaction and Safety",
-      "topics": [
-        {
-          "id": "T10525",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Human Factors and Ergonomics",
-          "topic": "Human-Automation Interaction and Safety"
-        },
-        {
-          "id": "T12026",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Explainable Artificial Intelligence (XAI)"
-        },
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        }
-      ],
-      "abstract": "As Large Language Models become integral to decision-making, optimism about their power is tempered with concern over their errors. Users may over-rely on LLM advice that is confidently stated but wrong, or under-rely due to mistrust. Reliance interventions have been developed to help users of LLMs, but they lack rigorous evaluation for appropriate reliance. We benchmark the performance of three…"
-    },
-    {
-      "id": "https://openalex.org/W2797341271",
-      "doi": "https://doi.org/10.1609/icwsm.v12i1.15079",
-      "title": "How Constraints Affect Content: The Case of Twitter’s Switch from 140 to 280 Characters",
-      "publication_year": 2018,
-      "authors": [
-        "Kristina Gligorić",
-        "Ashton Anderson",
-        "Robert West"
-      ],
-      "authors_count": 3,
-      "journal": "Proceedings of the International AAAI Conference on Web and Social Media",
-      "volume": "12",
-      "issue": "1",
-      "first_page": "596",
-      "last_page": "599",
-      "oa_url": "https://ojs.aaai.org/index.php/ICWSM/article/download/15079/14929",
-      "cited_by_count": 112,
-      "primary_topic": "Digital Communication and Language",
-      "topics": [
-        {
-          "id": "T13155",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Linguistics and Language",
-          "topic": "Digital Communication and Language"
-        },
-        {
-          "id": "T13745",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "Communication",
-          "topic": "Media and Digital Communication"
-        },
-        {
-          "id": "T13910",
-          "domain": "Social Sciences",
-          "field": "Social Sciences",
-          "subfield": "General Social Sciences",
-          "topic": "Computational and Text Analysis Methods"
-        }
-      ],
-      "abstract": "It is often said that constraints affect creative production, both in terms of form and quality. Online social media platforms frequently impose constraints on the content that users can produce, limiting the range of possible contributions. Do these restrictions tend to push creators towards producing more or less successful content? How do creators adapt their contributions to fit the limits…"
-    }
-  ],
-  "openalex_topics": [
-    {
-      "id": "T10064",
-      "domain": "Physical Sciences",
-      "field": "Physics and Astronomy",
-      "subfield": "Statistical and Nonlinear Physics",
-      "topic": "Complex Network Analysis Techniques"
-    },
-    {
-      "id": "T10883",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Artificial Intelligence",
-      "topic": "Ethics and Social Impacts of AI"
-    },
-    {
-      "id": "T10028",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Artificial Intelligence",
-      "topic": "Topic Modeling"
-    },
-    {
-      "id": "T10203",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Information Systems",
-      "topic": "Recommender Systems and Techniques"
-    },
-    {
-      "id": "T12026",
-      "domain": "Physical Sciences",
-      "field": "Computer Science",
-      "subfield": "Artificial Intelligence",
-      "topic": "Explainable Artificial Intelligence (XAI)"
-    }
-  ],
-  "tags": [
-    "Complex Network Analysis Techniques",
+    ]
+  },
+  "research_interests": [
     "Ethics and Social Impacts of AI",
     "Topic Modeling",
+    "Complex Network Analysis Techniques",
     "Recommender Systems and Techniques",
     "Explainable Artificial Intelligence (XAI)"
   ],
-  "related_ttw_events": [
+  "ttw": [
     {
-      "url": "https://luma.com/jm4i8q2f",
-      "slug": "jm4i8q2f",
-      "title": "AI in Retail (AiR) Meetup @ Toronto Tech Week",
-      "description": "The AI in Retail (AiR) Meetup is a curated gathering of retail leaders, AI innovators, founders, and investors exploring how artificial intelligence is reshaping the future of commerce.\nPresented by RETHINK Retail in partnership with the University of Toronto’s Schwartz Reisman Innovation Campus, the event takes place during Toronto Tech Week and connects the global retail industry with one of North America’s fastest growing technology ecosystems.\n\n\n\nThe program brings together leaders from retail, AI, venture, and enterprise technology for an evening of strategic content and high-intent networking designed to accelerate collaboration across the commerce and technology sectors.\nThe AiR Conference & Reception is part of a series of events presented by RETHINK Retail, a global community advancing practical AI adoption across the retail industry. The largest of its kind AI in Retail (AiR) Conference & Reception has been held annually for 5 years now in New York City during the Retail Big Show Event via a direct partnership with the National Retail Federation.\nFEATURED SPEAKERS:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAGENDA:\n4:00 PM – 6:00 PM\nA fast-paced series of panels and keynotes featuring retail operators and technology leaders discussing how AI is being deployed across commerce.\n\n\n\nIndustry Reception\n6:00 PM – 8:00 PM\nA networking reception connecting speakers, attendees, founders, investors, and members of the Toronto commerce & tech ecosystem.\n\n\nIS THIS FOR ME?\nThis event is designed for retail executives, commerce innovators and AI enthusiasts who are actively contributing to the future of retail and commerce.\n\n\nPRESENTED BY:\nRETHINK Retail\nRETHINK Retail is the global community and intelligence platform shaping the future of commerce. We bring together retail leaders, technology innovators, and industry partners through trusted communities, research, events, and media. By connecting decision-makers with emerging ideas, technologies, and each other, RETHINK Retail helps the industry move faster, make smarter decisions, and build the next generation of retail.\nUniversity of Toronto’s Schwartz Reisman Innovation Campus\nThe new Schwartz Reisman Innovation Campus at the University of Toronto is turbocharging the next wave of Canadian innovation, creating unparalleled opportunities for research, partnerships, idea-sharing and brilliant new enterprises.\nIN PARTNERSHIP WITH:\nZeroStone AI\nZeroStone is a Toronto-based AI transformation firm that helps mid-market organizations find where AI creates real value, then builds production-grade systems and hands off the capability to run them independently. Founded by operators and engineers who have built and scaled companies, ZeroStone combines technical depth with a human-centered approach to make transformation last. ZeroStone works with Canadian retailers to transform how they create demand and convert customers, with custom AI built on their brand, data and workflows.\n\n\n\n“Toronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com”",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T10838",
-          "domain": "Life Sciences",
-          "field": "Agricultural and Biological Sciences",
-          "subfield": "Animal Science and Zoology",
-          "topic": "Animal Behavior and Welfare Studies"
-        }
-      ]
+      "url": "https://luma.com/xiffnouy",
+      "slug": "xiffnouy",
+      "title": "Toronto Tech Week x University of Toronto Mississauga Computer Science Project Showcase",
+      "description": "Join us to learn about innovative software solutions that students in our CSC398: Building Ethical Software Solutions with Industry Collaboration and in CSC392/ CSC492: Computer Science Implementation projects have developed. This showcase features work from student groups as they present projects that are making a real impact and bridging gaps between academia and industry.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
     },
     {
-      "url": "https://luma.com/6zzd1jlt",
-      "slug": "6zzd1jlt",
-      "title": "Krista Kim’s Heart Space at Toronto Tech Week 2026",
-      "description": "When Worlds Converge: Art, AI & the Future of Human-Centered Innovation.\nCo‑Hosted by Schulich Office of Innovation & Entrepreneurship, Pursuits Inc. and Demo Room!\n\nEvent Overview\nSchulich’s Office of Innovation & Entrepreneurship, Pursuits Inc, and Demo Room present a flagship event exploring the intersection of art, artificial intelligence, biometrics, and digital trust.\nThe first public announcement and advance look inside the Heart Space Canadian exhibition tour (2027), a groundbreaking immersive digital artwork by internationally acclaimed artist Krista Kim, as she returns home following years of international exhibitions in Hong Kong, London, Barcelona, Seoul, Dubai, Las Vegas, New York, and more.\n\nHeart Space is the world’s first collaborative, AI-generative immersive artwork driven by real-time biometric data. Participants’ heartbeats (their unique biometric imprint) are translated into dynamic colours and waveforms, creating a continuously evolving collective composition…\nIt is also an opportunity to understand the groundbreaking technology of Tenbeo (a Brussels-based biotechnology company pioneering identity authentication through advanced biometric AI) and technology provider behind the exhibition.\nAs AI advances, protecting digital identities and proof-of-humanity protocols are key to safeguarding human agency, creativity, and dignity…\nJoin us to hear Krista Kim and an amazing panel of arts and technology leaders explore these crucial concepts and delve into \"proof-of-humanity\" in the age of Artificial Intelligence.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.\n\nWhat to expect:\nHeart Space VIP Event (3 pm)\nWelcome & national launch announcement\nKeynote by Krista Kim (bio details below)\nCross-disciplinary panel discussion\nImmersive art activation in Demo Room (Toronto's hottest new event venue)\nLive demonstration of continuous authentication & AI identity security by Tenbeo\nHeart Space Social/Party (7 pm)\nNetworking reception and startup tech demos\nEvent social and party, featuring 4KORNERS and DJ P\nFood stations hosted byYSpace Food & Beverage\nThe Black Entrepreneurship Alliance\n\nMeet the Artist\n\nKrista Kim is a Canadian-Korean artist known for her exploration of digital consciousness. Her work investigates the impact of digital technology on human perception, communication, and social structures. Through her practice, Kim pioneers a new language of calm and clarity for the digital age, with career highlights that include:\nCultural Leader of the World Economic Forum\nRecognized by UNESCO as one of '50 Minds for the Next 50’\n2025 Infinity Festival Monolith Awards - Fine Art\n2024 & 2025 Excellence in Digital Art Award, Createurs Design Awards, Paris\nMember of the Oxford Society of Aging and Longevity\nFirst female NFT artist collected by LACMA\nExhibited at Hermitage State Museum, Times Square, the Sphere Las Vegas, and Davos 2024 (World Economic Forum)\nMetaverse Editor for Vogue Singapore\nInitiated the Techism Movement (2014), a philosophical framework recognizing technological innovation as an artistic discipline\n\nMeet the Technology Partner- Tenbeo\nTenbeo is a Brussels-based biotechnology company pioneering identity authentication through advanced biometric AI. In collaboration with Krista Kim Studio, Tenbeo brings the Heart Space experience to life by integrating its cutting-edge heart wave recognition technology.\nTenbeo’s technology uses a person’s distinct heart waveform to authenticate identity by analyzing real-time biometric data, ensuring only the true individual can access sensitive systems, prevent fraud, and secure digital transactions. Each person is made of unique electrical patterns.\n\nDetails on the 2027 Exhibition\nThe full Heart Space Canadian Exhibition will launch in 2027 as part of a national tour. This 2026 event offers a rare first encounter with the work, and an opportunity to experience the vision of Krista Kim, the globally celebrated Canadian artist behind the work.\nThis event is generously sponsored by\n\n\nOfficial Event Partner:",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T14306",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Technology Assessment and Management"
-        }
-      ]
+      "url": "https://luma.com/ityq2j78",
+      "slug": "ityq2j78",
+      "title": "Democracy & AI at Toronto Tech Week 2026",
+      "description": "Join us during Toronto Tech Week for a panel discussion that will bring together civil society and academic perspectives to consider how advances in AI and declining transparency from social media platforms are shaping Canada's democratic culture.\nHow can citizens be equipped to navigate online spaces and engage with accurate and trustworthy political information online? How can our government respond to this moment of rapid change with effective and common-sense methods to safeguard our country’s security?\nThis event includes a 45-minute discussion with a networking reception to follow.\nThe Samara Centre for Democracy is Canada’s leading non-partisan organization focused on strengthening and protecting Canadian democracy.\nSpeakers List:\nSabreena Delhon - CEO of the Samara Centre for Democracy\nDr. Beatrice Wayne - Director of Research and Policy at the Samara Centre for Democracy\nPhilip Mai - Executive Director and Senior Researcher, Social Media Lab at Toronto Metropolitan University\nAna Brandusescu - PhD Candidate at McGill University\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech."
     },
     {
-      "url": "https://luma.com/ss-ttw-uoft-2026",
-      "slug": "ss-ttw-uoft-2026",
-      "title": "Desjardins Speaker Series: How to Build a $100B Company, Brick by Brick",
-      "description": "University of Toronto's Desjardins Speaker Series joins Toronto Tech Week's citywide lineup celebrating and connecting builders across Toronto!\nJoin Reynold Xin, co-founder of Databricks, a San Francsico-based data & AI infrastructure startup valued at over $130B and one of the fastest growing tech startups in history. Reynold, a proud U of T alumnus (BASc in Engineering Science), in conversation with award-winning business journalist Amanda Lang, will share his story of a founding team that turned a research project into a business with a global footprint, over 8,000 employees and thousands of enterprise customers.\nTopics covered include:\nOrigin story of the company and advice for young founders\nHow to effectively commercialize research and what has changed since 2013 when Databricks was founded\nTrends, opportunities, and threats in the field of big data and artificial intelligence\nLessons learned from a life spent in Silicon Valley\nWhat Canadian business leaders, innovators, investors, and government need to do to compete\nThis event is open to:\nFounders and entrepreneurs in tech\nCorporate innovation leaders and investors\nTech researchers and practitioners\nStudents and professionals interested in tech innovation\nIndustry partners seeking tech collaboration opportunities\nRegistration is required due to limited capacity. If you can't make it in person, register for the livestream. There is also a viewing party on the U of T St. George campus at the Schwartz Reisman Innovation Campus. Register here.\nThis event is presented by:\n\nCelebrating Toronto Tech Week:\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        }
-      ]
+      "url": "https://luma.com/uiv0tu3o",
+      "slug": "uiv0tu3o",
+      "title": "Serving Hospitality: OpenTable Toronto",
+      "description": "As part of Toronto Tech Week 2026, join OpenTable for an evening dedicated to product and design leaders shaping the future of hospitality. During Toronto Tech Week 2026, we’re bringing together the local tech community for insights, conversation, and connection.\n\nThe event will kick off with our speakers Shayani Roy, SVP of Product & Design, and Julia Borghini, VP of Product Design, as well as members of OpenTable’s Product & Design team. They’ll share what we’re building, how we’re thinking about AI driven innovation in dining and hospitality, and the opportunities ahead.\n\nAfter the presentation, stick around for a relaxed happy hour with food and drinks. Meet fellow product managers, designers, and technology professionals. Come exchange ideas and expand your network with others passionate about crafting exceptional user experiences with a hospitality first mindset.\n\nWhether you're curious about OpenTable, interested in hospitality tech, or simply looking to connect with the Toronto product and design community, we’d love to see you there!\n*This event is designed with current product managers and product designers in mind, but we welcome interest from anyone in the broader community. Feel free to register and complete the attendee questions — our waitlist will move quickly, so spots may become available. Thanks so much for your interest!\nAbout Toronto Tech Week: Toronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
     },
     {
-      "url": "https://luma.com/vswmg1ip",
-      "slug": "vswmg1ip",
-      "title": "Interactive Viewing Party: Desjardins Speaker Series: How to Build a $100B Company, Brick by Brick",
-      "description": "Overview\nJoin your fellow innovators, founders, and curious minds for our interactive viewing party at the Schwartz Reisman Innovation Campus! Come for the live viewing of the Desjardins Speaker Series: How to Build a $100B Company, Brick by Brick, featuring Databricks Co-founder Reynold Xin; stay for the great food, networking, and interactive activities.\nThe celebration will continue after with the University of Toronto Lawn Party. Meet Toronto’s community of tech innovators, discover startups at the edge of innovation, and enjoy snacks offered by U of T’s startup community.\nPlease note: This event, offered in partnership with U of T Entrepreneurship, is an in-person viewing party of the Speaker Series. If you are looking to view the keynote address in person at Convocation Hall, please register for the Desjardins Speaker Series event separately.\n\nAbout the Keynote\nJoin Reynold Xin, Co-founder of Databricks, a San Francsico-based data and AI infrastructure startup valued at over $130B and one of the fastest growing tech startups in history. Reynold is a proud U of T alumnus (BASc in Engineering Science) who will share his story of a founding team that turned a research project into a business with a global footprint, over 8,000 employees and thousands of enterprise customers.\nThis signature Desjardins Speakers Series celebrating Toronto Tech Week will discuss:\nOrigin story of the company and advice for young founders\nTrends, opportunities, and threats in the field of big data and artificial intelligence\nWhat Canadian business leaders, innovators, investors, and government need to do to compete\nHow to effectively commercialize research and what has changed since 2013 when Databricks was founded\nLessons learned from a life spent in Silicon Valley\n\nEvent Details\nDate: Tuesday, May 26 \nTime: 11:30 AM – 2:00 PM \nLocation: Schwartz Reisman Innovation Campus\n\nRegister\nJoin us at the Schwartz Reisman Innovation Campus to watch, connect, and be part of the conversation.\nSpots are limited. Register now.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com",
-      "openalex_topics": [
-        {
-          "id": "T10883",
-          "domain": "Physical Sciences",
-          "field": "Computer Science",
-          "subfield": "Artificial Intelligence",
-          "topic": "Ethics and Social Impacts of AI"
-        },
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        }
-      ]
+      "url": "https://luma.com/2hymiess",
+      "slug": "2hymiess",
+      "title": "Setting the Stage: Infrastructure for the Next Wave of LLMs",
+      "description": "This event showcases how Spotify leverages cutting-edge AI and open-source infrastructure to drive large-scale personalization and engineering productivity. The presentations cover a broad spectrum of topics, from scaling large language model training and AI-assisted development, advanced recommendation systems that power experiences for millions of users and how product management changes in the face of AI.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
     },
     {
-      "url": "https://luma.com/tiequest-2026",
-      "slug": "tiequest-2026",
-      "title": "TiEQuest Summit 2026",
-      "description": "TiEQuest Summit 2026 brings together founders, operators, investors, and builders for a lively morning of big ideas, honest conversations, and fresh momentum around building in Canada for the world.\n\nSet at the U of T Schwartz Reisman Innovation Campus, the summit will spotlight the challenges and opportunities of scaling ambitious companies from Toronto and beyond, with a focus on what it really takes to turn local talent and bold thinking into global impact.\n\nExpect an energizing mix of sharp talks, practical insights, and plenty of room to connect with people who are actively shaping the future of tech and entrepreneurship in Canada.\n\nWhether you are launching your first company, growing something meaningful, or looking for your next spark, this is a great chance to learn, meet interesting people, and leave feeling fired up for what comes next.\n\n\nTechTO is Canada’s largest community of tech builders - connecting 60,000+ founders, operators, and investors through year-round meetups, curated dinners, peer tables, and media storytelling. Interested in learning more? techto.org. For sponsorship inquiries, reach out to partnerships@techto.org.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com\n\nAll tickets are final sale and may not be transferred or refunded. By attending the event, you consent to being photographed and recorded on video, and to receiving communications from us, including our newsletter.",
-      "openalex_topics": [
-        {
-          "id": "T10058",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Entrepreneurship Studies and Influences"
-        },
-        {
-          "id": "T14306",
-          "domain": "Social Sciences",
-          "field": "Business, Management and Accounting",
-          "subfield": "Management of Technology and Innovation",
-          "topic": "Technology Assessment and Management"
-        }
-      ]
+      "url": "https://luma.com/m7xed1iw",
+      "slug": "m7xed1iw",
+      "title": "AI at Lyft: From Data Foundations to Shipping Faster",
+      "description": "Join Lyft Engineering during Toronto Tech Week 2026!\nAI only works when the foundation does. In this fast-paced lightning session, two Lyft practitioners cover both ends of the spectrum—followed by a panel discussion on lessons learned, trade-offs, and what's next.\n\nPart 1 — Unifying Data and Metadata for Reliable AI\nShankar Vedaraman, Head of Corporate Data & Analytics\n\nMost AI failures aren't model failures—they're data failures. Shankar shares how Lyft is converging a fragmented data estate into a metadata-driven platform, the prerequisite for trustworthy AI at enterprise scale.\n\nPart 2 — Expanding Lyft to Europe with Cursor and Claude\nArshiya Sayyed, Engineering\n\nA continent-scale Lyft + FreeNow integration should have taken a year of ramp-up. It didn't. Arshiya's team is building Roaming—letting Lyft riders hail rides across Europe—and she'll share how Cursor powered by Claude transformed how they plan, write, and review code.\n\nWe'll close with a panel discussion, connecting data foundations to developer velocity and exploring what it really takes to ship AI-powered systems faster in production. We'll share our perspectives on transforming Lyft's engineering towards AI-first development.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech.\nTorontotechweek.com"
     }
   ]
 }

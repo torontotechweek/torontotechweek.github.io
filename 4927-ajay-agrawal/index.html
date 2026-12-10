@@ -314,19 +314,33 @@
         }
 
         .portrait-box {
-            width: 72px;
+            height: 72px;
+            width: auto;
+            min-width: 72px;
+            max-width: 112px;
             margin-top: 0.14rem;
             background: var(--paper-chrome);
             border: 1px solid var(--tui-border);
             border-radius: 3px;
             overflow: hidden;
             flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .portrait-box img {
-            width: 100%;
-            height: auto;
+            height: 100%;
+            width: auto;
             display: block;
+        }
+
+        .portrait-initials {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.06em;
+            user-select: none;
         }
 
         .identity-info {
@@ -422,15 +436,15 @@
                         </div>
                     </div>
 
-                    <!-- Pane: Research Areas -->
+                    <!-- Pane: Research Interests -->
                     <div class="tui-pane">
-                        <span class="pane-title">TOPICS</span>
+                        <span class="pane-title">RESEARCH_INTERESTS</span>
                         <div class="tag-grid">
                             <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Labor market dynamics and wage inequality</span></span>
                             <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Economic Growth and Productivity</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Impact of AI and Big Data on Business and Society</span></span>
                             <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Ethics and Social Impacts of AI</span></span>
                             <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Artificial Intelligence Applications</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Impact of AI and Big Data on Business and Society</span></span>
                         </div>
                     </div>
 
@@ -449,9 +463,7 @@
                     <a href="https://discover.research.utoronto.ca/4927-ajay-agrawal" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/4927-ajay-agrawal">
                         Profile ↗
                     </a>
-                    <a href="mailto:" class="footer-link secondary" title="">
-                        Contact ↗
-                    </a>
+
                 </footer>
 
             </section>
@@ -475,42 +487,42 @@
                         <span class="pane-title">RELATED_TTW_EVENTS</span>
                         <div class="record-list">
                             <article class="record-item">
-                                <span class="record-title">Hype versus reality: Valuation in the age of AI</span>
-                                <p class="record-body">The investment decisions VCs make today are influencing the technologies of tomorrow. But how are investors assessing early-stage AI companies and their solutions? Hear…</p>
+                                <span class="record-title">Anchored In Innovation - Agentic AI, Data Architecture &amp; Governance</span>
+                                <p class="record-body">This ‘Anchored In Innovation Executive Session’ is designed for senior technology leaders responsible for enabling AI-driven transformation while maintaining operational stability, trust, and control.…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/MaRSTTW-HypeVSReality" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/4eciyuzk" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">Building AI for Enterprise with InstaLILY x Google</span>
-                                <p class="record-body">What does it actually take to deploy AI inside enterprise systems? InstaLILY builds AI agents that automate workflows across industrial distribution, healthcare, and construction.…</p>
+                                <span class="record-title">Agentics Foundation Toronto Tech Week</span>
+                                <p class="record-body">AGI, ruVector, Cognitum.One... Join Reuven Cohen, the 1 trending engineer globally on Github and the Agentics Foundation for an evening of frontier AI exploration.…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/ttw-instalily" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/3z6xgd4m" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">2-Person Unicorn?</span>
-                                <p class="record-body">Join us for Breakfast and a discussion where four founders and investors debate how AI is rewriting what it takes to build, scale and…</p>
+                                <span class="record-title">Agents After Hours - Lazer</span>
+                                <p class="record-body">Join Lazer for an evening dedicated to the builders, engineers, and founders defining what frontier agents look like in 2026. The Vibe: No panels.…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/u2kjub55" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/oe7vdexz" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">Executive AI Strategy Dinner</span>
-                                <p class="record-body">Join us during Toronto Tech Week for our intimate, closed-door dinner roundtable discussion focused on emerging AI trends and practical strategy considerations for 2026.…</p>
+                                <span class="record-title">Shopify Tech Talks</span>
+                                <p class="record-body">Making the Impossible Possible: How Shopify goes beyond step change to redefine commerce intelligence Step inside Shopify for a day made for engineers, by…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/ai-strategy-dinner" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/7wuig10w" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">Accelerating AI Startups in 2026: Insights from Founders, Operators, and Investors</span>
-                                <p class="record-body">Join us for this informative panel discussion, bringing together two founders from PRAKTIKAI’s KAI Accelerate program and an investor from our Toronto network for…</p>
+                                <span class="record-title">Building a Generative AI Product</span>
+                                <p class="record-body">Join us at Ideogram&#x27;s Toronto HQ for a founder conversation and live demo exploring the technical challenges behind building generative AI that actually understands…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/accelerating-ai-startups-2026" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/r5r1znvf" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                         </div>
@@ -576,17 +588,6 @@
                                             </div>
                                         </div>
                                     </div>
-                                    <hr class="record-sep">
-                                    <div class="record-item">
-                                        <div class="record-title sub">Machinery of the mind : inside the new science of artificial intelligence</div>
-                                        <div class="record-meta">Johnson, G. (1987). Monograph / Archive.</div>
-                                        <div class="record-footer">
-                                            <div class="record-links">
-                                                
-                                                <a class="action-link" href="https://openalex.org/W149636725" target="_blank" rel="noopener noreferrer">Read ↗</a>
-                                            </div>
-                                        </div>
-                                    </div>
                                     </div>
                                 </div>
                             </article>
@@ -605,17 +606,6 @@
                                     <div class="sub-label">RELATED</div>
                                     <div class="record-list compact">
                                     <div class="record-item">
-                                        <div class="record-title sub">Exploring the impact of artificial Intelligence: Prediction versus judgment</div>
-                                        <div class="record-meta">Agrawal, A., Gans, J. S., &amp; Goldfarb, A. (2019). <em>Information Economics and Policy</em>, <em>47</em>, 1–6.</div>
-                                        <div class="record-footer">
-                                            <div class="record-links">
-                                                <a class="action-link" href="https://utoronto.scholaris.ca/bitstreams/ac1dad77-3301-4fa7-9305-098cec02d708/download" target="_blank" rel="noopener noreferrer">PDF ↗</a>
-                                                <a class="action-link" href="https://doi.org/10.1016/j.infoecopol.2019.05.001" target="_blank" rel="noopener noreferrer">Read ↗</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <hr class="record-sep">
-                                    <div class="record-item">
                                         <div class="record-title sub">Predicting AI&#x27;s Impact on Labor Is a Core Machine Learning Problem</div>
                                         <div class="record-meta">Lee, Y. S. (2026). <em>International Conference on Machine Learning</em>.</div>
                                         <div class="record-footer">
@@ -633,6 +623,17 @@
                                             <div class="record-links">
                                                 
                                                 <a class="action-link" href="https://doi.org/10.1109/iceei68459.2025.11330969" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Strategic forecasting of the economic importance of artificial intelligence in the labor market within the mechanisms of digital transformation (automation)</div>
+                                        <div class="record-meta">Al-Hadithi, S. A. M., Abdel, M. A., &amp; Mohammed, S. A. (2025). <em>خزائن للعلوم الاقتصادية والإدارية.</em>, 264–275.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://keas.uodiyala.edu.iq/index.php/kjeas/article/download/161/78" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.69938/keas.con2.250224" target="_blank" rel="noopener noreferrer">Read ↗</a>
                                             </div>
                                         </div>
                                     </div>

@@ -314,19 +314,33 @@
         }
 
         .portrait-box {
-            width: 72px;
+            height: 72px;
+            width: auto;
+            min-width: 72px;
+            max-width: 112px;
             margin-top: 0.14rem;
             background: var(--paper-chrome);
             border: 1px solid var(--tui-border);
             border-radius: 3px;
             overflow: hidden;
             flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .portrait-box img {
-            width: 100%;
-            height: auto;
+            height: 100%;
+            width: auto;
             display: block;
+        }
+
+        .portrait-initials {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.06em;
+            user-select: none;
         }
 
         .identity-info {
@@ -422,15 +436,16 @@
                         </div>
                     </div>
 
-                    <!-- Pane: Research Areas -->
+                    <!-- Pane: Research Interests -->
                     <div class="tui-pane">
-                        <span class="pane-title">TOPICS</span>
+                        <span class="pane-title">RESEARCH_INTERESTS</span>
                         <div class="tag-grid">
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Social and Intergroup Psychology</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Gender Diversity and Inequality</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Career Development and Diversity</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Racial and Ethnic Identity Research</span></span>
-                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Aging and Gerontology Research</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Organizational behaviour</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Social psychology</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Human resources management</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Gender studies</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Social cognition</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Judgement and decision making</span></span>
                         </div>
                     </div>
 
@@ -449,9 +464,7 @@
                     <a href="https://discover.research.utoronto.ca/3195-sonia-kang" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/3195-sonia-kang">
                         Profile ↗
                     </a>
-                    <a href="mailto:" class="footer-link secondary" title="">
-                        Contact ↗
-                    </a>
+
                 </footer>
 
             </section>
@@ -475,6 +488,30 @@
                         <span class="pane-title">RELATED_TTW_EVENTS</span>
                         <div class="record-list">
                             <article class="record-item">
+                                <span class="record-title">How Great Teams Win in the Age of AI</span>
+                                <p class="record-body">AI is accelerating but team performance is not. As organizations adopt new tools and technologies, many are running into the same challenges: unclear ownership,…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/bxr725s8" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Beyond the Baseline: Women&#x27;s Health x AI</span>
+                                <p class="record-body">About Event Beyond the Baseline: Women’s Health x AI A curated evening spotlighting women founders building at the intersection of health and AI as…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/sqjb7cy0" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Built for Her: Women&#x27;s Health, AI &amp; the Future of Care</span>
+                                <p class="record-body">89% of women feel dismissed by their healthcare providers. Half the population. Centuries of data gaps. One question: what happens when AI finally listens?…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/ik7e50rf" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
                                 <span class="record-title">Unscripted: How Bias Shapes Investor Decisions — and How We Change It (Panel discussion)</span>
                                 <p class="record-body">Women and Gender-Diverse founders are asked different questions — and it costs them millions in lost investment. Join the Canadian Women&#x27;s Chamber of Commerce…</p>
                                 <div class="record-footer">
@@ -483,34 +520,10 @@
                             </article>
                             <hr class="record-sep">
                             <article class="record-item">
-                                <span class="record-title">Mastering Salary Negotiation: Offers &amp; Raises</span>
-                                <p class="record-body">🌟Strategic Salary &amp; Promotion Negotiation Workshop for Women🌟 This hands-on workshop will teach you how to ask for more and get it confidently! But…</p>
+                                <span class="record-title">Building with Barakah</span>
+                                <p class="record-body">Two communities. One room. One evening during Toronto Tech Week. Muslim women in Product meet Muslim women founders and investors - because the best…</p>
                                 <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/TorontoTechWomen" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
-                                <span class="record-title">Women in STEM Leadership Accelerator Lab (Toronto Tech Week Event)</span>
-                                <p class="record-body">Women in STEM Leadership Accelerator Lab Connect, Accelerate &amp; Thrive Why you want to join us? You got the IT expertise and project management…</p>
-                                <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/bd29yyh6" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
-                                <span class="record-title">Women in Tech, Consulting and Finance: Networking and Leading the Future | by Synergi Club</span>
-                                <p class="record-body">About the Event Join Synergi Club on May 26, 2026 for an exclusive evening designed for women with careers across tech, finance, and consulting.…</p>
-                                <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/74mdxonk" target="_blank" rel="noopener noreferrer">Event ↗</a>
-                                </div>
-                            </article>
-                            <hr class="record-sep">
-                            <article class="record-item">
-                                <span class="record-title">Women Who Build: A Toronto Tech Week Fireside</span>
-                                <p class="record-body">A curated gathering of women founders, operators, and emerging leaders for a candid fireside with accomplished women in tech —career growth, leadership, and the…</p>
-                                <div class="record-footer">
-                                    <a class="action-link" href="https://luma.com/n20v2pka" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                    <a class="action-link" href="https://luma.com/7ksrszkg" target="_blank" rel="noopener noreferrer">Event ↗</a>
                                 </div>
                             </article>
                         </div>
