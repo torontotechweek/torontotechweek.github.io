@@ -1,0 +1,440 @@
+{
+  "slug": "mikhail-soutchanski",
+  "profile_url": "https://www.torontomu.ca/cs/our-people/mikhail-soutchanski/",
+  "firstNameLastName": "Mikhail Soutchanski",
+  "title": "Professor",
+  "department": "Department of Computer Science",
+  "institution": "Toronto Metropolitan University",
+  "email": null,
+  "telephone": "416-979-5000 ext. 557954",
+  "photo_url": "https://www.torontomu.ca/content/ryerson/cs/our-people/mikhail-soutchanski/jcr%3acontent/resBiographyEmbed/thumbnailImage.img.jpg/1731082374411.jpg",
+  "research_interests": [
+    "Automated Planning in Mixed Discrete-Continuous Systems",
+    "Computationally Tractable Reasoning About Actions and Events",
+    "Lifted Planning",
+    "Principled Methods for Domain Independent Large Scale Problem Solving",
+    "Reasoning About Actual Causes and Root Cause"
+  ],
+  "selected_courses": [
+    {
+      "course_code": "CPS 721",
+      "course_name": "Artificial Intelligence",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/721.html"
+    },
+    {
+      "course_code": "CPS 815 / CP 8201",
+      "course_name": "Topics in Algorithms",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/815.html"
+    },
+    {
+      "course_code": "CPS 822 / CP 8314 (Advanced AI)",
+      "course_name": "Artificial Intelligence 2: Dynamic Systems in Artificial Intelligence",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/822.html"
+    },
+    {
+      "course_code": "CPS 824 / CP 8319",
+      "course_name": "Reinforcement Learning",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/824.html"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Mikhail Soutchanski on DBLP",
+      "url": "https://www.cs.ryerson.ca/~mes/publications/",
+      "links": [
+        {
+          "label": "https://www.cs.ryerson.ca/~mes/publications/",
+          "url": "https://www.cs.ryerson.ca/~mes/publications/"
+        },
+        {
+          "label": "Mikhail Soutchanski on DBLP",
+          "url": "https://dblp.uni-trier.de/pers/hd/s/Soutchanski:Mikhail"
+        }
+      ]
+    },
+    {
+      "title": "Selected Publications",
+      "url": "https://www.cs.ryerson.ca/~mes/publications/"
+    }
+  ],
+  "honours_and_awards": [
+    {
+      "title": "2019-2020, Publications resulted with Ryerson's #10 ranking in Canada for (pure) Artificial Intelligence in 2019 (according to Computer Science Rankings )",
+      "url": "http://csrankings.org/#/index?ai&canada"
+    }
+  ],
+  "professional_memberships_activities": [
+    "May 2010-May 2012, Member of the Advisory Board of KR, Inc, an international scientific body organizing bi-annual conferences on Knowledge Representation and Reasoning.",
+    "August 2008-May 2010, Local Organizing Chair of the 12th International Conference on Principles of Knowledge Representation and Reasoning (KR&R-2010) held in Toronto from May 9 to May 13, 2010 (more than 200 attendees); Coordinator with a number of co-located international conferences (AAMAS, ICAPS, NMR, FOIS).",
+    "Program Committee member: AAAI, IJCAI, ECAI, AI journal, Journal of Artificial Intelligence Research"
+  ],
+  "education": [
+    {
+      "year": "2003",
+      "degree": "PhD",
+      "university": "University of Toronto"
+    },
+    {
+      "year": "1984",
+      "degree": "Diploma with Honors (BSc/MSc equivalent)",
+      "university": "PhysTech, Moscow Institute of Physics and Technology, State University"
+    }
+  ],
+  "external_links": [
+    {
+      "label": "https://www.cs.torontomu.ca/~mes/",
+      "url": "https://www.cs.torontomu.ca/~mes/"
+    },
+    {
+      "label": "https://www.cs.ryerson.ca/~mes/publications/",
+      "url": "https://www.cs.ryerson.ca/~mes/publications/"
+    },
+    {
+      "label": "Mikhail Soutchanski on DBLP",
+      "url": "https://dblp.uni-trier.de/pers/hd/s/Soutchanski:Mikhail"
+    },
+    {
+      "label": "Computer Science Rankings",
+      "url": "http://csrankings.org/#/index?ai&canada"
+    }
+  ],
+  "openalex": {
+    "id": "A5016326843",
+    "topics": [
+      "Logic, Reasoning, and Knowledge",
+      "AI-based Problem Solving and Planning",
+      "Multi-Agent Systems and Negotiation",
+      "Semantic Web and Ontologies",
+      "Logic, programming, and type systems"
+    ],
+    "top_publications": [
+      {
+        "id": "W1552562496",
+        "doi": null,
+        "title": "Decision-Theoretic, High-Level Agent Programming in the Situation Calculus",
+        "publication_year": 2000,
+        "authors": [
+          "Craig E. Boutilier",
+          "Raymond Reiter",
+          "Mikhail Soutchanski",
+          "Sebastian Thrun"
+        ],
+        "authors_count": 4,
+        "journal": "National Conference on Artificial Intelligence",
+        "volume": null,
+        "issue": null,
+        "first_page": "355",
+        "last_page": "362",
+        "oa_url": null,
+        "cited_by_count": 231,
+        "primary_topic": "AI-based Problem Solving and Planning",
+        "topics": [
+          "AI-based Problem Solving and Planning",
+          "Logic, Reasoning, and Knowledge",
+          "Multi-Agent Systems and Negotiation"
+        ],
+        "abstract": "We proposea framework for robot programming which allows the seamless integration of explicit agent programming with decision-theoretic planning. Specifically, the DTGolog model allows one to partially specify a control program in a highlevel, logical language, and provides an interpreter that, given a logical axiomatization of a domain, will determine the optimal completion of that program (viewed as a Markov decision…",
+        "related_publications": [
+          {
+            "id": "W1572665084",
+            "doi": null,
+            "title": "Intelligent agent control using simple logic-based hierarchical planning",
+            "publication_year": 2009,
+            "authors": [
+              "Huy Pham",
+              "Qusay H. Mahmoud",
+              "Alexander Ferworn",
+              "Alireza Sadeghian"
+            ],
+            "authors_count": 4,
+            "journal": "International Conference on System of Systems Engineering",
+            "volume": null,
+            "issue": null,
+            "first_page": "1",
+            "last_page": "5",
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "AI-based Problem Solving and Planning",
+            "topics": [
+              "AI-based Problem Solving and Planning",
+              "Logic, Reasoning, and Knowledge",
+              "Multi-Agent Systems and Negotiation"
+            ],
+            "abstract": "We present a detailed case study of how DTGolog - a logic-based decision theoretic planner based on the language of Situation Calculus - can be adapted to solve a limited but common and useful form of hierarchical planning, and demonstrate how it can be applied to the task of intelligent robot programming and control."
+          },
+          {
+            "id": "W111070847",
+            "doi": null,
+            "title": "Decision Making in Uncertain Real-World Domains Using DT-Golog.",
+            "publication_year": 2006,
+            "authors": [
+              "Mikhail Soutchanski",
+              "Huy Pham",
+              "John Mylopoulos"
+            ],
+            "authors_count": 3,
+            "journal": "National Conference on Artificial Intelligence",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 2,
+            "primary_topic": "AI-based Problem Solving and Planning",
+            "topics": [
+              "AI-based Problem Solving and Planning",
+              "Logic, Reasoning, and Knowledge",
+              "Multi-Agent Systems and Negotiation"
+            ],
+            "abstract": "DTGolog, a decision-theoretic agent programming language based on the situation calculus, was proposed to ease some of the computational difficulties associated with Markov Decision Processes (MDPs) by using natural ordering constraints on execution of actions. Using DTGolog, domain specific constraints on a set of policies can be expressed in a high-level program to reduce significantly computations required to find a…"
+          },
+          {
+            "id": "W2109447246",
+            "doi": null,
+            "title": "A Logical Approach to High-Level Robot Programming A Progress Report*",
+            "publication_year": 1994,
+            "authors": [
+              "Yves Lesp",
+              "Hector J. Levesque",
+              "Fangzhen Lin",
+              "Daniel Marcu",
+              "Raymond Reiter"
+            ],
+            "authors_count": 6,
+            "journal": null,
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 88,
+            "primary_topic": "AI-based Problem Solving and Planning",
+            "topics": [
+              "AI-based Problem Solving and Planning",
+              "Logic, Reasoning, and Knowledge",
+              "Logic, programming, and type systems"
+            ],
+            "abstract": "This paper describes a novel approach to high-level robot programming based on a highly developed logi-ca] theory of action. The user provides a specification of the robot’s basic actions (their preconditions and effects on the environment) as well as of relevant as-pects of the environment, in an extended version of the situation calculus. He can then specify robot behav-iors in…"
+          }
+        ]
+      },
+      {
+        "id": "W1520214770",
+        "doi": null,
+        "title": "Execution Monitoring of High-Level Robot Programs.",
+        "publication_year": 1998,
+        "authors": [
+          "Giuseppe De Giacomo",
+          "Raymond Reiter",
+          "Mikhail Soutchanski"
+        ],
+        "authors_count": 3,
+        "journal": "IRIS Research product catalog (Sapienza University of Rome)",
+        "volume": null,
+        "issue": null,
+        "first_page": "453",
+        "last_page": "465",
+        "oa_url": null,
+        "cited_by_count": 128,
+        "primary_topic": "AI-based Problem Solving and Planning",
+        "topics": [
+          "AI-based Problem Solving and Planning",
+          "Logic, Reasoning, and Knowledge",
+          "Multi-Agent Systems and Negotiation"
+        ],
+        "abstract": "Imagine a robot that is executing a program on-line, and, insofar as it is reasonable to do so, it wishes to continue with this on-line program execution, no matter what exogenous events occur in the world. Execution monitoring is the robot's process of observing the world for discrepancies between the actual world and its internal representation of it, and recovering…",
+        "related_publications": [
+          {
+            "id": "W586688507",
+            "doi": null,
+            "title": "Steps towards model-free execution monitoring on mobile robots",
+            "publication_year": 2002,
+            "authors": [
+              "Ola Pettersson",
+              "Lars Karlsson",
+              "Alessandro Saffiotti"
+            ],
+            "authors_count": 3,
+            "journal": null,
+            "volume": null,
+            "issue": null,
+            "first_page": "45",
+            "last_page": "52",
+            "oa_url": null,
+            "cited_by_count": 4,
+            "primary_topic": "AI-based Problem Solving and Planning",
+            "topics": [
+              "AI-based Problem Solving and Planning",
+              "Control and Dynamics of Mobile Robots",
+              "Formal Methods in Verification"
+            ],
+            "abstract": "In this paper we present some preliminary results on the idea of using a model-free execution monitor on a mobile robot. By model-free monitoring we mean that the monitoring is based only on the actual execution, without involving any predictive models of the controlled system. In this, our approach is different from most previous work on execution monitoring. We analyze…"
+          },
+          {
+            "id": "W1840275607",
+            "doi": "https://doi.org/10.1109/cira.2005.1554327",
+            "title": "Model-Free Execution Monitoring by Learning from Simulation",
+            "publication_year": 2005,
+            "authors": [
+              "Ola Pettersson",
+              "Lars Karlsson",
+              "Alessandro Saffiotti"
+            ],
+            "authors_count": 3,
+            "journal": "IEEE International Symposium on Computational Intelligence in Robotics and Automation (CIRA)",
+            "volume": null,
+            "issue": null,
+            "first_page": "505",
+            "last_page": "511",
+            "oa_url": null,
+            "cited_by_count": 9,
+            "primary_topic": "AI-based Problem Solving and Planning",
+            "topics": [
+              "AI-based Problem Solving and Planning",
+              "Robot Manipulation and Learning",
+              "Reinforcement Learning in Robotics"
+            ],
+            "abstract": "Autonomous robots need the ability to plan their actions and to execute them robustly and in a safe way in face of a changing and partially unpredictable environment. This is especially important if we want to design autonomous robots that can safely co-habitate with humans. In order to manage this, these robots need the ability to detect when the execution…"
+          }
+        ]
+      },
+      {
+        "id": "W2785356083",
+        "doi": "https://doi.org/10.1609/aaai.v32i1.11561",
+        "title": "Situation Calculus Semantics for Actual Causality",
+        "publication_year": 2018,
+        "authors": [
+          "Vitaliy Batusov",
+          "Mikhail Soutchanski"
+        ],
+        "authors_count": 2,
+        "journal": "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "volume": "32",
+        "issue": "1",
+        "first_page": null,
+        "last_page": null,
+        "oa_url": "https://doi.org/10.1609/aaai.v32i1.11561",
+        "cited_by_count": 44,
+        "primary_topic": "Logic, Reasoning, and Knowledge",
+        "topics": [
+          "Logic, Reasoning, and Knowledge",
+          "Bayesian Modeling and Causal Inference",
+          "Philosophy of Biology and Scientific Explanation"
+        ],
+        "abstract": "The definitions of actual cause given by Pearl and Halpern (HP) in the framework of causal models provided vital computational insight into an old philosophical problem but by no means resolved it. One source of concern is the lack of objective criteria for selecting possible worlds to be admitted into the counterfactual analysis, epitomized by the competition between multiple proposals…",
+        "related_publications": [
+          {
+            "id": "W7169777127",
+            "doi": "https://doi.org/10.4204/eptcs.450.37",
+            "title": "A Counterfactual Cause in Situation Calculus",
+            "publication_year": 2026,
+            "authors": [
+              "Daxin Liu",
+              "Vaishak Belle"
+            ],
+            "authors_count": 2,
+            "journal": "Electronic Proceedings in Theoretical Computer Science",
+            "volume": "450",
+            "issue": null,
+            "first_page": "500",
+            "last_page": "514",
+            "oa_url": "https://eptcs.web.cse.unsw.edu.au/paper.cgi?ICLP2026.37.pdf",
+            "cited_by_count": 1,
+            "primary_topic": "Logic, Reasoning, and Knowledge",
+            "topics": [
+              "Logic, Reasoning, and Knowledge",
+              "Bayesian Modeling and Causal Inference",
+              "Philosophy of Biology and Scientific Explanation"
+            ],
+            "abstract": "Perhaps the most popular modern formulation of actual causality is the HP account by Halpern and Pearl. Recent advancement has focused on extension of HP account to lift its limited expressiveness, in particular, Batusov and Soutchanski proposed a notion of actual achievement cause in the situation calculus, a rich first-order formalism of actions and changes. Among other things, the first-order…"
+          },
+          {
+            "id": "W2408428217",
+            "doi": "https://doi.org/10.48550/arxiv.1410.7063",
+            "title": "Towards a General Framework for Actual Causation Using CP-logic",
+            "publication_year": 2015,
+            "authors": [
+              "Sander Beckers",
+              "Joost Vennekens"
+            ],
+            "authors_count": 2,
+            "journal": "CEUR Workshop Proceedings",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://ceur-ws.org/Vol-1413/paper-02.pdf",
+            "cited_by_count": 2,
+            "primary_topic": "Bayesian Modeling and Causal Inference",
+            "topics": [
+              "Bayesian Modeling and Causal Inference",
+              "Logic, Reasoning, and Knowledge",
+              "Philosophy of Biology and Scientific Explanation"
+            ],
+            "abstract": "Since Pearl's seminal work on providing a formal language for causality, the subject has garnered a lot of interest among philosophers and researchers in artificial intelligence alike. One of the most debated topics in this context regards the notion of actual causation, which concerns itself with specific - as opposed to general - causal claims. The search for a proper…"
+          },
+          {
+            "id": "W4413826458",
+            "doi": "https://doi.org/10.1007/s11229-025-05223-z",
+            "title": "Causal Kripke models",
+            "publication_year": 2025,
+            "authors": [
+              "Ruoding Wang",
+              "Yiwen Ding",
+              "Krishna Manoorkar",
+              "Apostolos Tzimoulis",
+              "Xiaolong Wang"
+            ],
+            "authors_count": 5,
+            "journal": "Synthese",
+            "volume": "206",
+            "issue": "3",
+            "first_page": "133",
+            "last_page": null,
+            "oa_url": "https://link.springer.com/content/pdf/10.1007/s11229-025-05223-z.pdf",
+            "cited_by_count": 1,
+            "primary_topic": "Logic, Reasoning, and Knowledge",
+            "topics": [
+              "Logic, Reasoning, and Knowledge",
+              "Bayesian Modeling and Causal Inference",
+              "Philosophy of Biology and Scientific Explanation"
+            ],
+            "abstract": "In causal reasoning literature, the term actual causality is used to refer to the causality of some specific event that actually happened. One of the most prominent approaches for reasoning about actual causality is that of causal models developed by Halpern and Pearl (Pearl, Causality 2009, Halpern, British Journal for the Philosophy of Science 2005, Halpern, British Journal for the…"
+          }
+        ]
+      }
+    ]
+  },
+  "ttw": [
+    {
+      "url": "https://luma.com/4eciyuzk",
+      "slug": "4eciyuzk",
+      "title": "Anchored In Innovation - Agentic AI, Data Architecture & Governance",
+      "description": "This ‘Anchored In Innovation Executive Session’ is designed for senior technology leaders responsible for enabling AI-driven transformation while maintaining operational stability, trust, and control.\nAs organizations move beyond experimentation into AI systems that can plan, decide, and act, technology executives sit at the center of a rapidly expanding mandate—balancing innovation velocity with security, governance, and enterprise risk.\nThis executive technology briefing session provides a practical, executive‑level forum to explore how Agentic AI, modern data architecture, and AI governance must evolve together to support scalable, defensible adoption.\nThis session is deliberately non‑vendor, non‑theoretical, and grounded in real operating environments.\nThis session is deliberately non vendor, non theoretical, and grounded in real operating environments.\nAgentic AI in Practice\r\n• What distinguishes Agentic AI from GenAI, RPA, and traditional automation\r\n• Where enterprises are realistically deploying agents today\r\n• Early signals that indicate whether an initiative can scale safely\nData Architecture as an Enabler (and Governor)\r\nTechnology executives will explore:\r\n• Why agentic systems are only as reliable as their underlying data architecture\r\n• Architectural controls for:\r\no Data quality and validation\r\no Lineage, traceability, and explainability\r\no Context management and grounding\r\n• Patterns that allow innovation without sacrificing operability or auditability\nEngineering Governance into the Stack\r\nMoving governance “left” into solution design, including:\r\n• Embedding guardrails into platforms rather than relying on downstream controls\r\n• Integrating AI governance with existing SDLC, platform, and risk practices\r\n• Defining clear ownership for agent behaviour, outcomes, and failures\r\n• Designing for human in the loop and human on the loop oversight where it matters\nSecurity, Resilience & Trust\r\n• How agentic AI expands the attack surface across data pipelines and orchestration layers\r\n• Risks introduced by tool calling agents and autonomous decision flows\r\n• Practical controls to preserve trust without slowing teams down\nFormat\r\n• Closed door, peer level executive session\r\n• Facilitated discussion with shared problem solving\r\n• Designed to surface patterns, pitfalls, and pragmatic solutions\r\nThe session prioritizes technology leader realities—budget pressure, constrained talent, legacy platforms, and rising expectations from boards and regulators.\nOutcomes for Technology Executives\r\nParticipants will leave with:\r\n• A clearer mental model of where Agentic AI belongs (and doesn’t)\r\n• Reference architecture patterns for enabling autonomous systems safely\r\n• Practical governance models aligned to engineering and platform teams\r\n• Better questions to ask vendors, architects, and delivery teams\r\n• Peer validated insights from leaders facing similar challenges\nWhy Anchoram Consulting / Harry Cheema\r\nAnchoram Consulting works with organizations operating in regulated, security sensitive, and mission critical environments, specializing in:\r\n• AI governance and responsible AI implementation\r\n• Data architecture and digital strategy\r\n• Cybersecurity and enterprise risk\r\n• Complex transformation under operational constraints\nHarpreet (Harry) Cheema brings hands on experience advising technology leaders where failure is not an option, translating governance and risk into architectural and operational decisions that teams can actually implement.\nThis session is particularly well suited for:\r\n• CIOs, CTOs, and CDOs\r\n• Heads of Engineering, Architecture, and Platforms\r\n• CISOs and technology risk leaders\r\n• Digital and transformation executives preparing for AI scale\nSpace is limited and there will be a waitlist for this highly anticipated event.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/3z6xgd4m",
+      "slug": "3z6xgd4m",
+      "title": "Agentics Foundation Toronto Tech Week",
+      "description": "AGI, ruVector, Cognitum.One...\n\nJoin Reuven Cohen, the #1 trending engineer globally on Github and the Agentics Foundation for an evening of frontier AI exploration.\n\nruVector and ruFlo have garnered international adoption and Cognitum.One has just launched as the worlds first Agentic co-processor semi-conductor.\n\nWe'll walk through functional cutting edge tools, use cases, and have a myriad of projects and case studies with guest speakers from afar. \n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.\n\nNotice of Filming & Photography\nBy registering for and entering this Agentics Foundation meetup, you acknowledge that audio, video, and photographic recording may occur. Your continued presence constitutes consent to the capture and subsequent use of your image, voice, or likeness by the Foundation for educational, archival,and promotional purposes."
+    },
+    {
+      "url": "https://luma.com/oe7vdexz",
+      "slug": "oe7vdexz",
+      "title": "Agents After Hours - Lazer",
+      "description": "Join Lazer for an evening dedicated to the builders, engineers, and founders defining what frontier agents look like in 2026.\n\nThe Vibe: No panels. No pitch decks. Just live code, high-signal conversations, a premium open bar, and full catering.\n\nThe Schedule\n6:00 PM | 🥂 Doors Open & Mingling Arrive early for the open bar and light bites. This is your time to connect with the founders and engineers who are actually shipping.\n6:30 PM | 🏠 Inside the Studio (The Lazer Showcase) We’re opening the hood. We’ll showcase internal agentic workflows that help us ship 10x faster and real-world client projects where AI agents are solving high-stakes problems. We’ll also share our best practices for AI-augmented coding.\n7:15 PM | 💰 The Investor’s Lens (Fireside Chat) We’re sitting down with a guest investor to cut through the hype. We’ll discuss the future of venture capital in an agent-first world and which AI trends are signal vs. noise.\n7:45 PM | 🍽️ Dinner & Drinks Break A full catering spread and open bar. Refuel and network before the community demos begin.\n8:15 PM | 👀 Community Demo Stage The floor belongs to the makers. We’ve selected 3-4 builders from the Toronto community to show off the agentic tools they’re pushing to the limit.\n9:00 PM | 🍸 After Hours Stick around for cocktails and the kind of deep-dive conversations that only happen when the right people are in the same room.\nCall for Demos 🚀\n\nAre you building something agentic? We have 1-2 slots left for the Community Showcase. We want to see working code, not slides. If you want to demo your project to a room of 100+ AI builders and investors, fill out this google form to apply: https://forms.gle/hSYnFSVdnWe7DBJV8\n\nLocation: Downtown Toronto (TBA to confirmed guests)"
+    },
+    {
+      "url": "https://luma.com/axp0tudp",
+      "slug": "axp0tudp",
+      "title": "LangChain Meetup: Building Deep Agents and Deploying to Production (Toronto)",
+      "description": "Join us for an evening in Toronto with Haider Zaidi, Deployed Engineer @ LangChain, and Jasen Mackie, Senior Principal AI Engineer @ Questrade.\nMost teams can build agents, but far fewer have the infrastructure or know-how to run them reliably in production. In this meetup, Haider Zaidi will walk through what it actually takes to deploy long-running agents and the runtime capabilities that make it possible. We'll cover how to:\nDeploy agents with durable execution so runs survive crashes, deploys, and long waits for human input\nUse checkpoints and memory stores\nAdd human-in-the-loop gates for consequential decisions\nWe'll also discuss how teams operationalize this in practice, from sandboxed code execution to scheduled runs and open integrations via MCP and A2A.\nThen, see deep agents in practice with Jasen! Jasen will share his journey partnering with LangChain, and using LangSmith and deep agents at Questrade.\nFeaturing:\nHaider Zaidi, Deployed Engineer @ LangChain\nJasen Mackie, Senior Principal AI Engineer @ Questrade\nAgenda ⏰\n5:15 PM: Doors Open + Refreshments + Pizza\n6:00 PM: Presentation with Haider Zaidi (LangChain) - Building Deep Agents and Deploying to Production\n6:20 PM: Presentation with Jasen Mackie (Questrade) -Deep Agents: See them in Practice!\n6:40 PM: Q&A Session\n6:55 PM: Networking + Pizza + Refreshments\n8:30 PM: Event Ends\n🎤 Please note this event is fully in-person in Toronto and will not be live-streamed online\n📍 Location: Financial District – address provided upon approval.\n🎟️ We can only admit guests with approved registrations. If you’re still on the waitlist or haven’t received a confirmation yet, please stay tuned for future events—but please sit this one out.\n\nAbout LangChain:\nLangChain provides the agent engineering platform used by millions of developers globally. LangSmith brings observability, evaluation, and deployment together in one platform so teams can iterate and improve production agents. LangSmith works with any stack, including our open source frameworks like Deep Agents and custom code.\n\nLangSmith powers top AI teams, from startups to global enterprises -- including Cloudflare, Toyota, Rippling, and Clay. Learn more: https://www.langchain.com/\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com”"
+    },
+    {
+      "url": "https://luma.com/7wuig10w",
+      "slug": "7wuig10w",
+      "title": "Shopify Tech Talks",
+      "description": "Making the Impossible Possible: How Shopify goes beyond step change to redefine commerce intelligence\nStep inside Shopify for a day made for engineers, by engineers!\nJoin us for an afternoon of technical sessions on the new problems we're tackling from Toronto that impact merchants worldwide — the kind of work that only happens when you're building at the frontier of commerce and AI.\nOn the agenda:\nUniversal Commerce Protocol and Agentic Commerce — Designing the open protocol powering this new world\nSimGym — Simulating human behavior with Shopify's AI Shoppers\nDev Tooling for the Agentic Age — Rebuilding Shopify's infrastructure around a monorepo\nWe're not done.\nClose out the afternoon with Shopify Head of Engineering Farhan Thawar in conversation with Christian Weedbrook, Founder & CEO of Xanadu  — on building things that don't exist yet, the intersection of quantum computing and AI, and what's next.\nCap it off with a reception from 5 to 6:30pm — drinks, lite bites, and good conversation with the most vibrant devs in the Toronto tech community.\nPlease note: Registration is subject to review — approved attendees will receive a confirmation and ticket via email. Last year's event had a wait list of over 500, so if your plans change, please release your ticket via lu.ma so that we may accommodate additional guests from the community.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    }
+  ]
+}

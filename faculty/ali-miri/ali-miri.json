@@ -1,0 +1,392 @@
+{
+  "slug": "ali-miri",
+  "profile_url": "https://www.torontomu.ca/cs/our-people/ali-miri/",
+  "firstNameLastName": "Ali Miri",
+  "title": "Professor",
+  "department": "Department of Computer Science",
+  "institution": "Toronto Metropolitan University",
+  "email": "samiri@torontomu.ca",
+  "telephone": "416-979-5000 ext. 553131",
+  "photo_url": "https://www.torontomu.ca/content/ryerson/cs/our-people/ali-miri/jcr%3acontent/resBiographyEmbed/thumbnailImage.img.jpg/1778784298595.jpg",
+  "research_interests": [
+    "Artificial Intelligence",
+    "Communications and Networks",
+    "Computer Networks",
+    "Cybersecurity"
+  ],
+  "recent_tmu_coverage": [
+    {
+      "title": "Dr. Ali Miri to lead new Master of Cybersecurity program",
+      "url": "https://www.torontomu.ca/content/ryerson/graduate/about/news-events/2025/02/dr-ali-miri-to-lead-new-tmu-master-of-cybersecurity-program/"
+    }
+  ],
+  "external_links": [
+    {
+      "label": "http://cs.torontomu.ca/~samiri",
+      "url": "http://cs.torontomu.ca/~samiri"
+    }
+  ],
+  "openalex": {
+    "id": "A5101564148",
+    "topics": [
+      "Cryptography and Data Security",
+      "Cloud Data Security Solutions",
+      "Cloud Computing and Resource Management",
+      "Coding theory and cryptography",
+      "Advanced Authentication Protocols Security"
+    ],
+    "top_publications": [
+      {
+        "id": "W1534489247",
+        "doi": "https://doi.org/10.1109/wimob.2005.1512911",
+        "title": "An intrusion detection system for wireless sensor networks",
+        "publication_year": 2006,
+        "authors": [
+          "Ilker Onat",
+          "Ali Miri"
+        ],
+        "authors_count": 2,
+        "journal": "IEEE International Conference on Wireless and Mobile Computing, Networking and Communications (WiMob)",
+        "volume": "3",
+        "issue": null,
+        "first_page": "253",
+        "last_page": "259",
+        "oa_url": null,
+        "cited_by_count": 254,
+        "primary_topic": "Security in Wireless Sensor Networks",
+        "topics": [
+          "Security in Wireless Sensor Networks",
+          "Smart Grid Security and Resilience",
+          "Network Security and Intrusion Detection"
+        ],
+        "abstract": "In this paper we introduce a detection based security scheme for wireless sensor networks. Although sensor nodes have low computation and communication capabilities, they have specific properties such as their stable neighborhood information that allows for detection of anomalies in networking and transceiver behaviors of the neighboring nodes. We show that such characteristics can be exploited as key enablers for…",
+        "related_publications": [
+          {
+            "id": "W1963582707",
+            "doi": "https://doi.org/10.1109/wkdd.2009.92",
+            "title": "Applying an Intrusion Detection Algorithm to Wireless Sensor Networks",
+            "publication_year": 2009,
+            "authors": [
+              "Qi Wang",
+              "Shu Wang",
+              "Zhonglou Meng"
+            ],
+            "authors_count": 3,
+            "journal": "Workshop on Knowledge Discovery and Data Mining",
+            "volume": null,
+            "issue": null,
+            "first_page": "284",
+            "last_page": "287",
+            "oa_url": null,
+            "cited_by_count": 19,
+            "primary_topic": "Security in Wireless Sensor Networks",
+            "topics": [
+              "Security in Wireless Sensor Networks",
+              "Smart Grid Security and Resilience",
+              "Network Security and Intrusion Detection"
+            ],
+            "abstract": "Although static sensor nodes have low computation and communication capabilities, they have specific properties, and can acquire stable neighboring nodespsila information, which can be used for detection of anomalies in networking and behaviors of the neighbor nodes, thus providing security for wireless sensor networks. In many attacks against sensor networks, the first step for an attacker is to impersonate itself…"
+          },
+          {
+            "id": "W2388556163",
+            "doi": null,
+            "title": "Intrusion Detection Algorithm Based on Reception Power Anomaly in Wireless Sensor Networks",
+            "publication_year": 2009,
+            "authors": [
+              "Meng Zhong-lou"
+            ],
+            "authors_count": 1,
+            "journal": "Jisuanji Kexue",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Security in Wireless Sensor Networks",
+            "topics": [
+              "Security in Wireless Sensor Networks",
+              "Smart Grid Security and Resilience",
+              "Network Security and Intrusion Detection"
+            ],
+            "abstract": "Although static sensor nodes have low computation and communication capabilities,but they have specific properties,and can acquire stable neighborhood information,which can be used for detection of anomalies in networking and behaviors of the neighbor nodes,to provide security for wireless sensor network. To make a sensor node capable of detecting an intruder,a simple dynamic statistical model of the neighboring nodes is needed…"
+          },
+          {
+            "id": "W100742873",
+            "doi": "https://doi.org/10.1007/978-3-642-22365-5_15",
+            "title": "An Efficient Intrusion Detection Scheme for Wireless Sensor Networks",
+            "publication_year": 2011,
+            "authors": [
+              "Chunming Rong",
+              "Skjalg Eggen",
+              "Hongbing Cheng"
+            ],
+            "authors_count": 3,
+            "journal": "Communications in computer and information science",
+            "volume": null,
+            "issue": null,
+            "first_page": "116",
+            "last_page": "129",
+            "oa_url": null,
+            "cited_by_count": 5,
+            "primary_topic": "Security in Wireless Sensor Networks",
+            "topics": [
+              "Security in Wireless Sensor Networks",
+              "Energy Efficient Wireless Sensor Networks",
+              "Smart Grid Security and Resilience"
+            ],
+            "abstract": null
+          }
+        ]
+      },
+      {
+        "id": "W2098373434",
+        "doi": "https://doi.org/10.1016/j.patcog.2010.03.006",
+        "title": "Iterative Boolean combination of classifiers in the ROC space: An application to anomaly detection with HMMs",
+        "publication_year": 2010,
+        "authors": [
+          "Wael Khreich",
+          "Éric Granger",
+          "Ali Miri",
+          "Robert Sabourin"
+        ],
+        "authors_count": 4,
+        "journal": "Pattern Recognition",
+        "volume": "43",
+        "issue": "8",
+        "first_page": "2732",
+        "last_page": "2752",
+        "oa_url": null,
+        "cited_by_count": 133,
+        "primary_topic": "Imbalanced Data Classification Techniques",
+        "topics": [
+          "Imbalanced Data Classification Techniques",
+          "Network Security and Intrusion Detection",
+          "Anomaly Detection Techniques and Applications"
+        ],
+        "abstract": null,
+        "related_publications": [
+          {
+            "id": "W2008108080",
+            "doi": "https://doi.org/10.1109/icpr.2010.1045",
+            "title": "Boolean Combination of Classifiers in the ROC Space",
+            "publication_year": 2010,
+            "authors": [
+              "Wael Khreich",
+              "Éric Granger",
+              "Ali Miri",
+              "Robert Sabourin"
+            ],
+            "authors_count": 4,
+            "journal": "Proceedings - International Conference on Pattern Recognition/Proceedings/International Conference on Pattern Recognition",
+            "volume": null,
+            "issue": null,
+            "first_page": "4299",
+            "last_page": "4303",
+            "oa_url": null,
+            "cited_by_count": 12,
+            "primary_topic": "Imbalanced Data Classification Techniques",
+            "topics": [
+              "Imbalanced Data Classification Techniques",
+              "Network Security and Intrusion Detection",
+              "Artificial Immune Systems Applications"
+            ],
+            "abstract": "Using Boolean AND and OR functions to combine the responses of multiple one- or two-class classifiers in the ROC space may significantly improve performance of a detection system over a single best classifier. However, techniques found in literature assume that the classifiers are conditionally independent, and that their ROC curves are convex. These assumptions are not valid in most real-world…"
+          },
+          {
+            "id": "W2101112476",
+            "doi": "https://doi.org/10.1016/j.patcog.2011.06.014",
+            "title": "Adaptive ROC-based ensembles of HMMs applied to anomaly detection",
+            "publication_year": 2011,
+            "authors": [
+              "Wael Khreich",
+              "Éric Granger",
+              "Ali Miri",
+              "Robert Sabourin"
+            ],
+            "authors_count": 4,
+            "journal": "Pattern Recognition",
+            "volume": "45",
+            "issue": "1",
+            "first_page": "208",
+            "last_page": "230",
+            "oa_url": null,
+            "cited_by_count": 54,
+            "primary_topic": "Network Security and Intrusion Detection",
+            "topics": [
+              "Network Security and Intrusion Detection",
+              "Anomaly Detection Techniques and Applications",
+              "Artificial Immune Systems Applications"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W2164732286",
+            "doi": "https://doi.org/10.1109/icc.2009.5198832",
+            "title": "Combining Hidden Markov Models for Improved Anomaly Detection",
+            "publication_year": 2009,
+            "authors": [
+              "Wael Khreich",
+              "Éric Granger",
+              "Robert Sabourin",
+              "Ali Miri"
+            ],
+            "authors_count": 4,
+            "journal": "International Conference on Communications",
+            "volume": null,
+            "issue": null,
+            "first_page": "1",
+            "last_page": "6",
+            "oa_url": null,
+            "cited_by_count": 47,
+            "primary_topic": "Network Security and Intrusion Detection",
+            "topics": [
+              "Network Security and Intrusion Detection",
+              "Software System Performance and Reliability",
+              "Artificial Immune Systems Applications"
+            ],
+            "abstract": "In host-based intrusion detection systems (HIDS), anomaly detection involves monitoring for significant deviations from normal system behavior. Hidden Markov Models (HMMs) have been shown to provide a high level performance for detecting anomalies in sequences of system calls to the operating system kernel. Although the number of hidden states is a critical parameter for HMM performance, it is often chosen…"
+          }
+        ]
+      },
+      {
+        "id": "W2968683169",
+        "doi": "https://doi.org/10.1007/s00521-020-04831-9",
+        "title": "On defending against label flipping attacks on malware detection systems",
+        "publication_year": 2020,
+        "authors": [
+          "Rahim Taheri",
+          "Reza Javidan",
+          "Mohammad Shojafar",
+          "Zahra Pooranian",
+          "Ali Miri"
+        ],
+        "authors_count": 6,
+        "journal": "Neural Computing and Applications",
+        "volume": "32",
+        "issue": "18",
+        "first_page": "14781",
+        "last_page": "14800",
+        "oa_url": "https://link.springer.com/content/pdf/10.1007/s00521-020-04831-9.pdf",
+        "cited_by_count": 126,
+        "primary_topic": "Advanced Malware Detection Techniques",
+        "topics": [
+          "Advanced Malware Detection Techniques",
+          "Adversarial Robustness in Machine Learning",
+          "Security and Verification in Computing"
+        ],
+        "abstract": "Label manipulation attacks are a subclass of data poisoning attacks in adversarial machine learning used against different applications, such as malware detection. These types of attacks represent a serious threat to detection systems in environments having high noise rate or uncertainty, such as complex networks and Internet of Thing (IoT). Recent work in the literature has suggested using the K…",
+        "related_publications": [
+          {
+            "id": "W4414284159",
+            "doi": "https://doi.org/10.1007/s00521-025-11656-x",
+            "title": "Federated learning-based robust android malware detection: label-flipping attacks and defenses",
+            "publication_year": 2025,
+            "authors": [
+              "Mohsen Eslamnejad",
+              "Rahim Taheri",
+              "Mohammad Shojafar",
+              "Mohamed Bahy Bader-El-Den"
+            ],
+            "authors_count": 4,
+            "journal": "Neural Computing and Applications",
+            "volume": "37",
+            "issue": "32",
+            "first_page": "27057",
+            "last_page": "27082",
+            "oa_url": null,
+            "cited_by_count": 38,
+            "primary_topic": "Advanced Malware Detection Techniques",
+            "topics": [
+              "Advanced Malware Detection Techniques",
+              "Adversarial Robustness in Machine Learning",
+              "Privacy-Preserving Technologies in Data"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W4401437377",
+            "doi": "https://doi.org/10.1016/j.cose.2024.104035",
+            "title": "Unveiling vulnerabilities in deep learning-based malware detection: Differential privacy driven adversarial attacks",
+            "publication_year": 2024,
+            "authors": [
+              "Rahim Taheri",
+              "Mohammad Shojafar",
+              "Farzad Arabikhan",
+              "Alexander E. Gegov"
+            ],
+            "authors_count": 4,
+            "journal": "Computers & Security",
+            "volume": "146",
+            "issue": null,
+            "first_page": "104035",
+            "last_page": "104035",
+            "oa_url": null,
+            "cited_by_count": 57,
+            "primary_topic": "Advanced Malware Detection Techniques",
+            "topics": [
+              "Advanced Malware Detection Techniques",
+              "Adversarial Robustness in Machine Learning",
+              "Security and Verification in Computing"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W2963461515",
+            "doi": "https://doi.org/10.1016/j.cose.2017.11.007",
+            "title": "Automated poisoning attacks and defenses in malware detection systems: An adversarial machine learning approach",
+            "publication_year": 2017,
+            "authors": [
+              "Sen Chen",
+              "Minhui Xue",
+              "Lingling Fan",
+              "Shuang Hao",
+              "Lihua Xu"
+            ],
+            "authors_count": 7,
+            "journal": "Computers & Security",
+            "volume": "73",
+            "issue": null,
+            "first_page": "326",
+            "last_page": "344",
+            "oa_url": "https://arxiv.org/pdf/1706.04146",
+            "cited_by_count": 281,
+            "primary_topic": "Advanced Malware Detection Techniques",
+            "topics": [
+              "Advanced Malware Detection Techniques",
+              "Adversarial Robustness in Machine Learning",
+              "Spam and Phishing Detection"
+            ],
+            "abstract": null
+          }
+        ]
+      }
+    ]
+  },
+  "ttw": [
+    {
+      "url": "https://luma.com/5al4buns",
+      "slug": "5al4buns",
+      "title": "How Cybersecurity protects and grows Revenue (without buying an Arsenal of tools)",
+      "description": "Description: How Cybersecurity protects Revenue Operations and steers revenue growth (without buying 20 tools)\nHeadlines\nA practical and user-friendly lens to securing your Revenue operations\nA short How to: Leveraging Cybersecurity as a Revenue Generator\nTraditionally, cybersecurity has served as a digital guardian, protecting an organisation’s systems, data, and infrastructure from cybercriminals.\nBut in the age of AI, cyberattacks are multiplying faster than browser tabs during a late-night research rabbit hole. SMBs and enterprises alike are facing a constant stream of phishing attempts, credential theft, ransomware, and AI-powered social engineering.\nThe challenge today is not simply buying more security tools. That is infact counterproductive. The challenge is to design a cybersecurity posture that actually aligns with how your organisation operates and grows.\nThis session explores cybersecurity not just as a defensive function, but as a strategic lever for protecting AS WELL AS enabling revenue. (Approx Total: 90 -120 minutes)\nThe talk covers two key areas: (Approx 60-75 minutes)\nA practical Cybersecurity Posture (for SMBs and growing teams; Enterprises also welcome) that ensures Revenue Protection:\nCybersecurity as a Revenue Enabler:\nA well-designed security posture does more than prevent breaches. It improves uptime, protects brand trust, safeguards sales channels (like email and web infrastructure), and ultimately acts as a catalyst for revenue growth.\nIn a world overflowing with attack types and security products, how do you decide what actually matters?\nUsing the Pareto Principle, we’ll explore how organisations can focus on the relatively smaller but highly impactful bits of security controls that reduce real-world risks almost entirely while protecting their most important assets.\nWorkshop (Approx: 30 - 45 Minutes)\nA live demo + self-implementation workshop of a lightweight, in-house tool that can:\nAudit your organisation’s cybersecurity posture\nEvaluate the domain and email security health\nAssess personal cyber resilience habits\nThink of it as a quick “cyber hygiene check-up” for both organisations and individuals.\nNo fear-mongering. No vendor jargon. Just practical insights, a bit of geek humour, and tools you can actually use.\nThe session draws on observations from SMB realities, and yet, Enterprise teams are likely to find some practical takeaways :)\n\nAmbial Networks. Protecting Revenue. Powering Growth\nQ&A Session, Workshop ( Appetisers + 1 Drink Included). \nDinner available for Purchase\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com\nAudience: Investors (Pre-Seed/Seed/Seed Plus), IT Leaders, IT Engineers, CIO's, CISOs, Engineers, Business Development Executives and Leadership  Finance, Marketing, Product, General Startup Operators\nTheme: AI, Cybersecurity, GTM (Marketing  Sales  Growth), Other (please specify)\nFormat: Workshop / Roundtable, Dinner, Networking\nEvent Access: Open to attendee applications.\nEvent Entry: This event contains both FREE and PAID tickets.\nCapacity: 50"
+    },
+    {
+      "url": "https://luma.com/gp8iq5ro",
+      "slug": "gp8iq5ro",
+      "title": "Unlock Grants for Automation, Cybersecurity & AI Growth",
+      "description": "Join CyberCare Pro and Fair Grant Writing for an exclusive Toronto Tech Week session designed for growing companies (5+ employees) ready to scale through funding.\nThis event will show you how to access government grants and funding programs that support cybersecurity upgrades, AI implementation, workforce training, hiring, and business expansion. Learn how to position your company to secure funding while strengthening your digital infrastructure and competitive edge.\nWhether you're planning a cybersecurity compliance initiative, exploring AI integration, or looking to offset hiring and training costs, this session will provide practical strategies, real funding opportunities, and expert guidance to help you move forward with confidence.\nIdeal for founders, executives, and operations leaders who want to turn innovation plans into funded projects.\nHosts\nMarguerite Fleming - CyberCare Pro - www.cybercarepro.com\nIgor Chigrin - Fair Grant Writing - www.fairgrantwriting.ca\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/sqqb49a1",
+      "slug": "sqqb49a1",
+      "title": "Toronto Tailscale Meetup with Alex Kretzschmar",
+      "description": "Calling all Tailscale users, homelabbers, and networking enthusiasts! We’re bringing the networking community together for a casual, community focused meetup in Toronto.\n\nWe are excited to have Alex Kretzschmar, Head of DevRel at Tailscale, joining us to give a short talk and connect with the community.\nWe’re hosting this one at Rhythm, a record shop and creative space that sits at the heart of Toronto’s electronic scene. With vinyl lined walls and a laid back atmosphere, it is the perfect backdrop for swapping stories about homelabs, subnet routers, and everything in between.\nWe will be offering refreshments and food throughout the event. Rhythm will also have their in house café open for us, serving specialty coffee and beer.\n\nAnd yes, we'll be doing another giveaway!\n📣 Evening agenda:\n• 6:30 pm - Arrival and refreshments\n• 7:00 pm to 8:00 pm - Introduction and short talks\n• 8:00 pm to 9:30 pm - Networking and refreshments\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/77gsy7qj",
+      "slug": "77gsy7qj",
+      "title": "IEEE Canada Blockchain Forum 2026 (4th edition)",
+      "description": "The IEEE Blockchain Forum is returning for the fourth time as part of Toronto Tech Week. The goal of this compact one-day event is to congregate builders, researchers, academics, and engineers building blockchain protocols, infrastructure, and decentralized software applications.\nThe call for speakers is live!\nTheme\nJoin us to explore the intersection of payments and agentic AI, where stablecoins might meet OpenClaw and ERC-8004 among others...\nLunch will be provided.\nHow to register (IMPORTANT: it's not on Luma!)\n\nThis Luma page is only a façade to showcase the event. More information about the program and the registration process is provided on the official IEEE site.\nEarly bid pricing is in effect (70% off) until mid-April.\nBuilt by Toronto, for the World\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    }
+  ]
+}

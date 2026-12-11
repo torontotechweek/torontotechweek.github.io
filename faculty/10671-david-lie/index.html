@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIE, D. // 10671-david-lie</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Modern Paper TUI Palette */
+            --desk-bg: #E6E2D8;
+            --paper-screen: #FAF8F3;
+            --paper-chrome: #F1EDE3;
+            --tui-border: #BDB5A4;
+            --tui-rule: #D6CFC0;
+            
+            /* Colored Ink Syntax Palette */
+            --ink-primary: #22252A;
+            --ink-muted: #757168;
+            --ink-blue: #1D6496;
+            --ink-green: #246A46;
+            --ink-rust: #B8522E;
+            --ink-purple: #6A488E;
+            --ink-ochre: #A66E1E;
+
+            /* Standardized Type Scale */
+            --font-mono: 'JetBrains Mono', monospace;
+            --text-lg: 0.92rem;
+            --text-md: 0.65rem;
+            --text-base: 0.61rem;
+            --text-sm: 0.58rem;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--desk-bg);
+            color: var(--ink-primary);
+            font-family: var(--font-mono);
+            font-size: var(--text-base);
+            line-height: 1.45;
+            min-height: 100vh;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            padding: 1.5rem 0.75rem;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* =========================
+           LAYOUT & WINDOW CHROME
+           ========================= */
+        .layout {
+            width: 100%;
+            max-width: 1040px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.25rem;
+        }
+
+        .column {
+            width: 100%;
+            max-width: 332px;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .column.wide {
+            flex: 1;
+            min-width: 0;
+        }
+
+        @media (min-width: 780px) {
+            body {
+                align-items: center;
+                padding: 2.5rem 1.5rem;
+            }
+
+            .layout {
+                flex-direction: row;
+                align-items: flex-start;
+                justify-content: center;
+                gap: 1.5rem;
+            }
+
+            .column.wide {
+                max-width: 660px;
+            }
+        }
+
+        .tui-window {
+            width: 100%;
+            background: var(--paper-screen);
+            border: 1px solid var(--tui-border);
+            border-radius: 14px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 
+                0 2px 6px rgba(34, 37, 42, 0.04),
+                0 14px 28px -8px rgba(34, 37, 42, 0.12);
+        }
+
+        .window-header {
+            background: var(--paper-chrome);
+            border-bottom: 1px solid var(--tui-border);
+            padding: 0.6rem 0.95rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+        }
+
+        .window-controls {
+            display: flex;
+            gap: 0.35rem;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+        }
+
+        .dot-close { background: #E07A5F; }
+        .dot-min   { background: #E9C46A; }
+        .dot-max   { background: #81B29A; }
+
+        .window-title {
+            font-weight: 500;
+            letter-spacing: 0.03em;
+        }
+
+        .tui-canvas {
+            padding: 0.95rem 0.9rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.95rem;
+        }
+
+        .tui-pane {
+            border: 1px solid var(--tui-border);
+            border-radius: 4px;
+            padding: 0.85rem 0.8rem 0.75rem;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+        }
+
+        .pane-title {
+            position: absolute;
+            top: -0.58rem;
+            left: 0.55rem;
+            background: var(--paper-screen);
+            padding: 0 0.35rem;
+            font-size: var(--text-base);
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.04em;
+            white-space: nowrap;
+        }
+
+        /* =========================
+           STANDARDIZED CONTENT RULES
+           ========================= */
+
+        /* Rule 1: Bullets are ONLY for compact inline/wrapped keyword tags */
+        .tag-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.3rem 0.65rem;
+        }
+
+        .tag-item {
+            display: inline-flex;
+            align-items: baseline;
+            gap: 0.28rem;
+            font-size: var(--text-base);
+            color: var(--ink-primary);
+            line-height: 1.35;
+        }
+
+        .tag-glyph {
+            color: var(--ink-green);
+            user-select: none;
+        }
+
+        /* Rule 2: Structured items use clean vertical stacks + dashed rules (no bullets) */
+        .record-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+
+        .record-list.spacious {
+            gap: 0.95rem;
+        }
+
+        .record-list.compact {
+            gap: 0.45rem;
+        }
+
+        .record-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.22rem;
+            min-width: 0;
+        }
+
+        .record-sep {
+            border: 0;
+            border-top: 1px dashed var(--tui-rule);
+        }
+
+        /* Rule 3: Consistent typography & link tokens across all panes */
+        .record-title {
+            font-size: var(--text-md);
+            font-weight: 700;
+            color: var(--ink-primary);
+            line-height: 1.4;
+        }
+
+        .record-title.sub {
+            font-size: var(--text-base);
+        }
+
+        .record-meta {
+            font-size: var(--text-sm);
+            color: var(--ink-blue);
+            line-height: 1.4;
+        }
+
+        .record-meta em {
+            font-style: italic;
+        }
+
+        .record-body {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            line-height: 1.48;
+        }
+
+        .record-footer {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 0.5rem;
+            margin-top: 0.05rem;
+        }
+
+        .record-links {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+
+        .action-link {
+            font-size: var(--text-sm);
+            font-weight: 700;
+            color: var(--ink-green);
+            text-decoration: none;
+            letter-spacing: 0.02em;
+            transition: color 0.15s ease;
+        }
+
+        .action-link:hover {
+            color: var(--ink-primary);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        /* Nested Subcategory Block */
+        .sub-section {
+            margin-top: 0.35rem;
+            padding: 0.55rem 0.65rem;
+            background: var(--paper-chrome);
+            border: 1px solid var(--tui-rule);
+            border-radius: 4px;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+        }
+
+        .sub-label {
+            font-size: var(--text-sm);
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.04em;
+        }
+
+        .empty-state {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            font-style: italic;
+        }
+
+        /* Identity Header Block */
+        .identity-grid {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.85rem;
+        }
+
+        .portrait-box {
+            width: 80px;
+            height: 80px;
+            aspect-ratio: 1 / 1;
+            margin-top: 0.14rem;
+            background: var(--paper-chrome);
+            border: 1px solid var(--tui-border);
+            border-radius: 3px;
+            overflow: hidden;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .portrait-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+            display: block;
+        }
+
+        .portrait-initials {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.06em;
+            user-select: none;
+        }
+
+        .identity-info {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            min-width: 0;
+        }
+
+        .faculty-name {
+            font-size: var(--text-lg);
+            font-weight: 700;
+            color: var(--ink-primary);
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+        }
+
+        .faculty-role {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            line-height: 1.45;
+        }
+
+        /* TUI Footer Action Bar */
+        .tui-footer {
+            background: var(--paper-chrome);
+            border-top: 1px solid var(--tui-border);
+            display: flex;
+            align-items: stretch;
+            font-size: var(--text-base);
+        }
+
+        .footer-link {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.55rem 0.4rem;
+            text-decoration: none;
+            color: var(--ink-green);
+            font-weight: 700;
+            letter-spacing: 0.03em;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+
+        .footer-link.secondary {
+            color: var(--ink-rust);
+        }
+
+        .footer-link + .footer-link {
+            border-left: 1px solid var(--tui-border);
+        }
+
+        .footer-link:hover {
+            background: var(--ink-primary);
+            color: var(--paper-screen);
+        }
+    </style>
+</head>
+<body>
+
+    <main class="layout">
+
+        <!-- Column 1 -->
+        <div class="column">
+
+            <!-- Window 1: Faculty Profile -->
+            <section class="tui-window" aria-label="Faculty Profile">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">10671-david-lie</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Identity -->
+                    <div class="tui-pane">
+                        <span class="pane-title">IDENTITY</span>
+                        <div class="identity-grid">
+                            <div class="portrait-box">
+                                <img src="thumbnail.png" width="80" height="80" alt="David Lie">
+                            </div>
+                            <div class="identity-info">
+                                <h1 class="faculty-name">David Lie</h1>
+                                <p class="faculty-role">Professor, Faculty of Applied Science and Engineering, Edward S. Rogers Sr. Department of Electrical and Computer Engineering</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pane: Research Interests -->
+                    <div class="tui-pane">
+                        <span class="pane-title">RESEARCH_INTERESTS</span>
+                        <div class="tag-grid">
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Hardware and software for computer security</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Information system security</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Information privacy</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Cybersecurity and privacy technologies</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Pane: Initiatives -->
+                    <div class="tui-pane">
+                        <span class="pane-title">INITIATIVES</span>
+                        <div class="record-list">
+                            <div class="record-item">
+                                <span class="record-title">Schwartz Reisman Institute for Technology and Society (SRI)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <footer class="tui-footer">
+                    <a href="https://discover.research.utoronto.ca/10671-david-lie" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/10671-david-lie">
+                        Profile ↗
+                    </a>
+
+                </footer>
+
+            </section>
+
+            <!-- Window 2: TTW Events -->
+            <section class="tui-window" aria-label="Toronto Tech Week Events">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">10671-david-lie</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Related TTW Events -->
+                    <div class="tui-pane">
+                        <span class="pane-title">RELATED_TTW_EVENTS</span>
+                        <div class="record-list">
+                            <article class="record-item">
+                                <span class="record-title">How Cybersecurity protects and grows Revenue (without buying an Arsenal of tools)</span>
+                                <p class="record-body">Description: How Cybersecurity protects Revenue Operations and steers revenue growth (without buying 20 tools) Headlines A practical and user-friendly lens to securing your Revenue…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/5al4buns" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Technology Capacity Building for Nonprofits</span>
+                                <p class="record-body">Returning in 2026 for a second year under the umbrella of Toronto Tech Week, this free event is designed for the staff of nonprofits,…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/y1j68dq1" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">IEEE Canada Blockchain Forum 2026 (4th edition)</span>
+                                <p class="record-body">The IEEE Blockchain Forum is returning for the fourth time as part of Toronto Tech Week. The goal of this compact one-day event is…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/77gsy7qj" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Unlock Grants for Automation, Cybersecurity &amp; AI Growth</span>
+                                <p class="record-body">Join CyberCare Pro and Fair Grant Writing for an exclusive Toronto Tech Week session designed for growing companies (5+ employees) ready to scale through…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/gp8iq5ro" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Toronto Tech Week x Loop Tech Talk 1: Shipping Quality at Speed - How We Built a Safety Net for Fintech Releases</span>
+                                <p class="record-body">Join us for our Toronto Tech Week x Loop Tech series! What we&#x27;ll cover: How Loop Financial transformed from &quot;move fast and break things&quot;…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/l27i0xer" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- Column 2 -->
+        <div class="column wide">
+
+            <!-- Window 3: Publications -->
+            <section class="tui-window" aria-label="Publications">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">10671-david-lie</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Top Cited Publications -->
+                    <div class="tui-pane">
+                        <span class="pane-title">TOP_PUBLICATIONS</span>
+                        <div id="recent-pub" class="record-list spacious">
+                            <article class="record-item">
+                                <h2 class="record-title">Machine Unlearning</h2>
+                                <div class="record-meta">Bourtoule, L. et al. (2021). <em>IEEE Symposium on Security and Privacy (S&amp;P)</em>, 141–159.</div>
+                                <p class="record-body">Once users have shared their data online, it is generally difficult for them to revoke access and ask for the data to be deleted. Machine learning (ML) exacerbates this problem because any model trained with said…</p>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                    <a class="action-link" href="https://arxiv.org/pdf/1912.03817" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                        <a class="action-link" href="https://doi.org/10.1109/sp40001.2021.00019" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">PRISMA: Data-Distribution-Aware Approach to Machine Unlearning</div>
+                                        <div class="record-meta">Peyrone, N. &amp; Wichadakul, D. (2026). <em>IEEE Access</em>, <em>14</em>, 150050–150064.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://doi.org/10.1109/access.2026.3720974" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1109/access.2026.3720974" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Dynamically Selected Mixup Machine Unlearning</div>
+                                        <div class="record-meta">Zhou, Z. et al. (2022). <em>IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom)</em>, 514–524.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1109/trustcom56396.2022.00077" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Efficient Unlearning with Privacy Guarantees</div>
+                                        <div class="record-meta">Domingo‐Ferrer, J., Jebreel, N., &amp; Sánchez, D. (2025). <em>arXiv</em>.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://arxiv.org/pdf/2507.04771" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.48550/arxiv.2507.04771" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <h2 class="record-title">PScout: analyzing the Android permission specification</h2>
+                                <div class="record-meta">Au, K. W. Y. et al. (2012). <em>ACM SIGSAC Conference on Computer and Communications Security (CCS)</em>, 217–228.</div>
+                                <p class="record-body">Modern smartphone operating systems (OSs) have been developed with a greater emphasis on security and protecting privacy. One of the mechanisms these systems use to protect users is a permission system, which requires developers to declare…</p>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                        <a class="action-link" href="https://doi.org/10.1145/2382196.2382222" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Static Analysis for Extracting Permission Checks of a Large Scale Framework: The Challenges and Solutions for Analyzing Android</div>
+                                        <div class="record-meta">Bartel, A. et al. (2014). <em>IEEE Transactions on Software Engineering</em>, <em>40</em>(6), 617–632.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://arxiv.org/pdf/1408.3976" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1109/tse.2014.2322867" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Security Analysis of Permission-Based Systems using Static Analysis: An Application to the Android Stack</div>
+                                        <div class="record-meta">Bartel, A. (2014). <em>Open Repository and Bibliography (University of Luxembourg)</em>.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://orbilu.uni.lu/bitstream/10993/19118/1/thesis.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://openalex.org/W2293703505" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Permlyzer: Analyzing permission usage in Android applications</div>
+                                        <div class="record-meta">Xu, W., Zhang, F., &amp; Zhu, S. (2013). <em>Proceedings/Proceedings - International Symposium on Software Reliability Engineering</em>, 400–410.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1109/issre.2013.6698893" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <h2 class="record-title">Prochlo: Strong Privacy for Analytics in the Crowd</h2>
+                                <div class="record-meta">Bittau, A. et al. (2017). <em>ACM SIGOPS Symposium on Operating Systems Principles (SOSP)</em>, 441–459.</div>
+                                <p class="record-body">The large-scale monitoring of computer users&#x27; software activities has become commonplace, e.g., for application telemetry, error reporting, or demographic profiling. This paper describes a principled systems architecture---Encode, Shuffle, Analyze (ESA)---for performing such monitoring with high utility…</p>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                    <a class="action-link" href="https://dl.acm.org/ft_gateway.cfm?id=3132769&amp;type=pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                        <a class="action-link" href="https://doi.org/10.1145/3132747.3132769" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Privacy-Aware Secure Monitoring.</div>
+                                        <div class="record-meta">Rao, S. et al. (2008). <em>CROSBI - Croatian Scientific Bibliography (CroRIS)</em>.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://openalex.org/W2902261424" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">UA Tracer: An Application to Record User Activities on Windows Operating System</div>
+                                        <div class="record-meta">Biswas, S. S. et al. (2020). <em>SSRN Electronic Journal</em>.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://doi.org/10.2139/ssrn.3545230" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.2139/ssrn.3545230" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Design and Implemantation of the Privacy Security Center for Internet Users</div>
+                                        <div class="record-meta">Jia-pen, L. (2013). <em>Xinxi wangluo anquan</em>.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://openalex.org/W2355645077" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

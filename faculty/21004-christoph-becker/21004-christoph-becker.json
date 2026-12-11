@@ -1,0 +1,929 @@
+{
+  "lastName": "Becker",
+  "personalWebsites": [
+    {
+      "typeDisplayName": "Personal",
+      "label": "INSOLVENT: How to Reorient Computing for Just Sustainability (Book, MIT Press)",
+      "url": "https://mitpress.mit.edu/books/insolvent"
+    },
+    {
+      "typeDisplayName": "Laboratory",
+      "label": "Just Sustainability Design",
+      "url": "http://www.justsustainabilitydesign.org/"
+    },
+    {
+      "typeDisplayName": "Personal",
+      "label": "Personal Website",
+      "url": "https://www.christoph-becker.info/"
+    },
+    {
+      "typeDisplayName": "Department",
+      "label": "Faculty of Information",
+      "url": "https://ischool.utoronto.ca/"
+    },
+    {
+      "typeDisplayName": "Google Scholar",
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=sYZlySIAAAAJ&hl=en"
+    },
+    {
+      "typeDisplayName": "Laboratory",
+      "label": "The Karlskrona Manifesto for Sustainability Design",
+      "url": "https://www.sustainabilitydesign.org/"
+    },
+    {
+      "typeDisplayName": "Department",
+      "label": "Digital Curation Institute",
+      "url": "http://dci.ischool.utoronto.ca/"
+    }
+  ],
+  "tabSummaryAbout": {
+    "value": "<p>Christoph Becker is Full Professor at the Faculty of Information and the School of the Environment at the University of Toronto. He leads the Just Sustainability Design lab (www.justsustainabilitydesign.org). With a background in computer science and informatics, his research today focuses on enacting meaningful change in computing to meet the urgent need for sustainability and social justice (converging in just sustainability) through&#160;<br /><br />(1) critical examination of the politics, values, and cognitive processes of design, <br />(2) development of methods and tools for just sustainability design, <br />(3) design projects to bring forth just sustainabilities in urban contexts. <br /><br />His book Insolvent: How to reorient computing for just sustainability appeared at MIT Press in 2023 and won multiple awards.</p>",
+    "htmlStripped": "Christoph Becker is Full Professor at the Faculty of Information and the School of the Environment at the University of Toronto. He leads the Just Sustainability Design lab (www.justsustainabilitydesign.org). With a background in computer science and informatics, his research today focuses on enacting meaningful change in computing to meet the urgent need for sustainability and social justice (converging in just sustainability) through&nbsp;(1) critical examination of the politics, values, and cognitive processes of design, (2) development of methods and tools for just sustainability design, (3) design projects to bring forth just sustainabilities in urban contexts. His book Insolvent: How to reorient computing for just sustainability appeared at MIT Press in 2023 and won multiple awards."
+  },
+  "languageCompetencies": [
+    {
+      "canPeerReview": false,
+      "canRead": true,
+      "canSpeak": true,
+      "canUnderstandSpoken": true,
+      "canWrite": true,
+      "code": "ela",
+      "displayName": "Spanish - Latin American"
+    },
+    {
+      "canPeerReview": true,
+      "canRead": true,
+      "canSpeak": true,
+      "canUnderstandSpoken": true,
+      "canWrite": true,
+      "code": "ger",
+      "displayName": "German"
+    }
+  ],
+  "linkedObjectIds": {
+    "publications": [
+      129145,
+      129146,
+      138238,
+      138262,
+      205524,
+      223030,
+      223033,
+      223035,
+      223038,
+      225824,
+      225825,
+      225826,
+      225827,
+      225828,
+      225829,
+      225830,
+      225831,
+      225832,
+      225836,
+      225837,
+      225838,
+      225839,
+      225840,
+      225841,
+      225842,
+      225843,
+      225844,
+      225845,
+      225846,
+      225847,
+      225848,
+      225849,
+      225850,
+      225851,
+      225854,
+      368454,
+      368455,
+      502823,
+      502824,
+      502825,
+      502816,
+      502817,
+      502818,
+      502819,
+      502820,
+      502821,
+      502822,
+      502827,
+      502828,
+      502826,
+      502815,
+      502814,
+      225835,
+      225834,
+      225833,
+      502848,
+      502849,
+      502850,
+      502852,
+      502853,
+      502854,
+      502863,
+      520331,
+      556662,
+      560698,
+      502841,
+      502840,
+      502839,
+      502838,
+      502836,
+      502844,
+      502845,
+      502846,
+      502847,
+      789914,
+      819502,
+      887571,
+      887572,
+      887576,
+      887577,
+      938044,
+      959083,
+      985268,
+      1019432,
+      1102809,
+      1585609,
+      1700810,
+      1705127,
+      1705437,
+      2089791,
+      2089792,
+      2097791,
+      2102394,
+      2118840,
+      2132669,
+      2276371,
+      2276372,
+      2338350,
+      2342578,
+      2379430
+    ],
+    "grants": [
+      692908,
+      693325,
+      693326,
+      693327,
+      700445,
+      700446,
+      700971,
+      707258,
+      716620,
+      1835483,
+      1835733
+    ],
+    "professionalActivities": [
+      808931,
+      808932,
+      827982,
+      827983,
+      827984,
+      827985,
+      827986,
+      827987,
+      827988,
+      827989,
+      827990,
+      827991,
+      827992
+    ]
+  },
+  "customFilterThree": [
+    "Industry Projects",
+    "Masters Research or PhD student supervision",
+    "Collaborative projects",
+    "Membership of an advisory committee",
+    "Join a web conference as a panellist or speaker"
+  ],
+  "degrees": [
+    {
+      "endDate": {
+        "year": 2010,
+        "dateTime": "2010-01-01T00:00:00-06:00"
+      },
+      "institution": {
+        "countryCode": "AT",
+        "singleLineFormat": "Vienna University of Technology, Vienna, Austria",
+        "organisation": "Vienna University of Technology",
+        "city": "Vienna",
+        "country": "Austria"
+      },
+      "name": "PhD, Computer Science"
+    },
+    {
+      "endDate": {
+        "year": 2007,
+        "dateTime": "2007-01-01T00:00:00-06:00"
+      },
+      "institution": {
+        "countryCode": "AT",
+        "singleLineFormat": "Vienna University of Technology, Vienna, Austria",
+        "organisation": "Vienna University of Technology",
+        "city": "Vienna",
+        "country": "Austria"
+      },
+      "name": "MSc, Economics and Computer Science"
+    },
+    {
+      "endDate": {
+        "year": 2006,
+        "dateTime": "2006-01-01T00:00:00-06:00"
+      },
+      "institution": {
+        "countryCode": "AT",
+        "singleLineFormat": "Vienna University of Technology, Vienna, Austria",
+        "organisation": "Vienna University of Technology",
+        "city": "Vienna",
+        "country": "Austria"
+      },
+      "name": "MS, Computer Science"
+    },
+    {
+      "endDate": {
+        "year": 2004,
+        "dateTime": "2004-01-01T00:00:00-06:00"
+      },
+      "institution": {
+        "countryCode": "AT",
+        "singleLineFormat": "Vienna University of Technology, Vienna, Austria",
+        "organisation": "Vienna University of Technology",
+        "city": "Vienna",
+        "country": "Austria"
+      },
+      "name": "BSc, Computer Science"
+    }
+  ],
+  "academicAppointments": [
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "position": "Full Professor",
+      "startDate": {
+        "year": 2023,
+        "month": 7,
+        "day": 1,
+        "dateTime": "2023-07-01T00:00:00-05:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2023,
+        "dateTime": "2023-01-01T00:00:00-06:00"
+      },
+      "position": "Associate Professor",
+      "startDate": {
+        "year": 2018,
+        "dateTime": "2018-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, School of the Environment, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "subOrganisation": "School of the Environment",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "position": "Associate Member",
+      "startDate": {
+        "year": 2015,
+        "dateTime": "2015-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Digital Curation Institute, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "subOrganisation": "Digital Curation Institute",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2024,
+        "dateTime": "2024-01-01T00:00:00-06:00"
+      },
+      "position": "Director",
+      "startDate": {
+        "year": 2014,
+        "dateTime": "2014-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Faculty of Information, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "subOrganisation": "Faculty of Information",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2018,
+        "dateTime": "2018-01-01T00:00:00-06:00"
+      },
+      "position": "Assistant Professor",
+      "startDate": {
+        "year": 2013,
+        "dateTime": "2013-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "AT",
+        "singleLineFormat": "Vienna University of Technology, Faculty of Informatics, Vienna, Austria",
+        "organisation": "Vienna University of Technology",
+        "subOrganisation": "Faculty of Informatics",
+        "city": "Vienna",
+        "country": "Austria"
+      },
+      "endDate": {
+        "year": 2017,
+        "dateTime": "2017-01-01T00:00:00-06:00"
+      },
+      "position": "Senior Scientist",
+      "startDate": {
+        "year": 2012,
+        "dateTime": "2012-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Sustainability Informatics Research Group, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "subOrganisation": "Sustainability Informatics Research Group",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "position": "Founding Member",
+      "startDate": {
+        "year": 2016,
+        "dateTime": "2016-01-01T00:00:00-06:00"
+      }
+    }
+  ],
+  "discoveryId": "21004",
+  "emailAddress": {
+    "address": "christoph.becker@utoronto.ca"
+  },
+  "explicitGroupMemberships": [
+    76,
+    264
+  ],
+  "firstNameLastName": "Christoph Becker",
+  "equipmentLinkTypes": [],
+  "objectId": 21004,
+  "updatedWhen": "2026-12-05T04:32:53.6400015-06:00",
+  "customFilterFour": [
+    "School of Cities",
+    "Sustainable Development Goals (SDGs@UofT)"
+  ],
+  "tabSummaryGrants": {
+    "value": "<p>With a background in computer science and informatics, his research today focuses on enacting meaningful change in computing to meet the urgent need for sustainability and social justice (converging in just sustainability) through:<br /><br />(1) critical examination of the politics, values, and cognitive processes of design, <br />(2) development of methods and tools for just sustainability design, <br />(3) design projects to bring forth just sustainabilities in urban contexts. <br /><br />His book Insolvent: How to reorient computing for just sustainability appeared at MIT Press in June 2023.<br /><br />Other Research Areas:<br />- Sustainable Human Computer Interaction (HCI)<br />- Sustainability and social justice in computing<br />- Information &amp; Communication Technologies for Sustainability (ICT4S)<br />- Ethics, Values and Social Responsibility in Computing<br />- Judgment and Decision Making in Systems Design<br />- Human and Social Factors in Software Engineering<br />- Digital Sustainability: Digital Curation and Preservation, Archiving and Digital Libraries</p>",
+    "htmlStripped": "With a background in computer science and informatics, his research today focuses on enacting meaningful change in computing to meet the urgent need for sustainability and social justice (converging in just sustainability) through:(1) critical examination of the politics, values, and cognitive processes of design, (2) development of methods and tools for just sustainability design, (3) design projects to bring forth just sustainabilities in urban contexts. His book Insolvent: How to reorient computing for just sustainability appeared at MIT Press in June 2023.Other Research Areas:- Sustainable Human Computer Interaction (HCI)- Sustainability and social justice in computing- Information &amp; Communication Technologies for Sustainability (ICT4S)- Ethics, Values and Social Responsibility in Computing- Judgment and Decision Making in Systems Design- Human and Social Factors in Software Engineering- Digital Sustainability: Digital Curation and Preservation, Archiving and Digital Libraries"
+  },
+  "elementsUserProfileUrl": "https://utoronto.elements.symplectic.org/userprofile.html?uid=21004",
+  "hasThumbnail": true,
+  "discoveryUrlId": "21004-christoph-becker",
+  "initials": "C",
+  "customFilterTwo": [
+    "Archival, repository and related studies",
+    "Media, visual and digital culture",
+    "Communication technology and digital media studies",
+    "Human computer interaction",
+    "Computer and information sciences",
+    "Design and analysis of systems"
+  ],
+  "orcid": {
+    "value": "0000-0002-8364-0593",
+    "uri": "https://orcid.org/0000-0002-8364-0593"
+  },
+  "positions": [
+    {
+      "position": "Professor",
+      "department": "Faculty of Information",
+      "fromInstitutionalAppointment": false
+    }
+  ],
+  "groupLinkTypes": [],
+  "categoriesWithLinkedFavourites": {
+    "grants": false,
+    "professionalActivities": false,
+    "publications": false,
+    "teachingActivities": false,
+    "impact": false,
+    "projects": false,
+    "groups": false
+  },
+  "tags": {
+    "explicit": [
+      {
+        "value": "Archival, repository and related studies"
+      },
+      {
+        "value": "Media, visual and digital culture"
+      },
+      {
+        "value": "Communication technology and digital media studies"
+      },
+      {
+        "value": "Human computer interaction"
+      },
+      {
+        "value": "Computer and information sciences"
+      },
+      {
+        "value": "Design and analysis of systems"
+      }
+    ],
+    "implicit": [
+      "Archival, repository and related studies",
+      "Media, visual and digital culture",
+      "Communication technology and digital media studies",
+      "Human computer interaction",
+      "Computer and information sciences",
+      "Design and analysis of systems"
+    ]
+  },
+  "labels": [
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Industry Projects"
+    },
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Masters Research or PhD student supervision"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Archival, repository and related studies"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Media, visual and digital culture"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Communication technology and digital media studies"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Human computer interaction"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Computer and information sciences"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Design and analysis of systems"
+    },
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Collaborative projects"
+    },
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Membership of an advisory committee"
+    },
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Join a web conference as a panellist or speaker"
+    },
+    {
+      "schemeDisplayName": "Institutional Strategic Initiatives",
+      "value": "School of Cities"
+    },
+    {
+      "schemeDisplayName": "Institutional Strategic Initiatives",
+      "value": "Sustainable Development Goals (SDGs@UofT)"
+    }
+  ],
+  "firstName": "Christoph",
+  "groupMemberships": [
+    76,
+    264
+  ],
+  "showAISummarisationButton": true,
+  "embeddableMediaList": [
+    {
+      "accessibleDescription": "\"How to Reorient Computing for Just Sustainability\", a virtual talk by Professor Christoph Becker on how we can enact meaningful change in computing to meet the urgent need for sustainability and justice, hosted by the Faculty of Information.  The talk took place on May 31 2023 as part of the annual University of Toronto Alumni Reunion Week.",
+      "embedLink": "https://www.youtube-nocookie.com/embed/7j8R7M5NgeU",
+      "embedLinkAutoplay": "https://www.youtube-nocookie.com/embed/7j8R7M5NgeU?autoplay=1",
+      "label": "How to Reorient Computing for Just Sustainability",
+      "thumbnailLink": "https://img.youtube.com/vi/7j8R7M5NgeU/default.jpg"
+    },
+    {
+      "accessibleDescription": "This talk was recorded during SICT2023, a doctoral school on sustainable ICT. More information on SICT: www.sictdoctoralschool.com.",
+      "embedLink": "https://www.youtube-nocookie.com/embed/Cxmt6_1wUNU",
+      "embedLinkAutoplay": "https://www.youtube-nocookie.com/embed/Cxmt6_1wUNU?autoplay=1",
+      "label": "Designing for Just Sustainability: Is Computing Insolvent?",
+      "thumbnailLink": "https://img.youtube.com/vi/Cxmt6_1wUNU/default.jpg"
+    },
+    {
+      "accessibleDescription": "Eco, green, or simply sustainable technologies have several implicit meanings: long life, affordable maintenance, skilled people, resource-friendly, economical to use, renewable, regenerative, etc. In this panel, thinkers, practitioners and promoters of different aspects of software sustainability will discuss if and how it is possible to achieve a development model for people and the planet. Is there a way out of the disaster versus greenwashing narratives?\n\nSpeakers:\n• Christoph Becker – Professor, University of Toronto, author of 'Insolvent: How to Reorient Computing for Just Sustainability'\n• Maxwell Beganim – Director, Open Knowledge Ghana, and Co-lead of the Open Goes COP Coalition\n• Shweata Hegde – Developer at #semanticClimate and Young India Fellow at Ashoka University\n• Fieke Jansen – Co-principal Investigator, Critical Infrastructure Lab\n• Valmik Patel – Data Scientist, Patrick J. McGovern Foundation\n• Paz Peña – Independent consultant and activist, author of 'Technologies for a Burning Planet'\n• Lucas Pretti – Communications & Advocacy Director, OKFN [moderator]\n\n----\n\nThe Tech We Want Summit\n\nIn this two-day The Tech We Want Online Summit happened in October 2024, the Open Knowledge Foundation (OKFN) brought together key voices working on public interest technologies to start a collective conversation about new practical ways to build software that is useful, simple, long-lasting and focused on solving people's real problems.\n\nThe Summit was online, free of charge, and open to everyone, especially technology workers, developers, engineers and programming language specialists interested in taking a critical look at current technologies.\n\nFor the full programme and key takeaways from each session:\n\n💻 https://okfn.org/en/events/the-tech-w...\n🌱 https://blog.okfn.org/category/events...",
+      "embedLink": "https://www.youtube-nocookie.com/embed/JSmEA8VmN3c",
+      "embedLinkAutoplay": "https://www.youtube-nocookie.com/embed/JSmEA8VmN3c?autoplay=1",
+      "label": "OKFN Summit The Tech We Want is Sustainable",
+      "thumbnailLink": "https://img.youtube.com/vi/JSmEA8VmN3c/default.jpg"
+    }
+  ],
+  "hasCollaborationData": true,
+  "slug": "21004-christoph-becker",
+  "profile_url": "https://discover.research.utoronto.ca/21004-christoph-becker",
+  "openalex": {
+    "id": "A5101397764",
+    "topics": [
+      "Digital and Traditional Archives Management",
+      "Software Engineering Techniques and Practices",
+      "Information Systems and Technology Applications",
+      "Advanced Software Engineering Methodologies",
+      "Green IT and Sustainability"
+    ],
+    "top_publications": [
+      {
+        "id": "W4236859744",
+        "doi": "https://doi.org/10.1109/icse.2015.179",
+        "title": "Sustainability Design and Software: The Karlskrona Manifesto",
+        "publication_year": 2015,
+        "authors": [
+          "Christoph Becker",
+          "Ruzanna Chitchyan",
+          "Letícia Duboc",
+          "Steve Easterbrook",
+          "Birgit Penzenstadler"
+        ],
+        "authors_count": 7,
+        "journal": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+        "volume": null,
+        "issue": null,
+        "first_page": "467",
+        "last_page": "476",
+        "oa_url": "https://utoronto.scholaris.ca/bitstreams/83fda568-15ee-4e7d-939d-eeebab2ab67d/download",
+        "cited_by_count": 441,
+        "primary_topic": "Green IT and Sustainability",
+        "topics": [
+          "Green IT and Sustainability",
+          "Software Engineering Techniques and Practices",
+          "Advanced Software Engineering Methodologies"
+        ],
+        "abstract": "Sustainability has emerged as a broad concern for society. Many engineering disciplines have been grappling with challenges in how we sustain technical, social and ecological systems. In the software engineering community, for example, maintainability has been a concern for a long time. But too often, these issues are treated in isolation from one another. Misperceptions among practitioners and research communities…",
+        "related_publications": [
+          {
+            "id": "W1527622226",
+            "doi": "https://doi.org/10.13140/2.1.2195.4565",
+            "title": "The Karlskrona manifesto for sustainability design",
+            "publication_year": 2014,
+            "authors": [
+              "Christoph Becker",
+              "Ruzanna Chitchyan",
+              "Letícia Duboc",
+              "Steve Easterbrook",
+              "Martin Mahaux"
+            ],
+            "authors_count": 13,
+            "journal": "arXiv",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://arxiv.org/pdf/1410.6968",
+            "cited_by_count": 111,
+            "primary_topic": "Green IT and Sustainability",
+            "topics": [
+              "Green IT and Sustainability",
+              "Sustainable Design and Development",
+              "Software Engineering Techniques and Practices"
+            ],
+            "abstract": "Sustainability is a central concern for our society, and software systems increasingly play a central role in it. As designers of software technology, we cause change and are responsible for the effects of our design choices. We recognize that there is a rapidly increasing awareness of the fundamental need and desire for a more sustainable world, and there is a…"
+          },
+          {
+            "id": "W1607905996",
+            "doi": "https://doi.org/10.1109/ms.2015.114",
+            "title": "Sustainability and Requirements: A Manifesto",
+            "publication_year": 2015,
+            "authors": [
+              "Birgit Penzenstadler"
+            ],
+            "authors_count": 1,
+            "journal": "IEEE Software",
+            "volume": "32",
+            "issue": "5",
+            "first_page": "90",
+            "last_page": "92",
+            "oa_url": "https://ieeexplore.ieee.org/ielx7/52/7217762/07217768.pdf",
+            "cited_by_count": 11,
+            "primary_topic": "Green IT and Sustainability",
+            "topics": [
+              "Green IT and Sustainability",
+              "Software Engineering Techniques and Practices",
+              "Advanced Software Engineering Methodologies"
+            ],
+            "abstract": "\"The Karlskrona Manifesto on Sustainability Design\" is a call for discussion and action on the challenge of sustainability and its relation to software engineering. The manifesto aims to create common ground and develop a reference point for the global community of research and practice in software and sustainability. The Web extra at http://youtu.be/PXhFgswJPco is an audio podcast in which author…"
+          },
+          {
+            "id": "W3112272002",
+            "doi": "https://doi.org/10.18260/1-2--33341",
+            "title": "Teaching and Assessing Sustainability Based on the Karlskrona Manifesto",
+            "publication_year": 2020,
+            "authors": [
+              "Iván Cabezas",
+              "Eileen Webb"
+            ],
+            "authors_count": 2,
+            "journal": "ASEE Annual Conference & Exposition",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://peer.asee.org/33341.pdf",
+            "cited_by_count": 0,
+            "primary_topic": "Sustainability in Higher Education",
+            "topics": [
+              "Sustainability in Higher Education",
+              "Engineering Education and Curriculum Development",
+              "Engineering Education and Pedagogy"
+            ],
+            "abstract": "Sustainability is not a new concept. Understanding and seeking it is not only a must but also a challenge for nowadays engineers. Consequently, engineering curricula and faculty should promote on students required knowledge, skills, and behavior to address it. However, such promoting is not a simple task. On the one hand, the several approaches around it may generate ambiguities and…"
+          }
+        ]
+      },
+      {
+        "id": "W2201200918",
+        "doi": "https://doi.org/10.1109/ms.2015.158",
+        "title": "Requirements: The Key to Sustainability",
+        "publication_year": 2015,
+        "authors": [
+          "Christoph Becker",
+          "Stefanie Betz",
+          "Ruzanna Chitchyan",
+          "Letícia Duboc",
+          "Steve Easterbrook"
+        ],
+        "authors_count": 8,
+        "journal": "IEEE Software",
+        "volume": "33",
+        "issue": "1",
+        "first_page": "56",
+        "last_page": "65",
+        "oa_url": "https://pure.hud.ac.uk/en/publications/90f20285-4ca9-4542-af02-78bf9fe22c2b",
+        "cited_by_count": 336,
+        "primary_topic": "Software Engineering Techniques and Practices",
+        "topics": [
+          "Software Engineering Techniques and Practices",
+          "Advanced Software Engineering Methodologies",
+          "Systems Engineering Methodologies and Applications"
+        ],
+        "abstract": "Software's critical role in society demands a paradigm shift in the software engineering mind-set. This shift's focus begins in requirements engineering. This article is part of a special issue on the Future of Software Engineering.",
+        "related_publications": [
+          {
+            "id": "W2950913129",
+            "doi": null,
+            "title": "An automated approach to envisage software requirements",
+            "publication_year": 2019,
+            "authors": [
+              "Cheshta Sharma",
+              "Jaiteg Singh"
+            ],
+            "authors_count": 2,
+            "journal": null,
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Software Engineering Techniques and Practices",
+            "topics": [
+              "Software Engineering Techniques and Practices",
+              "Advanced Software Engineering Methodologies",
+              "Green IT and Sustainability"
+            ],
+            "abstract": "Software engineering directly or indirectly has become an important factor in the social aspects of day to day life. The software systems have turned out to be an integral part of business environment. The practice is much followed from online marketing to real time monitoring. One thing that can take the software system to its success is requirements. Requirements take…"
+          },
+          {
+            "id": "W1556410897",
+            "doi": "https://doi.org/10.1007/978-3-642-19858-8_3",
+            "title": "Discovering Sustainability Requirements: An Experience Report",
+            "publication_year": 2011,
+            "authors": [
+              "Martin Mahaux",
+              "Patrick Heymans",
+              "Germain Saval"
+            ],
+            "authors_count": 3,
+            "journal": "Lecture notes in computer science",
+            "volume": null,
+            "issue": null,
+            "first_page": "19",
+            "last_page": "33",
+            "oa_url": null,
+            "cited_by_count": 90,
+            "primary_topic": "Software Engineering Techniques and Practices",
+            "topics": [
+              "Software Engineering Techniques and Practices",
+              "Advanced Software Engineering Methodologies",
+              "Green IT and Sustainability"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W7215172442",
+            "doi": null,
+            "title": "Sustainable Software Requirements",
+            "publication_year": 2023,
+            "authors": [
+              "Muhammad Waqas Afzal"
+            ],
+            "authors_count": 1,
+            "journal": "UEF eRepo (University of Eastern Finland)",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://erepo.uef.fi/bitstreams/7cf41edc-1e6a-41f5-bb3d-5e6058f2db75/download",
+            "cited_by_count": 1,
+            "primary_topic": "Software Engineering Techniques and Practices",
+            "topics": [
+              "Software Engineering Techniques and Practices",
+              "Green IT and Sustainability",
+              "Advanced Software Engineering Methodologies"
+            ],
+            "abstract": "As the impacts of climate change become more apparent, sustainability has emerged as a critical issue. The goal of sustainable development is to provide for the demands of the present without jeopardizing the capacity of future generations to do the same. Yet, existing software engineering practices do not lend themselves very well to promoting sustainability or sustainable development. In spite…"
+          }
+        ]
+      },
+      {
+        "id": "W2780817904",
+        "doi": "https://doi.org/10.1016/j.jss.2017.12.026",
+        "title": "Software sustainability: Research and practice from a software architecture viewpoint",
+        "publication_year": 2017,
+        "authors": [
+          "Colin C. Venters",
+          "Rafael Capilla",
+          "Stefanie Betz",
+          "Birgit Penzenstadler",
+          "Tom Crick"
+        ],
+        "authors_count": 9,
+        "journal": "Journal of Systems and Software",
+        "volume": "138",
+        "issue": null,
+        "first_page": "174",
+        "last_page": "188",
+        "oa_url": "https://www.scopus.com/pages/publications/85043776263",
+        "cited_by_count": 279,
+        "primary_topic": "Advanced Software Engineering Methodologies",
+        "topics": [
+          "Advanced Software Engineering Methodologies",
+          "Software Engineering Research",
+          "Model-Driven Software Engineering Techniques"
+        ],
+        "abstract": null,
+        "related_publications": [
+          {
+            "id": "W4385753058",
+            "doi": "https://doi.org/10.1016/j.infsof.2023.107316",
+            "title": "Sustainable software engineering: Reflections on advances in research and practice",
+            "publication_year": 2023,
+            "authors": [
+              "Colin C. Venters",
+              "Rafael Capilla",
+              "Elisa Yumi Nakagawa",
+              "Stefanie Betz",
+              "Birgit Penzenstadler"
+            ],
+            "authors_count": 7,
+            "journal": "Information and Software Technology",
+            "volume": "164",
+            "issue": null,
+            "first_page": "107316",
+            "last_page": "107316",
+            "oa_url": "https://www.sciencedirect.com/science/article/pii/S0950584923001714",
+            "cited_by_count": 95,
+            "primary_topic": "Advanced Software Engineering Methodologies",
+            "topics": [
+              "Advanced Software Engineering Methodologies",
+              "Green IT and Sustainability",
+              "Software Engineering Techniques and Practices"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W2494335138",
+            "doi": "https://doi.org/10.1109/wicsa.2016.15",
+            "title": "Relating Architectural Decay and Sustainability of Software Systems",
+            "publication_year": 2016,
+            "authors": [
+              "Duc Minh Le",
+              "Carlos Carrillo",
+              "Rafael Capilla",
+              "Nenad Medvidović"
+            ],
+            "authors_count": 4,
+            "journal": "Working IEEE/IFIP Conference on Software Architecture (WICSA)",
+            "volume": null,
+            "issue": null,
+            "first_page": "178",
+            "last_page": "181",
+            "oa_url": null,
+            "cited_by_count": 76,
+            "primary_topic": "Software Engineering Research",
+            "topics": [
+              "Software Engineering Research",
+              "Advanced Software Engineering Methodologies",
+              "Model-Driven Software Engineering Techniques"
+            ],
+            "abstract": "Ensuring the longevity of a software system is an important concern for developers and maintainers. However, when a system's architecture decays during evolution and its quality degrades as a result, the system's long-term sustainability is highly affected. In this light, providing mediums to estimate and track the sustainability of a software system is necessary to help engineers stay aware of…"
+          },
+          {
+            "id": "W2602193621",
+            "doi": "https://doi.org/10.1109/ms.2017.54",
+            "title": "Toward Architecture Knowledge Sustainability: Extending System Longevity",
+            "publication_year": 2017,
+            "authors": [
+              "Rafael Capilla",
+              "Elisa Yumi Nakagawa",
+              "Uwe Zdun",
+              "Carlos Carrillo"
+            ],
+            "authors_count": 4,
+            "journal": "IEEE Software",
+            "volume": "34",
+            "issue": "2",
+            "first_page": "108",
+            "last_page": "111",
+            "oa_url": "https://arxiv.org/pdf/1802.04015",
+            "cited_by_count": 19,
+            "primary_topic": "Advanced Software Engineering Methodologies",
+            "topics": [
+              "Advanced Software Engineering Methodologies",
+              "Software Engineering Research",
+              "Model-Driven Software Engineering Techniques"
+            ],
+            "abstract": "Complex software systems often require continuous refactoring to ensure longevity in the face of changing requirements. Architects can exploit the concept of architecture knowledge sustainability to measure and increase their architectures' quality, longevity, and stability."
+          }
+        ]
+      }
+    ]
+  },
+  "research_interests": [
+    "Archival, repository and related studies",
+    "Media, visual and digital culture",
+    "Communication technology and digital media studies",
+    "Human computer interaction",
+    "Computer and information sciences",
+    "Design and analysis of systems"
+  ],
+  "ttw": [
+    {
+      "url": "https://luma.com/xiffnouy",
+      "slug": "xiffnouy",
+      "title": "Toronto Tech Week x University of Toronto Mississauga Computer Science Project Showcase",
+      "description": "Join us to learn about innovative software solutions that students in our CSC398: Building Ethical Software Solutions with Industry Collaboration and in CSC392/ CSC492: Computer Science Implementation projects have developed. This showcase features work from student groups as they present projects that are making a real impact and bridging gaps between academia and industry.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/c66v5smo",
+      "slug": "c66v5smo",
+      "title": "From Idea to Clickable Prototype in Minutes: A Practical Miro AI Workshop",
+      "description": "EVENT FULL. Please sign up for afternoon event. https://luma.com/0412yjqr\n\n---\nMost teams do not fail because they lack talent.\nThey fail because they start building before they are aligned.\nIdeas move into development too early. Feedback arrives too late. Halfway through delivery everyone realises they had a different vision of the outcome.\nThe result is predictable: rework, delays, frustrated stakeholders, and wasted budget.\nThis hands-on workshop during Toronto Tech Week shows how modern teams solve that problem using Miro’s AI-powered prototyping capabilities.\nHosted by Generation Digital, a workplace AI consultancy working with organisations across the UK and Canada, this interactive session will demonstrate how teams can go from a rough concept to a working clickable prototype in minutes.\nYou will also hear from Michelle Johannessen, Group Product Marketing Manager at Miro, who will share insights into how teams are using Miro’s latest AI capabilities to accelerate product thinking, collaboration, and innovation.\nRather than theory, you will see the process happen live.\nIn this workshop you will learn:\n• How AI-powered prototyping helps teams visualise ideas faster\n• How early prototypes dramatically reduce costly development rework\n• How product, marketing, and operations teams can collaborate around a shared visual concept\n• How Miro’s AI capabilities accelerate innovation and improve decision making\nBy the end of the session you will see how quickly an idea can become something tangible that teams can test, critique, and refine before development begins.\nWho should attend\nThis session is designed for leaders and teams responsible for:\n• Product development\n• Digital transformation\n• Innovation and service design\n• Operational improvement\nIf your organisation wants faster alignment, clearer communication, and more confident decision making before projects begin, this workshop will show how AI-powered prototyping helps teams move from idea to execution far more efficiently.\nSeats are limited to keep the session practical and interactive.\n\nAbout Toronto Tech Week\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25 to 29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people across the Canadian tech ecosystem.\nTorontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/7wuig10w",
+      "slug": "7wuig10w",
+      "title": "Shopify Tech Talks",
+      "description": "Making the Impossible Possible: How Shopify goes beyond step change to redefine commerce intelligence\nStep inside Shopify for a day made for engineers, by engineers!\nJoin us for an afternoon of technical sessions on the new problems we're tackling from Toronto that impact merchants worldwide — the kind of work that only happens when you're building at the frontier of commerce and AI.\nOn the agenda:\nUniversal Commerce Protocol and Agentic Commerce — Designing the open protocol powering this new world\nSimGym — Simulating human behavior with Shopify's AI Shoppers\nDev Tooling for the Agentic Age — Rebuilding Shopify's infrastructure around a monorepo\nWe're not done.\nClose out the afternoon with Shopify Head of Engineering Farhan Thawar in conversation with Christian Weedbrook, Founder & CEO of Xanadu  — on building things that don't exist yet, the intersection of quantum computing and AI, and what's next.\nCap it off with a reception from 5 to 6:30pm — drinks, lite bites, and good conversation with the most vibrant devs in the Toronto tech community.\nPlease note: Registration is subject to review — approved attendees will receive a confirmation and ticket via email. Last year's event had a wait list of over 500, so if your plans change, please release your ticket via lu.ma so that we may accommodate additional guests from the community.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/i0ljt9f1",
+      "slug": "i0ljt9f1",
+      "title": "The Last Skill: Self-Directed Learning in the Age of AI",
+      "description": "As AI reshapes how we access and organize knowledge, the most valuable ability may be the skill to direct your own learning. Join Diego Vera at OCAD University on May 27 for a practical session about designing a sustainable, effective personal learning system: choosing the right projects, evaluating and curating resources, setting measurable milestones, and using AI tools to accelerate understanding without losing depth.\nExpect hands-on frameworks, quick demos of helpful tools and workflows, and time to build a short, actionable learning plan you can start immediately. Bring a learning goal or problem you’re working on and leave with concrete next steps, a reading/practice roadmap, and resources to keep advancing independently.\n\nNote: Food and drinks will be available (included in your ticket)\n\nAddress: 115 McCaul St. – 3rd level\n\nThis event is supported by OCAD University’s Office of Research & Innovation. Attendees will also have the opportunity to learn more about OCAD’s “Research is Everything” initiative during the event. \n\nToronto Tech Week is a citywide celebration of the people building what's next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/v2hcabxq",
+      "slug": "v2hcabxq",
+      "title": "Devtools Toronto #7 • Toronto Tech Week",
+      "description": "DevTools Toronto is a community of software development tool builders, entrepreneurs, and enthusiasts.\n\nFor Demo Night, we've asked select community members to come and show us the bleeding edge tools they've been building. Everything from emerging AI tools, frameworks & libraries, to developer SaaS products.\n\nFeaturing:\nTraces – Make coding agents multiplayer\nParagon – The most accurate QA agent\nSuperuser – Team chat with AI tools\nTidra – AI code maintenance at scale\nCode Pathfinder – Trace vulnerabilities across your codebase\nDocsalot – Docs your agents can read\nSponsored by:\nOpenCode - The open source AI coding agent\nModem - your dev team's auto-triage PM\nBDC - The bank for Canadian entrepreneurs\nDevTools Toronto is taking place at BDC Square Toronto, 81 Bay St. Suite 3700. Food and non-alcoholic beverages will be provided.\n\nNOTE: Space is limited, registration requires approval. We will prioritize applicants with an obvious link to the software industry. If you omit answers during registration that make it hard for us to figure that out, your registration may not be approved.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    }
+  ]
+}

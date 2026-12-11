@@ -1,0 +1,434 @@
+{
+  "slug": "noman-mohammed",
+  "profile_url": "https://www.torontomu.ca/cs/our-people/noman-mohammed/",
+  "firstNameLastName": "Noman Mohammed",
+  "title": "Associate Professor",
+  "department": "Department of Computer Science",
+  "institution": "Toronto Metropolitan University",
+  "email": "mohammed@torontomu.ca",
+  "telephone": null,
+  "photo_url": "https://www.torontomu.ca/content/ryerson/cs/our-people/noman-mohammed/jcr%3acontent/resBiographyEmbed/thumbnailImage.img.jpg/1785982432945.jpg",
+  "research_interests": [
+    "Cryptography",
+    "Cybersecurity",
+    "Data Privacy"
+  ],
+  "research_groups_labs": [
+    {
+      "title": "Data Security & Privacy Lab",
+      "url": "https://nomanmohd.github.io/"
+    }
+  ],
+  "publications": [
+    {
+      "label": "Publications on Google Scholar",
+      "url": "https://scholar.google.com/citations?user=f6oIYTEAAAAJ&hl=en"
+    },
+    {
+      "label": "Noman Mohammed on DBLP",
+      "url": "https://dblp.org/pid/94/1458.html"
+    }
+  ],
+  "education": [
+    {
+      "year": "2012",
+      "degree": "PhD",
+      "university": "Concordia University"
+    },
+    {
+      "year": "2008",
+      "degree": "MSc",
+      "university": "Concordia University"
+    }
+  ],
+  "recent_tmu_coverage": [
+    {
+      "title": "Three tenure-track professors join the Faculty of Science this fall",
+      "url": "https://www.torontomu.ca/content/ryerson/science/news-events/2026/08/three-tenure-track-professors-join-the-faculty-of-science-this-fall.html"
+    }
+  ],
+  "external_links": [
+    {
+      "label": "https://nomanmohd.github.io",
+      "url": "https://nomanmohd.github.io"
+    },
+    {
+      "label": "Data Security & Privacy Lab",
+      "url": "https://nomanmohd.github.io/"
+    },
+    {
+      "label": "Publications on Google Scholar",
+      "url": "https://scholar.google.com/citations?user=f6oIYTEAAAAJ&hl=en"
+    },
+    {
+      "label": "Noman Mohammed on DBLP",
+      "url": "https://dblp.org/pid/94/1458.html"
+    }
+  ],
+  "openalex": {
+    "id": "A5075894318",
+    "topics": [
+      "Privacy-Preserving Technologies in Data",
+      "Cloud Data Security Solutions",
+      "Cryptography and Data Security",
+      "Privacy, Security, and Data Protection",
+      "Mobile Ad Hoc Networks"
+    ],
+    "top_publications": [
+      {
+        "id": "W2795033129",
+        "doi": "https://doi.org/10.1109/ntms.2018.8328749",
+        "title": "Malware Classification with Deep Convolutional Neural Networks",
+        "publication_year": 2018,
+        "authors": [
+          "Mahmoud Kalash",
+          "Mrigank Rochan",
+          "Noman Mohammed",
+          "Neil D. B. Bruce",
+          "Yang Wang"
+        ],
+        "authors_count": 6,
+        "journal": "IFIP International Conference on New Technologies, Mobility and Security (NTMS)",
+        "volume": null,
+        "issue": null,
+        "first_page": "1",
+        "last_page": "5",
+        "oa_url": null,
+        "cited_by_count": 525,
+        "primary_topic": "Advanced Malware Detection Techniques",
+        "topics": [
+          "Advanced Malware Detection Techniques",
+          "Security and Verification in Computing",
+          "Spam and Phishing Detection"
+        ],
+        "abstract": "In this paper, we propose a deep learning framework for malware classification. There has been a huge increase in the volume of malware in recent years which poses a serious security threat to financial institutions, businesses and individuals. In order to combat the proliferation of malware, new strategies are essential to quickly identify and classify malware samples so that their…",
+        "related_publications": [
+          {
+            "id": "W2945936049",
+            "doi": "https://doi.org/10.1145/3320326.3320333",
+            "title": "Intelligent Framework for Malware Detection with Convolutional Neural Network",
+            "publication_year": 2019,
+            "authors": [
+              "Youness Mourtaji",
+              "Mohammed Bouhorma",
+              "Daniyal Alghazzawi"
+            ],
+            "authors_count": 3,
+            "journal": "International Conference on Networking, Information Systems & Security (NISS)",
+            "volume": null,
+            "issue": null,
+            "first_page": "1",
+            "last_page": "6",
+            "oa_url": null,
+            "cited_by_count": 24,
+            "primary_topic": "Advanced Malware Detection Techniques",
+            "topics": [
+              "Advanced Malware Detection Techniques",
+              "Security and Verification in Computing",
+              "Spam and Phishing Detection"
+            ],
+            "abstract": "In this paper, we propose a deep learning framework for malware classification. There was a big boom within the quantity of malware in current years which poses an extreme safety chance to financial establishments, agencies, and people. In order to fight the proliferation of malware, new techniques are essential to quickly perceive and classify malware samples so that their behavior…"
+          },
+          {
+            "id": "W2982055583",
+            "doi": "https://doi.org/10.4018/ijdcf.2020010105",
+            "title": "A Deep Learning Framework for Malware Classification",
+            "publication_year": 2019,
+            "authors": [
+              "Mahmoud Kalash",
+              "Mrigank Rochan",
+              "Noman Mohammed",
+              "Neil D. B. Bruce",
+              "Yang Wang"
+            ],
+            "authors_count": 6,
+            "journal": "International Journal of Digital Crime and Forensics",
+            "volume": "12",
+            "issue": "1",
+            "first_page": "90",
+            "last_page": "108",
+            "oa_url": "https://www.igi-global.com/ViewTitle.aspx?TitleId=240652&isxn=9781799805793",
+            "cited_by_count": 13,
+            "primary_topic": "Advanced Malware Detection Techniques",
+            "topics": [
+              "Advanced Malware Detection Techniques",
+              "Security and Verification in Computing",
+              "Spam and Phishing Detection"
+            ],
+            "abstract": "In this article, the authors propose a deep learning framework for malware classification. There has been a huge increase in the volume of malware in recent years which poses serious security threats to financial institutions, businesses, and individuals. In order to combat the proliferation of malware, new strategies are essential to quickly identify and classify malware samples. Nowadays, machine learning…"
+          },
+          {
+            "id": "W3115674042",
+            "doi": "https://doi.org/10.1109/iccws48432.2020.9292384",
+            "title": "Malware Classification Framework using Convolutional Neural Network",
+            "publication_year": 2020,
+            "authors": [
+              "Mamoona Khan",
+              "Duaa Baig",
+              "Muhammad Usman Shahid Khan",
+              "Ahmad Karim"
+            ],
+            "authors_count": 4,
+            "journal": "International Conference on Cyber Warfare and Security (ICCWS)",
+            "volume": null,
+            "issue": null,
+            "first_page": "1",
+            "last_page": "7",
+            "oa_url": null,
+            "cited_by_count": 28,
+            "primary_topic": "Advanced Malware Detection Techniques",
+            "topics": [
+              "Advanced Malware Detection Techniques",
+              "Security and Verification in Computing",
+              "Spam and Phishing Detection"
+            ],
+            "abstract": "Cyber-security is facing a huge threat from malware and malware mass production due to its mutation factors. Classification of malware by their features is necessary for the security of information technology (IT) society. To provide security from malware, deep neural networks (DNN) can offer a superior solution for the detection and categorization of malware samples by using image classification techniques.…"
+          }
+        ]
+      },
+      {
+        "id": "W2005107218",
+        "doi": "https://doi.org/10.1145/2020408.2020487",
+        "title": "Differentially private data release for data mining",
+        "publication_year": 2011,
+        "authors": [
+          "Noman Mohammed",
+          "Rui Chen",
+          "Benjamin C. M. Fung",
+          "Philip S. Yu"
+        ],
+        "authors_count": 4,
+        "journal": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+        "volume": null,
+        "issue": null,
+        "first_page": "493",
+        "last_page": "501",
+        "oa_url": null,
+        "cited_by_count": 381,
+        "primary_topic": "Privacy-Preserving Technologies in Data",
+        "topics": [
+          "Privacy-Preserving Technologies in Data",
+          "Cloud Data Security Solutions",
+          "Privacy, Security, and Data Protection"
+        ],
+        "abstract": "Privacy-preserving data publishing addresses the problem of disclosing sensitive data when mining for useful information. Among the existing privacy models, ∈-differential privacy provides one of the strongest privacy guarantees and has no assumptions about an adversary's background knowledge. Most of the existing solutions that ensure ∈-differential privacy are based on an interactive model, where the data miner is only allowed…",
+        "related_publications": [
+          {
+            "id": "W2109135024",
+            "doi": "https://doi.org/10.1145/1835804.1835868",
+            "title": "Data mining with differential privacy",
+            "publication_year": 2010,
+            "authors": [
+              "Arik Friedman",
+              "Assaf Schuster"
+            ],
+            "authors_count": 2,
+            "journal": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+            "volume": null,
+            "issue": null,
+            "first_page": "493",
+            "last_page": "502",
+            "oa_url": null,
+            "cited_by_count": 545,
+            "primary_topic": "Privacy-Preserving Technologies in Data",
+            "topics": [
+              "Privacy-Preserving Technologies in Data",
+              "Privacy, Security, and Data Protection",
+              "Cloud Data Security Solutions"
+            ],
+            "abstract": "We consider the problem of data mining with formal privacy guarantees, given a data access interface based on the differential privacy framework. Differential privacy requires that computations be insensitive to changes in any particular individual's record, thereby restricting data leaks through the results. The privacy preserving interface ensures unconditionally safe access to the data and does not require from the…"
+          },
+          {
+            "id": "W2485338169",
+            "doi": "https://doi.org/10.1145/2948992.2949027",
+            "title": "A Novel Differential Privacy Approach that Enhances Classification Accuracy",
+            "publication_year": 2016,
+            "authors": [
+              "ANK Zaman",
+              "Charlie Obimbo",
+              "Rozita A. Dara"
+            ],
+            "authors_count": 3,
+            "journal": "International C* Conference on Computer Science & Software Engineering",
+            "volume": null,
+            "issue": null,
+            "first_page": "79",
+            "last_page": "84",
+            "oa_url": null,
+            "cited_by_count": 25,
+            "primary_topic": "Privacy-Preserving Technologies in Data",
+            "topics": [
+              "Privacy-Preserving Technologies in Data",
+              "Cloud Data Security Solutions",
+              "Privacy, Security, and Data Protection"
+            ],
+            "abstract": "In the recent past, there has been a tremendous increase of large repositories of data, examples being in healthcare data, consumer data from retailers, and airline passenger data. These data are continually being shared with interested parties, either anonymously -- for research purposes, or openly by financial or insurance companies, for decision-making purposes. When is shared anonymously, there is still…"
+          },
+          {
+            "id": "W2013317379",
+            "doi": "https://doi.org/10.1145/2422604.2422611",
+            "title": "Non-interactive differential privacy: a survey",
+            "publication_year": 2012,
+            "authors": [
+              "David Leoni"
+            ],
+            "authors_count": 1,
+            "journal": null,
+            "volume": null,
+            "issue": null,
+            "first_page": "40",
+            "last_page": "52",
+            "oa_url": null,
+            "cited_by_count": 54,
+            "primary_topic": "Privacy-Preserving Technologies in Data",
+            "topics": [
+              "Privacy-Preserving Technologies in Data",
+              "Cloud Data Security Solutions",
+              "Internet Traffic Analysis and Secure E-voting"
+            ],
+            "abstract": "OpenData movement around the globe is demanding more access to information which lies locked in public or private servers. As recently reported by a McKinsey publication, this data has significant economic value, yet its release has potential to blatantly conflict with people privacy. Recent UK government inquires have shown concern from various parties about publication of anonymized databases, as there…"
+          }
+        ]
+      },
+      {
+        "id": "W2798657499",
+        "doi": null,
+        "title": "Membership Inference Attack against Differentially Private Deep Learning Model.",
+        "publication_year": 2018,
+        "authors": [
+          "Md. Atiqur Rahman",
+          "Tanzila Rahman",
+          "Robert Laganière",
+          "Noman Mohammed"
+        ],
+        "authors_count": 4,
+        "journal": null,
+        "volume": "11",
+        "issue": null,
+        "first_page": "61",
+        "last_page": "79",
+        "oa_url": "https://www.tdp.cat/issues16/tdp.a289a17.pdf",
+        "cited_by_count": 298,
+        "primary_topic": "Privacy-Preserving Technologies in Data",
+        "topics": [
+          "Privacy-Preserving Technologies in Data",
+          "Adversarial Robustness in Machine Learning",
+          "Internet Traffic Analysis and Secure E-voting"
+        ],
+        "abstract": null,
+        "related_publications": [
+          {
+            "id": "W4387373460",
+            "doi": "https://doi.org/10.7717/peerj-cs.1616",
+            "title": "Membership inference attack on differentially private block coordinate descent",
+            "publication_year": 2023,
+            "authors": [
+              "Shazia Riaz",
+              "Saqib Ali",
+              "Guojun Wang",
+              "Muhammad Ahsan Latif",
+              "Muhammad Zafar Iqbal"
+            ],
+            "authors_count": 5,
+            "journal": "PeerJ Computer Science",
+            "volume": "9",
+            "issue": null,
+            "first_page": "e1616",
+            "last_page": "e1616",
+            "oa_url": "https://peerj.com/articles/cs-1616.pdf",
+            "cited_by_count": 6,
+            "primary_topic": "Privacy-Preserving Technologies in Data",
+            "topics": [
+              "Privacy-Preserving Technologies in Data",
+              "Adversarial Robustness in Machine Learning",
+              "Privacy, Security, and Data Protection"
+            ],
+            "abstract": "The extraordinary success of deep learning is made possible due to the availability of crowd-sourced large-scale training datasets. Mostly, these datasets contain personal and confidential information, thus, have great potential of being misused, raising privacy concerns. Consequently, privacy-preserving deep learning has become a primary research interest nowadays. One of the prominent approaches adopted to prevent the leakage of sensitive information…"
+          },
+          {
+            "id": "W7222895995",
+            "doi": "https://doi.org/10.5281/zenodo.23446229",
+            "title": "An Empirical Evaluation of Differentially Private Machine Learning Under Membership Inference Attacks: A Privacy–Utility Trade-off Analysis",
+            "publication_year": 2026,
+            "authors": [
+              "Gokulnath K S"
+            ],
+            "authors_count": 1,
+            "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://zenodo.org/records/23446230/files/Final_Differentially_Private_ML_Research_Paper_Proposal_Updated%20(1).pdf",
+            "cited_by_count": 0,
+            "primary_topic": "Privacy-Preserving Technologies in Data",
+            "topics": [
+              "Privacy-Preserving Technologies in Data",
+              "Adversarial Robustness in Machine Learning",
+              "Internet Traffic Analysis and Secure E-voting"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W3206966921",
+            "doi": "https://doi.org/10.48550/arxiv.2110.05524",
+            "title": "Generalization Techniques Empirically Outperform Differential Privacy against Membership Inference",
+            "publication_year": 2021,
+            "authors": [
+              "Jiaxiang Liu",
+              "Simon Oya",
+              "Florian Kerschbaum"
+            ],
+            "authors_count": 3,
+            "journal": "arXiv",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://arxiv.org/pdf/2110.05524",
+            "cited_by_count": 16,
+            "primary_topic": "Privacy-Preserving Technologies in Data",
+            "topics": [
+              "Privacy-Preserving Technologies in Data",
+              "Adversarial Robustness in Machine Learning",
+              "Machine Learning and Data Classification"
+            ],
+            "abstract": "Differentially private training algorithms provide protection against one of the most popular attacks in machine learning: the membership inference attack. However, these privacy algorithms incur a loss of the model's classification accuracy, therefore creating a privacy-utility trade-off. The amount of noise that differential privacy requires to provide strong theoretical protection guarantees in deep learning typically renders the models unusable, but…"
+          }
+        ]
+      }
+    ]
+  },
+  "ttw": [
+    {
+      "url": "https://luma.com/5al4buns",
+      "slug": "5al4buns",
+      "title": "How Cybersecurity protects and grows Revenue (without buying an Arsenal of tools)",
+      "description": "Description: How Cybersecurity protects Revenue Operations and steers revenue growth (without buying 20 tools)\nHeadlines\nA practical and user-friendly lens to securing your Revenue operations\nA short How to: Leveraging Cybersecurity as a Revenue Generator\nTraditionally, cybersecurity has served as a digital guardian, protecting an organisation’s systems, data, and infrastructure from cybercriminals.\nBut in the age of AI, cyberattacks are multiplying faster than browser tabs during a late-night research rabbit hole. SMBs and enterprises alike are facing a constant stream of phishing attempts, credential theft, ransomware, and AI-powered social engineering.\nThe challenge today is not simply buying more security tools. That is infact counterproductive. The challenge is to design a cybersecurity posture that actually aligns with how your organisation operates and grows.\nThis session explores cybersecurity not just as a defensive function, but as a strategic lever for protecting AS WELL AS enabling revenue. (Approx Total: 90 -120 minutes)\nThe talk covers two key areas: (Approx 60-75 minutes)\nA practical Cybersecurity Posture (for SMBs and growing teams; Enterprises also welcome) that ensures Revenue Protection:\nCybersecurity as a Revenue Enabler:\nA well-designed security posture does more than prevent breaches. It improves uptime, protects brand trust, safeguards sales channels (like email and web infrastructure), and ultimately acts as a catalyst for revenue growth.\nIn a world overflowing with attack types and security products, how do you decide what actually matters?\nUsing the Pareto Principle, we’ll explore how organisations can focus on the relatively smaller but highly impactful bits of security controls that reduce real-world risks almost entirely while protecting their most important assets.\nWorkshop (Approx: 30 - 45 Minutes)\nA live demo + self-implementation workshop of a lightweight, in-house tool that can:\nAudit your organisation’s cybersecurity posture\nEvaluate the domain and email security health\nAssess personal cyber resilience habits\nThink of it as a quick “cyber hygiene check-up” for both organisations and individuals.\nNo fear-mongering. No vendor jargon. Just practical insights, a bit of geek humour, and tools you can actually use.\nThe session draws on observations from SMB realities, and yet, Enterprise teams are likely to find some practical takeaways :)\n\nAmbial Networks. Protecting Revenue. Powering Growth\nQ&A Session, Workshop ( Appetisers + 1 Drink Included). \nDinner available for Purchase\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com\nAudience: Investors (Pre-Seed/Seed/Seed Plus), IT Leaders, IT Engineers, CIO's, CISOs, Engineers, Business Development Executives and Leadership  Finance, Marketing, Product, General Startup Operators\nTheme: AI, Cybersecurity, GTM (Marketing  Sales  Growth), Other (please specify)\nFormat: Workshop / Roundtable, Dinner, Networking\nEvent Access: Open to attendee applications.\nEvent Entry: This event contains both FREE and PAID tickets.\nCapacity: 50"
+    },
+    {
+      "url": "https://luma.com/pxxqxcfy",
+      "slug": "pxxqxcfy",
+      "title": "Carta: Engineering the Future of Private Markets (Tech Talk and Happy Hour)",
+      "description": "Join us at our brand-new Toronto office for an evening of deep-tech discussions, tactical AI applications, and a first look at how Carta is architecting the next generation of financial infrastructure.\n\nAs we plant our flag in Toronto, we’re opening our doors to the city’s engineering community to discuss the complex challenges of moving from a \"cap table tool\" to a full-scale Financial ERP. If you’re interested in how high-scale data infrastructure meets the cutting edge of Agentic AI, this is the room you want to be in.\n\nThe Agenda:\n\n6:00 PM: Doors Open | Drinks, snacks, and Networking\n\n6:30 PM: Talk 1: Architecture for the ERP Vision\n\nExplore how we built the Customer Data Warehouse (DWH), a centerpiece of our modern data stack. We’ll dive into the technical hurdles of centralizing multi-product data and how we use Agentic AI to turn static records into dynamic, custom product experiences.\n\n7:15 PM: Talk 2: Mastering Unstructured Data at Scale\nLearn how we transform fragmented documents into a structured, queryable data repository. We’ll showcase how our platform team bridges the gap between raw LLM outputs and production-grade data products\n\n8:00 PM: Mix & Mingle with the Carta Engineering team\nDrinks and food will be provided!\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/3429l8ir",
+      "slug": "3429l8ir",
+      "title": "The RAG Blueprint: Hands-On Retrieval-Augmented Generation (RAG) Lab",
+      "description": "Most AI tutorials teach you how to call an API.\nThey don’t teach you how to build systems that return reliable answers from your own data.\nThis workshop is different.\nWe’ll go beyond “chat with your docs” demos and build a production-grade Retrieval-Augmented Generation (RAG) system—one you can actually debug, evaluate, and improve.\nThis is a hands-on, high-intensity session for developers and architects who want to understand how these systems really work.\n\n🛠 What You’ll Learn (and Build)\nWe’ll break down RAG into the core components that actually matter:\nEnd-to-End Architecture\nFrom ingestion → chunking → retrieval → generation → evaluation\nSmart Chunking\nWhy naive chunking fails—and how to structure data for better retrieval\nAdvanced Retrieval Strategies\nMove beyond “top-k similarity” to get relevant, grounded answers\nEvaluation That Isn’t Guesswork\nHow to measure answer quality instead of relying on vibes\nObservability & Debugging\nHow to see where your pipeline breaks—and fix it\nHands-On Implementation\nBuild a working RAG pipeline step-by-step\n\n🎯 Who This Is For\nFrustrated Builders\nYour RAG app works… sometimes\nEngineers & Developers\nYou know Python/JS and LLM basics, but want real systems thinking\nSolution Architects\nYou need to evaluate trade-offs across vector DBs, embeddings, and retrieval\nCareer Pivoters\nMove from prompt engineering → building full AI pipelines\n\n📦 What You’ll Walk Away With\nA working RAG boilerplate you can reuse\nA reference architecture you can explain and defend\nA mental model for debugging poor outputs\nA framework for improving answer quality and performance\n\nBring your laptop.\nLet’s stop “chatting” with AI—and start building systems that actually work.\n\n“Toronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com”"
+    },
+    {
+      "url": "https://luma.com/gp8iq5ro",
+      "slug": "gp8iq5ro",
+      "title": "Unlock Grants for Automation, Cybersecurity & AI Growth",
+      "description": "Join CyberCare Pro and Fair Grant Writing for an exclusive Toronto Tech Week session designed for growing companies (5+ employees) ready to scale through funding.\nThis event will show you how to access government grants and funding programs that support cybersecurity upgrades, AI implementation, workforce training, hiring, and business expansion. Learn how to position your company to secure funding while strengthening your digital infrastructure and competitive edge.\nWhether you're planning a cybersecurity compliance initiative, exploring AI integration, or looking to offset hiring and training costs, this session will provide practical strategies, real funding opportunities, and expert guidance to help you move forward with confidence.\nIdeal for founders, executives, and operations leaders who want to turn innovation plans into funded projects.\nHosts\nMarguerite Fleming - CyberCare Pro - www.cybercarepro.com\nIgor Chigrin - Fair Grant Writing - www.fairgrantwriting.ca\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/y1j68dq1",
+      "slug": "y1j68dq1",
+      "title": "Technology Capacity Building for Nonprofits",
+      "description": "Returning in 2026  for a second year under the umbrella of Toronto Tech Week, this free event is designed for the staff of nonprofits, charities, shelters, and small businesses that are interested in improving their technology and security approaches and boosting their AI capacity safely.\nAttendees will take part in an engaging seminar covering the technological threats that organizations face, how to prepare staff, and ways to anticipate and prevent future security compromises. A live workshop will be offered demonstrating AI uses for organizational fundraising efforts.\nOur speakers bring years of experience working on tech teams for shelters, nonprofits, and professional .\nThis event will be held in the evening at the George Chuvalo Neighbourhood Centre, where light refreshments will be offered.\nCome out for a snack, a chat, and to meet your community!\nAgenda\n6:45 PM – 7:15 PM Doors open, light refreshments served\n7:15 PM – Land Acknowledgement, Welcome\n7:20 PM - 8:30 PM – Interactive presentation by Jonathan and Micah\n8:30 PM – 9:00 PM – Questions and structured networking\nSpeakers\nJonathan Hutchinson, IT Systems, Hardware Support Specialist, Christie Ossington Neighbourhood Centre\nJonathan has experience running a small but mighty IT team of one at CONC, and at Foundation House (where he supported 12 social impact organizations, affectionately known as roomies), as well as building the technology team and approach as IT Manager at Venture for Canada (VFC) and the Avenue Road Arts School. When he’s not fixing devices at his 9-5, he is fixing devices 5-9 via Byte Repair, Repair Cafe, Free Geek Toronto, and Karma Co-op. He is often found at 192.168.0.1.\nMicah Adler (JD | MA | BA), Founder & CEO, Anyone Can Fundraise\nMicah helps nonprofits use the tools they already have to raise more money with less overhead. A former program director, campaign director, and settlement worker who spent 16 years in Toronto's nonprofit sector before joining Deloitte's fundraising services practice, he now builds practical AI tools for fundraising teams using platforms like Microsoft 365 Copilot, Salesforce, Google Workspace, Anthropic Claude, and ChatGPT. He has trained staff at community foundations and frontline nonprofits on everything from prospect research to donor intelligence, with one rule: if it does not save time on day one, it does not ship. When he is not building tools, he is probably on a bike or watching the Blue Jays.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. torontotechweek.com.\n\nNotice of Filming and Photography\nWhen you attend this event, you enter an area where photography, audio, and video recording may occur.\nBy entering the event premises, you consent to such recording media and its release, publication, exhibition, or reproduction.\nGrab a red button at the front desk and we will avoid photos!"
+    }
+  ]
+}

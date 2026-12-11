@@ -1,0 +1,736 @@
+{
+  "lastName": "Agrawal",
+  "personalWebsites": [
+    {
+      "typeDisplayName": "Department",
+      "label": "Rotman School of Management",
+      "url": "https://www.rotman.utoronto.ca/"
+    },
+    {
+      "typeDisplayName": "Personal",
+      "label": "Personal Website",
+      "url": "http://www.agrawal.ca/"
+    },
+    {
+      "typeDisplayName": "Google Scholar",
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=Ap_7FkwAAAAJ&hl=en&oi=ao"
+    },
+    {
+      "typeDisplayName": "ResearchGate",
+      "label": "ResearchGate",
+      "url": "https://www.researchgate.net/profile/Ajay-Agrawal-4"
+    }
+  ],
+  "tabSummaryAbout": {
+    "value": "<p>Ajay Agrawal is the Geoffrey Taber Chair in Entrepreneurship and Innovation and Professor of Entrepreneurship at the University of Toronto's Rotman School of Management where he conducts research on the economics of artificial intelligence, science policy, entrepreneurial finance, and geography of innovation. Professor Agrawal is a Research Associate at the National Bureau of Economic Research in Cambridge, MA, co-founder of The Next 36 and NextAI, and founder of the Creative Destruction Lab.</p>",
+    "htmlStripped": "Ajay Agrawal is the Geoffrey Taber Chair in Entrepreneurship and Innovation and Professor of Entrepreneurship at the University of Toronto's Rotman School of Management where he conducts research on the economics of artificial intelligence, science policy, entrepreneurial finance, and geography of innovation. Professor Agrawal is a Research Associate at the National Bureau of Economic Research in Cambridge, MA, co-founder of The Next 36 and NextAI, and founder of the Creative Destruction Lab."
+  },
+  "linkedObjectIds": {
+    "publications": [
+      103371,
+      118947,
+      124777,
+      124778,
+      149304,
+      234643,
+      149306,
+      149307,
+      149311,
+      149313,
+      149314,
+      149318,
+      149321,
+      149366,
+      293904,
+      409943,
+      409944,
+      409945,
+      293906,
+      297411,
+      409946,
+      409947,
+      409948,
+      409949,
+      409950,
+      409951,
+      409952,
+      409953,
+      440763,
+      409954,
+      409957,
+      409958,
+      409959,
+      409960,
+      440756,
+      442171,
+      442172,
+      456015,
+      468346,
+      442173,
+      442169,
+      442170,
+      442174,
+      442175,
+      442176,
+      442177,
+      442178,
+      442180,
+      442182,
+      442183,
+      442184,
+      442185,
+      442168,
+      442187,
+      529853,
+      529854,
+      533306,
+      533310,
+      534892,
+      529850,
+      529851,
+      531423,
+      543849,
+      543850,
+      596474,
+      581415,
+      794250,
+      795117,
+      936512,
+      936513,
+      937106,
+      950550,
+      975517,
+      1015223,
+      1033186,
+      1042332,
+      737906,
+      1723204,
+      2099313,
+      1054460,
+      2277661,
+      2289811,
+      2289812,
+      2398203,
+      2387160
+    ],
+    "grants": [
+      656767,
+      656903,
+      657241,
+      659882,
+      661965,
+      671602,
+      680818,
+      687220,
+      711543,
+      712114
+    ],
+    "professionalActivities": [
+      610519,
+      610520,
+      610521,
+      610522,
+      610523,
+      610524,
+      610525,
+      618305,
+      618306,
+      618307,
+      618308,
+      618309,
+      618310,
+      618312,
+      618313,
+      618314,
+      618315,
+      618316,
+      618317,
+      618318,
+      618320,
+      618321,
+      789061
+    ]
+  },
+  "degrees": [
+    {
+      "fieldOfStudy": "Strategy & Business Economics",
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of British Columbia, Vancouver, Canada",
+        "organisation": "University of British Columbia",
+        "city": "Vancouver",
+        "country": "Canada"
+      },
+      "name": "PhD"
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Massachusetts Institute of Technology, Cambridge, United States",
+        "organisation": "Massachusetts Institute of Technology",
+        "city": "Cambridge",
+        "country": "United States"
+      },
+      "name": "Visiting Scholar - PhD Dissertation Research"
+    },
+    {
+      "institution": {
+        "countryCode": "GB",
+        "singleLineFormat": "London Business School, London, United Kingdom",
+        "organisation": "London Business School",
+        "city": "London",
+        "country": "United Kingdom"
+      },
+      "name": "MBA - Visiting Scholar"
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of British Columbia, Vancouver, Canada",
+        "organisation": "University of British Columbia",
+        "city": "Vancouver",
+        "country": "Canada"
+      },
+      "name": "BSc"
+    }
+  ],
+  "academicAppointments": [
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Rotman School of Management, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "subOrganisation": "Rotman School of Management",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "position": "Professor, Geoffrey Taber Chair in Entrepreneurship and Innovation",
+      "startDate": {
+        "year": 2014,
+        "dateTime": "2014-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Rotman School of Management, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "subOrganisation": "Rotman School of Management",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2014,
+        "dateTime": "2014-01-01T00:00:00-06:00"
+      },
+      "position": "Associate Professor",
+      "startDate": {
+        "year": 2008,
+        "dateTime": "2008-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "National Bureau of Economic Research, Cambridge, United States",
+        "organisation": "National Bureau of Economic Research",
+        "city": "Cambridge",
+        "country": "United States"
+      },
+      "position": "Research Associate",
+      "startDate": {
+        "year": 2008,
+        "dateTime": "2008-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Rotman School of Management, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "subOrganisation": "Rotman School of Management",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2008,
+        "dateTime": "2008-01-01T00:00:00-06:00"
+      },
+      "position": "Assistant Professor",
+      "startDate": {
+        "year": 2003,
+        "dateTime": "2003-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "Queen's University, Queen's School of Business, Kingston, Canada",
+        "organisation": "Queen's University",
+        "subOrganisation": "Queen's School of Business",
+        "city": "Kingston",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2003,
+        "dateTime": "2003-01-01T00:00:00-06:00"
+      },
+      "position": "Assistant Professor",
+      "startDate": {
+        "year": 2001,
+        "dateTime": "2001-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of British Columbia, Sauder School of Business, Vancouver, Canada",
+        "organisation": "University of British Columbia",
+        "subOrganisation": "Sauder School of Business",
+        "city": "Vancouver",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 1998,
+        "dateTime": "1998-01-01T00:00:00-06:00"
+      },
+      "position": "Lecturer",
+      "startDate": {
+        "year": 1998,
+        "dateTime": "1998-01-01T00:00:00-06:00"
+      }
+    }
+  ],
+  "discoveryId": "4927",
+  "emailAddress": {
+    "address": "ajay.agrawal@rotman.utoronto.ca"
+  },
+  "nonAcademicAppointments": [
+    {
+      "employer": {
+        "countryCode": "CA",
+        "singleLineFormat": "Creative Destruction Lab at Rotman School of Management, Toronto, Canada",
+        "organisation": "Creative Destruction Lab at Rotman School of Management",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "position": "Founder and Academic Director",
+      "startDate": {
+        "year": 2012,
+        "dateTime": "2012-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "employer": {
+        "countryCode": "CA",
+        "singleLineFormat": "NEXT Canada, Canada",
+        "organisation": "NEXT Canada",
+        "country": "Canada"
+      },
+      "position": "Cofounder and Academic Director",
+      "startDate": {
+        "year": 2010,
+        "dateTime": "2010-01-01T00:00:00-06:00"
+      }
+    }
+  ],
+  "explicitGroupMemberships": [
+    81,
+    550,
+    291
+  ],
+  "firstNameLastName": "Ajay Agrawal",
+  "equipmentLinkTypes": [],
+  "objectId": 4927,
+  "updatedWhen": "2026-12-05T04:31:04.6107218-06:00",
+  "customFilterFour": [
+    "Lawson Climate Institute (LCI)"
+  ],
+  "tabSummaryGrants": {
+    "value": "<p>Professor Agrawal's research explores the economics of artificial intelligence, science policy, entrepreneurial finance, and the geography of innovation.</p>",
+    "htmlStripped": "Professor Agrawal's research explores the economics of artificial intelligence, science policy, entrepreneurial finance, and the geography of innovation."
+  },
+  "elementsUserProfileUrl": "https://utoronto.elements.symplectic.org/userprofile.html?uid=4927",
+  "hasThumbnail": true,
+  "discoveryUrlId": "4927-ajay-agrawal",
+  "initials": "AK",
+  "orcid": {
+    "value": "0000-0002-0911-2194",
+    "uri": "https://orcid.org/0000-0002-0911-2194"
+  },
+  "positions": [
+    {
+      "position": "Professor",
+      "department": "Joseph L. Rotman School of Management",
+      "fromInstitutionalAppointment": false
+    }
+  ],
+  "groupLinkTypes": [],
+  "categoriesWithLinkedFavourites": {
+    "grants": false,
+    "professionalActivities": false,
+    "publications": false,
+    "teachingActivities": false,
+    "impact": false,
+    "projects": false,
+    "groups": false
+  },
+  "labels": [
+    {
+      "schemeDisplayName": "Institutional Strategic Initiatives",
+      "value": "Lawson Climate Institute (LCI)"
+    }
+  ],
+  "firstName": "Ajay",
+  "tabSummaryTeachingActivities": {
+    "value": "<p>Professor Agrawal currently teaches the Creative Destruction Lab MBA course and previously has taught \"Competition and Strategy in Creative Industries\" and \"Corporate Strategy\" in the MBA program and \"Economics of Innovation\" in the PhD program at the Rotman School of Management. He also taught \"Technology Strategy\" (MBA), \"Business Strategy\" (undergraduate), and \"Economics of Innovation\" (PhD) at Queen's University.</p>",
+    "htmlStripped": "Professor Agrawal currently teaches the Creative Destruction Lab MBA course and previously has taught \"Competition and Strategy in Creative Industries\" and \"Corporate Strategy\" in the MBA program and \"Economics of Innovation\" in the PhD program at the Rotman School of Management. He also taught \"Technology Strategy\" (MBA), \"Business Strategy\" (undergraduate), and \"Economics of Innovation\" (PhD) at Queen's University."
+  },
+  "groupMemberships": [
+    81,
+    550,
+    291
+  ],
+  "showAISummarisationButton": true,
+  "hasCollaborationData": true,
+  "slug": "4927-ajay-agrawal",
+  "profile_url": "https://discover.research.utoronto.ca/4927-ajay-agrawal",
+  "openalex": {
+    "id": "A5087299999",
+    "topics": [
+      "Ethics and Social Impacts of AI",
+      "Labor market dynamics and wage inequality",
+      "Migration and Labor Dynamics",
+      "Economic Growth and Productivity",
+      "Artificial Intelligence Applications"
+    ],
+    "top_publications": [
+      {
+        "id": "W2981278614",
+        "doi": null,
+        "title": "Prediction Machines: The Simple Economics of Artificial Intelligence",
+        "publication_year": 2018,
+        "authors": [
+          "Avi Goldfarb",
+          "Ajay Agrawal",
+          "Joshua S. Gans"
+        ],
+        "authors_count": 3,
+        "journal": null,
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null,
+        "oa_url": null,
+        "cited_by_count": 1722,
+        "primary_topic": "Artificial Intelligence Applications",
+        "topics": [
+          "Artificial Intelligence Applications",
+          "Impact of AI and Big Data on Business and Society",
+          "Ethics and Social Impacts of AI"
+        ],
+        "abstract": "Cheap changes everything -- The magic of prediction -- Why it's called intelligence -- Data is the new oil -- The new division of labor -- Unpacking decisions -- The value of judgment -- Taming complexity -- What machines can learn -- Fully automated decision-making -- Deconstructing workflows -- Decomposing decisions -- Job redesign -- AI in the C-suite --…",
+        "related_publications": [
+          {
+            "id": "W7116697305",
+            "doi": "https://doi.org/10.13140/rg.2.2.29419.40485",
+            "title": "AI-Driven Prediction",
+            "publication_year": 2025,
+            "authors": [
+              "Ijaz Durrani"
+            ],
+            "authors_count": 1,
+            "journal": null,
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Artificial Intelligence Applications",
+            "topics": [
+              "Artificial Intelligence Applications",
+              "Forecasting Techniques and Applications",
+              "Data Mining and Machine Learning Applications"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W2412052207",
+            "doi": null,
+            "title": "Prediction Trees: At the Cross-road of Statistics and Artificial Intelligence",
+            "publication_year": 2007,
+            "authors": [
+              "Antonio Ciampi"
+            ],
+            "authors_count": 1,
+            "journal": "Wiley eBooks",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Data Mining Algorithms and Applications",
+            "topics": [
+              "Data Mining Algorithms and Applications",
+              "Data Mining and Machine Learning Applications",
+              "Statistical Methods and Applications"
+            ],
+            "abstract": null
+          }
+        ]
+      },
+      {
+        "id": "W2920166258",
+        "doi": "https://doi.org/10.1257/jep.33.2.31",
+        "title": "Artificial Intelligence: The Ambiguous Labor Market Impact of Automating Prediction",
+        "publication_year": 2019,
+        "authors": [
+          "Ajay Agrawal",
+          "Joshua S. Gans",
+          "Avi Goldfarb"
+        ],
+        "authors_count": 3,
+        "journal": "The Journal of Economic Perspectives",
+        "volume": "33",
+        "issue": "2",
+        "first_page": "31",
+        "last_page": "50",
+        "oa_url": "https://doi.org/10.1257/jep.33.2.31",
+        "cited_by_count": 980,
+        "primary_topic": "Labor market dynamics and wage inequality",
+        "topics": [
+          "Labor market dynamics and wage inequality",
+          "Ethics and Social Impacts of AI",
+          "Impact of AI and Big Data on Business and Society"
+        ],
+        "abstract": "Recent advances in artificial intelligence are primarily driven by machine learning, a prediction technology. Prediction is useful because it is an input into decision-making. In order to appreciate the impact of artificial intelligence on jobs, it is important to understand the relative roles of prediction and decision tasks. We describe and provide examples of how artificial intelligence will affect labor,…",
+        "related_publications": [
+          {
+            "id": "W7213976023",
+            "doi": "https://doi.org/10.2139/ssrn.7490258",
+            "title": "Predicting AI's Impact on Labor Is a Core Machine Learning Problem",
+            "publication_year": 2026,
+            "authors": [
+              "Yong Suk Lee"
+            ],
+            "authors_count": 1,
+            "journal": "International Conference on Machine Learning",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lee26bo/lee26bo.pdf",
+            "cited_by_count": 0,
+            "primary_topic": "Labor market dynamics and wage inequality",
+            "topics": [
+              "Labor market dynamics and wage inequality",
+              "Ethics and Social Impacts of AI",
+              "Digital Economy and Work Transformation"
+            ],
+            "abstract": "Artificial intelligence is increasingly reshaping how work is performed, organized, and valued. Predicting AI's impact on labor is an interdisciplinary scientific question that examines how evolving AI capabilities interact with adoption, organizational change, and political and economic adjustments to reshape work and labor. This paper argues that predicting AI's impact on labor is a core problem for the AI and…"
+          },
+          {
+            "id": "W7125484962",
+            "doi": "https://doi.org/10.1109/iceei68459.2025.11330969",
+            "title": "The Impact of Predictive Robotics on the Labor Economy Through the Lens of Artificial Intelligence",
+            "publication_year": 2025,
+            "authors": [
+              "Sachin Ghai",
+              "Sunila Choudhary",
+              "C. Mukuntharaj",
+              "Mithhil Arora",
+              "A. Amudha"
+            ],
+            "authors_count": 6,
+            "journal": null,
+            "volume": null,
+            "issue": null,
+            "first_page": "1",
+            "last_page": "7",
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Labor market dynamics and wage inequality",
+            "topics": [
+              "Labor market dynamics and wage inequality",
+              "Impact of AI and Big Data on Business and Society",
+              "AI and HR Technologies"
+            ],
+            "abstract": "The AI-Driven Predictive Robotics Framework (AIPRF) integrates labor forecasting through machine learning with intelligent robotics to address dynamic workforce challenges. Unlike conventional systems that struggle with dislocation, rigidity, and weak execution mapping, AIPRF enables adaptive task reallocation, predictive reporting, and resilience to economic shifts. By simulating applications across varied labor environments, the framework demonstrates measurable efficiency gains while reducing workforce…"
+          },
+          {
+            "id": "W4412198838",
+            "doi": "https://doi.org/10.69938/keas.con2.250224",
+            "title": "Strategic forecasting of the economic importance of artificial intelligence in the labor market within the mechanisms of digital transformation (automation)",
+            "publication_year": 2025,
+            "authors": [
+              "Shuaib Abdul Muttalib Al-Hadithi",
+              "Mustafa Ahmed Abdel",
+              "Saeed Ali Mohammed"
+            ],
+            "authors_count": 3,
+            "journal": "خزائن للعلوم الاقتصادية والإدارية.",
+            "volume": null,
+            "issue": null,
+            "first_page": "264",
+            "last_page": "275",
+            "oa_url": "https://keas.uodiyala.edu.iq/index.php/kjeas/article/download/161/78",
+            "cited_by_count": 0,
+            "primary_topic": "Labor market dynamics and wage inequality",
+            "topics": [
+              "Labor market dynamics and wage inequality",
+              "Digital Economy and Work Transformation",
+              "Impact of AI and Big Data on Business and Society"
+            ],
+            "abstract": "Artificial intelligence (AI) is a branch of computer science that aims to develop systems capable of performing tasks that require human intelligence, such as learning, reasoning, analysis, and decision-making. It relies on technologies such as machine learning and deep learning to analyze big data and automatically improve performance. AI is radically transforming the labor market, enhancing efficiency and creating new…"
+          }
+        ]
+      },
+      {
+        "id": "W2804691590",
+        "doi": "https://doi.org/10.1016/j.infoecopol.2019.05.001",
+        "title": "Exploring the impact of artificial Intelligence: Prediction versus judgment",
+        "publication_year": 2019,
+        "authors": [
+          "Ajay Agrawal",
+          "Joshua S. Gans",
+          "Avi Goldfarb"
+        ],
+        "authors_count": 3,
+        "journal": "Information Economics and Policy",
+        "volume": "47",
+        "issue": null,
+        "first_page": "1",
+        "last_page": "6",
+        "oa_url": "https://utoronto.scholaris.ca/bitstreams/ac1dad77-3301-4fa7-9305-098cec02d708/download",
+        "cited_by_count": 506,
+        "primary_topic": "Impact of AI and Big Data on Business and Society",
+        "topics": [
+          "Impact of AI and Big Data on Business and Society",
+          "Labor market dynamics and wage inequality",
+          "Artificial Intelligence Applications"
+        ],
+        "abstract": null,
+        "related_publications": [
+          {
+            "id": "W3125403953",
+            "doi": "https://doi.org/10.3386/w25619",
+            "title": "Artificial Intelligence: The Ambiguous Labor Market Impact of Automating Prediction",
+            "publication_year": 2019,
+            "authors": [
+              "Ajay K. Agrawal",
+              "Joshua S. Gans",
+              "Avi Goldfarb"
+            ],
+            "authors_count": 3,
+            "journal": "National Bureau of Economic Research",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://doi.org/10.3386/w25619",
+            "cited_by_count": 25,
+            "primary_topic": "Labor market dynamics and wage inequality",
+            "topics": [
+              "Labor market dynamics and wage inequality",
+              "Ethics and Social Impacts of AI",
+              "Impact of AI and Big Data on Business and Society"
+            ],
+            "abstract": "Recent advances in artificial intelligence are primarily driven by machine learning, a prediction technology. Prediction is useful because it is an input into decision-making. In order to appreciate the impact of artificial intelligence on jobs, it is important to understand the relative roles of prediction and decision tasks. We describe and provide examples of how artificial intelligence will affect labor,…"
+          },
+          {
+            "id": "W2801238846",
+            "doi": "https://doi.org/10.3386/w24243",
+            "title": "Prediction, Judgment and Complexity: A Theory of Decision Making and Artificial Intelligence",
+            "publication_year": 2018,
+            "authors": [
+              "Ajay K. Agrawal",
+              "Joshua S. Gans",
+              "Avi Goldfarb"
+            ],
+            "authors_count": 3,
+            "journal": "National Bureau of Economic Research",
+            "volume": null,
+            "issue": null,
+            "first_page": "89",
+            "last_page": "110",
+            "oa_url": "https://doi.org/10.3386/w24243",
+            "cited_by_count": 217,
+            "primary_topic": "Decision-Making and Behavioral Economics",
+            "topics": [
+              "Decision-Making and Behavioral Economics",
+              "Artificial Intelligence Applications",
+              "Impact of AI and Big Data on Business and Society"
+            ],
+            "abstract": "We interpret recent developments in the field of artificial intelligence (AI) as improvements in prediction technology. In this paper, we explore the consequences of improved prediction in decision-making. To do so, we adapt existing models of decision-making under uncertainty to account for the process of determining payoffs. We label this process of determining the payoffs 'judgment.'There is a risky action,…"
+          },
+          {
+            "id": "W7123536262",
+            "doi": "https://doi.org/10.7551/mitpress/15248.003.0008",
+            "title": "Complements to Prediction",
+            "publication_year": 2025,
+            "authors": [
+              "Joshua Gans"
+            ],
+            "authors_count": 1,
+            "journal": "The MIT Press eBooks",
+            "volume": null,
+            "issue": null,
+            "first_page": "59",
+            "last_page": "72",
+            "oa_url": "https://direct.mit.edu/books/oa-monograph/chapter-pdf/2575714/c004400_9780262384964.pdf",
+            "cited_by_count": 0,
+            "primary_topic": "Artificial Intelligence Applications",
+            "topics": [
+              "Artificial Intelligence Applications",
+              "Artificial Intelligence in Healthcare and Education",
+              "Decision-Making and Behavioral Economics"
+            ],
+            "abstract": "Complements to Prediction While substitutes reduce the demand for prediction, complements increase it. Given our focus here on how prediction improves decision-making, a complement is a skill or activity that will improve the marginal value of prediction in making decisions. In this chapter, it is argued that the main complement to prediction in decision-making is what will be termed judgment.…"
+          }
+        ]
+      }
+    ]
+  },
+  "research_interests": [
+    "Ethics and Social Impacts of AI",
+    "Labor market dynamics and wage inequality",
+    "Migration and Labor Dynamics",
+    "Economic Growth and Productivity",
+    "Artificial Intelligence Applications"
+  ],
+  "ttw": [
+    {
+      "url": "https://luma.com/4eciyuzk",
+      "slug": "4eciyuzk",
+      "title": "Anchored In Innovation - Agentic AI, Data Architecture & Governance",
+      "description": "This ‘Anchored In Innovation Executive Session’ is designed for senior technology leaders responsible for enabling AI-driven transformation while maintaining operational stability, trust, and control.\nAs organizations move beyond experimentation into AI systems that can plan, decide, and act, technology executives sit at the center of a rapidly expanding mandate—balancing innovation velocity with security, governance, and enterprise risk.\nThis executive technology briefing session provides a practical, executive‑level forum to explore how Agentic AI, modern data architecture, and AI governance must evolve together to support scalable, defensible adoption.\nThis session is deliberately non‑vendor, non‑theoretical, and grounded in real operating environments.\nThis session is deliberately non vendor, non theoretical, and grounded in real operating environments.\nAgentic AI in Practice\r\n• What distinguishes Agentic AI from GenAI, RPA, and traditional automation\r\n• Where enterprises are realistically deploying agents today\r\n• Early signals that indicate whether an initiative can scale safely\nData Architecture as an Enabler (and Governor)\r\nTechnology executives will explore:\r\n• Why agentic systems are only as reliable as their underlying data architecture\r\n• Architectural controls for:\r\no Data quality and validation\r\no Lineage, traceability, and explainability\r\no Context management and grounding\r\n• Patterns that allow innovation without sacrificing operability or auditability\nEngineering Governance into the Stack\r\nMoving governance “left” into solution design, including:\r\n• Embedding guardrails into platforms rather than relying on downstream controls\r\n• Integrating AI governance with existing SDLC, platform, and risk practices\r\n• Defining clear ownership for agent behaviour, outcomes, and failures\r\n• Designing for human in the loop and human on the loop oversight where it matters\nSecurity, Resilience & Trust\r\n• How agentic AI expands the attack surface across data pipelines and orchestration layers\r\n• Risks introduced by tool calling agents and autonomous decision flows\r\n• Practical controls to preserve trust without slowing teams down\nFormat\r\n• Closed door, peer level executive session\r\n• Facilitated discussion with shared problem solving\r\n• Designed to surface patterns, pitfalls, and pragmatic solutions\r\nThe session prioritizes technology leader realities—budget pressure, constrained talent, legacy platforms, and rising expectations from boards and regulators.\nOutcomes for Technology Executives\r\nParticipants will leave with:\r\n• A clearer mental model of where Agentic AI belongs (and doesn’t)\r\n• Reference architecture patterns for enabling autonomous systems safely\r\n• Practical governance models aligned to engineering and platform teams\r\n• Better questions to ask vendors, architects, and delivery teams\r\n• Peer validated insights from leaders facing similar challenges\nWhy Anchoram Consulting / Harry Cheema\r\nAnchoram Consulting works with organizations operating in regulated, security sensitive, and mission critical environments, specializing in:\r\n• AI governance and responsible AI implementation\r\n• Data architecture and digital strategy\r\n• Cybersecurity and enterprise risk\r\n• Complex transformation under operational constraints\nHarpreet (Harry) Cheema brings hands on experience advising technology leaders where failure is not an option, translating governance and risk into architectural and operational decisions that teams can actually implement.\nThis session is particularly well suited for:\r\n• CIOs, CTOs, and CDOs\r\n• Heads of Engineering, Architecture, and Platforms\r\n• CISOs and technology risk leaders\r\n• Digital and transformation executives preparing for AI scale\nSpace is limited and there will be a waitlist for this highly anticipated event.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/4oig8vtj",
+      "slug": "4oig8vtj",
+      "title": "Mantle's AI Showcase: Fintech Agents",
+      "description": "Join us at Mantle HQ for an afternoon of deep-dive technical demos, networking, and a look into the future of AI in financial technology.\n\n🎙️ Featured Presentation: Cap Table Copilot\nTo kick things off, Jarrett Quan-Hin (co-founder of Mantle) will be showcasing Mantle's Cap Table Copilot. Mantle Copilot is an AI collaborator that encodes decades of operational equity expertise to help founders manage complex ownership scenarios without needing to be cap table experts.\n\n🚀 Call for Demos: Show Us What You’re Building\nAre you building something cool in the AI space? We want to see it! We are specifically looking for demos that touch on:\nAI in Fintech: Risk modeling, automated compliance, agentic workflows for finance, personalized banking, etc.\nInfrastructure: Unique ways you’re deploying, monitoring, or optimizing LLMs.\nDeveloper Tools: Utilities that make the AI dev experience better.\n\n👉 Submit your demo here\nOur team will review demo submissions on a rolling basis, and you'll be notified by May 15th to confirm your demo slot.\n\nAGENDA\n4:00 PM — Doors Open & Networking (pizza + drinks provided)\n4:30 PM — Welcome & Intros\n4:35 PM — Feature Presentation: Jarrett Quan-Hin\n5:00 PM — Community Lightning Demos\n6:00 PM — Post-Demo Mingling\n\nAn RSVP via Luma is required for entry. Capacity is limited to ensure a high-quality environment for builders.\n\nAbout Mantle\nMantle is a Toronto-based startup offering a modern, founder-friendly cap table management platform for startups and high-growth companies. The company is backed by a host of investors, including the Leaders Fund, Eniac Ventures, Craft Ventures, Sierra Ventures, and Vaynerfund.\nWe're giving away free cap table management to founders with our Mantle Starter plan.\nSign up for your free account or a demo at withmantle.com.\n\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/ttw-instalily",
+      "slug": "ttw-instalily",
+      "title": "Building AI for Enterprise with InstaLILY x Google",
+      "description": "What does it actually take to deploy AI inside enterprise systems?\n\nInstaLILY builds AI agents that automate workflows across industrial distribution, healthcare, and construction. We're backed by Insight Partners and supported by the Google, NVIDIA, and Microsoft ecosystems.\n\nJoin us for a rooftop evening in Toronto with drinks and a fireside conversation between our CEO Amit Shah and Naveen Nigam, who leads Google's Americas Startup and Developer Ecosystem. They'll dig into the InstaLILY journey: how we got here, what works, what breaks, and what changes when AI runs in production. Stay for small-group conversations led by the InstaLILY team and Toronto operators building in this space.\n\nSpace is limited. Registration is reviewed.\nMonday, May 25 · Toronto Tech Week · Toronto\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/tiequest-2026",
+      "slug": "tiequest-2026",
+      "title": "TiEQuest Summit 2026",
+      "description": "TiEQuest Summit 2026 brings together founders, operators, investors, and builders for a lively morning of big ideas, honest conversations, and fresh momentum around building in Canada for the world.\n\nSet at the U of T Schwartz Reisman Innovation Campus, the summit will spotlight the challenges and opportunities of scaling ambitious companies from Toronto and beyond, with a focus on what it really takes to turn local talent and bold thinking into global impact.\n\nExpect an energizing mix of sharp talks, practical insights, and plenty of room to connect with people who are actively shaping the future of tech and entrepreneurship in Canada.\n\nWhether you are launching your first company, growing something meaningful, or looking for your next spark, this is a great chance to learn, meet interesting people, and leave feeling fired up for what comes next.\n\n\nTechTO is Canada’s largest community of tech builders - connecting 60,000+ founders, operators, and investors through year-round meetups, curated dinners, peer tables, and media storytelling. Interested in learning more? techto.org. For sponsorship inquiries, reach out to partnerships@techto.org.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com\n\nAll tickets are final sale and may not be transferred or refunded. By attending the event, you consent to being photographed and recorded on video, and to receiving communications from us, including our newsletter."
+    },
+    {
+      "url": "https://luma.com/MaRSTTW-HypeVSReality",
+      "slug": "MaRSTTW-HypeVSReality",
+      "title": "Hype versus reality: Valuation in the age of AI",
+      "description": "The investment decisions VCs make today are influencing the technologies of tomorrow. But how are investors assessing early-stage AI companies and their solutions? Hear from several seasoned AI investors as they share their decision-making strategies and how AI is changing the concept of risk in the venture capital space.\n\nAgenda\n9:00 a.m. - Registration\n9:15 a.m. - Opening remarks\n9:20 a.m. - Panel discussion\n10:00 a.m. - Networking\n\nSpeakers:\nBrandon Zhao, Partner, Two Small Fish Ventures\nParinaz Sobhani, Head of AI, Sagard Holdings\nRobbie Marks, Director of Investments, MaRS IAF\nJeanne Lam, SVP Growth & Global Marketing, Propel Holdings (moderator)\n\nAttend MaRS Mornings during Toronto Tech Week for networking and insights from tech and innovation leaders. Whether you are scaling a startup, managing a fund or seeking new opportunities this is your \"daily stand-up\" with the innovation community.\nAttendees include:\nFounders\nInvestors\nPolicy-makers\nCorporate partners\nTech media\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    }
+  ]
+}

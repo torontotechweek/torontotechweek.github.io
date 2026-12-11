@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GANS, J. // 23808-joshua-gans</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Modern Paper TUI Palette */
+            --desk-bg: #E6E2D8;
+            --paper-screen: #FAF8F3;
+            --paper-chrome: #F1EDE3;
+            --tui-border: #BDB5A4;
+            --tui-rule: #D6CFC0;
+            
+            /* Colored Ink Syntax Palette */
+            --ink-primary: #22252A;
+            --ink-muted: #757168;
+            --ink-blue: #1D6496;
+            --ink-green: #246A46;
+            --ink-rust: #B8522E;
+            --ink-purple: #6A488E;
+            --ink-ochre: #A66E1E;
+
+            /* Standardized Type Scale */
+            --font-mono: 'JetBrains Mono', monospace;
+            --text-lg: 0.92rem;
+            --text-md: 0.65rem;
+            --text-base: 0.61rem;
+            --text-sm: 0.58rem;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--desk-bg);
+            color: var(--ink-primary);
+            font-family: var(--font-mono);
+            font-size: var(--text-base);
+            line-height: 1.45;
+            min-height: 100vh;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            padding: 1.5rem 0.75rem;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* =========================
+           LAYOUT & WINDOW CHROME
+           ========================= */
+        .layout {
+            width: 100%;
+            max-width: 1040px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.25rem;
+        }
+
+        .column {
+            width: 100%;
+            max-width: 332px;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .column.wide {
+            flex: 1;
+            min-width: 0;
+        }
+
+        @media (min-width: 780px) {
+            body {
+                align-items: center;
+                padding: 2.5rem 1.5rem;
+            }
+
+            .layout {
+                flex-direction: row;
+                align-items: flex-start;
+                justify-content: center;
+                gap: 1.5rem;
+            }
+
+            .column.wide {
+                max-width: 660px;
+            }
+        }
+
+        .tui-window {
+            width: 100%;
+            background: var(--paper-screen);
+            border: 1px solid var(--tui-border);
+            border-radius: 14px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 
+                0 2px 6px rgba(34, 37, 42, 0.04),
+                0 14px 28px -8px rgba(34, 37, 42, 0.12);
+        }
+
+        .window-header {
+            background: var(--paper-chrome);
+            border-bottom: 1px solid var(--tui-border);
+            padding: 0.6rem 0.95rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+        }
+
+        .window-controls {
+            display: flex;
+            gap: 0.35rem;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+        }
+
+        .dot-close { background: #E07A5F; }
+        .dot-min   { background: #E9C46A; }
+        .dot-max   { background: #81B29A; }
+
+        .window-title {
+            font-weight: 500;
+            letter-spacing: 0.03em;
+        }
+
+        .tui-canvas {
+            padding: 0.95rem 0.9rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.95rem;
+        }
+
+        .tui-pane {
+            border: 1px solid var(--tui-border);
+            border-radius: 4px;
+            padding: 0.85rem 0.8rem 0.75rem;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+        }
+
+        .pane-title {
+            position: absolute;
+            top: -0.58rem;
+            left: 0.55rem;
+            background: var(--paper-screen);
+            padding: 0 0.35rem;
+            font-size: var(--text-base);
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.04em;
+            white-space: nowrap;
+        }
+
+        /* =========================
+           STANDARDIZED CONTENT RULES
+           ========================= */
+
+        /* Rule 1: Bullets are ONLY for compact inline/wrapped keyword tags */
+        .tag-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.3rem 0.65rem;
+        }
+
+        .tag-item {
+            display: inline-flex;
+            align-items: baseline;
+            gap: 0.28rem;
+            font-size: var(--text-base);
+            color: var(--ink-primary);
+            line-height: 1.35;
+        }
+
+        .tag-glyph {
+            color: var(--ink-green);
+            user-select: none;
+        }
+
+        /* Rule 2: Structured items use clean vertical stacks + dashed rules (no bullets) */
+        .record-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+
+        .record-list.spacious {
+            gap: 0.95rem;
+        }
+
+        .record-list.compact {
+            gap: 0.45rem;
+        }
+
+        .record-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.22rem;
+            min-width: 0;
+        }
+
+        .record-sep {
+            border: 0;
+            border-top: 1px dashed var(--tui-rule);
+        }
+
+        /* Rule 3: Consistent typography & link tokens across all panes */
+        .record-title {
+            font-size: var(--text-md);
+            font-weight: 700;
+            color: var(--ink-primary);
+            line-height: 1.4;
+        }
+
+        .record-title.sub {
+            font-size: var(--text-base);
+        }
+
+        .record-meta {
+            font-size: var(--text-sm);
+            color: var(--ink-blue);
+            line-height: 1.4;
+        }
+
+        .record-meta em {
+            font-style: italic;
+        }
+
+        .record-body {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            line-height: 1.48;
+        }
+
+        .record-footer {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 0.5rem;
+            margin-top: 0.05rem;
+        }
+
+        .record-links {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+
+        .action-link {
+            font-size: var(--text-sm);
+            font-weight: 700;
+            color: var(--ink-green);
+            text-decoration: none;
+            letter-spacing: 0.02em;
+            transition: color 0.15s ease;
+        }
+
+        .action-link:hover {
+            color: var(--ink-primary);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        /* Nested Subcategory Block */
+        .sub-section {
+            margin-top: 0.35rem;
+            padding: 0.55rem 0.65rem;
+            background: var(--paper-chrome);
+            border: 1px solid var(--tui-rule);
+            border-radius: 4px;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+        }
+
+        .sub-label {
+            font-size: var(--text-sm);
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.04em;
+        }
+
+        .empty-state {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            font-style: italic;
+        }
+
+        /* Identity Header Block */
+        .identity-grid {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.85rem;
+        }
+
+        .portrait-box {
+            width: 80px;
+            height: 80px;
+            aspect-ratio: 1 / 1;
+            margin-top: 0.14rem;
+            background: var(--paper-chrome);
+            border: 1px solid var(--tui-border);
+            border-radius: 3px;
+            overflow: hidden;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .portrait-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+            display: block;
+        }
+
+        .portrait-initials {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.06em;
+            user-select: none;
+        }
+
+        .identity-info {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            min-width: 0;
+        }
+
+        .faculty-name {
+            font-size: var(--text-lg);
+            font-weight: 700;
+            color: var(--ink-primary);
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+        }
+
+        .faculty-role {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            line-height: 1.45;
+        }
+
+        /* TUI Footer Action Bar */
+        .tui-footer {
+            background: var(--paper-chrome);
+            border-top: 1px solid var(--tui-border);
+            display: flex;
+            align-items: stretch;
+            font-size: var(--text-base);
+        }
+
+        .footer-link {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.55rem 0.4rem;
+            text-decoration: none;
+            color: var(--ink-green);
+            font-weight: 700;
+            letter-spacing: 0.03em;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+
+        .footer-link.secondary {
+            color: var(--ink-rust);
+        }
+
+        .footer-link + .footer-link {
+            border-left: 1px solid var(--tui-border);
+        }
+
+        .footer-link:hover {
+            background: var(--ink-primary);
+            color: var(--paper-screen);
+        }
+    </style>
+</head>
+<body>
+
+    <main class="layout">
+
+        <!-- Column 1 -->
+        <div class="column">
+
+            <!-- Window 1: Faculty Profile -->
+            <section class="tui-window" aria-label="Faculty Profile">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">23808-joshua-gans</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Identity -->
+                    <div class="tui-pane">
+                        <span class="pane-title">IDENTITY</span>
+                        <div class="identity-grid">
+                            <div class="portrait-box">
+                                <img src="thumbnail.png" width="80" height="80" alt="Joshua Gans">
+                            </div>
+                            <div class="identity-info">
+                                <h1 class="faculty-name">Joshua Gans</h1>
+                                <p class="faculty-role">Professor, Joseph L. Rotman School of Management</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pane: Research Interests -->
+                    <div class="tui-pane">
+                        <span class="pane-title">RESEARCH_INTERESTS</span>
+                        <div class="tag-grid">
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Media studies (except social media and digital media)</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Communication technology and digital media studies</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Economics</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Economics of development and growth</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Economics, n.e.c.</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Industry economics and industrial organization</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Pane: Initiatives -->
+                    <div class="tui-pane">
+                        <span class="pane-title">INITIATIVES</span>
+                        <div class="record-list">
+                            <div class="record-item">
+                                <span class="record-title">Schwartz Reisman Institute for Technology and Society (SRI)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <footer class="tui-footer">
+                    <a href="https://discover.research.utoronto.ca/23808-joshua-gans" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/23808-joshua-gans">
+                        Profile ↗
+                    </a>
+
+                </footer>
+
+            </section>
+
+            <!-- Window 2: TTW Events -->
+            <section class="tui-window" aria-label="Toronto Tech Week Events">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">23808-joshua-gans</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Related TTW Events -->
+                    <div class="tui-pane">
+                        <span class="pane-title">RELATED_TTW_EVENTS</span>
+                        <div class="record-list">
+                            <article class="record-item">
+                                <span class="record-title">Hype versus reality: Valuation in the age of AI</span>
+                                <p class="record-body">The investment decisions VCs make today are influencing the technologies of tomorrow. But how are investors assessing early-stage AI companies and their solutions? Hear…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/MaRSTTW-HypeVSReality" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">CVC Leaders Happy Hour</span>
+                                <p class="record-body">Join us for an exclusive evening of connection and collaboration at our CVC Leaders Happy Hour — a curated gathering designed for corporate venture…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/qf57nkqn" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Compute costs: Accounting for AI’s hidden energy bill</span>
+                                <p class="record-body">This panel explores how energy prices, data centres and infrastructure constraints are reshaping AI economics and how innovators are tackling AI’s energy issues. We…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/MaRSTTW-ComputeCostsAI" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">New world order: Scaling globally in an era of “middle power” ties</span>
+                                <p class="record-body">Tariffs and market uncertainty have had detrimental effects on Canadian startups. Amid the upheaval, however, new opportunities are emerging. This panel will explore how…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/MaRSTTW-NewWorldOrder" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">From Signal to Execution: The AI Trading Frontier</span>
+                                <p class="record-body">Moomoo Trade will host an exclusive, high-impact session at its Bloor Street flagship store, bringing together advanced traders, technologists, and media for a first…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/cfu15o75" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- Column 2 -->
+        <div class="column wide">
+
+            <!-- Window 3: Publications -->
+            <section class="tui-window" aria-label="Publications">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">23808-joshua-gans</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Top Cited Publications -->
+                    <div class="tui-pane">
+                        <span class="pane-title">TOP_PUBLICATIONS</span>
+                        <div id="recent-pub" class="record-list spacious">
+                            <article class="record-item">
+                                <h2 class="record-title">Prediction Machines: The Simple Economics of Artificial Intelligence</h2>
+                                <div class="record-meta">Goldfarb, A., Agrawal, A., &amp; Gans, J. S. (2018). Monograph / Archive.</div>
+                                <p class="record-body">Cheap changes everything -- The magic of prediction -- Why it&#x27;s called intelligence -- Data is the new oil -- The new division of labor -- Unpacking decisions -- The value of judgment -- Taming complexity…</p>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                        <a class="action-link" href="https://openalex.org/W2981278614" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">AI-Driven Prediction</div>
+                                        <div class="record-meta">Durrani, I. (2025). Monograph / Archive.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.13140/rg.2.2.29419.40485" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Prediction Trees: At the Cross-road of Statistics and Artificial Intelligence</div>
+                                        <div class="record-meta">Ciampi, A. (2007). <em>Wiley eBooks</em>.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://openalex.org/W2412052207" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <h2 class="record-title">The product market and the market for “ideas”: commercialization strategies for technology entrepreneurs</h2>
+                                <div class="record-meta">Gans, J. S. &amp; Stern, S. (2003). <em>Research Policy</em>, <em>32</em>(2), 333–350.</div>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                    <a class="action-link" href="https://doi.org/10.2139/ssrn.317219" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                        <a class="action-link" href="https://doi.org/10.1016/s0048-7333(02)00103-8" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Clockspeed, competition, and cooperation: incumbent motives and the market for ideas</div>
+                                        <div class="record-meta">Carter, W. R. &amp; Jackson, G. (2019). <em>Journal of Small Business &amp; Entrepreneurship</em>, <em>32</em>(3), 241–264.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1080/08276331.2018.1530407" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Clockspeed and Cooperation: Incumbent Motives to Participate in the Market for Ideas</div>
+                                        <div class="record-meta">Carter, W. R. &amp; Jackson, G. (2018). <em>Academy of Management Proceedings</em>, <em>2018</em>(1), 10340.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.5465/ambpp.2018.10340abstract" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">When Does Start-Up Innovation Spur the Gale of Creative Destruction?</div>
+                                        <div class="record-meta">Gans, J. S., Hsu, D. H., &amp; Stern, S. (2002). <em>The RAND Journal of Economics</em>, <em>33</em>(4), 571.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://www.econstor.eu/bitstream/10419/38637/1/393641392.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.2307/3087475" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <h2 class="record-title">Artificial Intelligence: The Ambiguous Labor Market Impact of Automating Prediction</h2>
+                                <div class="record-meta">Agrawal, A., Gans, J. S., &amp; Goldfarb, A. (2019). <em>The Journal of Economic Perspectives</em>, <em>33</em>(2), 31–50.</div>
+                                <p class="record-body">Recent advances in artificial intelligence are primarily driven by machine learning, a prediction technology. Prediction is useful because it is an input into decision-making. In order to appreciate the impact of artificial intelligence on jobs, it…</p>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                    <a class="action-link" href="https://doi.org/10.1257/jep.33.2.31" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                        <a class="action-link" href="https://doi.org/10.1257/jep.33.2.31" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Exploring the impact of artificial Intelligence: Prediction versus judgment</div>
+                                        <div class="record-meta">Agrawal, A., Gans, J. S., &amp; Goldfarb, A. (2019). <em>Information Economics and Policy</em>, <em>47</em>, 1–6.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://utoronto.scholaris.ca/bitstreams/ac1dad77-3301-4fa7-9305-098cec02d708/download" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.1016/j.infoecopol.2019.05.001" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Predicting AI&#x27;s Impact on Labor Is a Core Machine Learning Problem</div>
+                                        <div class="record-meta">Lee, Y. S. (2026). <em>International Conference on Machine Learning</em>.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/lee26bo/lee26bo.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.2139/ssrn.7490258" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">The Impact of Predictive Robotics on the Labor Economy Through the Lens of Artificial Intelligence</div>
+                                        <div class="record-meta">Ghai, S. et al. (2025). Monograph / Archive.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1109/iceei68459.2025.11330969" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

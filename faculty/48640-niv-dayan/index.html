@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAYAN, N. // 48640-niv-dayan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Modern Paper TUI Palette */
+            --desk-bg: #E6E2D8;
+            --paper-screen: #FAF8F3;
+            --paper-chrome: #F1EDE3;
+            --tui-border: #BDB5A4;
+            --tui-rule: #D6CFC0;
+            
+            /* Colored Ink Syntax Palette */
+            --ink-primary: #22252A;
+            --ink-muted: #757168;
+            --ink-blue: #1D6496;
+            --ink-green: #246A46;
+            --ink-rust: #B8522E;
+            --ink-purple: #6A488E;
+            --ink-ochre: #A66E1E;
+
+            /* Standardized Type Scale */
+            --font-mono: 'JetBrains Mono', monospace;
+            --text-lg: 0.92rem;
+            --text-md: 0.65rem;
+            --text-base: 0.61rem;
+            --text-sm: 0.58rem;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--desk-bg);
+            color: var(--ink-primary);
+            font-family: var(--font-mono);
+            font-size: var(--text-base);
+            line-height: 1.45;
+            min-height: 100vh;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            padding: 1.5rem 0.75rem;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* =========================
+           LAYOUT & WINDOW CHROME
+           ========================= */
+        .layout {
+            width: 100%;
+            max-width: 1040px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.25rem;
+        }
+
+        .column {
+            width: 100%;
+            max-width: 332px;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .column.wide {
+            flex: 1;
+            min-width: 0;
+        }
+
+        @media (min-width: 780px) {
+            body {
+                align-items: center;
+                padding: 2.5rem 1.5rem;
+            }
+
+            .layout {
+                flex-direction: row;
+                align-items: flex-start;
+                justify-content: center;
+                gap: 1.5rem;
+            }
+
+            .column.wide {
+                max-width: 660px;
+            }
+        }
+
+        .tui-window {
+            width: 100%;
+            background: var(--paper-screen);
+            border: 1px solid var(--tui-border);
+            border-radius: 14px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 
+                0 2px 6px rgba(34, 37, 42, 0.04),
+                0 14px 28px -8px rgba(34, 37, 42, 0.12);
+        }
+
+        .window-header {
+            background: var(--paper-chrome);
+            border-bottom: 1px solid var(--tui-border);
+            padding: 0.6rem 0.95rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+        }
+
+        .window-controls {
+            display: flex;
+            gap: 0.35rem;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+        }
+
+        .dot-close { background: #E07A5F; }
+        .dot-min   { background: #E9C46A; }
+        .dot-max   { background: #81B29A; }
+
+        .window-title {
+            font-weight: 500;
+            letter-spacing: 0.03em;
+        }
+
+        .tui-canvas {
+            padding: 0.95rem 0.9rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.95rem;
+        }
+
+        .tui-pane {
+            border: 1px solid var(--tui-border);
+            border-radius: 4px;
+            padding: 0.85rem 0.8rem 0.75rem;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+        }
+
+        .pane-title {
+            position: absolute;
+            top: -0.58rem;
+            left: 0.55rem;
+            background: var(--paper-screen);
+            padding: 0 0.35rem;
+            font-size: var(--text-base);
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.04em;
+            white-space: nowrap;
+        }
+
+        /* =========================
+           STANDARDIZED CONTENT RULES
+           ========================= */
+
+        /* Rule 1: Bullets are ONLY for compact inline/wrapped keyword tags */
+        .tag-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.3rem 0.65rem;
+        }
+
+        .tag-item {
+            display: inline-flex;
+            align-items: baseline;
+            gap: 0.28rem;
+            font-size: var(--text-base);
+            color: var(--ink-primary);
+            line-height: 1.35;
+        }
+
+        .tag-glyph {
+            color: var(--ink-green);
+            user-select: none;
+        }
+
+        /* Rule 2: Structured items use clean vertical stacks + dashed rules (no bullets) */
+        .record-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+
+        .record-list.spacious {
+            gap: 0.95rem;
+        }
+
+        .record-list.compact {
+            gap: 0.45rem;
+        }
+
+        .record-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.22rem;
+            min-width: 0;
+        }
+
+        .record-sep {
+            border: 0;
+            border-top: 1px dashed var(--tui-rule);
+        }
+
+        /* Rule 3: Consistent typography & link tokens across all panes */
+        .record-title {
+            font-size: var(--text-md);
+            font-weight: 700;
+            color: var(--ink-primary);
+            line-height: 1.4;
+        }
+
+        .record-title.sub {
+            font-size: var(--text-base);
+        }
+
+        .record-meta {
+            font-size: var(--text-sm);
+            color: var(--ink-blue);
+            line-height: 1.4;
+        }
+
+        .record-meta em {
+            font-style: italic;
+        }
+
+        .record-body {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            line-height: 1.48;
+        }
+
+        .record-footer {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 0.5rem;
+            margin-top: 0.05rem;
+        }
+
+        .record-links {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+
+        .action-link {
+            font-size: var(--text-sm);
+            font-weight: 700;
+            color: var(--ink-green);
+            text-decoration: none;
+            letter-spacing: 0.02em;
+            transition: color 0.15s ease;
+        }
+
+        .action-link:hover {
+            color: var(--ink-primary);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        /* Nested Subcategory Block */
+        .sub-section {
+            margin-top: 0.35rem;
+            padding: 0.55rem 0.65rem;
+            background: var(--paper-chrome);
+            border: 1px solid var(--tui-rule);
+            border-radius: 4px;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+        }
+
+        .sub-label {
+            font-size: var(--text-sm);
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.04em;
+        }
+
+        .empty-state {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            font-style: italic;
+        }
+
+        /* Identity Header Block */
+        .identity-grid {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.85rem;
+        }
+
+        .portrait-box {
+            width: 80px;
+            height: 80px;
+            aspect-ratio: 1 / 1;
+            margin-top: 0.14rem;
+            background: var(--paper-chrome);
+            border: 1px solid var(--tui-border);
+            border-radius: 3px;
+            overflow: hidden;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .portrait-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+            display: block;
+        }
+
+        .portrait-initials {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.06em;
+            user-select: none;
+        }
+
+        .identity-info {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            min-width: 0;
+        }
+
+        .faculty-name {
+            font-size: var(--text-lg);
+            font-weight: 700;
+            color: var(--ink-primary);
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+        }
+
+        .faculty-role {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            line-height: 1.45;
+        }
+
+        /* TUI Footer Action Bar */
+        .tui-footer {
+            background: var(--paper-chrome);
+            border-top: 1px solid var(--tui-border);
+            display: flex;
+            align-items: stretch;
+            font-size: var(--text-base);
+        }
+
+        .footer-link {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.55rem 0.4rem;
+            text-decoration: none;
+            color: var(--ink-green);
+            font-weight: 700;
+            letter-spacing: 0.03em;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+
+        .footer-link.secondary {
+            color: var(--ink-rust);
+        }
+
+        .footer-link + .footer-link {
+            border-left: 1px solid var(--tui-border);
+        }
+
+        .footer-link:hover {
+            background: var(--ink-primary);
+            color: var(--paper-screen);
+        }
+    </style>
+</head>
+<body>
+
+    <main class="layout">
+
+        <!-- Column 1 -->
+        <div class="column">
+
+            <!-- Window 1: Faculty Profile -->
+            <section class="tui-window" aria-label="Faculty Profile">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">48640-niv-dayan</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Identity -->
+                    <div class="tui-pane">
+                        <span class="pane-title">IDENTITY</span>
+                        <div class="identity-grid">
+                            <div class="portrait-box">
+                                <img src="thumbnail.png" width="80" height="80" alt="Niv Dayan">
+                            </div>
+                            <div class="identity-info">
+                                <h1 class="faculty-name">Niv Dayan</h1>
+                                <p class="faculty-role">Assistant Professor, Faculty of Arts and Science, Department of Computer Science</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pane: Research Interests -->
+                    <div class="tui-pane">
+                        <span class="pane-title">RESEARCH_INTERESTS</span>
+                        <div class="tag-grid">
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Algorithms and data structures</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Database management</span></span>
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Computer memory systems and storage</span></span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <footer class="tui-footer">
+                    <a href="https://discover.research.utoronto.ca/48640-niv-dayan" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://discover.research.utoronto.ca/48640-niv-dayan">
+                        Profile ↗
+                    </a>
+
+                </footer>
+
+            </section>
+
+            <!-- Window 2: TTW Events -->
+            <section class="tui-window" aria-label="Toronto Tech Week Events">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">48640-niv-dayan</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Related TTW Events -->
+                    <div class="tui-pane">
+                        <span class="pane-title">RELATED_TTW_EVENTS</span>
+                        <div class="record-list">
+                            <article class="record-item">
+                                <span class="record-title">Carta: Engineering the Future of Private Markets (Tech Talk and Happy Hour)</span>
+                                <p class="record-body">Join us at our brand-new Toronto office for an evening of deep-tech discussions, tactical AI applications, and a first look at how Carta is…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/pxxqxcfy" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Shopify Tech Talks</span>
+                                <p class="record-body">Making the Impossible Possible: How Shopify goes beyond step change to redefine commerce intelligence Step inside Shopify for a day made for engineers, by…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/7wuig10w" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">AI at Lyft: From Data Foundations to Shipping Faster</span>
+                                <p class="record-body">Join Lyft Engineering during Toronto Tech Week 2026! AI only works when the foundation does. In this fast-paced lightning session, two Lyft practitioners cover…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/m7xed1iw" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">LangChain Meetup: Building Deep Agents and Deploying to Production (Toronto)</span>
+                                <p class="record-body">Join us for an evening in Toronto with Haider Zaidi, Deployed Engineer @ LangChain, and Jasen Mackie, Senior Principal AI Engineer @ Questrade. Most…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/axp0tudp" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- Column 2 -->
+        <div class="column wide">
+
+            <!-- Window 3: Publications -->
+            <section class="tui-window" aria-label="Publications">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">48640-niv-dayan</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Top Cited Publications -->
+                    <div class="tui-pane">
+                        <span class="pane-title">TOP_PUBLICATIONS</span>
+                        <div id="recent-pub" class="record-list spacious">
+                            <article class="record-item">
+                                <h2 class="record-title">Monkey: Optimal Navigable Key-Value Store</h2>
+                                <div class="record-meta">Dayan, N., Athanassoulis, M., &amp; Idreos, S. (2017). <em>ACM SIGMOD International Conference on Management of Data (SIGMOD)</em>, 79–94.</div>
+                                <p class="record-body">In this paper, we show that key-value stores backed by an LSM-tree exhibit an intrinsic trade-off between lookup cost, update cost, and main memory footprint, yet all existing designs expose a suboptimal and difficult to tune…</p>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                        <a class="action-link" href="https://doi.org/10.1145/3035918.3064054" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Optimal Bloom Filters and Adaptive Merging for LSM-Trees</div>
+                                        <div class="record-meta">Dayan, N., Athanassoulis, M., &amp; Idreos, S. (2018). <em>ACM Transactions on Database Systems</em>, <em>43</em>(4), 1–48.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1145/3276980" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">A Performance Optimization Method for Key-Value Store Based on LSM-tree</div>
+                                        <div class="record-meta">Wang, H. et al. (2019). <em>Journal of Computer Research and Development</em>, <em>56</em>(8), 1792.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.7544/issn1000-1239.2019.20190110" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Optimization of LSM-Tree for Key-Value Stores</div>
+                                        <div class="record-meta">Wu, S., Xie, J., &amp; Wang, Y. (2020). <em>Journal of Computer Research and Development</em>, <em>57</em>(11), 2432.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.7544/issn1000-1239.2020.20190551" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <h2 class="record-title">Dostoevsky: Better Space-Time Trade-Offs for LSM-Tree Based Key-Value Stores via Adaptive Removal of Superfluous Merging</h2>
+                                <div class="record-meta">Dayan, N. &amp; Idreos, S. (2018). <em>ACM SIGMOD International Conference on Management of Data (SIGMOD)</em>, 505–520.</div>
+                                <p class="record-body">In this paper, we show that all mainstream LSM-tree based key-value stores in the literature and in industry are suboptimal with respect to how they trade off among the I/O costs of updates, point lookups, range…</p>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                    <a class="action-link" href="https://dl.acm.org/doi/pdf/10.1145/3183713.3196927" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                        <a class="action-link" href="https://doi.org/10.1145/3183713.3196927" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Optimal Bloom Filters and Adaptive Merging for LSM-Trees</div>
+                                        <div class="record-meta">Dayan, N., Athanassoulis, M., &amp; Idreos, S. (2018). <em>ACM Transactions on Database Systems</em>, <em>43</em>(4), 1–48.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1145/3276980" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Splaying Log-Structured Merge-Trees</div>
+                                        <div class="record-meta">Lively, T., Schroeder, L., &amp; Mendizábal, C. E. (2018). <em>ACM SIGMOD International Conference on Management of Data (SIGMOD)</em>, 1839–1841.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1145/3183713.3183723" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Structural Designs Meet Optimality: Exploring Optimized LSM-tree Structures in a Colossal Configuration Space</div>
+                                        <div class="record-meta">Liu, J. et al. (2024). <em>Proceedings of the ACM on Management of Data</em>, <em>2</em>(3), 1–26.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1145/3654978" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <h2 class="record-title">Rosetta: A Robust Space-Time Optimized Range Filter for Key-Value Stores</h2>
+                                <div class="record-meta">Luo, S. et al. (2020). <em>ACM SIGMOD International Conference on Management of Data (SIGMOD)</em>, 2071–2086.</div>
+                                <p class="record-body">We introduce Rosetta, a probabilistic range filter designed specifically for LSM-tree based key-value stores. The core intuition is that we can sacrifice filter probe time because it is not visible in end-to-end key-value store performance, which…</p>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                        <a class="action-link" href="https://doi.org/10.1145/3318464.3389731" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">GRF: A Global Range Filter for LSM-Trees with Shape Encoding</div>
+                                        <div class="record-meta">Wang, H. et al. (2024). <em>Proceedings of the ACM on Management of Data</em>, <em>2</em>(3), 1–27.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1145/3654944" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Oasis: An Optimal Disjoint Segmented Learned Range Filter</div>
+                                        <div class="record-meta">Chen, G. et al. (2024). <em>Proceedings of the VLDB Endowment</em>, <em>17</em>(8), 1911–1924.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.14778/3659437.3659447" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">RoBF: An Auto-Tuning Bloom Filter for Mixed Queries on LSM-Tree</div>
+                                        <div class="record-meta">Liu, R. (2021). <em>Proceedings/Proceedings of the ... International Conference on Software Engineering and Knowledge Engineering</em>, <em>2021</em>, 616–621.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://doi.org/10.18293/seke2021-142" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.18293/seke2021-142" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

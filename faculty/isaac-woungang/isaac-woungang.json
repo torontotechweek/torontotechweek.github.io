@@ -1,0 +1,462 @@
+{
+  "slug": "isaac-woungang",
+  "profile_url": "https://www.torontomu.ca/cs/our-people/isaac-woungang/",
+  "firstNameLastName": "Isaac Woungang",
+  "title": "Professor",
+  "department": "Department of Computer Science",
+  "institution": "Toronto Metropolitan University",
+  "email": "iwoungan@torontomu.ca",
+  "telephone": "416-979-5000 ext. 557408",
+  "photo_url": "https://www.torontomu.ca/content/ryerson/cs/our-people/isaac-woungang/jcr%3acontent/resBiographyEmbed/thumbnailImage.img.jpg/1731082649631.jpg",
+  "research_interests": [
+    "AI/Machine Learning/Deep Reinforcement Learning and its Applications to 6G and Beyond",
+    "Computer/Network Security",
+    "Cyber Physical Systems",
+    "Reconfigurable Intelligent Surface (RIS)-aided Wireless Communications",
+    "Resource Management in Multi-tier Assisted Cellular Wireless Networks",
+    "6G and Beyond Cellular Networks"
+  ],
+  "selected_course_taught": [
+    {
+      "course_code": "CN 8816",
+      "course_name": "Network Security"
+    },
+    {
+      "course_code": "CP 8301",
+      "course_name": "Secure Computing"
+    },
+    {
+      "course_code": "CPS 188",
+      "course_name": "Computer Programming Fundamentals",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/188.html"
+    },
+    {
+      "course_code": "CPS 406",
+      "course_name": "Introduction to Software Engineering",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/406.html"
+    },
+    {
+      "course_code": "CPS 633",
+      "course_name": "Computer Security",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/633.html"
+    },
+    {
+      "course_code": "CPS 706",
+      "course_name": "Computer Networks I",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/706.html"
+    },
+    {
+      "course_code": "CPS 713",
+      "course_name": "Applied Cryptography",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/713.html"
+    }
+  ],
+  "research_groups_labs": [
+    {
+      "title": "Distributed Applications and Broadband NEtworks Laboratory (DABNEL)",
+      "url": "https://cs.torontomu.ca/~iwoungan/index.html"
+    }
+  ],
+  "publications": [
+    {
+      "label": "Publications on Google Scholar",
+      "url": "https://scholar.google.ca/citations?user=sVTW2tMAAAAJ&hl=en"
+    }
+  ],
+  "honours_and_awards": [
+    "2023, Dean’s Scholarly and Research Award, Faculty of Science, Toronto Metropolitan University",
+    "2019, Dean’s Service Award, Faculty of Science, Ryerson University",
+    "2015, Dean’s Service Award, Faculty of Science, Ryerson University"
+  ],
+  "professional_memberships_activities": [
+    "IEEE Senior Member"
+  ],
+  "education": [
+    {
+      "year": "1994",
+      "degree": "PhD",
+      "university": "University of Toulon and Var, France"
+    }
+  ],
+  "linkedin_profile": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/isaacwoungang/?originalSubdomain=ca"
+    }
+  ],
+  "recent_tmu_coverage": [
+    {
+      "title": "Discovery Grants support innovative research across Toronto Metropolitan University",
+      "url": "https://www.torontomu.ca/content/ryerson/research/news-events/2022/06/discovery-grants-support-innovative-research-across-toronto-metropolitan-university/"
+    }
+  ],
+  "external_links": [
+    {
+      "label": "http://cs.torontomu.ca/~iwoungan",
+      "url": "http://cs.torontomu.ca/~iwoungan"
+    },
+    {
+      "label": "Distributed Applications and Broadband NEtworks Laboratory (DABNEL)",
+      "url": "https://cs.torontomu.ca/~iwoungan/index.html"
+    },
+    {
+      "label": "Publications on Google Scholar",
+      "url": "https://scholar.google.ca/citations?user=sVTW2tMAAAAJ&hl=en"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/isaacwoungang/?originalSubdomain=ca"
+    }
+  ],
+  "openalex": {
+    "id": "A5058166217",
+    "topics": [
+      "Mobile Ad Hoc Networks",
+      "Opportunistic and Delay-Tolerant Networks",
+      "Security in Wireless Sensor Networks",
+      "Energy Efficient Wireless Sensor Networks",
+      "IoT and Edge/Fog Computing"
+    ],
+    "top_publications": [
+      {
+        "id": "W2061279950",
+        "doi": "https://doi.org/10.1109/jsyst.2013.2296197",
+        "title": "Defending Against Collaborative Attacks by Malicious Nodes in MANETs: A Cooperative Bait Detection Approach",
+        "publication_year": 2014,
+        "authors": [
+          "Jian-Ming Chang",
+          "Po-Chun Tsou",
+          "Isaac Woungang",
+          "Han‐Chieh Chao",
+          "Chin‐Feng Lai"
+        ],
+        "authors_count": 5,
+        "journal": "IEEE Systems Journal",
+        "volume": "9",
+        "issue": "1",
+        "first_page": "65",
+        "last_page": "75",
+        "oa_url": null,
+        "cited_by_count": 184,
+        "primary_topic": "Mobile Ad Hoc Networks",
+        "topics": [
+          "Mobile Ad Hoc Networks",
+          "Security in Wireless Sensor Networks",
+          "Opportunistic and Delay-Tolerant Networks"
+        ],
+        "abstract": "In mobile ad hoc networks (MANETs), a primary requirement for the establishment of communication among nodes is that nodes should cooperate with each other. In the presence of malevolent nodes, this requirement may lead to serious security concerns; for instance, such nodes may disrupt the routing process. In this context, preventing or detecting malicious nodes launching grayhole or collaborative blackhole…",
+        "related_publications": [
+          {
+            "id": "W2259860419",
+            "doi": null,
+            "title": "Removal of Malicious Nodes Launching Blackhole Attack in MANETs",
+            "publication_year": 2016,
+            "authors": [
+              "V. Ramya",
+              "S. Mylsamy"
+            ],
+            "authors_count": 2,
+            "journal": "CiiT international journal of wireless communication",
+            "volume": "8",
+            "issue": "1",
+            "first_page": "6",
+            "last_page": "10",
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Mobile Ad Hoc Networks",
+            "topics": [
+              "Mobile Ad Hoc Networks",
+              "Security in Wireless Sensor Networks",
+              "Adversarial Robustness in Machine Learning"
+            ],
+            "abstract": "Mobile Adhoc Network (MANET) have been widely used for various applications such as military crisis operations and emergency rescue operations. The infrastructure-less nature and the dynamic topology features of MANET makes these networks highly vulnerable to various security issues .The primary requirement for the establishment of communication among nodes in mobile ad hoc networks is that nodes should cooperate with…"
+          },
+          {
+            "id": "W2184675504",
+            "doi": null,
+            "title": "DETECTION OF COLLABORATIVE ATTACKS IN MANETS USING ENHANCED CBDS TECHNIQUE",
+            "publication_year": null,
+            "authors": [
+              "M Beneto Nixon",
+              "Anumula Swarnalatha",
+              "R Avudaiammal"
+            ],
+            "authors_count": 3,
+            "journal": null,
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 1,
+            "primary_topic": "Mobile Ad Hoc Networks",
+            "topics": [
+              "Mobile Ad Hoc Networks",
+              "Security in Wireless Sensor Networks",
+              "Opportunistic and Delay-Tolerant Networks"
+            ],
+            "abstract": "Mobile ad hoc networks (MANETs) are mainly used for communication between nodes in a network. A major problem to be addressed is the presence of malicious nodes in the network. These malicious nodes may discard the data packets completely or partially. These attacks are called as blackhole and grayhole attacks. These attacks lead to serious security concerns, such nodes may…"
+          },
+          {
+            "id": "W4405139853",
+            "doi": "https://doi.org/10.70729/j2013475",
+            "title": "Cooperative Bait Detection Scheme (CBDS) To Avoid the Collaborative Attacks of Nodes in MANET",
+            "publication_year": 2015,
+            "authors": [
+              "Akinlemi Olushola O",
+              "K Suresh Babu"
+            ],
+            "authors_count": 2,
+            "journal": "International Journal of Scientific Engineering and Research",
+            "volume": "3",
+            "issue": "4",
+            "first_page": "66",
+            "last_page": "69",
+            "oa_url": "https://www.ijser.in/archives/v3i4/J2013475.pdf",
+            "cited_by_count": 0,
+            "primary_topic": "Mobile Ad Hoc Networks",
+            "topics": [
+              "Mobile Ad Hoc Networks",
+              "Security in Wireless Sensor Networks",
+              "Network Security and Intrusion Detection"
+            ],
+            "abstract": "With no dwindling in the use of wireless communication and a corresponding speedy proliferation of research in mobile technology, Mobile Adhoc Network (MANET) have been widely used for various applications such as military crisis operations and emergency rescue operations. The infrastructure-less nature and the dynamic topology features of MANET makes these networks highly vulnerable to various security issues like exploiting…"
+          }
+        ]
+      },
+      {
+        "id": "W1734287939",
+        "doi": "https://doi.org/10.1007/978-1-84882-218-4",
+        "title": "Guide to Wireless Sensor Networks",
+        "publication_year": 2009,
+        "authors": [
+          "Subhas Chandra Misra",
+          "Sudip Misra",
+          "Isaac Woungang"
+        ],
+        "authors_count": 3,
+        "journal": "Computer communications and networks",
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null,
+        "oa_url": null,
+        "cited_by_count": 181,
+        "primary_topic": "Energy Efficient Wireless Sensor Networks",
+        "topics": [
+          "Energy Efficient Wireless Sensor Networks",
+          "Wireless Sensor Networks and IoT",
+          "Wireless Sensor Networks for Data Analysis"
+        ],
+        "abstract": null,
+        "related_publications": [
+          {
+            "id": "W75342257",
+            "doi": "https://doi.org/10.1007/978-1-84800-909-7",
+            "title": "Guide to Wireless Mesh Networks",
+            "publication_year": 2009,
+            "authors": [
+              "Sudip Misra",
+              "Subhas Chandra Misra",
+              "Isaac Woungang"
+            ],
+            "authors_count": 3,
+            "journal": "Computer communications and networks",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 61,
+            "primary_topic": "Mobile Ad Hoc Networks",
+            "topics": [
+              "Mobile Ad Hoc Networks",
+              "Wireless Networks and Protocols",
+              "Advanced Wireless Network Optimization"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W4319012386",
+            "doi": "https://doi.org/10.3390/app13031930",
+            "title": "Special Issue “Wireless Sensor Networks: Technologies, Applications, Prospects”",
+            "publication_year": 2023,
+            "authors": [
+              "Álvaro Araújo"
+            ],
+            "authors_count": 1,
+            "journal": "Applied Sciences",
+            "volume": "13",
+            "issue": "3",
+            "first_page": "1930",
+            "last_page": null,
+            "oa_url": "https://www.mdpi.com/2076-3417/13/3/1930/pdf?version=1675324548",
+            "cited_by_count": 0,
+            "primary_topic": "Energy Efficient Wireless Sensor Networks",
+            "topics": [
+              "Energy Efficient Wireless Sensor Networks",
+              "Wireless Sensor Networks and IoT",
+              "Wireless Sensor Networks for Data Analysis"
+            ],
+            "abstract": "Wireless sensor networks (WSN) have a long history of research and development [...]"
+          },
+          {
+            "id": "W4253443000",
+            "doi": "https://doi.org/10.1007/978-3-642-40066-7",
+            "title": "The Art of Wireless Sensor Networks: Volume 2: Advanced Topics and Applications",
+            "publication_year": 2013,
+            "authors": [
+              "Habib M. Ammari"
+            ],
+            "authors_count": 1,
+            "journal": "Signals and communication technology",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 25,
+            "primary_topic": "Energy Efficient Wireless Sensor Networks",
+            "topics": [
+              "Energy Efficient Wireless Sensor Networks",
+              "Wireless Sensor Networks and IoT",
+              "Wireless Sensor Networks for Data Analysis"
+            ],
+            "abstract": null
+          }
+        ]
+      },
+      {
+        "id": "W1661775361",
+        "doi": "https://doi.org/10.1007/978-1-84800-328-6",
+        "title": "Guide to Wireless Ad Hoc Networks",
+        "publication_year": 2009,
+        "authors": [
+          "Subhas Chandra Misra",
+          "Sudip Misra",
+          "Isaac Woungang"
+        ],
+        "authors_count": 3,
+        "journal": "Computer communications and networks",
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null,
+        "oa_url": null,
+        "cited_by_count": 158,
+        "primary_topic": "Mobile Ad Hoc Networks",
+        "topics": [
+          "Mobile Ad Hoc Networks",
+          "Wireless Networks and Protocols",
+          "IPv6, Mobility, Handover, Networks, Security"
+        ],
+        "abstract": null,
+        "related_publications": [
+          {
+            "id": "W1530613828",
+            "doi": "https://doi.org/10.1002/wcm.375",
+            "title": "Recent advances in wireless ad hoc networks",
+            "publication_year": 2006,
+            "authors": [
+              "Guoliang Xue",
+              "Ding‐Zhu Du",
+              "Feng Cao"
+            ],
+            "authors_count": 3,
+            "journal": "Wireless Communications and Mobile Computing",
+            "volume": "6",
+            "issue": "2",
+            "first_page": "147",
+            "last_page": "149",
+            "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/wcm.375",
+            "cited_by_count": 1,
+            "primary_topic": "Mobile Ad Hoc Networks",
+            "topics": [
+              "Mobile Ad Hoc Networks",
+              "Wireless Networks and Protocols",
+              "Wireless Communication Networks Research"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W2048478543",
+            "doi": "https://doi.org/10.1002/wcm.449",
+            "title": "Wireless ad hoc networks: technologies and challenges",
+            "publication_year": 2006,
+            "authors": [
+              "Mohamed Younis",
+              "Sebnem Ozer"
+            ],
+            "authors_count": 2,
+            "journal": "Wireless Communications and Mobile Computing",
+            "volume": "6",
+            "issue": "7",
+            "first_page": "889",
+            "last_page": "892",
+            "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/wcm.449",
+            "cited_by_count": 24,
+            "primary_topic": "Mobile Ad Hoc Networks",
+            "topics": [
+              "Mobile Ad Hoc Networks",
+              "Wireless Networks and Protocols",
+              "IPv6, Mobility, Handover, Networks, Security"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W75342257",
+            "doi": "https://doi.org/10.1007/978-1-84800-909-7",
+            "title": "Guide to Wireless Mesh Networks",
+            "publication_year": 2009,
+            "authors": [
+              "Sudip Misra",
+              "Subhas Chandra Misra",
+              "Isaac Woungang"
+            ],
+            "authors_count": 3,
+            "journal": "Computer communications and networks",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 61,
+            "primary_topic": "Mobile Ad Hoc Networks",
+            "topics": [
+              "Mobile Ad Hoc Networks",
+              "Wireless Networks and Protocols",
+              "Advanced Wireless Network Optimization"
+            ],
+            "abstract": null
+          }
+        ]
+      }
+    ]
+  },
+  "ttw": [
+    {
+      "url": "https://luma.com/77gsy7qj",
+      "slug": "77gsy7qj",
+      "title": "IEEE Canada Blockchain Forum 2026 (4th edition)",
+      "description": "The IEEE Blockchain Forum is returning for the fourth time as part of Toronto Tech Week. The goal of this compact one-day event is to congregate builders, researchers, academics, and engineers building blockchain protocols, infrastructure, and decentralized software applications.\nThe call for speakers is live!\nTheme\nJoin us to explore the intersection of payments and agentic AI, where stablecoins might meet OpenClaw and ERC-8004 among others...\nLunch will be provided.\nHow to register (IMPORTANT: it's not on Luma!)\n\nThis Luma page is only a façade to showcase the event. More information about the program and the registration process is provided on the official IEEE site.\nEarly bid pricing is in effect (70% off) until mid-April.\nBuilt by Toronto, for the World\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/wiupfm5m",
+      "slug": "wiupfm5m",
+      "title": "Mapping the Pulse of the Grid: Space, Time, and Physics. ⚡🌍",
+      "description": "Mapping the Pulse of the Grid: Space, Time, and Physics. ⚡🌍\nJoin Kraftgene AI for a Toronto Tech Week deep-dive into the \"Big Three\" of Energy AI. See how we’re building the universal intelligence layer for a decentralized future using GNNs, LSTMs/Transformers, and Physics-Informed Learning.\nAs the global energy transition accelerates, our aging power grids are facing unprecedented stress. Kraftgene AI is at the forefront of this challenge, developing \"EnergyEminence\"—an AI-native platform designed as a comprehensive framework for orchestrating stability across the entire energy ecosystem.\nIn this intimate, high-level technical workshop, our founding team will pull back the curtain on:\nSpatial Intelligence (GNNs): Why Graph Neural Networks are the superior architecture for mapping complex energy networks, from Microgrids to EV charging.\nTemporal Forecasting (LSTMs/Transformers): Mastering the \"Time\" element—predicting the exact timing and propagation paths of cascade failures before they occur to enable proactive de-energization.\nPhysics-Informed Learning: Bridging the gap between \"Black Box\" AI and power engineering to ensure industrial-grade reliability.\nInteractive Demo: A live, real-time look at our models simulating and mitigating grid risks.\nWho should attend? Whether you are a utility professional, an AI researcher, or an investor interested in the \"AI for Sustainability\" movement, join us to see how we are leveraging the Toronto tech ecosystem to build a more resilient global energy infrastructure.\nEvent Details:\n\n📅 Date/Time: May 26, 2026 | 3:00 PM – 5:00 PM EDT\n\n🎟️ Tickets: $20 CAD (Includes complimentary coffee/tea and snacks)\n\n(Note: Capacity is limited to 40 guests. Registration is subject to host approval to ensure a high-quality networking environment.)\n\n\nAbout Toronto Tech Week\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/axp0tudp",
+      "slug": "axp0tudp",
+      "title": "LangChain Meetup: Building Deep Agents and Deploying to Production (Toronto)",
+      "description": "Join us for an evening in Toronto with Haider Zaidi, Deployed Engineer @ LangChain, and Jasen Mackie, Senior Principal AI Engineer @ Questrade.\nMost teams can build agents, but far fewer have the infrastructure or know-how to run them reliably in production. In this meetup, Haider Zaidi will walk through what it actually takes to deploy long-running agents and the runtime capabilities that make it possible. We'll cover how to:\nDeploy agents with durable execution so runs survive crashes, deploys, and long waits for human input\nUse checkpoints and memory stores\nAdd human-in-the-loop gates for consequential decisions\nWe'll also discuss how teams operationalize this in practice, from sandboxed code execution to scheduled runs and open integrations via MCP and A2A.\nThen, see deep agents in practice with Jasen! Jasen will share his journey partnering with LangChain, and using LangSmith and deep agents at Questrade.\nFeaturing:\nHaider Zaidi, Deployed Engineer @ LangChain\nJasen Mackie, Senior Principal AI Engineer @ Questrade\nAgenda ⏰\n5:15 PM: Doors Open + Refreshments + Pizza\n6:00 PM: Presentation with Haider Zaidi (LangChain) - Building Deep Agents and Deploying to Production\n6:20 PM: Presentation with Jasen Mackie (Questrade) -Deep Agents: See them in Practice!\n6:40 PM: Q&A Session\n6:55 PM: Networking + Pizza + Refreshments\n8:30 PM: Event Ends\n🎤 Please note this event is fully in-person in Toronto and will not be live-streamed online\n📍 Location: Financial District – address provided upon approval.\n🎟️ We can only admit guests with approved registrations. If you’re still on the waitlist or haven’t received a confirmation yet, please stay tuned for future events—but please sit this one out.\n\nAbout LangChain:\nLangChain provides the agent engineering platform used by millions of developers globally. LangSmith brings observability, evaluation, and deployment together in one platform so teams can iterate and improve production agents. LangSmith works with any stack, including our open source frameworks like Deep Agents and custom code.\n\nLangSmith powers top AI teams, from startups to global enterprises -- including Cloudflare, Toyota, Rippling, and Clay. Learn more: https://www.langchain.com/\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com”"
+    },
+    {
+      "url": "https://luma.com/sqqb49a1",
+      "slug": "sqqb49a1",
+      "title": "Toronto Tailscale Meetup with Alex Kretzschmar",
+      "description": "Calling all Tailscale users, homelabbers, and networking enthusiasts! We’re bringing the networking community together for a casual, community focused meetup in Toronto.\n\nWe are excited to have Alex Kretzschmar, Head of DevRel at Tailscale, joining us to give a short talk and connect with the community.\nWe’re hosting this one at Rhythm, a record shop and creative space that sits at the heart of Toronto’s electronic scene. With vinyl lined walls and a laid back atmosphere, it is the perfect backdrop for swapping stories about homelabs, subnet routers, and everything in between.\nWe will be offering refreshments and food throughout the event. Rhythm will also have their in house café open for us, serving specialty coffee and beer.\n\nAnd yes, we'll be doing another giveaway!\n📣 Evening agenda:\n• 6:30 pm - Arrival and refreshments\n• 7:00 pm to 8:00 pm - Introduction and short talks\n• 8:00 pm to 9:30 pm - Networking and refreshments\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    }
+  ]
+}

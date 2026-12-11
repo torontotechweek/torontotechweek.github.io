@@ -1,0 +1,586 @@
+{
+  "slug": "anatoliy-gruzd",
+  "profile_url": "https://www.torontomu.ca/information-technology-management/faculty-research/anatoliy-gruzd/",
+  "firstNameLastName": "Anatoliy Gruzd",
+  "title": "Professor | Canada Research Chair in Privacy Preserving Digital Technologies | Director of Research, Social Media Lab",
+  "department": "Department Information Technology Management",
+  "institution": "Toronto Metropolitan University",
+  "email": "gruzd@torontomu.ca",
+  "telephone": "Phone 416-979-5000 x 557937",
+  "photo_url": "https://www.torontomu.ca/content/ryerson/information-technology-management/faculty-research/anatoliy-gruzd/jcr%3acontent/resBiographyEmbed/thumbnailImage.img.jpg/1783440916462.jpg",
+  "biography": "Dr. Gruzd’s interdisciplinary research program aims to advance the public’s understanding of the benefits and pitfalls of social media adoption by investigating how social media platforms are changing the way people and organizations communicate, share (mis)information, and conduct business. Dr. Gruzd specializes in analyzing online communities and social networks, as well as creating novel computational techniques and tools for examining public discourse on social media in various domains. His innovative approach to studying social media has led him to be named a Canada Research Chair (CRC) Tier 2 in 2015 (renewed in 2020), and his induction into the Royal Society of Canada College of New Scholars, Artists and Scientists in 2017. In addition to receiving funding from the CRC Program, his research has been supported by all three Tri-Council agencies in Canada: The Social Sciences and Humanities Research Council, Natural Sciences and Engineering Research Council, and Canadian Institutes of Health Research.",
+  "teaching": [
+    {
+      "course_code": "ITM 795",
+      "course_title": "Social Media Analytics",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/information-technology-management/ITM/795.html"
+    },
+    {
+      "course_code": "MB 8137",
+      "course_title": "Calling Bullshit: Data Reasoning in the Era of Misinformation",
+      "url": "https://www.torontomu.ca/content/ryerson/mba/program/curriculum/"
+    },
+    {
+      "course_code": "MB 8124",
+      "course_title": "Social Media Analytics",
+      "url": "https://www.torontomu.ca/content/ryerson/mba/program/curriculum/"
+    }
+  ],
+  "education": [
+    "PhD, University of Illinois at Urbana-Champaignm, USA",
+    "MS, Syracuse University",
+    "BS & MS, Dnipropetrovsk National University, Ukraine"
+  ],
+  "research_and_professional_contributions": [
+    {
+      "recent_publications": "Gruzd, A., Abul-Fottouh, D., Song, M. Y., & Saiphoo, A. (2023). From Facebook to YouTube: The Potential Exposure to COVID-19 Anti-Vaccine Videos on Social Media. Social Media+Society, 9(1), DOI: 10.1177/20563051221150403",
+      "url": "https://doi.org/10.1177/20563051221150403"
+    },
+    {
+      "recent_publications": "Wilhelm, E., et al. (2023). Measuring the burden of infodemics: Summary of the methods and results of the Fifth WHO Infodemic Management Conference. JMIR Infodemiology, 3: e44207. DOI: 10.2196/44207 .",
+      "url": "https://pure.mpg.de/pubman/faces/ViewItemOverviewPage.jsp?itemId=item_3475189"
+    },
+    {
+      "recent_publications": "Gruzd, A., Mai, P., & Soares, F. B. (2022). How coordinated link sharing behavior and partisans’ narrative framing fan the spread of COVID-19 misinformation and conspiracy theories. Social Network Analysis and Mining, 12(1), 1-12. DOI: 10.1007/s13278-022-00948-y",
+      "url": "https://link.springer.com/article/10.1007/s13278-022-00948-y?error=cookies_not_supported&code=9c535b59-e43b-41ee-8db3-3293834fccf2"
+    },
+    {
+      "recent_publications": "Gruzd, A., & Hernández-García, Á. (2022). A balancing act: how risk mitigation strategies employed by users explain the privacy paradox on social media. Behaviour & Information Technology, 1-19. DOI: 10.1080/0144929X.2022.2152366",
+      "url": "https://doi.org/10.1080/0144929X.2022.2152366"
+    },
+    {
+      "recent_publications": "Gruzd, A., & Hodson, J. (2021). Making Sweet Music Together: The Affordances of Networked Media for Building Performance Capital by YouTube Musicians. Social Media + Society, 7(2), DOI: 10.1177/20563051211025511",
+      "url": "https://journals.sagepub.com/doi/pdf/10.1177/20563051211025511"
+    },
+    {
+      "recent_publications": "Calleja, N., et. al. (2021). A public health research agenda for managing infodemics: Methods and results of the first WHO infodemiology conference. JMIR Infodemiology, 1(1), e30979 .",
+      "url": "https://infodemiology.jmir.org/2021/1/e30979"
+    },
+    {
+      "recent_publications": "Kumar, P., Gruzd, A., Mai, P. (2021). Mapping out Violence Against Women of Influence on Twitter using the Cyber-Lifestyle Routine Activity Theory, American Behavioral Scientist. DOI: 10.1177/0002764221989777",
+      "url": "https://doi.org/10.1177/0002764221989777"
+    },
+    {
+      "recent_publications": "Gruzd, A., Kumar, P., Abul-Fottouh, D., & Haythornthwaite, C., (2020). Coding & classifying knowledge exchange on social media: A comparative analysis of the #Twitterstorians and AskHistorians communities. Computer Supported Cooperative Work (CSCW). DOI: 10.1007/s10606-020-09376-y",
+      "url": "https://doi.org/10.1007/s10606-020-09376-y"
+    },
+    {
+      "recent_publications": "Abul-Fottouh, D., Song, Y., Gruzd, A. (2020). Examining algorithmic biases in YouTube’s recommendations of vaccine videos. International Journal of Medical Informatics 140 (August 2020): 104175. DOI: 10.1016/j.ijmedinf.2020.104175",
+      "url": "https://doi.org/10.1016/j.ijmedinf.2020.104175"
+    },
+    {
+      "recent_publications": "Gruzd, A., Jacobson, J., & Dubois, E. (2020). Cybervetting and the Public Life of Social Media Data. Social Media + Society. DOI: 10.1177/2056305120915618",
+      "url": "https://doi.org/10.1177/2056305120915618"
+    },
+    {
+      "recent_publications": "Jacobson, J., Gruzd, A., & Hernandez-Garcia, A. (2020). Social media marketing: Who is watching the watchers? Journal of Retailing and Consumer Services, 53: 101774. DOI: 10.1016/j.jretconser.2019.03.001",
+      "url": "https://doi.org/10.1016/j.jretconser.2019.03.001"
+    },
+    {
+      "recent_publications": "Jacobson, J., & Gruzd, A. (2020). Cybervetting job applicants on social media: The new normal? Ethics and Information Technology. DOI: 10.1007/s10676-020-09526-2",
+      "url": "https://doi.org/10.1007/s10676-020-09526-2"
+    },
+    {
+      "recent_publications": "Dubois, E., Gruzd, A., & Jacobson, J. (2020). Journalists’ Use of Social Media to Infer Public Opinion: The Citizens’ Perspective. Social Science Computer Review, 38(1): 57-74. DOI: 10.1177/0894439318791527",
+      "url": "https://doi.org/10.1177/0894439318791527"
+    }
+  ],
+  "external_research_funding": [
+    {
+      "initiatives_funded_within_the_past_five_years": "Principal Investigator: CFI John R. Evans Leaders Fund, Infrastructure Operating Fund and Ontario Research Fund - Research Infrastructure, “Examining the Adoption and Use of Emerging Privacy Preserving Technologies: From Blockchain to Differential Privacy”",
+      "year": "2022-2028",
+      "amount": "$354,200"
+    },
+    {
+      "initiatives_funded_within_the_past_five_years": "Principal Investigator: Canada Research Chair - Tier 2, “Privacy Preserving Technologies”",
+      "year": "2020-2026",
+      "amount": "$500,000"
+    },
+    {
+      "initiatives_funded_within_the_past_five_years": "Principal Investigator: SSHRC Insight, “The Rise of Anti-Social Behaviour in Social Media”",
+      "year": "2020-2026",
+      "amount": "$167,781"
+    },
+    {
+      "initiatives_funded_within_the_past_five_years": "Principal Investigator: NSERC Discovery, “Studying Human Dynamics at a Massive Scale”",
+      "year": "2019-2024",
+      "amount": "$140,000"
+    },
+    {
+      "initiatives_funded_within_the_past_five_years": "Co-Principal Investigator: CIHR Rapid Research/Operating Grant, “Inoculating Against an Infodemic: Microlearning Interventions to Address COVID-19 Misinformation”",
+      "year": "2020-2022",
+      "amount": "$477,683"
+    },
+    {
+      "initiatives_funded_within_the_past_five_years": "Principal Investigator: Canada Research Chair - Tier 2, \"Social Medi Data Stewardship”",
+      "year": "2015-2020",
+      "amount": "$500,000"
+    },
+    {
+      "initiatives_funded_within_the_past_five_years": "Principal Investigator: World Health Organization (WHO), “COVID-19 Infodemic, Fact-checking and Social Media”",
+      "year": "2020",
+      "amount": "$50,000(US)"
+    },
+    {
+      "initiatives_funded_within_the_past_five_years": "Principal Investigator: Digital Ecosystem Research Challenge, “Online Violence and its effects on Political Engagement on Twitter”",
+      "year": "2019-2020",
+      "amount": "$50,000"
+    },
+    {
+      "initiatives_funded_within_the_past_five_years": "Principal Investigator: Global Affairs Canada Research Grant, “Studying Online Violence Against Women (VAW) on Twitter – Case of India”",
+      "year": "2017-2018",
+      "amount": "$22,951"
+    },
+    {
+      "initiatives_funded_within_the_past_five_years": "Principal Investigator: eCampus Ontario, “Learning Analytics Dashboard for the Social Media Age’s e-Learners and Educators”",
+      "year": "2017-2018",
+      "amount": "$99,959"
+    }
+  ],
+  "honours_awards": [
+    "Named Canada Research Chair in Privacy Preserving Digital Technologies, Tier 2, 2020",
+    "Open Access Wall of Fame Award, Toronto Metropolitan University Library, 2020",
+    "Named Member of the College of New Scholars, Artists and Scientists, Royal Society of Canada (RSC), 2017",
+    "Collaborative Research Award, Ryerson University, 2018",
+    "Ontario/Baden-Württemberg Faculty Fellow, Research Exchange, 2016",
+    "Named Canada Research Chair in Social Media Data Stewardship, Tier 2, 2015",
+    "Best Paper Award, The Internet, Policy & Politics Conference, University of Oxford, UK, 2014"
+  ],
+  "media": [
+    {
+      "text": "Please visit the Social Media Lab’s Press page for a list of Dr. Gruzd’s recent press appearances.",
+      "url": "https://socialmedialab.ca/media-coverage/"
+    }
+  ],
+  "external_links": [
+    {
+      "label": "https://anatoliygruzd.ca/",
+      "url": "https://anatoliygruzd.ca/"
+    },
+    {
+      "label": "10.1177/20563051221150403",
+      "url": "https://doi.org/10.1177/20563051221150403"
+    },
+    {
+      "label": "10.2196/44207",
+      "url": "https://pure.mpg.de/pubman/faces/ViewItemOverviewPage.jsp?itemId=item_3475189"
+    },
+    {
+      "label": "10.1007/s13278-022-00948-y",
+      "url": "https://link.springer.com/article/10.1007/s13278-022-00948-y?error=cookies_not_supported&code=9c535b59-e43b-41ee-8db3-3293834fccf2"
+    },
+    {
+      "label": "10.1080/0144929X.2022.2152366",
+      "url": "https://doi.org/10.1080/0144929X.2022.2152366"
+    },
+    {
+      "label": "10.1177/20563051211025511",
+      "url": "https://journals.sagepub.com/doi/pdf/10.1177/20563051211025511"
+    },
+    {
+      "label": "e30979",
+      "url": "https://infodemiology.jmir.org/2021/1/e30979"
+    },
+    {
+      "label": "10.1177/0002764221989777",
+      "url": "https://doi.org/10.1177/0002764221989777"
+    },
+    {
+      "label": "10.1007/s10606-020-09376-y",
+      "url": "https://doi.org/10.1007/s10606-020-09376-y"
+    },
+    {
+      "label": "10.1016/j.ijmedinf.2020.104175",
+      "url": "https://doi.org/10.1016/j.ijmedinf.2020.104175"
+    },
+    {
+      "label": "10.1177/2056305120915618",
+      "url": "https://doi.org/10.1177/2056305120915618"
+    },
+    {
+      "label": "10.1016/j.jretconser.2019.03.001",
+      "url": "https://doi.org/10.1016/j.jretconser.2019.03.001"
+    },
+    {
+      "label": "10.1007/s10676-020-09526-2",
+      "url": "https://doi.org/10.1007/s10676-020-09526-2"
+    },
+    {
+      "label": "10.1177/0894439318791527",
+      "url": "https://doi.org/10.1177/0894439318791527"
+    },
+    {
+      "label": "Social Media Lab’s Press page",
+      "url": "https://socialmedialab.ca/media-coverage/"
+    }
+  ],
+  "openalex": {
+    "id": "A5038812282",
+    "topics": [
+      "Social Media and Politics",
+      "Misinformation and Its Impacts",
+      "Media and Digital Communication",
+      "Educational Technology in Learning",
+      "Privacy, Security, and Data Protection"
+    ],
+    "top_publications": [
+      {
+        "id": "W2057134971",
+        "doi": "https://doi.org/10.1177/0002764211409378",
+        "title": "Imagining Twitter as an Imagined Community",
+        "publication_year": 2011,
+        "authors": [
+          "Anatoliy A. Gruzd",
+          "Barry Wellman",
+          "Yuri Takhteyev"
+        ],
+        "authors_count": 3,
+        "journal": "American Behavioral Scientist",
+        "volume": "55",
+        "issue": "10",
+        "first_page": "1294",
+        "last_page": "1318",
+        "oa_url": null,
+        "cited_by_count": 873,
+        "primary_topic": "Media and Digital Communication",
+        "topics": [
+          "Media and Digital Communication",
+          "Social Media and Politics",
+          "Digital Communication and Language"
+        ],
+        "abstract": "The notion of “community” has often been caught between concrete social relationships and imagined sets of people perceived to be similar. The rise of the Internet has refocused our attention on this ongoing tension. The Internet has enabled people who know each other to use social media, from e-mail to Facebook, to interact without meeting physically. Into this mix came…",
+        "related_publications": [
+          {
+            "id": "W2327562419",
+            "doi": "https://doi.org/10.11141/ia.39.2",
+            "title": "Micro-blogging and Online Community",
+            "publication_year": 2015,
+            "authors": [
+              "Lorna-Jane Richardson"
+            ],
+            "authors_count": 1,
+            "journal": "Internet Archaeology",
+            "volume": null,
+            "issue": "39",
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://doi.org/10.11141/ia.39.2",
+            "cited_by_count": 15,
+            "primary_topic": "Media and Digital Communication",
+            "topics": [
+              "Media and Digital Communication",
+              "Knowledge Management and Sharing",
+              "Social Media and Politics"
+            ],
+            "abstract": "The dominance of social media technologies on the Internet has located virtual communities around the use of proprietary social networking platforms such as Facebook, Twitter, or Instagram, although the situation, location and definition of any online community are constantly evolving. Belonging to a number of these online communities, through social networking sites or forums is becoming a normal practice among…"
+          },
+          {
+            "id": "W2157242004",
+            "doi": "https://doi.org/10.1145/2380718.2380763",
+            "title": "When a friend in Twitter is a friend in life",
+            "publication_year": 2012,
+            "authors": [
+              "Wei Xie",
+              "Cheng Li",
+              "Feida Zhu",
+              "Ee‐Peng Lim",
+              "Xueqing Gong"
+            ],
+            "authors_count": 5,
+            "journal": "ACM Web Science Conference (WebSci)",
+            "volume": null,
+            "issue": null,
+            "first_page": "344",
+            "last_page": "347",
+            "oa_url": null,
+            "cited_by_count": 37,
+            "primary_topic": "Complex Network Analysis Techniques",
+            "topics": [
+              "Complex Network Analysis Techniques",
+              "Information Retrieval and Data Mining",
+              "Authorship Attribution and Profiling"
+            ],
+            "abstract": "Twitter is a fast-growing online social network service (SNS) where users can \"follow\" any other user to receive his or her mini-blogs which are called \"tweets\". In this paper, we study the problem of identifying a user's off-line real-life social community, which we call the user's Twitter off-line community, purely from examining Twitter network structure. Based on observations from our…"
+          },
+          {
+            "id": "W1590293815",
+            "doi": "https://doi.org/10.1108/imds-11-2014-0332",
+            "title": "The bottom-up formation and maintenance of a Twitter community",
+            "publication_year": 2015,
+            "authors": [
+              "Eugene Ch’ng"
+            ],
+            "authors_count": 1,
+            "journal": "Industrial Management & Data Systems",
+            "volume": "115",
+            "issue": "4",
+            "first_page": "612",
+            "last_page": "624",
+            "oa_url": "https://nottingham-repository.worktribe.com/preview/743010/The%20Bottom%20Up%20Formation%20and%20Maintenance%20of%20a%20Twitter%20Community%20%20Analysis%20of%20the%20FreeJahar%20Twitter%20Community.pdf",
+            "cited_by_count": 23,
+            "primary_topic": "Social Media and Politics",
+            "topics": [
+              "Social Media and Politics",
+              "Complex Network Analysis Techniques",
+              "Knowledge Management and Sharing"
+            ],
+            "abstract": "Purpose – The purpose of this paper is to explore the formation, maintenance and disintegration of a fringe Twitter community in order to understand if offline community structure applies to online communities. Design/methodology/approach – The research adopted Big Data methodological approaches in tracking user-generated contents over a series of months and mapped online Twitter interactions as a multimodal, longitudinal “social…"
+          }
+        ]
+      },
+      {
+        "id": "W2015209454",
+        "doi": "https://doi.org/10.1016/j.socnet.2011.05.006",
+        "title": "Geography of Twitter networks",
+        "publication_year": 2011,
+        "authors": [
+          "Yuri Takhteyev",
+          "Anatoliy A. Gruzd",
+          "Barry Wellman"
+        ],
+        "authors_count": 3,
+        "journal": "Social Networks",
+        "volume": "34",
+        "issue": "1",
+        "first_page": "73",
+        "last_page": "81",
+        "oa_url": null,
+        "cited_by_count": 707,
+        "primary_topic": "Complex Network Analysis Techniques",
+        "topics": [
+          "Complex Network Analysis Techniques",
+          "Global Urban Networks and Dynamics",
+          "Social Media and Politics"
+        ],
+        "abstract": null,
+        "related_publications": [
+          {
+            "id": "W2079569773",
+            "doi": "https://doi.org/10.1145/2063576.2063959",
+            "title": "A geographic study of tie strength in social media",
+            "publication_year": 2011,
+            "authors": [
+              "Jeffrey McGee",
+              "James Caverlee",
+              "Zhiyuan Cheng"
+            ],
+            "authors_count": 3,
+            "journal": "ACM International Conference on Information and Knowledge Management (CIKM)",
+            "volume": null,
+            "issue": null,
+            "first_page": "2333",
+            "last_page": "2336",
+            "oa_url": null,
+            "cited_by_count": 73,
+            "primary_topic": "Complex Network Analysis Techniques",
+            "topics": [
+              "Complex Network Analysis Techniques",
+              "Human Mobility and Location-Based Analysis",
+              "Social Media and Politics"
+            ],
+            "abstract": "In this paper, we investigate the interplay of distance and tie strength through an examination of 20 million geo-encoded tweets collected from Twitter and 6 million user profiles. Concretely, we investigate the relationship between the strength of the tie between a pair of users, and the distance between the pair. We identify several factors -- including following, mentioning, and actively…"
+          },
+          {
+            "id": "W3039010511",
+            "doi": "https://doi.org/10.1016/j.techsoc.2020.101327",
+            "title": "The geography of the Arab public sphere on Twitter",
+            "publication_year": 2020,
+            "authors": [
+              "Tal Samuel-Azran",
+              "Tsahi Hayat"
+            ],
+            "authors_count": 2,
+            "journal": "Technology in Society",
+            "volume": "62",
+            "issue": null,
+            "first_page": "101327",
+            "last_page": "101327",
+            "oa_url": null,
+            "cited_by_count": 8,
+            "primary_topic": "Social Media and Politics",
+            "topics": [
+              "Social Media and Politics",
+              "Media and Digital Communication",
+              "Middle East and Rwanda Conflicts"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W2106275692",
+            "doi": "https://doi.org/10.1609/icwsm.v6i1.14280",
+            "title": "Geographic Dissection of the Twitter Network",
+            "publication_year": 2021,
+            "authors": [
+              "Juhi Kulshrestha",
+              "Farshad Kooti",
+              "Ashkan Nikravesh",
+              "Krishna P. Gummadi"
+            ],
+            "authors_count": 4,
+            "journal": "Proceedings of the International AAAI Conference on Web and Social Media",
+            "volume": "6",
+            "issue": "1",
+            "first_page": "202",
+            "last_page": "209",
+            "oa_url": "https://ojs.aaai.org/index.php/ICWSM/article/download/14280/14129",
+            "cited_by_count": 120,
+            "primary_topic": "Complex Network Analysis Techniques",
+            "topics": [
+              "Complex Network Analysis Techniques",
+              "Social Media and Politics",
+              "Media and Digital Communication"
+            ],
+            "abstract": "Geography plays an important role in shaping societal interactions in the offline world. However, as more and more social interactions occur online via social net- working sites like Twitter and Facebook, users can interact with others unconstrained by their geolocations, raising the question: does offline geography still matter in online social networks? In this paper, we attempt to address this…"
+          }
+        ]
+      },
+      {
+        "id": "W3036730291",
+        "doi": "https://doi.org/10.2196/19659",
+        "title": "Framework for Managing the COVID-19 Infodemic: Methods and Results of an Online, Crowdsourced WHO Technical Consultation",
+        "publication_year": 2020,
+        "authors": [
+          "Viroj Tangcharoensathien",
+          "Neville Calleja",
+          "Tim Nguyen",
+          "Tina Dannemann Purnat",
+          "Marcelo José D'Agostino"
+        ],
+        "authors_count": 22,
+        "journal": "Journal of Medical Internet Research",
+        "volume": "22",
+        "issue": "6",
+        "first_page": "e19659",
+        "last_page": "e19659",
+        "oa_url": "https://www.jmir.org/2020/6/e19659/PDF",
+        "cited_by_count": 651,
+        "primary_topic": "Misinformation and Its Impacts",
+        "topics": [
+          "Misinformation and Its Impacts",
+          "Communication and COVID-19 Impact",
+          "Public Relations and Crisis Communication"
+        ],
+        "abstract": "BACKGROUND: An infodemic is an overabundance of information-some accurate and some not-that occurs during an epidemic. In a similar manner to an epidemic, it spreads between humans via digital and physical information systems. It makes it hard for people to find trustworthy sources and reliable guidance when they need it. OBJECTIVE: A World Health Organization (WHO) technical consultation on responding…",
+        "related_publications": [
+          {
+            "id": "W3211562888",
+            "doi": "https://doi.org/10.1093/eurpub/ckab164.277",
+            "title": "50 Global Actions to Manage the COVID-19 Infodemic: A WHO Framework",
+            "publication_year": 2021,
+            "authors": [
+              "Avichal Mahajan",
+              "Lynette Phuong",
+              "T Nguyen",
+              "Christine Czerniak",
+              "Jaya Lamichhane"
+            ],
+            "authors_count": 7,
+            "journal": "European Journal of Public Health",
+            "volume": "31",
+            "issue": "Supplement_3",
+            "first_page": "ckab164.277",
+            "last_page": null,
+            "oa_url": "https://academic.oup.com/eurpub/article-pdf/31/Supplement_3/ckab164.277/40781117/ckab164.277.pdf",
+            "cited_by_count": 5,
+            "primary_topic": "Misinformation and Its Impacts",
+            "topics": [
+              "Misinformation and Its Impacts",
+              "Communication and COVID-19 Impact",
+              "Public Relations and Crisis Communication"
+            ],
+            "abstract": "Issue The World Health Organization describes an infodemic as an “overabundance of information - good or bad - that makes it difficult for people to make decisions for their health.” Description of the problem On April 7-8, 2020, the WHO Information Network for Epidemics (EPI-WIN) held a global online to crowdsource ideas from an interdisciplinary group of experts to form…"
+          },
+          {
+            "id": "W3193988084",
+            "doi": "https://doi.org/10.2196/30979",
+            "title": "A Public Health Research Agenda for Managing Infodemics: Methods and Results of the First WHO Infodemiology Conference",
+            "publication_year": 2021,
+            "authors": [
+              "Neville Calleja",
+              "Abdelhalim AbdAllah",
+              "Neetu Suresh Abad",
+              "Naglaa Ahmed",
+              "Dolores Albarracín"
+            ],
+            "authors_count": 72,
+            "journal": "JMIR Infodemiology",
+            "volume": "1",
+            "issue": "1",
+            "first_page": "e30979",
+            "last_page": "e30979",
+            "oa_url": "https://infodemiology.jmir.org/2021/1/e30979/PDF",
+            "cited_by_count": 199,
+            "primary_topic": "Misinformation and Its Impacts",
+            "topics": [
+              "Misinformation and Its Impacts",
+              "Communication and COVID-19 Impact",
+              "Public Relations and Crisis Communication"
+            ],
+            "abstract": "BACKGROUND: An infodemic is an overflow of information of varying quality that surges across digital and physical environments during an acute public health event. It leads to confusion, risk-taking, and behaviors that can harm health and lead to erosion of trust in health authorities and public health responses. Owing to the global scale and high stakes of the health emergency,…"
+          },
+          {
+            "id": "W4320059515",
+            "doi": "https://doi.org/10.2196/44207",
+            "title": "Measuring the Burden of Infodemics: Summary of the Methods and Results of the Fifth WHO Infodemic Management Conference",
+            "publication_year": 2023,
+            "authors": [
+              "Elisabeth Wilhelm",
+              "Isabella Ballalai",
+              "Marie-Eve Belanger",
+              "Peter Benjamin",
+              "Catherine Bertrand-Ferrandis"
+            ],
+            "authors_count": 59,
+            "journal": "JMIR Infodemiology",
+            "volume": "3",
+            "issue": null,
+            "first_page": "e44207",
+            "last_page": "e44207",
+            "oa_url": "https://infodemiology.jmir.org/2023/1/e44207/PDF",
+            "cited_by_count": 69,
+            "primary_topic": "Misinformation and Its Impacts",
+            "topics": [
+              "Misinformation and Its Impacts",
+              "Communication and COVID-19 Impact",
+              "Data-Driven Disease Surveillance"
+            ],
+            "abstract": "Background: An infodemic is excess information, including false or misleading information, that spreads in digital and physical environments during a public health emergency. The COVID-19 pandemic has been accompanied by an unprecedented global infodemic that has led to confusion about the benefits of medical and public health interventions, with substantial impact on risk-taking and health-seeking behaviors, eroding trust in health…"
+          }
+        ]
+      }
+    ]
+  },
+  "research_interests": [
+    "Social Media and Politics",
+    "Misinformation and Its Impacts",
+    "Media and Digital Communication",
+    "Educational Technology in Learning",
+    "Privacy, Security, and Data Protection"
+  ],
+  "ttw": [
+    {
+      "url": "https://luma.com/ityq2j78",
+      "slug": "ityq2j78",
+      "title": "Democracy & AI at Toronto Tech Week 2026",
+      "description": "Join us during Toronto Tech Week for a panel discussion that will bring together civil society and academic perspectives to consider how advances in AI and declining transparency from social media platforms are shaping Canada's democratic culture.\nHow can citizens be equipped to navigate online spaces and engage with accurate and trustworthy political information online? How can our government respond to this moment of rapid change with effective and common-sense methods to safeguard our country’s security?\nThis event includes a 45-minute discussion with a networking reception to follow.\nThe Samara Centre for Democracy is Canada’s leading non-partisan organization focused on strengthening and protecting Canadian democracy.\nSpeakers List:\nSabreena Delhon - CEO of the Samara Centre for Democracy\nDr. Beatrice Wayne - Director of Research and Policy at the Samara Centre for Democracy\nPhilip Mai - Executive Director and Senior Researcher, Social Media Lab at Toronto Metropolitan University\nAna Brandusescu - PhD Candidate at McGill University\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech."
+    },
+    {
+      "url": "https://luma.com/dbyusoao",
+      "slug": "dbyusoao",
+      "title": "BCCC PowerTech Roundtable 2026",
+      "description": "Event Overview\nCanada and Brazil share strong innovation ecosystems and growing opportunities for collaboration across technology, research and entrepreneurship.\nThe BCCC PowerTech Roundtable 2026 brings together senior leaders from government, academia and industry to explore how the two countries can further strengthen bilateral ties in applied research, technology commercialization, talent integration and intellectual property governance.\nHosted during Toronto Tech Week at Toronto Metropolitan University, this executive-level dialogue will focus on practical pathways for cross-border expansion, nearshore innovation and strategic market diversification.\nAttendees\nThis event welcomes professionals, executives, entrepreneurs, investors, academics, and institutions from the Technology and Education sectors, as well as organizations whose business activities connect with innovation, digital transformation, talent development, research, or international collaboration.\nIt is also an excellent opportunity for those interested in learning more about how the Brazil-Canada Chamber of Commerce (BCCC) is helping strengthen the bilateral innovation and education ecosystem between Brazil and Canada.\nOrganizer\nPromoted by the Brazil-Canada Chamber of Commerce (BCCC), and supported by Toronto Metropolitan University, Science Discovery Zone, Canada Starthub and Prima IP, the roundtable is designed to foster meaningful executive dialogue and strengthen long-term bilateral alignment.\nRegistrations\nApply now to attend the event as an Observer. Attendance is curated to ensure a high-level, focused exchange.\nToronto Tech Week\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/xiffnouy",
+      "slug": "xiffnouy",
+      "title": "Toronto Tech Week x University of Toronto Mississauga Computer Science Project Showcase",
+      "description": "Join us to learn about innovative software solutions that students in our CSC398: Building Ethical Software Solutions with Industry Collaboration and in CSC392/ CSC492: Computer Science Implementation projects have developed. This showcase features work from student groups as they present projects that are making a real impact and bridging gaps between academia and industry.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/ept1p4en",
+      "slug": "ept1p4en",
+      "title": "AI Without Borders: Africa–Canada Tech Collaboration & Innovation Forum",
+      "description": "AAAI-Nigeria and PopIn                                                                            Present:\nAI Without Borders: Africa–Canada Tech Collaboration & Innovation Forum\nAI Without Borders is a dynamic international forum designed to connect technology leaders, innovators, entrepreneurs, policymakers, and researchers from Africa and Canada. The event explores the transformative potential of artificial intelligence, software innovation, and digital technologies across key sectors including business, trade, healthcare, education, and sustainable development.\nThrough expert-led panel discussions, interactive sessions, and strategic networking opportunities, participants will examine practical applications of AI, opportunities for cross-border technology collaboration, and pathways for scaling innovation globally. The forum will also highlight emerging opportunities for startup development, technology commercialization, and international knowledge exchange between African and Canadian ecosystems.\nThe event welcomes founders, engineers, investors, creators, students, policymakers, and business professionals interested in leveraging artificial intelligence and emerging technologies to drive innovation and economic growth.\nBy bridging two continents, AI Without Borders aims to foster meaningful partnerships, promote knowledge sharing, and develop actionable strategies that accelerate technology adoption and responsible AI development in global markets.\nFor partnership,  info@aaai.org.ng www.aaai.org.ng\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    }
+  ]
+}

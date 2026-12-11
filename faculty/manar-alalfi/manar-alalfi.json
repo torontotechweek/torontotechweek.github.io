@@ -1,0 +1,452 @@
+{
+  "slug": "manar-alalfi",
+  "profile_url": "https://www.torontomu.ca/cs/our-people/manar-alalfi/",
+  "firstNameLastName": "Manar Alalfi",
+  "title": "Associate Professor",
+  "department": "Department of Computer Science",
+  "institution": "Toronto Metropolitan University",
+  "email": "manar.alalfi@torontomu.ca",
+  "telephone": "416-979-5000 ext. 554876",
+  "photo_url": "https://www.torontomu.ca/content/ryerson/cs/our-people/manar-alalfi/jcr%3acontent/resBiographyEmbed/thumbnailImage.img.jpg/1778784673587.jpg",
+  "research_interests": [
+    "Model Driven Engineering",
+    "Software Engineering",
+    "Software Security"
+  ],
+  "selected_courses": [
+    {
+      "course_code": "CP 8320",
+      "course_name": "Program Analysis for Cyber Security"
+    },
+    {
+      "course_code": "CPS 707",
+      "course_name": "Software Verification and Validation",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/707.html"
+    },
+    {
+      "course_code": "CPS 853",
+      "course_name": "Creating Big Data Systems",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/853.html"
+    },
+    {
+      "course_code": "CPS 865",
+      "course_name": "Model Driven Engineering",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/865.html"
+    },
+    {
+      "course_code": "CPS 888",
+      "course_name": "Software Engineering",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/888.html"
+    }
+  ],
+  "research_groups_labs": [
+    {
+      "title": "Creative Research in Security and Software Engineering Technology",
+      "url": "https://www.cs.torontomu.ca/~manar.alalfi/"
+    },
+    "Software Quality and Innovations Lab"
+  ],
+  "professional_memberships_activities": [
+    "Member, Association for Computing Machinery (ACM)",
+    "Member, IEEE Computer Society"
+  ],
+  "education": [
+    {
+      "year": "2010",
+      "degree": "PhD",
+      "university": "Queen's School of Computing"
+    }
+  ],
+  "linkedin_profile": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/manar-h-alalfi-phd-p-eng-877947b/"
+    }
+  ],
+  "recent_tmu_coverage": [
+    {
+      "title": "Using AI and digital twins to make smart homes more secure",
+      "url": "https://www.torontomu.ca/content/ryerson/research/news-events/2026/01/using-ai-and-digital-twins-to-make-smart-homes-more-secure/"
+    },
+    {
+      "title": "Enhancing privacy in smart home devices",
+      "url": "https://www.torontomu.ca/content/ryerson/research/publications/newsletter/how-to-program-a-better-tomorrow-harnessing-disruptive-technologies/enhancing-privacy-in-smart-home-devices/"
+    }
+  ],
+  "external_links": [
+    {
+      "label": "Creative Research in Security and Software Engineering Technology",
+      "url": "https://www.cs.torontomu.ca/~manar.alalfi/"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/manar-h-alalfi-phd-p-eng-877947b/"
+    }
+  ],
+  "openalex": {
+    "id": "A5035833427",
+    "topics": [
+      "Software Engineering Research",
+      "Software Testing and Debugging Techniques",
+      "Model-Driven Software Engineering Techniques",
+      "Security and Verification in Computing",
+      "Advanced Software Engineering Methodologies"
+    ],
+    "top_publications": [
+      {
+        "id": "W3013972692",
+        "doi": "https://doi.org/10.1109/iwbose50093.2020.9050260",
+        "title": "Reentrancy Vulnerability Identification in Ethereum Smart Contracts",
+        "publication_year": 2020,
+        "authors": [
+          "Noama Fatima Samreen",
+          "Manar H. Alalfi"
+        ],
+        "authors_count": 2,
+        "journal": "IEEE International Workshop on Blockchain Oriented Software Engineering (IWBOSE)",
+        "volume": null,
+        "issue": null,
+        "first_page": "22",
+        "last_page": "29",
+        "oa_url": "https://arxiv.org/pdf/2105.02881",
+        "cited_by_count": 112,
+        "primary_topic": "Blockchain Technology Applications and Security",
+        "topics": [
+          "Blockchain Technology Applications and Security",
+          "Software Testing and Debugging Techniques",
+          "Security and Verification in Computing"
+        ],
+        "abstract": "Ethereum Smart contracts use blockchain to transfer values among peers on networks without central agency. These programs are deployed on decentralized applications running on top of the blockchain consensus protocol to enable people make agreements in a transparent and conflict free environment. The security vulnerabilities within those smart contracts are a potential threat to the applications and have caused huge…",
+        "related_publications": [
+          {
+            "id": "W3112533106",
+            "doi": "https://doi.org/10.1109/blockchain50366.2020.00048",
+            "title": "RA: Hunting for Re-Entrancy Attacks in Ethereum Smart Contracts via Static Analysis",
+            "publication_year": 2020,
+            "authors": [
+              "Yuichiro Chinen",
+              "Naoto Yanai",
+              "Jason Paul Cruz",
+              "Shingo Okamura"
+            ],
+            "authors_count": 4,
+            "journal": "IEEE International Conference on Blockchain (Blockchain)",
+            "volume": "2020",
+            "issue": null,
+            "first_page": "327",
+            "last_page": "336",
+            "oa_url": "https://arxiv.org/pdf/2007.01029",
+            "cited_by_count": 74,
+            "primary_topic": "Blockchain Technology Applications and Security",
+            "topics": [
+              "Blockchain Technology Applications and Security",
+              "Software Testing and Debugging Techniques",
+              "Security and Verification in Computing"
+            ],
+            "abstract": "Ethereum smart contracts are programs that are deployed and executed in a consensus-based blockchain managed by a peer-to-peer network. Several re-entrancy attacks that aim to steal Ether, the cryptocurrency used in Ethereum, stored in deployed smart contracts were found in the recent years. A countermeasure to such attacks is based on dynamic analysis that executes the smart contracts themselves, but…"
+          },
+          {
+            "id": "W3200019321",
+            "doi": "https://doi.org/10.2197/ipsjjip.29.537",
+            "title": "RA: A Static Analysis Tool for Analyzing Re-Entrancy Attacks in Ethereum Smart Contracts",
+            "publication_year": 2021,
+            "authors": [
+              "Yuichiro Chinen",
+              "Naoto Yanai",
+              "Jason Paul Cruz",
+              "Shingo Okamura"
+            ],
+            "authors_count": 4,
+            "journal": "Journal of Information Processing",
+            "volume": "29",
+            "issue": "0",
+            "first_page": "537",
+            "last_page": "547",
+            "oa_url": "https://www.jstage.jst.go.jp/article/ipsjjip/29/0/29_537/_pdf",
+            "cited_by_count": 7,
+            "primary_topic": "Blockchain Technology Applications and Security",
+            "topics": [
+              "Blockchain Technology Applications and Security",
+              "Software Testing and Debugging Techniques",
+              "Security and Verification in Computing"
+            ],
+            "abstract": "Ethereum smart contracts are programs that are deployed and executed in a consensus-based blockchain managed by a peer-to-peer network. Several re-entrancy attacks that aim to steal Ether, the cryptocurrency used in Ethereum, stored in deployed smart contracts have been found in the recent years. A countermeasure to such attacks is based on dynamic analysis that executes the smart contracts themselves,…"
+          },
+          {
+            "id": "W4390944878",
+            "doi": "https://doi.org/10.1109/isas60782.2023.10391797",
+            "title": "Ethereum Blockchain Smart Contract Vulnerability Detection Using Deep Learning",
+            "publication_year": 2023,
+            "authors": [
+              "Huseyin Okan Demir",
+              "Sule Zeynep Parlat",
+              "Abdurrahman Gümüş"
+            ],
+            "authors_count": 3,
+            "journal": "International Symposium on Innovative Approaches in Smart Technologies (ISAS)",
+            "volume": null,
+            "issue": null,
+            "first_page": "1",
+            "last_page": "5",
+            "oa_url": null,
+            "cited_by_count": 10,
+            "primary_topic": "Blockchain Technology Applications and Security",
+            "topics": [
+              "Blockchain Technology Applications and Security",
+              "Software Engineering Research",
+              "Software Testing and Debugging Techniques"
+            ],
+            "abstract": "Blockchain technology, employing advanced cryptography, stands as an optimal means to establish trust among unfamiliar online counterparts. It facilitates secure transactions and consensus among participants. Ethereum, a prominent blockchain network, extends this utility by introducing smart contracts. These are predefined programs containing data and methods for execution. Once deployed, these contracts remain unalterable due to blockchain’s immutable nature. However, unlike…"
+          }
+        ]
+      },
+      {
+        "id": "W2019628947",
+        "doi": "https://doi.org/10.1109/icsm.2012.6405285",
+        "title": "Models are code too: Near-miss clone detection for Simulink models",
+        "publication_year": 2012,
+        "authors": [
+          "Manar H. Alalfi",
+          "James R. Cordy",
+          "Thomas Roy Dean",
+          "Matthew Stephan",
+          "Andrew Stevenson"
+        ],
+        "authors_count": 5,
+        "journal": "IEEE International Conference on Software Maintenance (ICSM)",
+        "volume": null,
+        "issue": null,
+        "first_page": "295",
+        "last_page": "304",
+        "oa_url": null,
+        "cited_by_count": 90,
+        "primary_topic": "Software Engineering Research",
+        "topics": [
+          "Software Engineering Research",
+          "Model-Driven Software Engineering Techniques",
+          "Physical Unclonable Functions (PUFs) and Hardware Security"
+        ],
+        "abstract": "While graph-based techniques show good results in finding exactly similar subgraphs in graphical models, they have great difficulty in finding near-miss matches. Text-based clone detectors, on the other hand, do very well with near-miss matching in source code. In this paper we introduce SIMONE, an adaptation of the mature text-based code clone detector NICAD to the efficient identification of structurally…",
+        "related_publications": [
+          {
+            "id": "W3147021188",
+            "doi": "https://doi.org/10.1109/iwsc.2012.6227873",
+            "title": "Near-miss model clone detection for Simulink models",
+            "publication_year": 2012,
+            "authors": [
+              "Manar H. Alalfi",
+              "James R. Cordy",
+              "Thomas Roy Dean",
+              "Matthew Stephan",
+              "Andrew Stevenson"
+            ],
+            "authors_count": 5,
+            "journal": "IEEE International Workshop on Software Clones (IWSC)",
+            "volume": null,
+            "issue": null,
+            "first_page": "78",
+            "last_page": "79",
+            "oa_url": null,
+            "cited_by_count": 12,
+            "primary_topic": "Software Engineering Research",
+            "topics": [
+              "Software Engineering Research",
+              "Model-Driven Software Engineering Techniques",
+              "Advanced Software Engineering Methodologies"
+            ],
+            "abstract": "This paper describes our plan to adapt mature code-based clone detection techniques to the efficient identification of near-miss clones in models. Our goal is to leverage successful source text-based clone detection techniques by transforming graph-based models to normalized text form in order to capture semantically meaningful near-miss results that can help in further model analysis tasks. In this position paper…"
+          },
+          {
+            "id": "W2038782771",
+            "doi": "https://doi.org/10.1145/2752489.2752498",
+            "title": "SIMONE: Architecture-Sensitive Near-miss Clone Detection for Simulink Models",
+            "publication_year": 2015,
+            "authors": [
+              "James R. Cordy"
+            ],
+            "authors_count": 1,
+            "journal": null,
+            "volume": null,
+            "issue": null,
+            "first_page": "1",
+            "last_page": "2",
+            "oa_url": null,
+            "cited_by_count": 3,
+            "primary_topic": "Software Engineering Research",
+            "topics": [
+              "Software Engineering Research",
+              "Model-Driven Software Engineering Techniques",
+              "Advanced Software Engineering Methodologies"
+            ],
+            "abstract": "Identification of similar fragments of software systems, or clones, has many applications in software engineering and maintenance, including quality control and improvement, standards compliance, test management and failure analysis and prevention. Code similarity analysis systems, or clone detectors, are a mature and widely used technology in traditional software code maintenance. As model driven engineering continues to advance, technologies such as…"
+          },
+          {
+            "id": "W1984610995",
+            "doi": "https://doi.org/10.1109/csmr-wcre.2014.6747198",
+            "title": "Analysis and clustering of model clones: An automotive industrial experience",
+            "publication_year": 2014,
+            "authors": [
+              "Manar H. Alalfi",
+              "James R. Cordy",
+              "Thomas Roy Dean"
+            ],
+            "authors_count": 3,
+            "journal": "IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)",
+            "volume": null,
+            "issue": null,
+            "first_page": "375",
+            "last_page": "378",
+            "oa_url": null,
+            "cited_by_count": 18,
+            "primary_topic": "Software Engineering Research",
+            "topics": [
+              "Software Engineering Research",
+              "Model-Driven Software Engineering Techniques",
+              "Advanced Software Engineering Methodologies"
+            ],
+            "abstract": "In this paper we present our early experience analyzing subsystem similarity in industrial automotive models. We apply our model clone detection tool, SIMONE, to identify identical and near-miss Simulink subsystem clones and cluster them into classes based on clone size and similarity threshold. We then analyze clone detection results using graph visualizations generated by the SIMGraph, a SIMONE extension, to…"
+          }
+        ]
+      },
+      {
+        "id": "W2248270447",
+        "doi": "https://doi.org/10.1007/s11390-015-1573-7",
+        "title": "Detecting Android Malware Using Clone Detection",
+        "publication_year": 2015,
+        "authors": [
+          "Jian Chen",
+          "Manar H. Alalfi",
+          "Thomas Roy Dean",
+          "Ying Zou"
+        ],
+        "authors_count": 4,
+        "journal": "Journal of Computer Science and Technology",
+        "volume": "30",
+        "issue": "5",
+        "first_page": "942",
+        "last_page": "956",
+        "oa_url": null,
+        "cited_by_count": 72,
+        "primary_topic": "Advanced Malware Detection Techniques",
+        "topics": [
+          "Advanced Malware Detection Techniques",
+          "Software Engineering Research",
+          "Security and Verification in Computing"
+        ],
+        "abstract": null,
+        "related_publications": [
+          {
+            "id": "W4405202135",
+            "doi": "https://doi.org/10.30574/gscarr.2024.21.3.0487",
+            "title": "Clone detection to prevent software piracy in android play store",
+            "publication_year": 2024,
+            "authors": [
+              "Md Fahim Ahammed"
+            ],
+            "authors_count": 1,
+            "journal": "GSC Advanced Research and Reviews",
+            "volume": "21",
+            "issue": "3",
+            "first_page": "108",
+            "last_page": "131",
+            "oa_url": "https://gsconlinepress.com/journals/gscarr/sites/default/files/GSCARR-2024-0487.pdf",
+            "cited_by_count": 2,
+            "primary_topic": "Advanced Malware Detection Techniques",
+            "topics": [
+              "Advanced Malware Detection Techniques",
+              "Software Engineering Research",
+              "Security and Verification in Computing"
+            ],
+            "abstract": "Android is currently one of the most popular smartphone operating systems. Many application developers have been enticed by the enormous demand for mobile smartphone devices. The availability of reverse engineering tools for Android applications, however, also attracted virus authors' and plagiarists' attention. Cloning of applications has been a significant challenge to the Android market in recent years. However, Android accounts…"
+          },
+          {
+            "id": "W2809284767",
+            "doi": "https://doi.org/10.1109/compsac.2018.00021",
+            "title": "DroidCC: A Scalable Clone Detection Approach for Android Applications to Detect Similarity at Source Code Level",
+            "publication_year": 2018,
+            "authors": [
+              "Junaid Akram",
+              "Zhendong Shi",
+              "Majid Mumtaz",
+              "Ping Luo"
+            ],
+            "authors_count": 4,
+            "journal": "IEEE Annual International Computer Software and Applications Conference (COMPSAC)",
+            "volume": null,
+            "issue": null,
+            "first_page": "100",
+            "last_page": "105",
+            "oa_url": null,
+            "cited_by_count": 41,
+            "primary_topic": "Software Engineering Research",
+            "topics": [
+              "Software Engineering Research",
+              "Advanced Malware Detection Techniques",
+              "Mobile and Web Applications"
+            ],
+            "abstract": "Android became more popular and widely used operating system. It has been noticed that the code clones in Android apps make it difficult to maintain the security flaws in source code. To avoid these problems, it is essential to find, identify, evaluate and recover those code clones as early as possible. In this paper, we propose and design DroidCC, a…"
+          },
+          {
+            "id": "W2508974395",
+            "doi": "https://doi.org/10.1109/dictap.2016.7544005",
+            "title": "DroidClone: Detecting android malware variants by exposing code clones",
+            "publication_year": 2016,
+            "authors": [
+              "Shahid Alam",
+              "Ryan D. Riley",
+              "İbrahim Soğukpınar",
+              "Carkaci Necmeddin"
+            ],
+            "authors_count": 4,
+            "journal": "International Conference on Digital Information and Communication Technology and its Applications (DICTAP)",
+            "volume": "2016",
+            "issue": null,
+            "first_page": "79",
+            "last_page": "84",
+            "oa_url": null,
+            "cited_by_count": 32,
+            "primary_topic": "Advanced Malware Detection Techniques",
+            "topics": [
+              "Advanced Malware Detection Techniques",
+              "Software Engineering Research",
+              "Security and Verification in Computing"
+            ],
+            "abstract": "According to the Symantec threat report the total number of new malware variants added in 2013 and 2014 were 252 millions and 317 millions (a 26% increase from 2013) respectively. Mobile malware development in 2013 and 2014 continues to focus exclusively (~99%) on the Android platform. For detecting malware, if parts of a malware family match parts of a program…"
+          }
+        ]
+      }
+    ]
+  },
+  "ttw": [
+    {
+      "url": "https://luma.com/v2hcabxq",
+      "slug": "v2hcabxq",
+      "title": "Devtools Toronto #7 • Toronto Tech Week",
+      "description": "DevTools Toronto is a community of software development tool builders, entrepreneurs, and enthusiasts.\n\nFor Demo Night, we've asked select community members to come and show us the bleeding edge tools they've been building. Everything from emerging AI tools, frameworks & libraries, to developer SaaS products.\n\nFeaturing:\nTraces – Make coding agents multiplayer\nParagon – The most accurate QA agent\nSuperuser – Team chat with AI tools\nTidra – AI code maintenance at scale\nCode Pathfinder – Trace vulnerabilities across your codebase\nDocsalot – Docs your agents can read\nSponsored by:\nOpenCode - The open source AI coding agent\nModem - your dev team's auto-triage PM\nBDC - The bank for Canadian entrepreneurs\nDevTools Toronto is taking place at BDC Square Toronto, 81 Bay St. Suite 3700. Food and non-alcoholic beverages will be provided.\n\nNOTE: Space is limited, registration requires approval. We will prioritize applicants with an obvious link to the software industry. If you omit answers during registration that make it hard for us to figure that out, your registration may not be approved.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/axp0tudp",
+      "slug": "axp0tudp",
+      "title": "LangChain Meetup: Building Deep Agents and Deploying to Production (Toronto)",
+      "description": "Join us for an evening in Toronto with Haider Zaidi, Deployed Engineer @ LangChain, and Jasen Mackie, Senior Principal AI Engineer @ Questrade.\nMost teams can build agents, but far fewer have the infrastructure or know-how to run them reliably in production. In this meetup, Haider Zaidi will walk through what it actually takes to deploy long-running agents and the runtime capabilities that make it possible. We'll cover how to:\nDeploy agents with durable execution so runs survive crashes, deploys, and long waits for human input\nUse checkpoints and memory stores\nAdd human-in-the-loop gates for consequential decisions\nWe'll also discuss how teams operationalize this in practice, from sandboxed code execution to scheduled runs and open integrations via MCP and A2A.\nThen, see deep agents in practice with Jasen! Jasen will share his journey partnering with LangChain, and using LangSmith and deep agents at Questrade.\nFeaturing:\nHaider Zaidi, Deployed Engineer @ LangChain\nJasen Mackie, Senior Principal AI Engineer @ Questrade\nAgenda ⏰\n5:15 PM: Doors Open + Refreshments + Pizza\n6:00 PM: Presentation with Haider Zaidi (LangChain) - Building Deep Agents and Deploying to Production\n6:20 PM: Presentation with Jasen Mackie (Questrade) -Deep Agents: See them in Practice!\n6:40 PM: Q&A Session\n6:55 PM: Networking + Pizza + Refreshments\n8:30 PM: Event Ends\n🎤 Please note this event is fully in-person in Toronto and will not be live-streamed online\n📍 Location: Financial District – address provided upon approval.\n🎟️ We can only admit guests with approved registrations. If you’re still on the waitlist or haven’t received a confirmation yet, please stay tuned for future events—but please sit this one out.\n\nAbout LangChain:\nLangChain provides the agent engineering platform used by millions of developers globally. LangSmith brings observability, evaluation, and deployment together in one platform so teams can iterate and improve production agents. LangSmith works with any stack, including our open source frameworks like Deep Agents and custom code.\n\nLangSmith powers top AI teams, from startups to global enterprises -- including Cloudflare, Toyota, Rippling, and Clay. Learn more: https://www.langchain.com/\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com”"
+    },
+    {
+      "url": "https://luma.com/7jmsyz04",
+      "slug": "7jmsyz04",
+      "title": "Build a Multi-Agent AI App on AWS - Hands On Workshop",
+      "description": "Build a multi-agent AI app on Amazon Bedrock AgentCore, from first line of code to production deployment, in a single afternoon.\nHosted by the AWS Startup Team Canada at YYZ18 (18 York St, Toronto). Sponsored by Caylent.\nAgenda\n1:30 PM / Welcome\n2:15 PM / Introduction (AWS + Caylent)\n2:30 PM / Hands-on workshop (Nima Arki & Victor Fonne, AWS)\n4:30 PM / Workshop wrap-up\n4:45 PM / Production use case walkthrough (Caylent)\n5:00 PM / Happy hour (light food and drinks)\n7:00 PM / End\nWhat you'll build\nThree specialist agents (Brand Intelligence, Content Generation, Campaign Planning) coordinated via A2A protocol, each on its own AgentCore Runtime\nAgents connected to external tools and analytics through MCP Gateway with Lambda-backed tools\nCedar policies enforcing guardrails at the gateway: live demos of policies blocking oversized recipient lists and quiet-hour sends that agents cannot bypass\nBrand preferences and campaign history persisted across sessions with AgentCore Memory, plus sandboxed analytics via Code Interpreter\nCognito JWT for human users (Auth Code + PKCE) and M2M JWT via Token Vault for agent-to-agent calls\nAgent quality evaluation with built-in evaluators, on-demand or continuous\nAgent Registry for discovery and lifecycle governance\nCDK deployment of the entire stack with an Amplify-hosted React frontend\nWhat you leave with A reference architecture for production agentic apps on AWS: orchestration, tools, policy, memory, auth, and IaC in one stack.\nWhat to bring Your laptop. Everything else is provided.\nWho should attend Engineers, architects, and technical founders building or evaluating production AI agent systems.\nHosts AWS (Amazon Bedrock AgentCore) + Caylent (AWS Premier Tier Services Partner, multi-time AWS Partner of the Year)\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/3429l8ir",
+      "slug": "3429l8ir",
+      "title": "The RAG Blueprint: Hands-On Retrieval-Augmented Generation (RAG) Lab",
+      "description": "Most AI tutorials teach you how to call an API.\nThey don’t teach you how to build systems that return reliable answers from your own data.\nThis workshop is different.\nWe’ll go beyond “chat with your docs” demos and build a production-grade Retrieval-Augmented Generation (RAG) system—one you can actually debug, evaluate, and improve.\nThis is a hands-on, high-intensity session for developers and architects who want to understand how these systems really work.\n\n🛠 What You’ll Learn (and Build)\nWe’ll break down RAG into the core components that actually matter:\nEnd-to-End Architecture\nFrom ingestion → chunking → retrieval → generation → evaluation\nSmart Chunking\nWhy naive chunking fails—and how to structure data for better retrieval\nAdvanced Retrieval Strategies\nMove beyond “top-k similarity” to get relevant, grounded answers\nEvaluation That Isn’t Guesswork\nHow to measure answer quality instead of relying on vibes\nObservability & Debugging\nHow to see where your pipeline breaks—and fix it\nHands-On Implementation\nBuild a working RAG pipeline step-by-step\n\n🎯 Who This Is For\nFrustrated Builders\nYour RAG app works… sometimes\nEngineers & Developers\nYou know Python/JS and LLM basics, but want real systems thinking\nSolution Architects\nYou need to evaluate trade-offs across vector DBs, embeddings, and retrieval\nCareer Pivoters\nMove from prompt engineering → building full AI pipelines\n\n📦 What You’ll Walk Away With\nA working RAG boilerplate you can reuse\nA reference architecture you can explain and defend\nA mental model for debugging poor outputs\nA framework for improving answer quality and performance\n\nBring your laptop.\nLet’s stop “chatting” with AI—and start building systems that actually work.\n\n“Toronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com”"
+    },
+    {
+      "url": "https://luma.com/oby2z27e",
+      "slug": "oby2z27e",
+      "title": "AI in the Dev Trenches: A Roundtable on What's Actually Working",
+      "description": "Every dev team is experimenting with AI, but most conversations about it happen on stage, not at the table. This roundtable flips that. Developers, engineering managers, and technical leaders sit together and share what's actually working in their day-to-day: the tools, the workflows, the wins, and the failures. No keynotes. No pitches. Just practitioners learning from each other.\nThis is a structured peer conversation, not a panel. Each participant gets the floor to share how their team is using AI across the software development lifecycle: from code generation and review to testing, debugging, documentation, and deployment. After each share, the table opens up for questions, pushback, and \"we tried that too\" moments. The goal is to leave with tactics you can bring back to your team on Monday.\nTopics we expect to surface include\nWhere AI pair programming tools deliver real productivity gains versus where they create false confidence\nHow teams are integrating AI into code review, QA, and CI/CD pipelines\nManaging the learning curve when rolling out AI tools across a dev team\nThe impact on junior developer growth when AI handles boilerplate\nSecurity, IP, and compliance considerations engineering leaders are navigating\nWhat's overhyped and what's quietly transforming how teams ship software\nThis roundtable is for you if you write code, manage people who write code, or make tooling decisions for a development team. Whether you're deep into AI-assisted development or just getting started, you'll find value in hearing what peers across Toronto's tech ecosystem have learned through real implementation.\nSpace is limited to keep the conversation intimate and high-signal. Come ready to share and learn.\nTech Week is a citywide celebration of the people building what's next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    }
+  ]
+}

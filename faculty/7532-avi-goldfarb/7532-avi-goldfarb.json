@@ -1,0 +1,756 @@
+{
+  "lastName": "Goldfarb",
+  "personalWebsites": [
+    {
+      "typeDisplayName": "Personal",
+      "label": "Personal",
+      "url": "http://www.avigoldfarb.com/"
+    },
+    {
+      "typeDisplayName": "Google Scholar",
+      "label": "Google Scholar",
+      "url": "https://scholar.google.ca/citations?hl=en&user=ksJFH8sAAAAJ"
+    },
+    {
+      "typeDisplayName": "LinkedIn",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/avi-goldfarb-46a7473/"
+    },
+    {
+      "typeDisplayName": "Department",
+      "label": "Department",
+      "url": "https://www.rotman.utoronto.ca/"
+    },
+    {
+      "typeDisplayName": "X (Twitter)",
+      "label": "Twitter",
+      "url": "https://twitter.com/@avicgoldfarb"
+    },
+    {
+      "label": "View Curriculum Vitae",
+      "url": "https://apps.rotman.utoronto.ca/rDrive/?CVgoldfar1"
+    }
+  ],
+  "tabSummaryAbout": {
+    "value": "<p>Avi Goldfarb is the Rotman Chair in Artificial Intelligence and Healthcare and a professor of marketing at the Rotman School of Management, University of Toronto. Avi is also Chief Data Scientist at the Creative Destruction Lab, a research lead at the Acceleration Consortium, and a Research Associate at the National Bureau of Economic Research. Avi’s research focuses on the economics of digital technology and artificial intelligence.<br /><br />Along with Ajay Agrawal and Joshua Gans, Avi is the author of the bestselling books Prediction Machines: The Simple Economics of Artificial Intelligence and Power &amp; Prediction: The Disruptive Economics of Artificial Intelligence.&#160;<br /><br />He has published academic articles in marketing, statistics, law, management, medicine, political science, refugee studies, physics, computing, and economics. Avi is a former Senior Editor at Marketing Science. His work on online advertising won the INFORMS Society of Marketing Science Long Term Impact Award, and he testified before the U.S. Senate Judiciary Committee on competition and privacy in digital advertising and before the Canadian House of Commons on the AI and Data Act.&#160;</p>",
+    "htmlStripped": "Avi Goldfarb is the Rotman Chair in Artificial Intelligence and Healthcare and a professor of marketing at the Rotman School of Management, University of Toronto. Avi is also Chief Data Scientist at the Creative Destruction Lab, a research lead at the Acceleration Consortium, and a Research Associate at the National Bureau of Economic Research. Avi’s research focuses on the economics of digital technology and artificial intelligence.Along with Ajay Agrawal and Joshua Gans, Avi is the author of the bestselling books Prediction Machines: The Simple Economics of Artificial Intelligence and Power &amp; Prediction: The Disruptive Economics of Artificial Intelligence.&nbsp;He has published academic articles in marketing, statistics, law, management, medicine, political science, refugee studies, physics, computing, and economics. Avi is a former Senior Editor at Marketing Science. His work on online advertising won the INFORMS Society of Marketing Science Long Term Impact Award, and he testified before the U.S. Senate Judiciary Committee on competition and privacy in digital advertising and before the Canadian House of Commons on the AI and Data Act.&nbsp;"
+  },
+  "linkedObjectIds": {
+    "publications": [
+      135201,
+      149270,
+      127561,
+      149296,
+      149297,
+      149298,
+      149299,
+      149300,
+      149302,
+      149303,
+      149304,
+      149305,
+      149306,
+      149307,
+      149308,
+      149309,
+      149310,
+      149311,
+      149312,
+      149313,
+      149314,
+      149315,
+      149316,
+      149317,
+      149318,
+      149319,
+      149320,
+      149321,
+      149322,
+      149323,
+      149324,
+      149325,
+      149326,
+      149327,
+      149328,
+      149329,
+      149330,
+      149331,
+      149332,
+      149333,
+      149334,
+      149335,
+      149337,
+      149338,
+      149339,
+      149340,
+      149341,
+      149342,
+      149343,
+      149344,
+      149345,
+      149346,
+      149347,
+      149348,
+      149349,
+      149350,
+      149351,
+      149352,
+      149353,
+      149354,
+      149356,
+      149357,
+      149358,
+      149359,
+      149361,
+      149362,
+      149363,
+      149365,
+      149366,
+      149367,
+      409946,
+      409947,
+      410095,
+      410098,
+      410100,
+      247050,
+      410099,
+      442179,
+      442181,
+      442182,
+      442555,
+      442556,
+      442557,
+      442558,
+      442559,
+      442560,
+      442561,
+      442562,
+      442563,
+      442564,
+      442565,
+      442566,
+      442567,
+      442568,
+      444083,
+      444088,
+      444089,
+      444105,
+      468344,
+      468346,
+      468349,
+      468350,
+      468351,
+      498666,
+      529850,
+      531418,
+      531419,
+      531420,
+      531421,
+      531422,
+      531423,
+      531425,
+      531427,
+      531428,
+      543849,
+      572870,
+      581415,
+      596474,
+      599625,
+      602539,
+      602540,
+      605367,
+      614487,
+      617509,
+      737905,
+      737906,
+      795117,
+      823291,
+      923468,
+      932723,
+      936512,
+      936513,
+      936514,
+      937106,
+      950550,
+      975517,
+      992427,
+      1042332,
+      1054460,
+      1064254,
+      1080664,
+      1092668,
+      1109195,
+      1344217,
+      1353582,
+      1571105,
+      1712392,
+      1837777,
+      1948790,
+      1948791,
+      2088901,
+      2306445,
+      2373370,
+      2373371,
+      2373372,
+      2407169
+    ],
+    "grants": [
+      654176,
+      656499,
+      659321,
+      667143,
+      670990,
+      671553,
+      677311,
+      680799,
+      681612,
+      684227,
+      687938,
+      696485,
+      702466,
+      702467,
+      712114,
+      668691,
+      678361,
+      687220,
+      702590,
+      707314,
+      711543,
+      727576
+    ],
+    "professionalActivities": [
+      635854,
+      635855,
+      635856,
+      635857,
+      635858,
+      635859
+    ]
+  },
+  "degrees": [
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Northwestern University, Evanston, United States",
+        "organisation": "Northwestern University",
+        "city": "Evanston",
+        "country": "United States"
+      },
+      "name": "PhD"
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Northwestern University, Evanston, United States",
+        "organisation": "Northwestern University",
+        "city": "Evanston",
+        "country": "United States"
+      },
+      "name": "MA"
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "Queen's University, Kingston, Canada",
+        "organisation": "Queen's University",
+        "city": "Kingston",
+        "country": "Canada"
+      },
+      "name": "BAH"
+    }
+  ],
+  "academicAppointments": [
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "position": "Rotman Chair in Artificial Intelligence and Healthcare",
+      "startDate": {
+        "year": 2018,
+        "dateTime": "2018-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "position": "Professor of Marketing",
+      "startDate": {
+        "year": 2012,
+        "dateTime": "2012-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "National Bureau of Economic Research, Canada",
+        "organisation": "National Bureau of Economic Research",
+        "country": "Canada"
+      },
+      "position": "Research Associate",
+      "startDate": {
+        "year": 2014,
+        "dateTime": "2014-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2012,
+        "dateTime": "2012-01-01T00:00:00-06:00"
+      },
+      "position": "Associate Professor of Marketing",
+      "startDate": {
+        "year": 2008,
+        "dateTime": "2008-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2008,
+        "dateTime": "2008-01-01T00:00:00-06:00"
+      },
+      "position": "Assistant Professor of Marketing",
+      "startDate": {
+        "year": 2002,
+        "dateTime": "2002-01-01T00:00:00-06:00"
+      }
+    }
+  ],
+  "discoveryId": "7532",
+  "emailAddress": {
+    "address": "avi.goldfarb@rotman.utoronto.ca"
+  },
+  "nonAcademicAppointments": [
+    {
+      "employer": {
+        "singleLineFormat": "Creative Destruction Lab",
+        "organisation": "Creative Destruction Lab"
+      },
+      "position": "Chief Data Scientist",
+      "startDate": {
+        "year": 2015,
+        "dateTime": "2015-01-01T00:00:00-06:00"
+      }
+    }
+  ],
+  "explicitGroupMemberships": [
+    81,
+    550,
+    291
+  ],
+  "firstNameLastName": "Avi Goldfarb",
+  "equipmentLinkTypes": [],
+  "objectId": 7532,
+  "updatedWhen": "2026-12-05T06:04:50.7046915-06:00",
+  "customFilterFour": [
+    "Acceleration Consortium",
+    "Schwartz Reisman Institute for Technology and Society (SRI)"
+  ],
+  "tabSummaryGrants": {
+    "value": "<p>Digital economics, economics of artificial intelligence, information and communications technology, digital marketing, privacy.</p>",
+    "htmlStripped": "Digital economics, economics of artificial intelligence, information and communications technology, digital marketing, privacy."
+  },
+  "elementsUserProfileUrl": "https://utoronto.elements.symplectic.org/userprofile.html?uid=7532",
+  "hasThumbnail": true,
+  "discoveryUrlId": "7532-avi-goldfarb",
+  "initials": "A",
+  "orcid": {
+    "value": "0000-0002-8919-5814",
+    "uri": "https://orcid.org/0000-0002-8919-5814"
+  },
+  "positions": [
+    {
+      "position": "Professor",
+      "department": "Joseph L. Rotman School of Management",
+      "fromInstitutionalAppointment": false
+    }
+  ],
+  "groupLinkTypes": [],
+  "categoriesWithLinkedFavourites": {
+    "grants": false,
+    "professionalActivities": false,
+    "publications": false,
+    "teachingActivities": false,
+    "impact": false,
+    "projects": false,
+    "groups": false
+  },
+  "labels": [
+    {
+      "schemeDisplayName": "Institutional Strategic Initiatives",
+      "value": "Acceleration Consortium"
+    },
+    {
+      "schemeDisplayName": "Institutional Strategic Initiatives",
+      "value": "Schwartz Reisman Institute for Technology and Society (SRI)"
+    }
+  ],
+  "firstName": "Avi",
+  "groupMemberships": [
+    81,
+    550,
+    291
+  ],
+  "showAISummarisationButton": true,
+  "hasCollaborationData": true,
+  "slug": "7532-avi-goldfarb",
+  "profile_url": "https://discover.research.utoronto.ca/7532-avi-goldfarb",
+  "openalex": {
+    "id": "A5053397554",
+    "topics": [
+      "Consumer Market Behavior and Pricing",
+      "Digital Platforms and Economics",
+      "ICT Impact and Policies",
+      "Agglomeration and Urban Systems",
+      "Labor market dynamics and wage inequality"
+    ],
+    "top_publications": [
+      {
+        "id": "W4252846263",
+        "doi": "https://doi.org/10.1257/jel.20171452",
+        "title": "Digital Economics",
+        "publication_year": 2019,
+        "authors": [
+          "Avi Goldfarb",
+          "Catherine E. Tucker"
+        ],
+        "authors_count": 2,
+        "journal": "Journal of Economic Literature",
+        "volume": "57",
+        "issue": "1",
+        "first_page": "3",
+        "last_page": "43",
+        "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/jel.20171452",
+        "cited_by_count": 3754,
+        "primary_topic": "Digital Platforms and Economics",
+        "topics": [
+          "Digital Platforms and Economics",
+          "Digital Economy and Transformation",
+          "ICT Impact and Policies"
+        ],
+        "abstract": "Digital technology is the representation of information in bits. This technology has reduced the cost of storage, computation, and transmission of data. Research on digital economics examines whether and how digital technology changes economic activity. In this review, we emphasize the reduction in five distinct economic costs associated with digital economic activity: search costs, replication costs, transportation costs, tracking costs,…",
+        "related_publications": [
+          {
+            "id": "W4235277471",
+            "doi": "https://doi.org/10.7208/chicago/9780226206981.003.0016",
+            "title": "Introduction",
+            "publication_year": 2015,
+            "authors": [
+              "Avi Goldfarb",
+              "Shane Mitchell Greenstein",
+              "Catherine E. Tucker"
+            ],
+            "authors_count": 3,
+            "journal": "University of Chicago Press eBooks",
+            "volume": null,
+            "issue": null,
+            "first_page": "1",
+            "last_page": "18",
+            "oa_url": null,
+            "cited_by_count": 8,
+            "primary_topic": "Digital Platforms and Economics",
+            "topics": [
+              "Digital Platforms and Economics",
+              "Digital Economy and Transformation",
+              "ICT Impact and Policies"
+            ],
+            "abstract": "Research on the economics of digitization studies how markets change when digitization leads to reproduction at zero cost and an abundance of digital data. Digital technology has led to a rapid decline in the cost of storage, computation, and transmission of data. As a consequence, economic activity is increasingly digital. The transformative nature of digital technology has implications for understanding…"
+          },
+          {
+            "id": "W1732823242",
+            "doi": "https://doi.org/10.7208/chicago/9780226206981.001.0001",
+            "title": "Economic Analysis of the Digital Economy",
+            "publication_year": 2015,
+            "authors": [
+              "Avi Goldfarb",
+              "Shane Mitchell Greenstein",
+              "Catherine E. Tucker"
+            ],
+            "authors_count": 3,
+            "journal": "University of Chicago Press eBooks",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 129,
+            "primary_topic": "Digital Economy and Transformation",
+            "topics": [
+              "Digital Economy and Transformation",
+              "ICT Impact and Policies",
+              "Digital Platforms and Economics"
+            ],
+            "abstract": "As the cost of storing, sharing, and analyzing data has decreased, economic activity has become increasingly digital. But while the effects of digital technology and improved digital communication have been explored in a variety of contexts, the impact on economic activity-from consumer and entrepreneurial behavior to the ways in which governments determine policy-is less well understood. Economic Analysis of the…"
+          },
+          {
+            "id": "W4385612544",
+            "doi": "https://doi.org/10.30970/ves.2022.63.0.6301",
+            "title": "ON SOME FUNDAMENTAL CONSEQUENCES OF DIGITALIZATION IMPACT ON THE ECONOMY",
+            "publication_year": 2023,
+            "authors": [
+              "Ostap Vatamaniuk"
+            ],
+            "authors_count": 1,
+            "journal": "Visnyk of the Lviv University Series Economics",
+            "volume": null,
+            "issue": "63",
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "http://publications.lnu.edu.ua/bulletins/index.php/economics/article/download/11894/12241",
+            "cited_by_count": 2,
+            "primary_topic": "Digital Platforms and Economics",
+            "topics": [
+              "Digital Platforms and Economics",
+              "Digital Economy and Transformation",
+              "Digital Economy and Work Transformation"
+            ],
+            "abstract": "During the last decades, the world has entered the era of an information economy, in which knowledge, information, and services are more valuable than manufacturing. The key role in the development of such an economy is the large-scale implementation of digital technologies, which sharply reduce the costs of data storage, processing, and transmission. So, the analysis of these changes’ eff…"
+          }
+        ]
+      },
+      {
+        "id": "W2981278614",
+        "doi": null,
+        "title": "Prediction Machines: The Simple Economics of Artificial Intelligence",
+        "publication_year": 2018,
+        "authors": [
+          "Avi Goldfarb",
+          "Ajay Agrawal",
+          "Joshua S. Gans"
+        ],
+        "authors_count": 3,
+        "journal": null,
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null,
+        "oa_url": null,
+        "cited_by_count": 1722,
+        "primary_topic": "Artificial Intelligence Applications",
+        "topics": [
+          "Artificial Intelligence Applications",
+          "Impact of AI and Big Data on Business and Society",
+          "Ethics and Social Impacts of AI"
+        ],
+        "abstract": "Cheap changes everything -- The magic of prediction -- Why it's called intelligence -- Data is the new oil -- The new division of labor -- Unpacking decisions -- The value of judgment -- Taming complexity -- What machines can learn -- Fully automated decision-making -- Deconstructing workflows -- Decomposing decisions -- Job redesign -- AI in the C-suite --…",
+        "related_publications": [
+          {
+            "id": "W7116697305",
+            "doi": "https://doi.org/10.13140/rg.2.2.29419.40485",
+            "title": "AI-Driven Prediction",
+            "publication_year": 2025,
+            "authors": [
+              "Ijaz Durrani"
+            ],
+            "authors_count": 1,
+            "journal": null,
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Artificial Intelligence Applications",
+            "topics": [
+              "Artificial Intelligence Applications",
+              "Forecasting Techniques and Applications",
+              "Data Mining and Machine Learning Applications"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W2412052207",
+            "doi": null,
+            "title": "Prediction Trees: At the Cross-road of Statistics and Artificial Intelligence",
+            "publication_year": 2007,
+            "authors": [
+              "Antonio Ciampi"
+            ],
+            "authors_count": 1,
+            "journal": "Wiley eBooks",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Data Mining Algorithms and Applications",
+            "topics": [
+              "Data Mining Algorithms and Applications",
+              "Data Mining and Machine Learning Applications",
+              "Statistical Methods and Applications"
+            ],
+            "abstract": null
+          }
+        ]
+      },
+      {
+        "id": "W2154478757",
+        "doi": "https://doi.org/10.1111/jems.12093",
+        "title": "Crowdfunding: Geography, Social Networks, and the Timing of Investment Decisions",
+        "publication_year": 2015,
+        "authors": [
+          "Ajay K. Agrawal",
+          "Christian Catalini",
+          "Avi Goldfarb"
+        ],
+        "authors_count": 3,
+        "journal": "Journal of Economics & Management Strategy",
+        "volume": "24",
+        "issue": "2",
+        "first_page": "253",
+        "last_page": "274",
+        "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jems.12093",
+        "cited_by_count": 1281,
+        "primary_topic": "FinTech, Crowdfunding, Digital Finance",
+        "topics": [
+          "FinTech, Crowdfunding, Digital Finance",
+          "Digital Platforms and Economics",
+          "Mobile Crowdsensing and Crowdsourcing"
+        ],
+        "abstract": "We examine a crowdfunding platform that connects artists with funders. Although the Internet reduces many distance‐related frictions, local and distant funders exhibit different funding patterns. Local funders appear less responsive to information about the cumulative funds raised by an artist. However, this distance effect appears to proxy for a social effect: it is largely explained by funders who likely have…",
+        "related_publications": [
+          {
+            "id": "W2140196078",
+            "doi": null,
+            "title": "Offline relationships, distance, and the Internet: the geography of crowdfunding",
+            "publication_year": 2012,
+            "authors": [
+              "Ajay K. Agrawal",
+              "Christian Catalini",
+              "Avi Goldfarb"
+            ],
+            "authors_count": 3,
+            "journal": null,
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 11,
+            "primary_topic": "FinTech, Crowdfunding, Digital Finance",
+            "topics": [
+              "FinTech, Crowdfunding, Digital Finance",
+              "Private Equity and Venture Capital",
+              "Cultural Industries and Urban Development"
+            ],
+            "abstract": "The internet facilitates instant and inexpensive communication across large distances. Perhaps the most striking feature of online 'crowdfunding' is the broad geographic dispersion of investors in small, early-stage projects. This contrasts with existing theories that predict entrepreneurs and investors will be co-located due to distance-sensitive costs. The authors examine a crowdfunding setting that connects artist-entrepreneurs with investors over the internet…"
+          },
+          {
+            "id": "W2182781854",
+            "doi": null,
+            "title": "Friends, Family, and the Flat World: The Geography of Crowdfunding",
+            "publication_year": 2011,
+            "authors": [
+              "Ajay K. Agrawal",
+              "Christian Catalini",
+              "Avi Goldfarb"
+            ],
+            "authors_count": 3,
+            "journal": null,
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 41,
+            "primary_topic": "FinTech, Crowdfunding, Digital Finance",
+            "topics": [
+              "FinTech, Crowdfunding, Digital Finance",
+              "Private Equity and Venture Capital",
+              "Cultural Industries and Urban Development"
+            ],
+            "abstract": "The internet facilitates instant and inexpensive communication across large distances. Perhaps the most striking feature of online “crowdfunding ” is the broad geographic dispersion of investors in small, early-stage projects. This contrasts with existing theories that predict entrepreneurs and investors will be co-located due to distance-sensitive costs. We examine a crowdfunding setting that connects artist-entrepreneurs with investors over the internet…"
+          },
+          {
+            "id": "W2133263811",
+            "doi": "https://doi.org/10.3386/w16820",
+            "title": "The Geography of Crowdfunding",
+            "publication_year": 2011,
+            "authors": [
+              "Ajay K. Agrawal",
+              "Christian Catalini",
+              "Avi Goldfarb"
+            ],
+            "authors_count": 3,
+            "journal": "National Bureau of Economic Research",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://doi.org/10.3386/w16820",
+            "cited_by_count": 938,
+            "primary_topic": "FinTech, Crowdfunding, Digital Finance",
+            "topics": [
+              "FinTech, Crowdfunding, Digital Finance",
+              "Private Equity and Venture Capital",
+              "Cultural Industries and Urban Development"
+            ],
+            "abstract": "Perhaps the most striking feature of \"crowdfunding\" is the broad geographic dispersion of investors in small, early-stage projects. This contrasts with existing theories that predict entrepreneurs and investors will be co-located due to distance-sensitive costs. We examine a crowdfunding setting that connects artist-entrepreneurs with investors over the internet for financing musical projects. The average distance between artists and investors is…"
+          }
+        ]
+      }
+    ]
+  },
+  "research_interests": [
+    "Consumer Market Behavior and Pricing",
+    "Digital Platforms and Economics",
+    "ICT Impact and Policies",
+    "Agglomeration and Urban Systems",
+    "Labor market dynamics and wage inequality"
+  ],
+  "ttw": [
+    {
+      "url": "https://luma.com/hup7oglg",
+      "slug": "hup7oglg",
+      "title": "Robinhood Toronto - Engineering The Future of Finance Information Session & Networking Event",
+      "description": "Back by popular demand, we’re thrilled to invite you to Robinhood Markets’ first event of 2026 - an Engineering Information Session & Networking Event at our Toronto Head Quarters on May 28th at 5:30pm in downtown Toronto, focused on Engineering the Future of Finance.\nWe invite you to join us for a dynamic evening where we’ll unpack the technologies engineering and how they inform what we’re building next. This is a truly unique opportunity to connect with  Senior Leadership along with Engineers from our Brokerage, Crypto, and Infrastructure teams.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/pxxqxcfy",
+      "slug": "pxxqxcfy",
+      "title": "Carta: Engineering the Future of Private Markets (Tech Talk and Happy Hour)",
+      "description": "Join us at our brand-new Toronto office for an evening of deep-tech discussions, tactical AI applications, and a first look at how Carta is architecting the next generation of financial infrastructure.\n\nAs we plant our flag in Toronto, we’re opening our doors to the city’s engineering community to discuss the complex challenges of moving from a \"cap table tool\" to a full-scale Financial ERP. If you’re interested in how high-scale data infrastructure meets the cutting edge of Agentic AI, this is the room you want to be in.\n\nThe Agenda:\n\n6:00 PM: Doors Open | Drinks, snacks, and Networking\n\n6:30 PM: Talk 1: Architecture for the ERP Vision\n\nExplore how we built the Customer Data Warehouse (DWH), a centerpiece of our modern data stack. We’ll dive into the technical hurdles of centralizing multi-product data and how we use Agentic AI to turn static records into dynamic, custom product experiences.\n\n7:15 PM: Talk 2: Mastering Unstructured Data at Scale\nLearn how we transform fragmented documents into a structured, queryable data repository. We’ll showcase how our platform team bridges the gap between raw LLM outputs and production-grade data products\n\n8:00 PM: Mix & Mingle with the Carta Engineering team\nDrinks and food will be provided!\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/cfu15o75",
+      "slug": "cfu15o75",
+      "title": "From Signal to Execution: The AI Trading Frontier",
+      "description": "Moomoo Trade will host an exclusive, high-impact session at its Bloor Street flagship store, bringing together advanced traders, technologists, and media for a first look at the next evolution of AI-powered investing.\nThis is not another conversation about AI-generated insights. It’s about what comes next.\nFrom Signal to Execution: The AI Trading Frontier explores the shift from information overload to intelligent action, where trading strategies can be expressed in natural language and executed with institutional-grade precision. As the first platform to bring this capability to market in Canada, moomoo is setting a new standard for how investors interact with markets—transforming intent into execution with unprecedented speed and accessibility.\nAttendees will experience how moomoo’s newly launched API Skills are redefining the interface between human intent and market execution, enabling faster, more structured decision-making without the friction of traditional coding or manual workflows.\nThrough a live demonstration and expert discussion, the session will unpack:\nHow “agentic” AI is transforming trading from reactive to systematic\nThe closing gap between retail and institutional capabilities\nPractical applications of zero-code strategy execution in real market conditions\nThe evolving role of AI as an assistive layer—enhancing, not replacing, trader control\nThis event offers media and sophisticated market participants a front-row seat to a pivotal shift in how trading decisions are made—and executed.\nSpace is limited. RSVP to secure your spot by emailing: cynthiafeng@ca.moomoo.com\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/dbyusoao",
+      "slug": "dbyusoao",
+      "title": "BCCC PowerTech Roundtable 2026",
+      "description": "Event Overview\nCanada and Brazil share strong innovation ecosystems and growing opportunities for collaboration across technology, research and entrepreneurship.\nThe BCCC PowerTech Roundtable 2026 brings together senior leaders from government, academia and industry to explore how the two countries can further strengthen bilateral ties in applied research, technology commercialization, talent integration and intellectual property governance.\nHosted during Toronto Tech Week at Toronto Metropolitan University, this executive-level dialogue will focus on practical pathways for cross-border expansion, nearshore innovation and strategic market diversification.\nAttendees\nThis event welcomes professionals, executives, entrepreneurs, investors, academics, and institutions from the Technology and Education sectors, as well as organizations whose business activities connect with innovation, digital transformation, talent development, research, or international collaboration.\nIt is also an excellent opportunity for those interested in learning more about how the Brazil-Canada Chamber of Commerce (BCCC) is helping strengthen the bilateral innovation and education ecosystem between Brazil and Canada.\nOrganizer\nPromoted by the Brazil-Canada Chamber of Commerce (BCCC), and supported by Toronto Metropolitan University, Science Discovery Zone, Canada Starthub and Prima IP, the roundtable is designed to foster meaningful executive dialogue and strengthen long-term bilateral alignment.\nRegistrations\nApply now to attend the event as an Observer. Attendance is curated to ensure a high-level, focused exchange.\nToronto Tech Week\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/m7xed1iw",
+      "slug": "m7xed1iw",
+      "title": "AI at Lyft: From Data Foundations to Shipping Faster",
+      "description": "Join Lyft Engineering during Toronto Tech Week 2026!\nAI only works when the foundation does. In this fast-paced lightning session, two Lyft practitioners cover both ends of the spectrum—followed by a panel discussion on lessons learned, trade-offs, and what's next.\n\nPart 1 — Unifying Data and Metadata for Reliable AI\nShankar Vedaraman, Head of Corporate Data & Analytics\n\nMost AI failures aren't model failures—they're data failures. Shankar shares how Lyft is converging a fragmented data estate into a metadata-driven platform, the prerequisite for trustworthy AI at enterprise scale.\n\nPart 2 — Expanding Lyft to Europe with Cursor and Claude\nArshiya Sayyed, Engineering\n\nA continent-scale Lyft + FreeNow integration should have taken a year of ramp-up. It didn't. Arshiya's team is building Roaming—letting Lyft riders hail rides across Europe—and she'll share how Cursor powered by Claude transformed how they plan, write, and review code.\n\nWe'll close with a panel discussion, connecting data foundations to developer velocity and exploring what it really takes to ship AI-powered systems faster in production. We'll share our perspectives on transforming Lyft's engineering towards AI-first development.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech.\nTorontotechweek.com"
+    }
+  ]
+}

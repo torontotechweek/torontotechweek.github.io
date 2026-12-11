@@ -1,0 +1,482 @@
+{
+  "slug": "andriy-miranskyy",
+  "profile_url": "https://www.torontomu.ca/cs/our-people/andriy-miranskyy/",
+  "firstNameLastName": "Andriy Miranskyy",
+  "title": "Associate Professor",
+  "department": "Department of Computer Science",
+  "institution": "Toronto Metropolitan University",
+  "email": "avm@torontomu.ca",
+  "telephone": "416-979-5000 ext. 557208",
+  "photo_url": "https://www.torontomu.ca/content/ryerson/cs/our-people/andriy-miranskyy/jcr%3acontent/resBiographyEmbed/thumbnailImage.img.jpg/1778784326140.jpg",
+  "research_interests": [
+    "Applied Machine Learning",
+    "Big Data",
+    "Blockchain",
+    "Cloud Computing",
+    "Large Software Systems",
+    "Quantum Computing",
+    "Software Engineering"
+  ],
+  "selected_courses_taught": [
+    "Course Code | Course Name",
+    {
+      "text": "CPS 109 | Computer Science I",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/109.html"
+    },
+    {
+      "text": "CPS 406 | Introduction to Software Engineering",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/406.html"
+    },
+    {
+      "text": "CPS 731 | Software Engineering",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/731.html"
+    },
+    {
+      "text": "CPS 840 / CP 8207 / CP 8316 | Special Topics: Introduction to Quantum Computing and Quantum Software Engineering",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/840.html"
+    },
+    {
+      "text": "CPS 847 | Software Tools for Startups",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/847.html"
+    },
+    {
+      "text": "CPS 888 | Software Engineering",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/888.html"
+    },
+    "CP 8302 | Software Metrics",
+    "DS 8001 | Design of Algorithms and Programming for Massive Data"
+  ],
+  "research_groups_labs": [
+    {
+      "title": "Andriy Miranskyy Risk Lab (AMiR Lab)",
+      "url": "https://cs.torontomu.ca/~avm/#_people"
+    }
+  ],
+  "publications": [
+    {
+      "label": "Publications on Google Scholar",
+      "url": "https://scholar.google.com/citations?user=pPi7tocAAAAJ"
+    }
+  ],
+  "honours_and_awards": [
+    "2023-2024, Rogers Cybersecure Catalyst Fellow",
+    "2021, IBM Centre for Advanced Studies (CAS) Best Project of the Year",
+    "2020, IBM CAS Project Honorable Mention 2020, ACM/IEEE International Conference on Software Engineering (ICSE)",
+    "2017, New Ideas and Emerging Results Distinguished Paper Award",
+    "2014-current, Dean’s Scholarly, Research and Creative Activity Awards",
+    "2013, IBM CAS Faculty Fellow",
+    "2012, Winner of the IBM Canada Big Data Tech Challenge",
+    "Guinness World Record: the largest data warehouse containing 3Pb of raw data (IBM DB2 VLDB team member)"
+  ],
+  "professional_membership_activities": [
+    "ACM",
+    "IEEE"
+  ],
+  "education": [
+    "Year | Degree | University",
+    "2011 | Ph.D. | The University of Western Ontario"
+  ],
+  "linkedin_profile": [
+    {
+      "label": "LinkedIn Profile",
+      "url": "https://www.linkedin.com/in/andriy-miranskyy-97a1509/"
+    }
+  ],
+  "recent_tmu_coverage": [
+    {
+      "title": "Don’t you get it?! Research examines how to help AI tools better detect sarcasm",
+      "url": "https://www.torontomu.ca/content/ryerson/research/news-events/2026/05/research-examines-how-to-help-ai-tools-better-detect-sarcasm.html"
+    },
+    {
+      "title": "Building a software bridge for our quantum future",
+      "url": "https://www.torontomu.ca/content/ryerson/research/publications/newsletter/how-to-program-a-better-tomorrow-harnessing-disruptive-technologies/building-a-software-bridge-for-our-quantum-future.html"
+    },
+    {
+      "title": "Discovery Grants support innovative research across Toronto Metropolitan University",
+      "url": "https://www.torontomu.ca/content/ryerson/research/news-events/2022/06/discovery-grants-support-innovative-research-across-toronto-metropolitan-university.html"
+    }
+  ],
+  "external_links": [
+    {
+      "label": "http://cs.torontomu.ca/~avm",
+      "url": "http://cs.torontomu.ca/~avm"
+    },
+    {
+      "label": "Andriy Miranskyy Risk Lab (AMiR Lab)",
+      "url": "https://cs.torontomu.ca/~avm/#_people"
+    },
+    {
+      "label": "Publications on Google Scholar",
+      "url": "https://scholar.google.com/citations?user=pPi7tocAAAAJ"
+    },
+    {
+      "label": "LinkedIn Profile",
+      "url": "https://www.linkedin.com/in/andriy-miranskyy-97a1509/"
+    }
+  ],
+  "openalex": {
+    "id": "A5026957450",
+    "topics": [
+      "Software Engineering Research",
+      "Software Engineering Techniques and Practices",
+      "Software Testing and Debugging Techniques",
+      "Quantum Computing Algorithms and Architecture",
+      "Software System Performance and Reliability"
+    ],
+    "top_publications": [
+      {
+        "id": "W4406957844",
+        "doi": "https://doi.org/10.1145/3712002",
+        "title": "Quantum Software Engineering: Roadmap and Challenges Ahead",
+        "publication_year": 2025,
+        "authors": [
+          "Juan M. Murillo",
+          "José Manuel García-Alonso",
+          "Enrique Moguel",
+          "Johanna Barzen",
+          "Frank Leymann"
+        ],
+        "authors_count": 16,
+        "journal": "ACM Transactions on Software Engineering and Methodology",
+        "volume": "34",
+        "issue": "5",
+        "first_page": "1",
+        "last_page": "48",
+        "oa_url": "https://doi.org/10.1145/3712002",
+        "cited_by_count": 210,
+        "primary_topic": "Quantum Computing Algorithms and Architecture",
+        "topics": [
+          "Quantum Computing Algorithms and Architecture",
+          "Software Engineering Techniques and Practices",
+          "Software Engineering Research"
+        ],
+        "abstract": "As quantum computers advance, the complexity of the software they can execute increases as well. To ensure this software is efficient, maintainable, reusable, and cost-effective—key qualities of any industry-grade software—mature software engineering practices must be applied throughout its design, development, and operation. However, the significant differences between classical and quantum software make it challenging to directly apply classical software engineering…",
+        "related_publications": [
+          {
+            "id": "W4408081570",
+            "doi": "https://doi.org/10.1007/s10515-025-00493-w",
+            "title": "Quantum software engineering and potential of quantum computing in software engineering research: a review",
+            "publication_year": 2025,
+            "authors": [
+              "Ashis Kumar Mandal",
+              "Md Nadim",
+              "Chanchal Kumar Roy",
+              "Banani Roy",
+              "Kevin A. Schneider"
+            ],
+            "authors_count": 5,
+            "journal": "Automated Software Engineering",
+            "volume": "32",
+            "issue": "1",
+            "first_page": "27",
+            "last_page": null,
+            "oa_url": "https://arxiv.org/pdf/2502.08925",
+            "cited_by_count": 34,
+            "primary_topic": "Quantum Computing Algorithms and Architecture",
+            "topics": [
+              "Quantum Computing Algorithms and Architecture",
+              "Software Engineering Techniques and Practices",
+              "Software Engineering Research"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W4416612958",
+            "doi": "https://doi.org/10.48550/arxiv.2505.23674",
+            "title": "Quantum-Based Software Engineering",
+            "publication_year": 2025,
+            "authors": [
+              "Jianjun Zhao"
+            ],
+            "authors_count": 1,
+            "journal": "arXiv",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://arxiv.org/pdf/2505.23674",
+            "cited_by_count": 10,
+            "primary_topic": "Software Engineering Research",
+            "topics": [
+              "Software Engineering Research",
+              "Quantum Computing Algorithms and Architecture",
+              "Software Engineering Techniques and Practices"
+            ],
+            "abstract": "Quantum computing has demonstrated the potential to solve computationally intensive problems more efficiently than classical methods. Many software engineering tasks, such as test case selection, static analysis, code clone detection, and defect prediction, involve complex optimization, search, or classification, making them candidates for quantum enhancement. In this paper, we introduce Quantum-Based Software Engineering (QBSE) as a new research direction for…"
+          },
+          {
+            "id": "W4405210797",
+            "doi": "https://doi.org/10.4236/jqis.2024.144010",
+            "title": "Quantum Software Engineering: Best Practices from Classical to Quantum Approaches",
+            "publication_year": 2024,
+            "authors": [
+              "Abdullah Ibrahim S. Alsalman"
+            ],
+            "authors_count": 1,
+            "journal": "Journal of Quantum Information Science",
+            "volume": "14",
+            "issue": "04",
+            "first_page": "234",
+            "last_page": "258",
+            "oa_url": "https://www.scirp.org/pdf/jqis2024144_41300429.pdf",
+            "cited_by_count": 3,
+            "primary_topic": "Quantum Computing Algorithms and Architecture",
+            "topics": [
+              "Quantum Computing Algorithms and Architecture",
+              "Software Engineering Techniques and Practices",
+              "Quantum Information and Cryptography"
+            ],
+            "abstract": "As quantum computing transitions from a theoretical domain to a practical technology, many aspects of established practice in software engineering are being faced with new challenges. Quantum Software Engineering has been developed to address the peculiar needs that arise with quantum systems’ dependable, scalable, and fault-tolerant software development. The present paper critically reviews how traditional software engineering methodologies can be…"
+          }
+        ]
+      },
+      {
+        "id": "W2906649690",
+        "doi": "https://doi.org/10.1109/icse-nier.2019.00023",
+        "title": "On Testing Quantum Programs",
+        "publication_year": 2019,
+        "authors": [
+          "Andriy V. Miranskyy",
+          "Lei Zhang"
+        ],
+        "authors_count": 2,
+        "journal": "IEEE/ACM International Conference on Software Engineering: New Ideas and Emerging Results (ICSE-NIER)",
+        "volume": null,
+        "issue": null,
+        "first_page": "57",
+        "last_page": "60",
+        "oa_url": "https://arxiv.org/pdf/1812.09261",
+        "cited_by_count": 105,
+        "primary_topic": "Software Testing and Debugging Techniques",
+        "topics": [
+          "Software Testing and Debugging Techniques",
+          "Quantum Computing Algorithms and Architecture",
+          "Software Engineering Techniques and Practices"
+        ],
+        "abstract": "A quantum computer (QC) can solve many computational problems more efficiently than a classic one. The field of QCs is growing: companies (such as D-Wave, IBM, Google, and Microsoft) are building QC offerings. We position that software engineers should look into defining a set of software engineering practices that apply to QC's software. To start this process, we give examples…",
+        "related_publications": [
+          {
+            "id": "W7147527341",
+            "doi": "https://doi.org/10.1109/mc.2026.3655854",
+            "title": "Software Testing in the Quantum World",
+            "publication_year": 2026,
+            "authors": [
+              "Rui Abreu",
+              "Shaukat Ali",
+              "Paolo Arcaini",
+              "José Campos",
+              "Michael Felderer"
+            ],
+            "authors_count": 14,
+            "journal": "Computer",
+            "volume": "59",
+            "issue": "4",
+            "first_page": "135",
+            "last_page": "138",
+            "oa_url": "https://kclpure.kcl.ac.uk/ws/files/363254355/mousavi-computer-2026.pdf",
+            "cited_by_count": 4,
+            "primary_topic": "Software Testing and Debugging Techniques",
+            "topics": [
+              "Software Testing and Debugging Techniques",
+              "Quantum Computing Algorithms and Architecture",
+              "Software Engineering Techniques and Practices"
+            ],
+            "abstract": "As quantum software grows in complexity, the classical simulation of quantum computers becomes infeasible. This article presents the key challenges in testing large-scale quantum software and offers software engineering perspectives for addressing them."
+          },
+          {
+            "id": "W3138813443",
+            "doi": "https://doi.org/10.13016/m2tytz-xb93",
+            "title": "On Testing and Debugging Quantum Software",
+            "publication_year": 2021,
+            "authors": [
+              "Andriy V. Miranskyy",
+              "Lei Zhang",
+              "Javad Doliskani"
+            ],
+            "authors_count": 3,
+            "journal": "arXiv",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://arxiv.org/pdf/2103.09172",
+            "cited_by_count": 62,
+            "primary_topic": "Software Testing and Debugging Techniques",
+            "topics": [
+              "Software Testing and Debugging Techniques",
+              "Quantum Computing Algorithms and Architecture",
+              "Software Engineering Techniques and Practices"
+            ],
+            "abstract": "Quantum computers are becoming more mainstream. As more programmers are starting to look at writing quantum programs, they need to test and debug their code. In this paper, we discuss various use-cases for quantum computers, either standalone or as part of a System of Systems. Based on these use-cases, we discuss some testing and debugging tactics that one can leverage…"
+          },
+          {
+            "id": "W4200288893",
+            "doi": "https://doi.org/10.1002/smr.2419",
+            "title": "Quantum software testing: State of the art",
+            "publication_year": 2021,
+            "authors": [
+              "Antonio García de la Barrera",
+              "Ignacio García‐Rodríguez de Guzmán",
+              "Macario Polo",
+              "Mario G. Piattini"
+            ],
+            "authors_count": 4,
+            "journal": "Journal of Software Evolution and Process",
+            "volume": "35",
+            "issue": "4",
+            "first_page": "e2419",
+            "last_page": null,
+            "oa_url": "https://doi.org/10.1002/smr.2419",
+            "cited_by_count": 92,
+            "primary_topic": "Software Testing and Debugging Techniques",
+            "topics": [
+              "Software Testing and Debugging Techniques",
+              "Quantum Computing Algorithms and Architecture",
+              "Software Engineering Techniques and Practices"
+            ],
+            "abstract": "Quantum computing is expected to exponentially outperform classic computing on a broad set of problems, including encryption, machine learning, and simulations. It has an impact yet to explore on all software lifecycle's processes and techniques. Testing quantum software raises a significant number of challenges due to the unique properties of quantum physics—such as superposition and entanglementand the stochastic behavior of…"
+          }
+        ]
+      },
+      {
+        "id": "W2288293293",
+        "doi": "https://doi.org/10.1109/ms.2016.33",
+        "title": "Operational-Log Analysis for Big Data Systems: Challenges and Solutions",
+        "publication_year": 2016,
+        "authors": [
+          "Andriy V. Miranskyy",
+          "Abdelwahab Hamou‐Lhadj",
+          "Enzo Cialini",
+          "Alf Larsson"
+        ],
+        "authors_count": 4,
+        "journal": "IEEE Software",
+        "volume": "33",
+        "issue": "2",
+        "first_page": "52",
+        "last_page": "59",
+        "oa_url": null,
+        "cited_by_count": 104,
+        "primary_topic": "Software System Performance and Reliability",
+        "topics": [
+          "Software System Performance and Reliability",
+          "Cloud Computing and Resource Management",
+          "Big Data Technologies and Applications"
+        ],
+        "abstract": "Big data systems (BDSs) are complex, consisting of multiple interacting hardware and software components, such as distributed computing nodes, databases, and middleware. Any of these components can fail. Finding the failures' root causes is extremely laborious. Analysis of BDS-generated logs can speed up this process. The logs can also help improve testing processes, detect security breaches, customize operational profiles, and…",
+        "related_publications": [
+          {
+            "id": "W2948513682",
+            "doi": "https://doi.org/10.31142/ijtsrd18221",
+            "title": "Analysis of User Session Data using the Map Reduce Classification with Big Data",
+            "publication_year": 2018,
+            "authors": [
+              "Swati B. Patil",
+              "Arjun Kuruva"
+            ],
+            "authors_count": 2,
+            "journal": "International Journal of Trend in Scientific Research and Development",
+            "volume": "Volume-2",
+            "issue": "Issue-5",
+            "first_page": "2008",
+            "last_page": "2011",
+            "oa_url": "https://www.ijtsrd.com/papers/ijtsrd18221.pdf",
+            "cited_by_count": 0,
+            "primary_topic": "Software System Performance and Reliability",
+            "topics": [
+              "Software System Performance and Reliability",
+              "Cloud Computing and Resource Management",
+              "Big Data Technologies and Applications"
+            ],
+            "abstract": "Enormous information frameworks are unpredictable, comprising of numerous connecting tools and encoding segments, for example, dispersed registering hubs, databases, and middleware. Some of these segments be able to come up short. Judgment the failures major drivers are to a great degree Examination of BDS formed logs be able to speed up this process. The logs be able to similarly assist…"
+          },
+          {
+            "id": "W2897043844",
+            "doi": "https://doi.org/10.1109/seaa.2018.00066",
+            "title": "A Collection of Software Engineering Challenges for Big Data System Development",
+            "publication_year": 2018,
+            "authors": [
+              "Oliver Hummel",
+              "Holger Eichelberger",
+              "Andreas Giloj",
+              "Dominik Werle",
+              "Klaus Schmid"
+            ],
+            "authors_count": 5,
+            "journal": "Euromicro Conference on Software Engineering and Advanced Applications (SEAA)",
+            "volume": null,
+            "issue": null,
+            "first_page": "362",
+            "last_page": "369",
+            "oa_url": null,
+            "cited_by_count": 53,
+            "primary_topic": "Software Engineering Techniques and Practices",
+            "topics": [
+              "Software Engineering Techniques and Practices",
+              "Big Data Technologies and Applications",
+              "Cloud Computing and Resource Management"
+            ],
+            "abstract": "In recent years, the development of systems for processing and analyzing large amounts of data (so-called Big Data) has become an important sub-discipline of software engineering. However, to date there exits no comprehensive summary of the specific idiosyncrasies and challenges that the development of Big Data systems imposes on software engineers. With this paper, we aim to provide a first…"
+          },
+          {
+            "id": "W3090295042",
+            "doi": "https://doi.org/10.1145/3408314",
+            "title": "Big Data Systems: A Software Engineering Perspective",
+            "publication_year": 2020,
+            "authors": [
+              "Ali Davoudian",
+              "Mengchi Liu"
+            ],
+            "authors_count": 2,
+            "journal": "ACM Computing Surveys",
+            "volume": "53",
+            "issue": "5",
+            "first_page": "1",
+            "last_page": "39",
+            "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3408314",
+            "cited_by_count": 135,
+            "primary_topic": "Software Engineering Techniques and Practices",
+            "topics": [
+              "Software Engineering Techniques and Practices",
+              "Big Data Technologies and Applications",
+              "Advanced Software Engineering Methodologies"
+            ],
+            "abstract": "Big Data Systems (BDSs) are an emerging class of scalable software technologies whereby massive amounts of heterogeneous data are gathered from multiple sources, managed, analyzed (in batch, stream or hybrid fashion), and served to end-users and external applications. Such systems pose specific challenges in all phases of software development lifecycle and might become very complex by evolving data, technologies, and…"
+          }
+        ]
+      }
+    ]
+  },
+  "ttw": [
+    {
+      "url": "https://luma.com/xr6wk30c",
+      "slug": "xr6wk30c",
+      "title": "Commercializing quantum: Early insights for builders, users, and investors",
+      "description": "On May 26th, join us 26 floors above Toronto for cocktails, light bites and sharp conversation. This is Quantum 201 — a lively, practical look at what’s actually happening in quantum right now. Think crisp insights, bold perspectives and a crowd that moves fast and thinks even faster.\nWe’ll explore what’s real, now: early commercialization, buyer readiness and where capital is actually landing.\nThis summit pulls together builders, early adopters and investors for a session on moving quantum from the lab into the world. Expect stories from leaders inside the ecosystem, candid lessons on scaling and a peek at the near‑term opportunities that are starting to shine through.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/77gsy7qj",
+      "slug": "77gsy7qj",
+      "title": "IEEE Canada Blockchain Forum 2026 (4th edition)",
+      "description": "The IEEE Blockchain Forum is returning for the fourth time as part of Toronto Tech Week. The goal of this compact one-day event is to congregate builders, researchers, academics, and engineers building blockchain protocols, infrastructure, and decentralized software applications.\nThe call for speakers is live!\nTheme\nJoin us to explore the intersection of payments and agentic AI, where stablecoins might meet OpenClaw and ERC-8004 among others...\nLunch will be provided.\nHow to register (IMPORTANT: it's not on Luma!)\n\nThis Luma page is only a façade to showcase the event. More information about the program and the registration process is provided on the official IEEE site.\nEarly bid pricing is in effect (70% off) until mid-April.\nBuilt by Toronto, for the World\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/axp0tudp",
+      "slug": "axp0tudp",
+      "title": "LangChain Meetup: Building Deep Agents and Deploying to Production (Toronto)",
+      "description": "Join us for an evening in Toronto with Haider Zaidi, Deployed Engineer @ LangChain, and Jasen Mackie, Senior Principal AI Engineer @ Questrade.\nMost teams can build agents, but far fewer have the infrastructure or know-how to run them reliably in production. In this meetup, Haider Zaidi will walk through what it actually takes to deploy long-running agents and the runtime capabilities that make it possible. We'll cover how to:\nDeploy agents with durable execution so runs survive crashes, deploys, and long waits for human input\nUse checkpoints and memory stores\nAdd human-in-the-loop gates for consequential decisions\nWe'll also discuss how teams operationalize this in practice, from sandboxed code execution to scheduled runs and open integrations via MCP and A2A.\nThen, see deep agents in practice with Jasen! Jasen will share his journey partnering with LangChain, and using LangSmith and deep agents at Questrade.\nFeaturing:\nHaider Zaidi, Deployed Engineer @ LangChain\nJasen Mackie, Senior Principal AI Engineer @ Questrade\nAgenda ⏰\n5:15 PM: Doors Open + Refreshments + Pizza\n6:00 PM: Presentation with Haider Zaidi (LangChain) - Building Deep Agents and Deploying to Production\n6:20 PM: Presentation with Jasen Mackie (Questrade) -Deep Agents: See them in Practice!\n6:40 PM: Q&A Session\n6:55 PM: Networking + Pizza + Refreshments\n8:30 PM: Event Ends\n🎤 Please note this event is fully in-person in Toronto and will not be live-streamed online\n📍 Location: Financial District – address provided upon approval.\n🎟️ We can only admit guests with approved registrations. If you’re still on the waitlist or haven’t received a confirmation yet, please stay tuned for future events—but please sit this one out.\n\nAbout LangChain:\nLangChain provides the agent engineering platform used by millions of developers globally. LangSmith brings observability, evaluation, and deployment together in one platform so teams can iterate and improve production agents. LangSmith works with any stack, including our open source frameworks like Deep Agents and custom code.\n\nLangSmith powers top AI teams, from startups to global enterprises -- including Cloudflare, Toyota, Rippling, and Clay. Learn more: https://www.langchain.com/\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com”"
+    },
+    {
+      "url": "https://luma.com/v2hcabxq",
+      "slug": "v2hcabxq",
+      "title": "Devtools Toronto #7 • Toronto Tech Week",
+      "description": "DevTools Toronto is a community of software development tool builders, entrepreneurs, and enthusiasts.\n\nFor Demo Night, we've asked select community members to come and show us the bleeding edge tools they've been building. Everything from emerging AI tools, frameworks & libraries, to developer SaaS products.\n\nFeaturing:\nTraces – Make coding agents multiplayer\nParagon – The most accurate QA agent\nSuperuser – Team chat with AI tools\nTidra – AI code maintenance at scale\nCode Pathfinder – Trace vulnerabilities across your codebase\nDocsalot – Docs your agents can read\nSponsored by:\nOpenCode - The open source AI coding agent\nModem - your dev team's auto-triage PM\nBDC - The bank for Canadian entrepreneurs\nDevTools Toronto is taking place at BDC Square Toronto, 81 Bay St. Suite 3700. Food and non-alcoholic beverages will be provided.\n\nNOTE: Space is limited, registration requires approval. We will prioritize applicants with an obvious link to the software industry. If you omit answers during registration that make it hard for us to figure that out, your registration may not be approved.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/oby2z27e",
+      "slug": "oby2z27e",
+      "title": "AI in the Dev Trenches: A Roundtable on What's Actually Working",
+      "description": "Every dev team is experimenting with AI, but most conversations about it happen on stage, not at the table. This roundtable flips that. Developers, engineering managers, and technical leaders sit together and share what's actually working in their day-to-day: the tools, the workflows, the wins, and the failures. No keynotes. No pitches. Just practitioners learning from each other.\nThis is a structured peer conversation, not a panel. Each participant gets the floor to share how their team is using AI across the software development lifecycle: from code generation and review to testing, debugging, documentation, and deployment. After each share, the table opens up for questions, pushback, and \"we tried that too\" moments. The goal is to leave with tactics you can bring back to your team on Monday.\nTopics we expect to surface include\nWhere AI pair programming tools deliver real productivity gains versus where they create false confidence\nHow teams are integrating AI into code review, QA, and CI/CD pipelines\nManaging the learning curve when rolling out AI tools across a dev team\nThe impact on junior developer growth when AI handles boilerplate\nSecurity, IP, and compliance considerations engineering leaders are navigating\nWhat's overhyped and what's quietly transforming how teams ship software\nThis roundtable is for you if you write code, manage people who write code, or make tooling decisions for a development team. Whether you're deep into AI-assisted development or just getting started, you'll find value in hearing what peers across Toronto's tech ecosystem have learned through real implementation.\nSpace is limited to keep the conversation intimate and high-signal. Come ready to share and learn.\nTech Week is a citywide celebration of the people building what's next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    }
+  ]
+}

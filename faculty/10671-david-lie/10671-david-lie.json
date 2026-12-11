@@ -1,0 +1,904 @@
+{
+  "lastName": "Lie",
+  "addresses": [
+    {
+      "countryCode": "CA",
+      "singleLineFormat": "University of Toronto, Department of Electrical and Computer Engineering, University of Toronto, 10 King’s College Road, Toronto, ON, M5S 3G4, Canada",
+      "organisation": "University of Toronto",
+      "subOrganisation": "Department of Electrical and Computer Engineering, University of Toronto",
+      "streetAddress": "10 King’s College Road",
+      "city": "Toronto",
+      "state": "ON",
+      "zipCode": "M5S 3G4",
+      "country": "Canada"
+    }
+  ],
+  "personalWebsites": [
+    {
+      "typeDisplayName": "X (Twitter)",
+      "label": "My Twitter",
+      "url": "https://twitter.com/david_lie"
+    },
+    {
+      "typeDisplayName": "LinkedIn",
+      "label": "My LinkedIn",
+      "url": "https://www.linkedin.com/in/david-lie-a1b4563/"
+    },
+    {
+      "typeDisplayName": "Google Scholar",
+      "label": "My Google Scholar",
+      "url": "https://scholar.google.ca/citations?user=Qm_3B70AAAAJ&hl=en"
+    },
+    {
+      "typeDisplayName": "Other",
+      "label": "My IEEE Page",
+      "url": "https://ieeexplore.ieee.org/author/37272262900"
+    }
+  ],
+  "tabSummaryAbout": {
+    "value": "I am a Professor in the Edward S. Rogers Department of Electrical and Computer Engineering, Department of Computer Science and the Faculty of Law at the University of Toronto. I am the Canada Research Chair in Secure and Reliable Systems (Tier 1), a member of with the Computer Group, a research lead at the Schwartz Reisman Institute for Technology and Society, a Massey College Senior Fellow, and a Faculty Affiliate with the Vector Institute. I received my M.S. and Ph.D from Stanford University and my B.A.Sc from Engineering Science at the University of Toronto.<br /><br />My research goal is to make computer systems more secure and trustworthy. With the large degree that computing has permeated our lives, from mobile smartphones to ubiquitous cloud computing, it is crucial that this infrastructure that we rely so heavily on be secure and reliable. We trust computer systems more than ever, meaning that they must be secure, transparent and protect our privacy.  To achieve this goal, I take a variety of approaches to achieving this goal, including techniques using operating systems, computer architecture, formal verification and networking.  I like to research and understand my ideas by building prototypes with my students.  Over the years, we’ve built and open-sourced many software projects.  More information about my research projects can be found on my Research page.<br /><br />I previously held a Canada Research Chair (Tier 2) from 2013-2018, and have been the recipient of a Connaught Global Challenge Award (2017), an Ontario Ministry of Research and Innovation Early Researcher Award (ERA) (2008) and an SOSP 2003 best paper award for my work.  I served as general chair for the ACM CCS 2018 conference and have served on numerous technical program committees of top conferences, such as IEEE S&amp;P, Usenix Security, ACM CCS, NDSS, OSDI and ASPLOS.  I served as associate editor for the IEEE Transcations on Cloud Computing from 2012-2016.  I am a founding member of the IT3 Lab, a multidisciplinary lab working on improving transparency through technology and policy.  I was a visiting research scientist at Google from 2016-2017 and served as Chief Security Architect at Enomaly, a Toronto-area startup, from 2009-2010, which was subsequently acquired by Virtustream.  I was Associate Chair, Graduate Studies from 2012-2015.<br /><br />I collaborate with top researchers internationally, as well as many of the leading technology companies, such as Google, VMware and Telus.  I have been principle investigator on many competitive grants, totaling over $20M of funding.<br /><br />Media availability: TV, Radio, Print/Online",
+    "htmlStripped": "I am a Professor in the Edward S. Rogers Department of Electrical and Computer Engineering, Department of Computer Science and the Faculty of Law at the University of Toronto. I am the Canada Research Chair in Secure and Reliable Systems (Tier 1), a member of with the Computer Group, a research lead at the Schwartz Reisman Institute for Technology and Society, a Massey College Senior Fellow, and a Faculty Affiliate with the Vector Institute. I received my M.S. and Ph.D from Stanford University and my B.A.Sc from Engineering Science at the University of Toronto.My research goal is to make computer systems more secure and trustworthy. With the large degree that computing has permeated our lives, from mobile smartphones to ubiquitous cloud computing, it is crucial that this infrastructure that we rely so heavily on be secure and reliable. We trust computer systems more than ever, meaning that they must be secure, transparent and protect our privacy.  To achieve this goal, I take a variety of approaches to achieving this goal, including techniques using operating systems, computer architecture, formal verification and networking.  I like to research and understand my ideas by building prototypes with my students.  Over the years, we’ve built and open-sourced many software projects.  More information about my research projects can be found on my Research page.I previously held a Canada Research Chair (Tier 2) from 2013-2018, and have been the recipient of a Connaught Global Challenge Award (2017), an Ontario Ministry of Research and Innovation Early Researcher Award (ERA) (2008) and an SOSP 2003 best paper award for my work.  I served as general chair for the ACM CCS 2018 conference and have served on numerous technical program committees of top conferences, such as IEEE S&amp;P, Usenix Security, ACM CCS, NDSS, OSDI and ASPLOS.  I served as associate editor for the IEEE Transcations on Cloud Computing from 2012-2016.  I am a founding member of the IT3 Lab, a multidisciplinary lab working on improving transparency through technology and policy.  I was a visiting research scientist at Google from 2016-2017 and served as Chief Security Architect at Enomaly, a Toronto-area startup, from 2009-2010, which was subsequently acquired by Virtustream.  I was Associate Chair, Graduate Studies from 2012-2015.I collaborate with top researchers internationally, as well as many of the leading technology companies, such as Google, VMware and Telus.  I have been principle investigator on many competitive grants, totaling over $20M of funding.Media availability: TV, Radio, Print/Online"
+  },
+  "linkedObjectIds": {
+    "publications": [
+      95739,
+      95763,
+      127963,
+      139701,
+      164661,
+      189434,
+      237065,
+      211183,
+      223626,
+      223643,
+      223645,
+      223647,
+      263775,
+      263776,
+      263767,
+      263768,
+      263769,
+      263770,
+      263771,
+      263772,
+      263773,
+      263774,
+      263777,
+      263778,
+      263779,
+      263780,
+      263781,
+      263782,
+      263783,
+      263784,
+      263785,
+      263786,
+      263787,
+      263788,
+      263797,
+      263798,
+      263799,
+      263800,
+      263801,
+      263789,
+      263790,
+      263791,
+      263792,
+      263793,
+      263794,
+      263795,
+      263796,
+      263802,
+      263803,
+      263804,
+      263805,
+      481082,
+      535329,
+      541170,
+      546668,
+      547608,
+      549729,
+      573556,
+      576536,
+      577650,
+      578527,
+      591647,
+      620396,
+      642148,
+      642149,
+      642150,
+      642151,
+      788482,
+      812883,
+      968914,
+      989236,
+      1030140,
+      1008380,
+      1030146,
+      1084463,
+      1106261,
+      1127769,
+      1464297,
+      2124009,
+      2136118,
+      2251681,
+      2335937,
+      2335938,
+      2356824,
+      2374590,
+      2399287,
+      2374595
+    ],
+    "grants": [
+      657090,
+      657382,
+      659323,
+      662919,
+      662920,
+      662921,
+      665420,
+      667808,
+      668207,
+      670507,
+      671965,
+      675196,
+      677718,
+      677767,
+      677770,
+      684542,
+      687447,
+      687606,
+      688702,
+      688703,
+      692922,
+      693251,
+      696042,
+      700809,
+      702590,
+      706287,
+      706720,
+      711004,
+      711812,
+      713573,
+      717356,
+      717964,
+      718437,
+      728246,
+      765783,
+      941538,
+      1018284
+    ],
+    "professionalActivities": [
+      636869,
+      636870,
+      636871,
+      1042730
+    ]
+  },
+  "customFilterThree": [
+    "Media enquiries"
+  ],
+  "degrees": [
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Stanford University, Stanford, United States",
+        "organisation": "Stanford University",
+        "city": "Stanford",
+        "country": "United States"
+      },
+      "name": "PhD"
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Stanford University, Stanford, United States",
+        "organisation": "Stanford University",
+        "city": "Stanford",
+        "country": "United States"
+      },
+      "name": "MS"
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "name": "BASc"
+    }
+  ],
+  "phoneNumbers": [
+    {
+      "typeDisplayName": "Mobile",
+      "number": "(416) 946-0251"
+    }
+  ],
+  "academicAppointments": [
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "position": "Professor",
+      "startDate": {
+        "year": 2016,
+        "month": 7,
+        "day": 1,
+        "dateTime": "2016-07-01T00:00:00-05:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2016,
+        "month": 6,
+        "day": 1,
+        "dateTime": "2016-06-01T00:00:00-05:00"
+      },
+      "position": "Associate Professor",
+      "startDate": {
+        "year": 2009,
+        "month": 6,
+        "day": 1,
+        "dateTime": "2009-06-01T00:00:00-05:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2009,
+        "month": 6,
+        "day": 1,
+        "dateTime": "2009-06-01T00:00:00-05:00"
+      },
+      "position": "Assistant Professor",
+      "startDate": {
+        "year": 2003,
+        "month": 6,
+        "day": 1,
+        "dateTime": "2003-06-01T00:00:00-05:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "Schwartz Reisman Institute for Technology and Society, Canada",
+        "organisation": "Schwartz Reisman Institute for Technology and Society",
+        "country": "Canada"
+      },
+      "position": "Director",
+      "startDate": {
+        "year": 2024,
+        "month": 7,
+        "day": 1,
+        "dateTime": "2024-07-01T00:00:00-05:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Canada",
+        "organisation": "University of Toronto",
+        "country": "Canada"
+      },
+      "position": "Canada Research Chair in Secure and Reliable Systems",
+      "startDate": {
+        "year": 2020,
+        "month": 10,
+        "day": 10,
+        "dateTime": "2020-10-10T00:00:00-05:00"
+      }
+    }
+  ],
+  "discoveryId": "10671",
+  "emailAddress": {
+    "address": "lie@eecg.utoronto.ca"
+  },
+  "nonAcademicAppointments": [
+    {
+      "employer": {
+        "countryCode": "CA",
+        "singleLineFormat": "Canada Research Chairs, Ottawa, Canada",
+        "organisation": "Canada Research Chairs",
+        "city": "Ottawa",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2018,
+        "month": 6,
+        "day": 1,
+        "dateTime": "2018-06-01T00:00:00-05:00"
+      },
+      "position": "Canada Research Chair",
+      "startDate": {
+        "year": 2013,
+        "month": 6,
+        "day": 1,
+        "dateTime": "2013-06-01T00:00:00-05:00"
+      }
+    },
+    {
+      "employer": {
+        "singleLineFormat": "ACM CSS(Association of Computing Machinery)",
+        "organisation": "ACM CSS(Association of Computing Machinery)"
+      },
+      "endDate": {
+        "year": 2018,
+        "month": 6,
+        "day": 30,
+        "dateTime": "2018-06-30T00:00:00-05:00"
+      },
+      "position": "General Chair",
+      "startDate": {
+        "year": 2018,
+        "month": 6,
+        "day": 1,
+        "dateTime": "2018-06-01T00:00:00-05:00"
+      }
+    },
+    {
+      "employer": {
+        "singleLineFormat": "IEEE Transactions on Cloud Computing",
+        "organisation": "IEEE Transactions on Cloud Computing"
+      },
+      "endDate": {
+        "year": 2016,
+        "month": 6,
+        "day": 1,
+        "dateTime": "2016-06-01T00:00:00-05:00"
+      },
+      "position": "Associate Editor",
+      "startDate": {
+        "year": 2012,
+        "month": 6,
+        "day": 1,
+        "dateTime": "2012-06-01T00:00:00-05:00"
+      }
+    },
+    {
+      "employer": {
+        "countryCode": "US",
+        "singleLineFormat": "Google (United States), Mountain View, United States",
+        "organisation": "Google (United States)",
+        "city": "Mountain View",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 2017,
+        "month": 6,
+        "day": 1,
+        "dateTime": "2017-06-01T00:00:00-05:00"
+      },
+      "position": "Research Scientist",
+      "startDate": {
+        "year": 2016,
+        "month": 6,
+        "day": 1,
+        "dateTime": "2016-06-01T00:00:00-05:00"
+      }
+    },
+    {
+      "employer": {
+        "countryCode": "CA",
+        "singleLineFormat": "Enomaly, Toronto, Canada",
+        "organisation": "Enomaly",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "position": "Chief Security Architect",
+      "startDate": {
+        "year": 2009,
+        "month": 6,
+        "day": 1,
+        "dateTime": "2009-06-01T00:00:00-05:00"
+      }
+    }
+  ],
+  "explicitGroupMemberships": [
+    8,
+    36,
+    566
+  ],
+  "firstNameLastName": "David Lie",
+  "equipmentLinkTypes": [],
+  "objectId": 10671,
+  "updatedWhen": "2026-12-05T04:31:40.8729714-06:00",
+  "customFilterFour": [
+    "Schwartz Reisman Institute for Technology and Society (SRI)"
+  ],
+  "tabSummaryGrants": {
+    "value": "* Bridging Technology and policy<br />* Cloud computing security<br />* Securing mobile platforms",
+    "htmlStripped": "* Bridging Technology and policy* Cloud computing security* Securing mobile platforms"
+  },
+  "elementsUserProfileUrl": "https://utoronto.elements.symplectic.org/userprofile.html?uid=10671",
+  "hasThumbnail": true,
+  "discoveryUrlId": "10671-david-lie",
+  "initials": "DJ",
+  "customFilterTwo": [
+    "Hardware and software for computer security",
+    "Information system security",
+    "Information privacy",
+    "Cybersecurity and privacy technologies"
+  ],
+  "orcid": {
+    "value": "0000-0002-2000-6827",
+    "uri": "https://orcid.org/0000-0002-2000-6827"
+  },
+  "positions": [
+    {
+      "position": "Professor",
+      "department": "Faculty of Applied Science and Engineering, Edward S. Rogers Sr. Department of Electrical and Computer Engineering",
+      "fromInstitutionalAppointment": false
+    }
+  ],
+  "groupLinkTypes": [],
+  "otherEmailAddresses": [
+    {
+      "address": "david.lie@utoronto.ca",
+      "typeDisplayName": "Work"
+    }
+  ],
+  "categoriesWithLinkedFavourites": {
+    "grants": false,
+    "professionalActivities": false,
+    "publications": false,
+    "teachingActivities": false,
+    "impact": false,
+    "projects": false,
+    "groups": false
+  },
+  "tags": {
+    "explicit": [
+      {
+        "value": "Hardware and software for computer security"
+      },
+      {
+        "value": "Information system security"
+      },
+      {
+        "value": "Information privacy"
+      },
+      {
+        "value": "Cybersecurity and privacy technologies"
+      }
+    ],
+    "implicit": [
+      "Hardware and software for computer security",
+      "Information system security",
+      "Information privacy",
+      "Cybersecurity and privacy technologies"
+    ]
+  },
+  "labels": [
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Media enquiries"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Hardware and software for computer security"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Information system security"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Information privacy"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Cybersecurity and privacy technologies"
+    },
+    {
+      "schemeDisplayName": "Institutional Strategic Initiatives",
+      "value": "Schwartz Reisman Institute for Technology and Society (SRI)"
+    }
+  ],
+  "firstName": "David",
+  "tabSummaryTeachingActivities": {
+    "value": "ECE568F: Computer Security<br />    ECE1776F: Computer Security, Cryptography and Privacy",
+    "htmlStripped": "ECE568F: Computer Security    ECE1776F: Computer Security, Cryptography and Privacy"
+  },
+  "groupMemberships": [
+    8,
+    560,
+    36,
+    566
+  ],
+  "showAISummarisationButton": true,
+  "hasCollaborationData": true,
+  "slug": "10671-david-lie",
+  "profile_url": "https://discover.research.utoronto.ca/10671-david-lie",
+  "openalex": {
+    "id": "A5049933072",
+    "topics": [
+      "Security and Verification in Computing",
+      "Software Testing and Debugging Techniques",
+      "Distributed systems and fault tolerance",
+      "Privacy, Security, and Data Protection",
+      "Advanced Malware Detection Techniques"
+    ],
+    "top_publications": [
+      {
+        "id": "W3154155772",
+        "doi": "https://doi.org/10.1109/sp40001.2021.00019",
+        "title": "Machine Unlearning",
+        "publication_year": 2021,
+        "authors": [
+          "Lucas Bourtoule",
+          "Varun Chandrasekaran",
+          "Christopher A. Choquette-Choo",
+          "Hengrui Jia",
+          "Adelin Travers"
+        ],
+        "authors_count": 8,
+        "journal": "IEEE Symposium on Security and Privacy (S&P)",
+        "volume": null,
+        "issue": null,
+        "first_page": "141",
+        "last_page": "159",
+        "oa_url": "https://arxiv.org/pdf/1912.03817",
+        "cited_by_count": 2248,
+        "primary_topic": "Privacy-Preserving Technologies in Data",
+        "topics": [
+          "Privacy-Preserving Technologies in Data",
+          "Privacy, Security, and Data Protection",
+          "Cloud Data Security Solutions"
+        ],
+        "abstract": "Once users have shared their data online, it is generally difficult for them to revoke access and ask for the data to be deleted. Machine learning (ML) exacerbates this problem because any model trained with said data may have memorized it, putting users at risk of a successful privacy attack exposing their information. Yet, having models unlearn is notoriously difficult.…",
+        "related_publications": [
+          {
+            "id": "W7172538493",
+            "doi": "https://doi.org/10.1109/access.2026.3720974",
+            "title": "PRISMA: Data-Distribution-Aware Approach to Machine Unlearning",
+            "publication_year": 2026,
+            "authors": [
+              "Neda Peyrone",
+              "Duangdao Wichadakul"
+            ],
+            "authors_count": 2,
+            "journal": "IEEE Access",
+            "volume": "14",
+            "issue": null,
+            "first_page": "150050",
+            "last_page": "150064",
+            "oa_url": "https://doi.org/10.1109/access.2026.3720974",
+            "cited_by_count": 0,
+            "primary_topic": "Privacy-Preserving Technologies in Data",
+            "topics": [
+              "Privacy-Preserving Technologies in Data",
+              "Privacy, Security, and Data Protection",
+              "Machine Learning and Data Classification"
+            ],
+            "abstract": "Preserving data subjects’ privacy has become increasingly important in the era of advanced artificial intelligence (AI). Ensuring lawfulness, fairness, and transparency in data processing requires giving data subjects control over how their personal data is used, including the right to revoke consent. However, removing data from the training set and retraining the entire model is often prohibitively expensive for real-world…"
+          },
+          {
+            "id": "W4328028658",
+            "doi": "https://doi.org/10.1109/trustcom56396.2022.00077",
+            "title": "Dynamically Selected Mixup Machine Unlearning",
+            "publication_year": 2022,
+            "authors": [
+              "Zhiwen Zhou",
+              "Ximeng Liu",
+              "Jiayin Li",
+              "Junxi Ruan",
+              "Mingyuan Fan"
+            ],
+            "authors_count": 5,
+            "journal": "IEEE International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom)",
+            "volume": null,
+            "issue": null,
+            "first_page": "514",
+            "last_page": "524",
+            "oa_url": null,
+            "cited_by_count": 6,
+            "primary_topic": "Privacy-Preserving Technologies in Data",
+            "topics": [
+              "Privacy-Preserving Technologies in Data",
+              "Adversarial Robustness in Machine Learning",
+              "Cryptography and Data Security"
+            ],
+            "abstract": "Machine unlearning is a significant part of machine learning security because machine learning models are not immune to attacks such as poisoning attacks. In addition, various studies have proved that it is feasible to obtain training set information from the model, which can lead to leakage of user data privacy. Therefore, there is an urgent need for a method to…"
+          },
+          {
+            "id": "W4415348291",
+            "doi": "https://doi.org/10.48550/arxiv.2507.04771",
+            "title": "Efficient Unlearning with Privacy Guarantees",
+            "publication_year": 2025,
+            "authors": [
+              "Josep Domingo‐Ferrer",
+              "Najeeb Jebreel",
+              "David Sánchez"
+            ],
+            "authors_count": 3,
+            "journal": "arXiv",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://arxiv.org/pdf/2507.04771",
+            "cited_by_count": 3,
+            "primary_topic": "Privacy-Preserving Technologies in Data",
+            "topics": [
+              "Privacy-Preserving Technologies in Data",
+              "Privacy, Security, and Data Protection",
+              "Cloud Data Security Solutions"
+            ],
+            "abstract": "Privacy protection laws, such as the GDPR, grant individuals the right to request the forgetting of their personal data not only from databases but also from machine learning (ML) models trained on them. Machine unlearning has emerged as a practical means to facilitate model forgetting of data instances seen during training. Although some existing machine unlearning methods guarantee exact forgetting,…"
+          }
+        ]
+      },
+      {
+        "id": "W2140095007",
+        "doi": "https://doi.org/10.1145/2382196.2382222",
+        "title": "PScout: analyzing the Android permission specification",
+        "publication_year": 2012,
+        "authors": [
+          "Kathy Wain Yee Au",
+          "Yi Fan Zhou",
+          "Zhen Huang",
+          "David Lie"
+        ],
+        "authors_count": 4,
+        "journal": "ACM SIGSAC Conference on Computer and Communications Security (CCS)",
+        "volume": null,
+        "issue": null,
+        "first_page": "217",
+        "last_page": "228",
+        "oa_url": null,
+        "cited_by_count": 806,
+        "primary_topic": "Security and Verification in Computing",
+        "topics": [
+          "Security and Verification in Computing",
+          "Advanced Malware Detection Techniques",
+          "Access Control and Trust"
+        ],
+        "abstract": "Modern smartphone operating systems (OSs) have been developed with a greater emphasis on security and protecting privacy. One of the mechanisms these systems use to protect users is a permission system, which requires developers to declare what sensitive resources their applications will use, has users agree with this request when they install the application and constrains the application to the…",
+        "related_publications": [
+          {
+            "id": "W2102197271",
+            "doi": "https://doi.org/10.1109/tse.2014.2322867",
+            "title": "Static Analysis for Extracting Permission Checks of a Large Scale Framework: The Challenges and Solutions for Analyzing Android",
+            "publication_year": 2014,
+            "authors": [
+              "Alexandre Bartel",
+              "Jacques Klein",
+              "Martin Monperrus",
+              "Yves Le Traon"
+            ],
+            "authors_count": 4,
+            "journal": "IEEE Transactions on Software Engineering",
+            "volume": "40",
+            "issue": "6",
+            "first_page": "617",
+            "last_page": "632",
+            "oa_url": "https://arxiv.org/pdf/1408.3976",
+            "cited_by_count": 94,
+            "primary_topic": "Advanced Malware Detection Techniques",
+            "topics": [
+              "Advanced Malware Detection Techniques",
+              "Security and Verification in Computing",
+              "Logic, programming, and type systems"
+            ],
+            "abstract": "A common security architecture is based on the protection of certain resources by permission checks (used e.g., in Android and Blackberry). It has some limitations, for instance, when applications are granted more permissions than they actually need, which facilitates all kinds of malicious usage (e.g., through code injection). The analysis of permission-based framework requires a precise mapping between API methods…"
+          },
+          {
+            "id": "W2293703505",
+            "doi": null,
+            "title": "Security Analysis of Permission-Based Systems using Static Analysis: An Application to the Android Stack",
+            "publication_year": 2014,
+            "authors": [
+              "Alexandre Bartel"
+            ],
+            "authors_count": 1,
+            "journal": "Open Repository and Bibliography (University of Luxembourg)",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://orbilu.uni.lu/bitstream/10993/19118/1/thesis.pdf",
+            "cited_by_count": 3,
+            "primary_topic": "Advanced Malware Detection Techniques",
+            "topics": [
+              "Advanced Malware Detection Techniques",
+              "Security and Verification in Computing",
+              "Access Control and Trust"
+            ],
+            "abstract": "In recent years, mobile devices, such as smart phones, have spread at an exponential rate. The most used system running on these devices, accounting for almost 80% of market share for smart phones world-wide, is the Android software stack. This system runs Android applications that users download from an application market. The system is called a permission-based system since it…"
+          },
+          {
+            "id": "W1971844571",
+            "doi": "https://doi.org/10.1109/issre.2013.6698893",
+            "title": "Permlyzer: Analyzing permission usage in Android applications",
+            "publication_year": 2013,
+            "authors": [
+              "Wei Xu",
+              "Fangfang Zhang",
+              "Sencun Zhu"
+            ],
+            "authors_count": 3,
+            "journal": "Proceedings/Proceedings - International Symposium on Software Reliability Engineering",
+            "volume": null,
+            "issue": null,
+            "first_page": "400",
+            "last_page": "410",
+            "oa_url": null,
+            "cited_by_count": 71,
+            "primary_topic": "Advanced Malware Detection Techniques",
+            "topics": [
+              "Advanced Malware Detection Techniques",
+              "Security and Verification in Computing",
+              "Mobile and Web Applications"
+            ],
+            "abstract": "As one of the most popular mobile platforms, the Android system implements an install-time permission mechanism to provide users with an opportunity to deny potential risky permissions requested by an application. In order for both users and application vendors to make informed decisions, we designed and built Permlyzer, a general-purpose framework to automatically analyze the uses of requested permissions in…"
+          }
+        ]
+      },
+      {
+        "id": "W2761138375",
+        "doi": "https://doi.org/10.1145/3132747.3132769",
+        "title": "Prochlo: Strong Privacy for Analytics in the Crowd",
+        "publication_year": 2017,
+        "authors": [
+          "Andrea Bittau",
+          "Úlfar Erlingsson",
+          "Petros Maniatis",
+          "Ilya Mironov",
+          "Ananth Raghunathan"
+        ],
+        "authors_count": 10,
+        "journal": "ACM SIGOPS Symposium on Operating Systems Principles (SOSP)",
+        "volume": null,
+        "issue": null,
+        "first_page": "441",
+        "last_page": "459",
+        "oa_url": "https://dl.acm.org/ft_gateway.cfm?id=3132769&type=pdf",
+        "cited_by_count": 589,
+        "primary_topic": "Privacy-Preserving Technologies in Data",
+        "topics": [
+          "Privacy-Preserving Technologies in Data",
+          "Internet Traffic Analysis and Secure E-voting",
+          "Privacy, Security, and Data Protection"
+        ],
+        "abstract": "The large-scale monitoring of computer users' software activities has become commonplace, e.g., for application telemetry, error reporting, or demographic profiling. This paper describes a principled systems architecture---Encode, Shuffle, Analyze (ESA)---for performing such monitoring with high utility while also protecting user privacy. The ESA design, and its Prochlo implementation, are informed by our practical experiences with an existing, large deployment of…",
+        "related_publications": [
+          {
+            "id": "W2902261424",
+            "doi": null,
+            "title": "Privacy-Aware Secure Monitoring.",
+            "publication_year": 2008,
+            "authors": [
+              "Sathya Rao",
+              "Giuseppe Bianchi",
+              "Ivan Gojmerac",
+              "Georgios V. Lioudakis"
+            ],
+            "authors_count": 4,
+            "journal": "CROSBI - Croatian Scientific Bibliography (CroRIS)",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Internet Traffic Analysis and Secure E-voting",
+            "topics": [
+              "Internet Traffic Analysis and Secure E-voting",
+              "Privacy-Preserving Technologies in Data",
+              "Privacy, Security, and Data Protection"
+            ],
+            "abstract": "The PRISM project demonstrates the operation of a traffic monitoring architecture whose technical design guarantees privacy preservation. It addresses the challenge of resolving, with specific reference to network monitoring, the commonly accepted dichotomy between privacy and utility that underlies most of the applications and services devised to operate on personal or user-related data. The goal of PRISM is to investigate…"
+          },
+          {
+            "id": "W3181255505",
+            "doi": "https://doi.org/10.2139/ssrn.3545230",
+            "title": "UA Tracer: An Application to Record User Activities on Windows Operating System",
+            "publication_year": 2020,
+            "authors": [
+              "Siddhartha Sankar Biswas",
+              "Hitesh Kumar Sharma",
+              "Vivudh Fore",
+              "Sumit Kumari"
+            ],
+            "authors_count": 4,
+            "journal": "SSRN Electronic Journal",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://doi.org/10.2139/ssrn.3545230",
+            "cited_by_count": 0,
+            "primary_topic": "User Authentication and Security Systems",
+            "topics": [
+              "User Authentication and Security Systems",
+              "Digital and Cyber Forensics",
+              "Privacy, Security, and Data Protection"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W2355645077",
+            "doi": null,
+            "title": "Design and Implemantation of the Privacy Security Center for Internet Users",
+            "publication_year": 2013,
+            "authors": [
+              "Lou Jia-pen"
+            ],
+            "authors_count": 1,
+            "journal": "Xinxi wangluo anquan",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Privacy, Security, and Data Protection",
+            "topics": [
+              "Privacy, Security, and Data Protection",
+              "Security and Verification in Computing",
+              "Digital Rights Management and Security"
+            ],
+            "abstract": "For the current grim situation of user's privacy information security protection, we designed and implemented a set of software named The Privacy Security Center. It contains four modules which are process monitoring, private traces of cleaning, private cloud management and accessibility. Also, we introduce new cryptographic algorithms and security policies in order to protect the users' local and remote private…"
+          }
+        ]
+      }
+    ]
+  },
+  "research_interests": [
+    "Hardware and software for computer security",
+    "Information system security",
+    "Information privacy",
+    "Cybersecurity and privacy technologies"
+  ],
+  "ttw": [
+    {
+      "url": "https://luma.com/5al4buns",
+      "slug": "5al4buns",
+      "title": "How Cybersecurity protects and grows Revenue (without buying an Arsenal of tools)",
+      "description": "Description: How Cybersecurity protects Revenue Operations and steers revenue growth (without buying 20 tools)\nHeadlines\nA practical and user-friendly lens to securing your Revenue operations\nA short How to: Leveraging Cybersecurity as a Revenue Generator\nTraditionally, cybersecurity has served as a digital guardian, protecting an organisation’s systems, data, and infrastructure from cybercriminals.\nBut in the age of AI, cyberattacks are multiplying faster than browser tabs during a late-night research rabbit hole. SMBs and enterprises alike are facing a constant stream of phishing attempts, credential theft, ransomware, and AI-powered social engineering.\nThe challenge today is not simply buying more security tools. That is infact counterproductive. The challenge is to design a cybersecurity posture that actually aligns with how your organisation operates and grows.\nThis session explores cybersecurity not just as a defensive function, but as a strategic lever for protecting AS WELL AS enabling revenue. (Approx Total: 90 -120 minutes)\nThe talk covers two key areas: (Approx 60-75 minutes)\nA practical Cybersecurity Posture (for SMBs and growing teams; Enterprises also welcome) that ensures Revenue Protection:\nCybersecurity as a Revenue Enabler:\nA well-designed security posture does more than prevent breaches. It improves uptime, protects brand trust, safeguards sales channels (like email and web infrastructure), and ultimately acts as a catalyst for revenue growth.\nIn a world overflowing with attack types and security products, how do you decide what actually matters?\nUsing the Pareto Principle, we’ll explore how organisations can focus on the relatively smaller but highly impactful bits of security controls that reduce real-world risks almost entirely while protecting their most important assets.\nWorkshop (Approx: 30 - 45 Minutes)\nA live demo + self-implementation workshop of a lightweight, in-house tool that can:\nAudit your organisation’s cybersecurity posture\nEvaluate the domain and email security health\nAssess personal cyber resilience habits\nThink of it as a quick “cyber hygiene check-up” for both organisations and individuals.\nNo fear-mongering. No vendor jargon. Just practical insights, a bit of geek humour, and tools you can actually use.\nThe session draws on observations from SMB realities, and yet, Enterprise teams are likely to find some practical takeaways :)\n\nAmbial Networks. Protecting Revenue. Powering Growth\nQ&A Session, Workshop ( Appetisers + 1 Drink Included). \nDinner available for Purchase\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com\nAudience: Investors (Pre-Seed/Seed/Seed Plus), IT Leaders, IT Engineers, CIO's, CISOs, Engineers, Business Development Executives and Leadership  Finance, Marketing, Product, General Startup Operators\nTheme: AI, Cybersecurity, GTM (Marketing  Sales  Growth), Other (please specify)\nFormat: Workshop / Roundtable, Dinner, Networking\nEvent Access: Open to attendee applications.\nEvent Entry: This event contains both FREE and PAID tickets.\nCapacity: 50"
+    },
+    {
+      "url": "https://luma.com/y1j68dq1",
+      "slug": "y1j68dq1",
+      "title": "Technology Capacity Building for Nonprofits",
+      "description": "Returning in 2026  for a second year under the umbrella of Toronto Tech Week, this free event is designed for the staff of nonprofits, charities, shelters, and small businesses that are interested in improving their technology and security approaches and boosting their AI capacity safely.\nAttendees will take part in an engaging seminar covering the technological threats that organizations face, how to prepare staff, and ways to anticipate and prevent future security compromises. A live workshop will be offered demonstrating AI uses for organizational fundraising efforts.\nOur speakers bring years of experience working on tech teams for shelters, nonprofits, and professional .\nThis event will be held in the evening at the George Chuvalo Neighbourhood Centre, where light refreshments will be offered.\nCome out for a snack, a chat, and to meet your community!\nAgenda\n6:45 PM – 7:15 PM Doors open, light refreshments served\n7:15 PM – Land Acknowledgement, Welcome\n7:20 PM - 8:30 PM – Interactive presentation by Jonathan and Micah\n8:30 PM – 9:00 PM – Questions and structured networking\nSpeakers\nJonathan Hutchinson, IT Systems, Hardware Support Specialist, Christie Ossington Neighbourhood Centre\nJonathan has experience running a small but mighty IT team of one at CONC, and at Foundation House (where he supported 12 social impact organizations, affectionately known as roomies), as well as building the technology team and approach as IT Manager at Venture for Canada (VFC) and the Avenue Road Arts School. When he’s not fixing devices at his 9-5, he is fixing devices 5-9 via Byte Repair, Repair Cafe, Free Geek Toronto, and Karma Co-op. He is often found at 192.168.0.1.\nMicah Adler (JD | MA | BA), Founder & CEO, Anyone Can Fundraise\nMicah helps nonprofits use the tools they already have to raise more money with less overhead. A former program director, campaign director, and settlement worker who spent 16 years in Toronto's nonprofit sector before joining Deloitte's fundraising services practice, he now builds practical AI tools for fundraising teams using platforms like Microsoft 365 Copilot, Salesforce, Google Workspace, Anthropic Claude, and ChatGPT. He has trained staff at community foundations and frontline nonprofits on everything from prospect research to donor intelligence, with one rule: if it does not save time on day one, it does not ship. When he is not building tools, he is probably on a bike or watching the Blue Jays.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. torontotechweek.com.\n\nNotice of Filming and Photography\nWhen you attend this event, you enter an area where photography, audio, and video recording may occur.\nBy entering the event premises, you consent to such recording media and its release, publication, exhibition, or reproduction.\nGrab a red button at the front desk and we will avoid photos!"
+    },
+    {
+      "url": "https://luma.com/77gsy7qj",
+      "slug": "77gsy7qj",
+      "title": "IEEE Canada Blockchain Forum 2026 (4th edition)",
+      "description": "The IEEE Blockchain Forum is returning for the fourth time as part of Toronto Tech Week. The goal of this compact one-day event is to congregate builders, researchers, academics, and engineers building blockchain protocols, infrastructure, and decentralized software applications.\nThe call for speakers is live!\nTheme\nJoin us to explore the intersection of payments and agentic AI, where stablecoins might meet OpenClaw and ERC-8004 among others...\nLunch will be provided.\nHow to register (IMPORTANT: it's not on Luma!)\n\nThis Luma page is only a façade to showcase the event. More information about the program and the registration process is provided on the official IEEE site.\nEarly bid pricing is in effect (70% off) until mid-April.\nBuilt by Toronto, for the World\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/gp8iq5ro",
+      "slug": "gp8iq5ro",
+      "title": "Unlock Grants for Automation, Cybersecurity & AI Growth",
+      "description": "Join CyberCare Pro and Fair Grant Writing for an exclusive Toronto Tech Week session designed for growing companies (5+ employees) ready to scale through funding.\nThis event will show you how to access government grants and funding programs that support cybersecurity upgrades, AI implementation, workforce training, hiring, and business expansion. Learn how to position your company to secure funding while strengthening your digital infrastructure and competitive edge.\nWhether you're planning a cybersecurity compliance initiative, exploring AI integration, or looking to offset hiring and training costs, this session will provide practical strategies, real funding opportunities, and expert guidance to help you move forward with confidence.\nIdeal for founders, executives, and operations leaders who want to turn innovation plans into funded projects.\nHosts\nMarguerite Fleming - CyberCare Pro - www.cybercarepro.com\nIgor Chigrin - Fair Grant Writing - www.fairgrantwriting.ca\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/l27i0xer",
+      "slug": "l27i0xer",
+      "title": "Toronto Tech Week x Loop Tech Talk 1: Shipping Quality at Speed - How We Built a Safety Net for Fintech Releases",
+      "description": "Join us for our Toronto Tech Week x Loop Tech series!\n\nWhat we'll cover: How Loop Financial transformed from \"move fast and break things\" to \"move fast with confidence.\" Covering the engineering culture shift, tooling, and processes that let a small team ship rapidly to production while maintaining SOC2 compliance and avoiding customer-facing incidents.\n\nKey topics:\nTrunk-based development with strict branch protection\nCI/CD pipeline design: SAST, SCA, container scanning, and approval gates\nJust-In-Time production access with Icebreak (15-minute auto-expiring access)\nOwnership culture: what it really means to \"own quality\" of a domain service\nBlameless post-mortems and continuous improvement loops\nMeet the presenter:\nYan Matagne is an Engineering Leader and passionate about making product processes smoother and customers happier, while helping engineering teams work smarter. He loves to take complicated tech problems and make it work for real people. Another one of his passions is building systems that make developers' lives easier and customers smile more. When he is not automating complex problems, you will find him sharing stories about what actually works in the real world of engineering leadership. Yan is the Head of Engineering at Loop Financial and has over 7 years experience in the FinTech industry in Canada.\nWhether you’re scaling a fintech platform, modernizing your DevOps practices, or trying to reconcile velocity with reliability, this talk offers practical lessons you can apply immediately. Come learn how to move fast—with confidence.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    }
+  ]
+}

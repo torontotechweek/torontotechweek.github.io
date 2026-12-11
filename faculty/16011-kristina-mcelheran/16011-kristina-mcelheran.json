@@ -1,0 +1,806 @@
+{
+  "lastName": "McElheran",
+  "personalWebsites": [
+    {
+      "typeDisplayName": "Personal",
+      "label": "Personal website",
+      "url": "https://www.kristinamcelheran.com/"
+    },
+    {
+      "typeDisplayName": "LinkedIn",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/kmcelheran/?originalSubdomain=ca"
+    },
+    {
+      "typeDisplayName": "Google Scholar",
+      "label": "Google Scholar",
+      "url": "https://scholar.google.ca/citations?user=mIlSY3IAAAAJ&hl=en"
+    },
+    {
+      "typeDisplayName": "Department",
+      "label": "UofT Scarborough Mgmt website",
+      "url": "https://utsc.utoronto.ca/mgmt/"
+    },
+    {
+      "typeDisplayName": "Department",
+      "label": "UofT Scarborough Mgmt Youtube channel",
+      "url": "https://www.youtube.com/channel/UC39GoTIt5bA3EVlGNKPmpuQ"
+    }
+  ],
+  "tabSummaryAbout": {
+    "value": "<p>Kristina McElheran is a tenured Associate Professor of Strategic Management at the University of Toronto Scarborough and the Rotman School of Management. Trained in managerial economics and strategy, she studies how digital technologies reshape firm performance and the nature of work. Her research spans multiple waves of digitization—from the commercial internet and cloud computing to newer AI-based technologies—and has appeared in leading journals including <em>Management Science</em>, <em>American Economic Review: Papers and Proceedings</em>, and the <em>Journal of Economics &amp; Management Strategy</em>, as well as widely read outlets such as <em>Harvard Business Review</em>, <em>Sloan Management Review</em>, <em>Communications of the ACM</em>, and <em>The Economist</em>, and other major media in the U.S. and Canada.</p>\n<p>&#160;</p>\n<p>Before joining the University of Toronto, McElheran spent six years on the Harvard Business School faculty, where she developed a nuanced lens on strategy execution and process design. Formative experiences at two early-stage Silicon Valley startups add a practitioner’s perspective on decision-making under uncertainty, innovation in real organizational contexts, and what emerging technologies can mean for society.</p>\n<p>&#160;</p>\n<p>She is a Fellow at the Stanford Digital Economy Lab and the MIT Initiative on the Digital Economy, as well as a Faculty Fellow at the Schwartz Reisman Institute for Technology and Society in Toronto. She is also a full member of the Acceleration Consortium at the University of Toronto, an interdisciplinary initiative advancing the use of AI and automation to accelerate scientific discovery. She serves as a Lab Economist at the Creative Destruction Lab, a global startup program for seed-stage science-based companies founded at the University of Toronto. She is a frequent speaker to academic, industry, and policy audiences, bringing evidence to active debates on digital transformation and the future of work.</p>\n<p>&#160;</p>\n<p>McElheran received her PhD from Northwestern University’s Kellogg School of Management and earned bachelor’s and master’s degrees from Stanford University.</p>",
+    "htmlStripped": "Kristina McElheran is a tenured Associate Professor of Strategic Management at the University of Toronto Scarborough and the Rotman School of Management. Trained in managerial economics and strategy, she studies how digital technologies reshape firm performance and the nature of work. Her research spans multiple waves of digitization—from the commercial internet and cloud computing to newer AI-based technologies—and has appeared in leading journals including Management Science, American Economic Review: Papers and Proceedings, and the Journal of Economics &amp; Management Strategy, as well as widely read outlets such as Harvard Business Review, Sloan Management Review, Communications of the ACM, and The Economist, and other major media in the U.S. and Canada.\n&nbsp;\nBefore joining the University of Toronto, McElheran spent six years on the Harvard Business School faculty, where she developed a nuanced lens on strategy execution and process design. Formative experiences at two early-stage Silicon Valley startups add a practitioner’s perspective on decision-making under uncertainty, innovation in real organizational contexts, and what emerging technologies can mean for society.\n&nbsp;\nShe is a Fellow at the Stanford Digital Economy Lab and the MIT Initiative on the Digital Economy, as well as a Faculty Fellow at the Schwartz Reisman Institute for Technology and Society in Toronto. She is also a full member of the Acceleration Consortium at the University of Toronto, an interdisciplinary initiative advancing the use of AI and automation to accelerate scientific discovery. She serves as a Lab Economist at the Creative Destruction Lab, a global startup program for seed-stage science-based companies founded at the University of Toronto. She is a frequent speaker to academic, industry, and policy audiences, bringing evidence to active debates on digital transformation and the future of work.\n&nbsp;\nMcElheran received her PhD from Northwestern University’s Kellogg School of Management and earned bachelor’s and master’s degrees from Stanford University."
+  },
+  "linkedObjectIds": {
+    "publications": [
+      250913,
+      250923,
+      250924,
+      250925,
+      250926,
+      250927,
+      443645,
+      443646,
+      443647,
+      443648,
+      443649,
+      533248,
+      533249,
+      574527,
+      580708,
+      580709,
+      580712,
+      580713,
+      1049089,
+      1087121,
+      1106287,
+      1106288,
+      1374695,
+      1707968,
+      2306970
+    ],
+    "grants": [
+      696318,
+      701688,
+      702690,
+      702691,
+      706347,
+      731620
+    ],
+    "professionalActivities": [
+      497119,
+      497120,
+      505236,
+      505237,
+      505238,
+      505239,
+      505242,
+      505243,
+      505244,
+      505245,
+      505246,
+      505247,
+      505248,
+      505250,
+      505253,
+      505254,
+      505255,
+      505256,
+      505258,
+      505259,
+      505260,
+      505261,
+      505262,
+      505263,
+      505264,
+      595526,
+      595527,
+      595528,
+      595529,
+      595530,
+      595531,
+      595532,
+      595533,
+      595534
+    ],
+    "teachingActivities": [
+      505489,
+      505490,
+      505491,
+      505492,
+      505493,
+      505494,
+      505495,
+      505496,
+      505497
+    ]
+  },
+  "degrees": [
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Kellogg School of Management, Northwestern University, United States",
+        "organisation": "Kellogg School of Management, Northwestern University",
+        "country": "United States"
+      },
+      "name": "Ph.D. in Managerial Economics and Strategy"
+    },
+    {
+      "institution": {
+        "countryCode": "GB",
+        "singleLineFormat": "London School of Economics, England",
+        "organisation": "London School of Economics",
+        "country": "England"
+      },
+      "name": "Diploma in Economics"
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Stanford University, United States",
+        "organisation": "Stanford University",
+        "country": "United States"
+      },
+      "name": "A.M. in International Development Policy"
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Stanford University, United States",
+        "organisation": "Stanford University",
+        "country": "United States"
+      },
+      "name": "A.B. in Political Science"
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Albion College, United States",
+        "organisation": "Albion College",
+        "country": "United States"
+      },
+      "name": "Undergraduate Studies in Political Philosophy and French, B.A. in French"
+    }
+  ],
+  "academicAppointments": [
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Strategic Management, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "subOrganisation": "Strategic Management",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "position": "Associate Professor (with tenure)",
+      "startDate": {
+        "year": 2025,
+        "dateTime": "2025-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Strategic Management, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "subOrganisation": "Strategic Management",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2025,
+        "dateTime": "2025-01-01T00:00:00-06:00"
+      },
+      "position": "Assistant Professor",
+      "startDate": {
+        "year": 2014,
+        "dateTime": "2014-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "Schwartz Reisman Institute for Technology and Socicety, Toronto, Canada",
+        "organisation": "Schwartz Reisman Institute for Technology and Socicety",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2026,
+        "dateTime": "2026-01-01T00:00:00-06:00"
+      },
+      "position": "Faculty Fellow",
+      "startDate": {
+        "year": 2024,
+        "dateTime": "2024-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Harvard Business School, Technology and Operations Management, Boston, United States",
+        "organisation": "Harvard Business School",
+        "subOrganisation": "Technology and Operations Management",
+        "city": "Boston",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 2013,
+        "dateTime": "2013-01-01T00:00:00-06:00"
+      },
+      "position": "Assistant Professor",
+      "startDate": {
+        "year": 2009,
+        "dateTime": "2009-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "Schwartz Reisman Institute for Technology and Society, Univ. of Toronto, Canada",
+        "organisation": "Schwartz Reisman Institute for Technology and Society, Univ. of Toronto",
+        "country": "Canada"
+      },
+      "position": "Faculty Affiliate",
+      "startDate": {
+        "year": 2020,
+        "dateTime": "2020-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Stanford University, United States",
+        "organisation": "Stanford University",
+        "country": "United States"
+      },
+      "position": "Digital Fellow, Digital Economy Lab",
+      "startDate": {
+        "year": 2020,
+        "dateTime": "2020-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Boston University, United States",
+        "organisation": "Boston University",
+        "country": "United States"
+      },
+      "position": "Fellow, Technology & Policy Research Initiative",
+      "startDate": {
+        "year": 2018,
+        "dateTime": "2018-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Massachusetts Institute of Technology, United States",
+        "organisation": "Massachusetts Institute of Technology",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 2024,
+        "dateTime": "2024-01-01T00:00:00-06:00"
+      },
+      "position": "Visiting Scholar & Digital Fellow, Initiative on the Digital Economy, Sloan School of Management",
+      "startDate": {
+        "year": 2013,
+        "dateTime": "2013-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Harvard University, United States",
+        "organisation": "Harvard University",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 2020,
+        "dateTime": "2020-01-01T00:00:00-06:00"
+      },
+      "position": "Visiting Researcher, AI Robotics, and the Future of Work; Labor and Worklife Program, Harvard Law School",
+      "startDate": {
+        "year": 2018,
+        "dateTime": "2018-01-01T00:00:00-06:00"
+      }
+    }
+  ],
+  "discoveryId": "16011",
+  "emailAddress": {
+    "address": "k.mcelheran@utoronto.ca"
+  },
+  "nonAcademicAppointments": [
+    {
+      "employer": {
+        "singleLineFormat": "Exemplary Software",
+        "organisation": "Exemplary Software"
+      },
+      "endDate": {
+        "year": 2002,
+        "dateTime": "2002-01-01T00:00:00-06:00"
+      },
+      "position": "Marketing Manager, Sr. Product Marketing Analyst, and Quality Assurance Lead",
+      "startDate": {
+        "year": 2000,
+        "dateTime": "2000-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "employer": {
+        "singleLineFormat": "Risk Management Solutions Inc.",
+        "organisation": "Risk Management Solutions Inc."
+      },
+      "endDate": {
+        "year": 1998,
+        "dateTime": "1998-01-01T00:00:00-06:00"
+      },
+      "position": "Senior Analyst, Analyst, and Quality Assurance Engineer",
+      "startDate": {
+        "year": 1994,
+        "dateTime": "1994-01-01T00:00:00-06:00"
+      }
+    }
+  ],
+  "explicitGroupMemberships": [
+    148,
+    203
+  ],
+  "firstNameLastName": "Kristina McElheran",
+  "equipmentLinkTypes": [],
+  "objectId": 16011,
+  "updatedWhen": "2026-12-05T04:32:20.0635410-06:00",
+  "customFilterFour": [
+    "Schwartz Reisman Institute for Technology and Society (SRI)",
+    "Acceleration Consortium"
+  ],
+  "tabSummaryGrants": {
+    "value": "<p>McElheran’s research examines how firms use data and digital technologies—and how their economic and strategic value depends on complementary choices in organizational design and strategy. A core focus is measuring technology use at scale and linking it to outcomes such as productivity, survival, and growth. Her work leverages measurement innovations she developed in collaboration with the U.S. Census Bureau to build large datasets on technology adoption across sectors and firm types. More-recent projects extend beyond observational data, combining simulation and lab approaches using a novel “organizational wind tunnel” developed with leading computer scientists in Canada to study human–AI collaboration and the organizational conditions under which AI improves decision-making and performance.</p>\n<p>&#160;</p>\n<p><strong>Research themes:</strong> Artificial intelligence; innovation and technological change; digitization and information technology; organizational design and organizational economics; corporate strategy; managerial decision-making; productivity; labor economics.</p>",
+    "htmlStripped": "McElheran’s research examines how firms use data and digital technologies—and how their economic and strategic value depends on complementary choices in organizational design and strategy. A core focus is measuring technology use at scale and linking it to outcomes such as productivity, survival, and growth. Her work leverages measurement innovations she developed in collaboration with the U.S. Census Bureau to build large datasets on technology adoption across sectors and firm types. More-recent projects extend beyond observational data, combining simulation and lab approaches using a novel “organizational wind tunnel” developed with leading computer scientists in Canada to study human–AI collaboration and the organizational conditions under which AI improves decision-making and performance.\n&nbsp;\nResearch themes: Artificial intelligence; innovation and technological change; digitization and information technology; organizational design and organizational economics; corporate strategy; managerial decision-making; productivity; labor economics."
+  },
+  "elementsUserProfileUrl": "https://utoronto.elements.symplectic.org/userprofile.html?uid=16011",
+  "hasThumbnail": true,
+  "discoveryUrlId": "16011-kristina-mcelheran",
+  "initials": "KS",
+  "orcid": {
+    "value": "0000-0003-0844-4901",
+    "uri": "https://orcid.org/0000-0003-0844-4901"
+  },
+  "positions": [
+    {
+      "position": "Associate Professor",
+      "department": "University of Toronto Scarborough, Department of Management",
+      "fromInstitutionalAppointment": false
+    }
+  ],
+  "groupLinkTypes": [],
+  "categoriesWithLinkedFavourites": {
+    "grants": false,
+    "professionalActivities": false,
+    "publications": true,
+    "teachingActivities": false,
+    "impact": false,
+    "projects": false,
+    "groups": false
+  },
+  "labels": [
+    {
+      "schemeDisplayName": "Institutional Strategic Initiatives",
+      "value": "Schwartz Reisman Institute for Technology and Society (SRI)"
+    },
+    {
+      "schemeDisplayName": "Institutional Strategic Initiatives",
+      "value": "Acceleration Consortium"
+    }
+  ],
+  "firstName": "Kristina",
+  "tabSummaryTeachingActivities": {
+    "value": "<p>McElheran teaches undergraduate strategic management and related seminars in the UTSC Management in International Business (MIB) program, with special topics on \"AI and the Future of Work, \"Reminanging Capitalism,\" and Globalization. She teaches advanced undergraduate Strategy and has a new course forthcoming on \"Business Strategy for the Digital Age.\" She teaches the Strategy module for the Masters in Management Analytics (MMA) at Rotman. Prior to U of T, McElheran taught the Technology and Operations Management (TOM) required course at Harvard Business School, which focused primarily on strategy execution, operations strategy, and management of innovation.</p>",
+    "htmlStripped": "McElheran teaches undergraduate strategic management and related seminars in the UTSC Management in International Business (MIB) program, with special topics on \"AI and the Future of Work, \"Reminanging Capitalism,\" and Globalization. She teaches advanced undergraduate Strategy and has a new course forthcoming on \"Business Strategy for the Digital Age.\" She teaches the Strategy module for the Masters in Management Analytics (MMA) at Rotman. Prior to U of T, McElheran taught the Technology and Operations Management (TOM) required course at Harvard Business School, which focused primarily on strategy execution, operations strategy, and management of innovation."
+  },
+  "groupMemberships": [
+    148,
+    203
+  ],
+  "showAISummarisationButton": true,
+  "embeddableMediaList": [
+    {
+      "accessibleDescription": "Lecture given by Professor. Kristina McElheran at the Rotman Management Magazine Speaker Series.",
+      "embedLink": "https://www.youtube-nocookie.com/embed/Y2tEyzP-UF0",
+      "embedLinkAutoplay": "https://www.youtube-nocookie.com/embed/Y2tEyzP-UF0?autoplay=1",
+      "label": "Rotman Management Magazine Speaker Series | Fall 2018: You 2.0 | Make Better Data-Driven Decisions",
+      "thumbnailLink": "https://img.youtube.com/vi/Y2tEyzP-UF0/default.jpg"
+    },
+    {
+      "accessibleDescription": "Lecture given by Professor. Kristina McElheran at the 2nd NBER Economics of Artificial intelligence Conference.",
+      "embedLink": "https://www.youtube-nocookie.com/embed/MsF3Sv13xu8",
+      "embedLinkAutoplay": "https://www.youtube-nocookie.com/embed/MsF3Sv13xu8?autoplay=1",
+      "label": "Economic Measurement of AI",
+      "thumbnailLink": "https://img.youtube.com/vi/MsF3Sv13xu8/default.jpg"
+    },
+    {
+      "accessibleDescription": "Lecture given by Professor. Kristina McElheran at the 2nd NBER Economics of Artificial Intelligence Conference.",
+      "embedLink": "https://www.youtube-nocookie.com/embed/TFAJUwQEflU",
+      "embedLinkAutoplay": "https://www.youtube-nocookie.com/embed/TFAJUwQEflU?autoplay=1",
+      "label": "2015 IDE Inaugural Conference 9 McElheren",
+      "thumbnailLink": "https://img.youtube.com/vi/TFAJUwQEflU/default.jpg"
+    }
+  ],
+  "hasCollaborationData": false,
+  "slug": "16011-kristina-mcelheran",
+  "profile_url": "https://discover.research.utoronto.ca/16011-kristina-mcelheran",
+  "openalex": {
+    "id": "A5040398895",
+    "topics": [
+      "Firm Innovation and Growth",
+      "Impact of AI and Big Data on Business and Society",
+      "Digital Platforms and Economics",
+      "Outsourcing and Supply Chain Management",
+      "Big Data and Business Intelligence"
+    ],
+    "top_publications": [
+      {
+        "id": "W2360467051",
+        "doi": "https://doi.org/10.1257/aer.p20161016",
+        "title": "The Rapid Adoption of Data-Driven Decision-Making",
+        "publication_year": 2016,
+        "authors": [
+          "Erik Brynjolfsson",
+          "Kristina McElheran"
+        ],
+        "authors_count": 2,
+        "journal": "American Economic Review",
+        "volume": "106",
+        "issue": "5",
+        "first_page": "133",
+        "last_page": "139",
+        "oa_url": "https://www.aeaweb.org/articles/pdf/doi/10.1257/aer.p20161016",
+        "cited_by_count": 1338,
+        "primary_topic": "Big Data and Business Intelligence",
+        "topics": [
+          "Big Data and Business Intelligence",
+          "Firm Innovation and Growth",
+          "Innovation Diffusion and Forecasting"
+        ],
+        "abstract": "We provide a systematic empirical study of the diffusion and adoption patterns of data-driven decision making (DDD) in the U.S. Using data collected by the Census Bureau for a large representative sample of manufacturing plants, we find that DDD rates nearly tripled (11%-30%) between 2005 and 2010. This rapid diffusion, along with results from a companion paper, are consistent with…",
+        "related_publications": [
+          {
+            "id": "W2257812978",
+            "doi": "https://doi.org/10.2139/ssrn.2722502",
+            "title": "Data in Action: Data-Driven Decision Making in U.S. Manufacturing",
+            "publication_year": 2016,
+            "authors": [
+              "Erik Brynjolfsson",
+              "Kristina McElheran"
+            ],
+            "authors_count": 2,
+            "journal": "SSRN Electronic Journal",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://www2.census.gov/ces/wp/2016/CES-WP-16-06.pdf",
+            "cited_by_count": 157,
+            "primary_topic": "Big Data and Business Intelligence",
+            "topics": [
+              "Big Data and Business Intelligence",
+              "Information Technology Governance and Strategy",
+              "Impact of AI and Big Data on Business and Society"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W3034016765",
+            "doi": "https://doi.org/10.2139/ssrn.3422397",
+            "title": "Data in Action: Data-Driven Decision Making and Predictive Analytics in U.S. Manufacturing",
+            "publication_year": 2019,
+            "authors": [
+              "Erik Brynjolfsson",
+              "Kristina McElheran"
+            ],
+            "authors_count": 2,
+            "journal": "SSRN Electronic Journal",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://doi.org/10.2139/ssrn.3422397",
+            "cited_by_count": 113,
+            "primary_topic": "Big Data and Business Intelligence",
+            "topics": [
+              "Big Data and Business Intelligence",
+              "Impact of AI and Big Data on Business and Society",
+              "Firm Innovation and Growth"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W2301868358",
+            "doi": null,
+            "title": "Data Driven Decision Making as Innovation: Using Diffusion Theory to Better Understand Adoption",
+            "publication_year": 2011,
+            "authors": [
+              "John B. Nash",
+              "Steven Hopper"
+            ],
+            "authors_count": 2,
+            "journal": null,
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Big Data and Business Intelligence",
+            "topics": [
+              "Big Data and Business Intelligence",
+              "Innovation Diffusion and Forecasting",
+              "Technology Adoption and User Behaviour"
+            ],
+            "abstract": null
+          }
+        ]
+      },
+      {
+        "id": "W4391170963",
+        "doi": "https://doi.org/10.1111/jems.12576",
+        "title": "AI adoption in America: Who, what, and where",
+        "publication_year": 2024,
+        "authors": [
+          "Kristina McElheran",
+          "J. Frank Li",
+          "Erik Brynjolfsson",
+          "Zachary Kroff",
+          "Emin Dinlersoz"
+        ],
+        "authors_count": 7,
+        "journal": "Journal of Economics & Management Strategy",
+        "volume": "33",
+        "issue": "2",
+        "first_page": "375",
+        "last_page": "415",
+        "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jems.12576",
+        "cited_by_count": 413,
+        "primary_topic": "Firm Innovation and Growth",
+        "topics": [
+          "Firm Innovation and Growth",
+          "Impact of AI and Big Data on Business and Society",
+          "Artificial Intelligence Applications"
+        ],
+        "abstract": "We study the early adoption and diffusion of five artificial intelligence (AI)‐related technologies (automated‐guided vehicles, machine learning, machine vision, natural language processing, and voice recognition) as documented in the 2018 Annual Business Survey of 850,000 firms across the United States. We find that fewer than 6% of firms used any of the AI‐related technologies we measure, though most very large…",
+        "related_publications": [
+          {
+            "id": "W4415320250",
+            "doi": "https://doi.org/10.48550/arxiv.2505.14721",
+            "title": "The emerging AI 'revolution tranquille' in America",
+            "publication_year": 2025,
+            "authors": [
+              "Omar R. Malik"
+            ],
+            "authors_count": 1,
+            "journal": "RePEc: Research Papers in Economics",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://arxiv.org/pdf/2505.14721",
+            "cited_by_count": 6,
+            "primary_topic": "Impact of AI and Big Data on Business and Society",
+            "topics": [
+              "Impact of AI and Big Data on Business and Society",
+              "Artificial Intelligence Applications",
+              "Firm Innovation and Growth"
+            ],
+            "abstract": "Using data from the U.S. Census Bureaus Business Trends and Outlook Survey (BTOS), I examine the adoption of AI among US firms at national, state, industry, and firm size levels. I find that adoption remains overall low (only around 7% of firms currently use AI), but is on a steady upward trajectory with a rising share of firms planning to…"
+          },
+          {
+            "id": "W7154597511",
+            "doi": "https://doi.org/10.1080/10438599.2026.2646221",
+            "title": "Starting up AI",
+            "publication_year": 2026,
+            "authors": [
+              "Emin Dinlersoz",
+              "Can Dogan",
+              "Nikolas Jason Zolas"
+            ],
+            "authors_count": 3,
+            "journal": "Economics of Innovation and New Technology",
+            "volume": null,
+            "issue": null,
+            "first_page": "1",
+            "last_page": "30",
+            "oa_url": "https://www2.census.gov/library/working-papers/2024/adrm/ces/CES-WP-24-09R.pdf",
+            "cited_by_count": 3,
+            "primary_topic": "Firm Innovation and Growth",
+            "topics": [
+              "Firm Innovation and Growth",
+              "Entrepreneurship Studies and Influences",
+              "Artificial Intelligence Applications"
+            ],
+            "abstract": "Using novel comprehensive administrative micro data on business applications in the United States over the period 2004–2023, we examine the characteristics of business applications and resulting startups that aim to develop Artificial Intelligence (AI) technologies or use AI in providing goods and services. AI-related applications begin rising around 2012, accelerate after 2016, and surge in 2023, consistent with major advances…"
+          },
+          {
+            "id": "W7166591003",
+            "doi": "https://doi.org/10.6084/m9.figshare.32824166",
+            "title": "The geography of AI adoption: AI diffusion in Dutch municipalities 2012–2020",
+            "publication_year": 2026,
+            "authors": [
+              "Harm-Jan Rouwendal",
+              "Sierdjan Koster",
+              "Teresa Farinha"
+            ],
+            "authors_count": 3,
+            "journal": "Figshare",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://doi.org/10.6084/m9.figshare.32824166",
+            "cited_by_count": 0,
+            "primary_topic": "Agglomeration and Urban Systems",
+            "topics": [
+              "Agglomeration and Urban Systems",
+              "Firm Innovation and Growth",
+              "Labor market dynamics and wage inequality"
+            ],
+            "abstract": "Artificial intelligence is used in many workplaces today, yet the initial adoption process of this new general-purpose technology remains underexplored. This paper examines whether a head start in AI adoption determines the regional variation in adoption rates over time. Using AI-related job vacancies as a proxy for firm-level adoption, we study AI adoption across Dutch municipalities between 2012–2020. This period…"
+          }
+        ]
+      },
+      {
+        "id": "W3118910031",
+        "doi": "https://doi.org/10.3386/w28290",
+        "title": "Advanced Technologies Adoption and Use by U.S. Firms: Evidence from the Annual Business Survey",
+        "publication_year": 2020,
+        "authors": [
+          "Nikolas Jason Zolas",
+          "Zachary Kroff",
+          "Erik Brynjolfsson",
+          "Kristina McElheran",
+          "David N. Beede"
+        ],
+        "authors_count": 9,
+        "journal": "National Bureau of Economic Research",
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null,
+        "oa_url": "https://doi.org/10.3386/w28290",
+        "cited_by_count": 301,
+        "primary_topic": "Firm Innovation and Growth",
+        "topics": [
+          "Firm Innovation and Growth",
+          "Digital Economy and Transformation",
+          "Impact of AI and Big Data on Business and Society"
+        ],
+        "abstract": "We introduce a new survey module intended to complement and expand research on the causes and consequences of advanced technology adoption. The 2018 Annual Business Survey (ABS), conducted by the Census Bureau in partnership with the National Center for Science and Engineering Statistics (NCSES), provides comprehensive and timely information on the diffusion among U.S. firms of advanced technologies including artificial…",
+        "related_publications": [
+          {
+            "id": "W4377832290",
+            "doi": "https://doi.org/10.1257/pandp.20231037",
+            "title": "Advanced Technology Adoption: Selection or Causal Effects?",
+            "publication_year": 2023,
+            "authors": [
+              "Daron Acemoğlu",
+              "Gary L. Anderson",
+              "David N. Beede",
+              "Catherine Buffington",
+              "Eric Childress"
+            ],
+            "authors_count": 12,
+            "journal": "AEA Papers and Proceedings",
+            "volume": "113",
+            "issue": null,
+            "first_page": "210",
+            "last_page": "214",
+            "oa_url": null,
+            "cited_by_count": 81,
+            "primary_topic": "Firm Innovation and Growth",
+            "topics": [
+              "Firm Innovation and Growth",
+              "Labor market dynamics and wage inequality",
+              "Impact of AI and Big Data on Business and Society"
+            ],
+            "abstract": "This paper uses data from the 2019 Annual Business Survey to document that firms adopting advanced technologies are larger in terms of employment than other firms in their same industry and cohort. Using data from the Longitudinal Business Survey, we show that adopters were already large and growing faster before artificial intelligence, robotics, cloud computing, and specialized software systems became…"
+          },
+          {
+            "id": "W7112899681",
+            "doi": null,
+            "title": "Adoption of Advanced Digital Technologies and Platforms::Insights from a UK national survey",
+            "publication_year": 2025,
+            "authors": [
+              "Silvia Massini",
+              "Mabel Sánchez‐Barrioluengo",
+              "Xiaoxiao Yu",
+              "Kim, Myungun",
+              "Chen, Philip"
+            ],
+            "authors_count": 6,
+            "journal": "Research Explorer (The University of Manchester)",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://pure.manchester.ac.uk/ws/files/355132646/WP049-Adoption-of-Digital-Technologies-and-Platforms-January-2025.pdf",
+            "cited_by_count": 5,
+            "primary_topic": "Digital Economy and Transformation",
+            "topics": [
+              "Digital Economy and Transformation",
+              "Digital Transformation in Industry",
+              "Impact of AI and Big Data on Business and Society"
+            ],
+            "abstract": "Based on a national bespoke survey, this study provides an analysis of the adoption and impact of advanced digital technologies (ADTs), including AI, Big Data, Cloud Computing, 3D Printing, Internet of Things (IoT), and Robotics, as well as digital platforms in the UK. Through sectoral, regional, and organisational comparisons, this report sheds light on the widespread but varied adoption of…"
+          },
+          {
+            "id": "W4413814410",
+            "doi": "https://doi.org/10.21203/rs.3.rs-8148009/v1",
+            "title": "Embracing the Digital Transition: The Adoption of Cloud Computing and AI by Italian Firms",
+            "publication_year": 2025,
+            "authors": [
+              "Lorenzo Bencivelli",
+              "Sara Formai",
+              "Elena Mattevi",
+              "Tullia Padellini"
+            ],
+            "authors_count": 4,
+            "journal": "Research Square",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://doi.org/10.21203/rs.3.rs-8148009/v1",
+            "cited_by_count": 8,
+            "primary_topic": "Digital Economy and Transformation",
+            "topics": [
+              "Digital Economy and Transformation",
+              "Firm Innovation and Growth",
+              "Impact of AI and Big Data on Business and Society"
+            ],
+            "abstract": "The diffusion of advanced digital technologies is reshaping firm organization and performance, yet comprehensive evidence on their adoption remains scarce. This paper draws on data from the Bank of Italy’s business surveys to assess the uptake of cloud computing and artificial intelligence (AI) among Italian firms. As of early 2024, over 50 per cent of firms with at least 20…"
+          }
+        ]
+      }
+    ]
+  },
+  "research_interests": [
+    "Firm Innovation and Growth",
+    "Impact of AI and Big Data on Business and Society",
+    "Digital Platforms and Economics",
+    "Outsourcing and Supply Chain Management",
+    "Big Data and Business Intelligence"
+  ],
+  "ttw": [
+    {
+      "url": "https://luma.com/ss-ttw-uoft-2026",
+      "slug": "ss-ttw-uoft-2026",
+      "title": "Desjardins Speaker Series: How to Build a $100B Company, Brick by Brick",
+      "description": "University of Toronto's Desjardins Speaker Series joins Toronto Tech Week's citywide lineup celebrating and connecting builders across Toronto!\nJoin Reynold Xin, co-founder of Databricks, a San Francsico-based data & AI infrastructure startup valued at over $130B and one of the fastest growing tech startups in history. Reynold, a proud U of T alumnus (BASc in Engineering Science), in conversation with award-winning business journalist Amanda Lang, will share his story of a founding team that turned a research project into a business with a global footprint, over 8,000 employees and thousands of enterprise customers.\nTopics covered include:\nOrigin story of the company and advice for young founders\nHow to effectively commercialize research and what has changed since 2013 when Databricks was founded\nTrends, opportunities, and threats in the field of big data and artificial intelligence\nLessons learned from a life spent in Silicon Valley\nWhat Canadian business leaders, innovators, investors, and government need to do to compete\nThis event is open to:\nFounders and entrepreneurs in tech\nCorporate innovation leaders and investors\nTech researchers and practitioners\nStudents and professionals interested in tech innovation\nIndustry partners seeking tech collaboration opportunities\nRegistration is required due to limited capacity. If you can't make it in person, register for the livestream. There is also a viewing party on the U of T St. George campus at the Schwartz Reisman Innovation Campus. Register here.\nThis event is presented by:\n\nCelebrating Toronto Tech Week:\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/vswmg1ip",
+      "slug": "vswmg1ip",
+      "title": "Interactive Viewing Party: Desjardins Speaker Series: How to Build a $100B Company, Brick by Brick",
+      "description": "Overview\nJoin your fellow innovators, founders, and curious minds for our interactive viewing party at the Schwartz Reisman Innovation Campus! Come for the live viewing of the Desjardins Speaker Series: How to Build a $100B Company, Brick by Brick, featuring Databricks Co-founder Reynold Xin; stay for the great food, networking, and interactive activities.\nThe celebration will continue after with the University of Toronto Lawn Party. Meet Toronto’s community of tech innovators, discover startups at the edge of innovation, and enjoy snacks offered by U of T’s startup community.\nPlease note: This event, offered in partnership with U of T Entrepreneurship, is an in-person viewing party of the Speaker Series. If you are looking to view the keynote address in person at Convocation Hall, please register for the Desjardins Speaker Series event separately.\n\nAbout the Keynote\nJoin Reynold Xin, Co-founder of Databricks, a San Francsico-based data and AI infrastructure startup valued at over $130B and one of the fastest growing tech startups in history. Reynold is a proud U of T alumnus (BASc in Engineering Science) who will share his story of a founding team that turned a research project into a business with a global footprint, over 8,000 employees and thousands of enterprise customers.\nThis signature Desjardins Speakers Series celebrating Toronto Tech Week will discuss:\nOrigin story of the company and advice for young founders\nTrends, opportunities, and threats in the field of big data and artificial intelligence\nWhat Canadian business leaders, innovators, investors, and government need to do to compete\nHow to effectively commercialize research and what has changed since 2013 when Databricks was founded\nLessons learned from a life spent in Silicon Valley\n\nEvent Details\nDate: Tuesday, May 26 \nTime: 11:30 AM – 2:00 PM \nLocation: Schwartz Reisman Innovation Campus\n\nRegister\nJoin us at the Schwartz Reisman Innovation Campus to watch, connect, and be part of the conversation.\nSpots are limited. Register now.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/ttw-uoft-lawnparty-2026",
+      "slug": "ttw-uoft-lawnparty-2026",
+      "title": "U of T x Toronto Tech Week Lawn Party",
+      "description": "Join us at the University of Toronto’s front campus for a lawn party following the Desjardins Speaker Series — equal parts science fair and carnival with a healthy dose of networking!\nConnect with innovators, learn about startups driving Toronto’s tech growth, and enjoy light snacks from our very own U of T-affiliated companies.\nThis event is open to:\nFounders and entrepreneurs in tech\nCorporate innovation leaders and investors\nTech researchers and practitioners\nStudents and professionals interested in tech careers\nIndustry partners seeking tech collaboration opportunities\nPlease note that registration is required.\nThe event will take place rain or shine, so be prepared for the elements. If severe weather occurs, we will reach out to you via the email provided during registration.\nCelebrating Toronto Tech Week:\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/tiequest-2026",
+      "slug": "tiequest-2026",
+      "title": "TiEQuest Summit 2026",
+      "description": "TiEQuest Summit 2026 brings together founders, operators, investors, and builders for a lively morning of big ideas, honest conversations, and fresh momentum around building in Canada for the world.\n\nSet at the U of T Schwartz Reisman Innovation Campus, the summit will spotlight the challenges and opportunities of scaling ambitious companies from Toronto and beyond, with a focus on what it really takes to turn local talent and bold thinking into global impact.\n\nExpect an energizing mix of sharp talks, practical insights, and plenty of room to connect with people who are actively shaping the future of tech and entrepreneurship in Canada.\n\nWhether you are launching your first company, growing something meaningful, or looking for your next spark, this is a great chance to learn, meet interesting people, and leave feeling fired up for what comes next.\n\n\nTechTO is Canada’s largest community of tech builders - connecting 60,000+ founders, operators, and investors through year-round meetups, curated dinners, peer tables, and media storytelling. Interested in learning more? techto.org. For sponsorship inquiries, reach out to partnerships@techto.org.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com\n\nAll tickets are final sale and may not be transferred or refunded. By attending the event, you consent to being photographed and recorded on video, and to receiving communications from us, including our newsletter."
+    },
+    {
+      "url": "https://luma.com/jm4i8q2f",
+      "slug": "jm4i8q2f",
+      "title": "AI in Retail (AiR) Meetup @ Toronto Tech Week",
+      "description": "The AI in Retail (AiR) Meetup is a curated gathering of retail leaders, AI innovators, founders, and investors exploring how artificial intelligence is reshaping the future of commerce.\nPresented by RETHINK Retail in partnership with the University of Toronto’s Schwartz Reisman Innovation Campus, the event takes place during Toronto Tech Week and connects the global retail industry with one of North America’s fastest growing technology ecosystems.\n\n\n\nThe program brings together leaders from retail, AI, venture, and enterprise technology for an evening of strategic content and high-intent networking designed to accelerate collaboration across the commerce and technology sectors.\nThe AiR Conference & Reception is part of a series of events presented by RETHINK Retail, a global community advancing practical AI adoption across the retail industry. The largest of its kind AI in Retail (AiR) Conference & Reception has been held annually for 5 years now in New York City during the Retail Big Show Event via a direct partnership with the National Retail Federation.\nFEATURED SPEAKERS:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nAGENDA:\n4:00 PM – 6:00 PM\nA fast-paced series of panels and keynotes featuring retail operators and technology leaders discussing how AI is being deployed across commerce.\n\n\n\nIndustry Reception\n6:00 PM – 8:00 PM\nA networking reception connecting speakers, attendees, founders, investors, and members of the Toronto commerce & tech ecosystem.\n\n\nIS THIS FOR ME?\nThis event is designed for retail executives, commerce innovators and AI enthusiasts who are actively contributing to the future of retail and commerce.\n\n\nPRESENTED BY:\nRETHINK Retail\nRETHINK Retail is the global community and intelligence platform shaping the future of commerce. We bring together retail leaders, technology innovators, and industry partners through trusted communities, research, events, and media. By connecting decision-makers with emerging ideas, technologies, and each other, RETHINK Retail helps the industry move faster, make smarter decisions, and build the next generation of retail.\nUniversity of Toronto’s Schwartz Reisman Innovation Campus\nThe new Schwartz Reisman Innovation Campus at the University of Toronto is turbocharging the next wave of Canadian innovation, creating unparalleled opportunities for research, partnerships, idea-sharing and brilliant new enterprises.\nIN PARTNERSHIP WITH:\nZeroStone AI\nZeroStone is a Toronto-based AI transformation firm that helps mid-market organizations find where AI creates real value, then builds production-grade systems and hands off the capability to run them independently. Founded by operators and engineers who have built and scaled companies, ZeroStone combines technical depth with a human-centered approach to make transformation last. ZeroStone works with Canadian retailers to transform how they create demand and convert customers, with custom AI built on their brand, data and workflows.\n\n\n\n“Toronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com”"
+    }
+  ]
+}

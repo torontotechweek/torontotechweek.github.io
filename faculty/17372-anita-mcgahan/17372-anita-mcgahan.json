@@ -1,0 +1,1118 @@
+{
+  "lastName": "McGahan",
+  "personalWebsites": [
+    {
+      "typeDisplayName": "X (Twitter)",
+      "label": "Twitter",
+      "url": "https://twitter.com/anitamcgahan"
+    },
+    {
+      "typeDisplayName": "Department",
+      "label": "Department",
+      "url": "https://www.rotman.utoronto.ca/"
+    },
+    {
+      "typeDisplayName": "LinkedIn",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/anita-mcgahan-6893b1/"
+    },
+    {
+      "typeDisplayName": "Google Scholar",
+      "label": "Google Scholar",
+      "url": "https://scholar.google.ca/citations?hl=en&user=coNg8xEAAAAJ"
+    },
+    {
+      "label": "View Curriculum Vitae",
+      "url": "https://apps.rotman.utoronto.ca/rDrive/?CVmcgahana"
+    }
+  ],
+  "tabSummaryAbout": {
+    "value": "Anita McGahan is University Professor, Professor at the Munk School of Global Affairs &amp; Public Policy, and a Professor of Strategic Management at the Rotman School of Management, where she holds the George E. Connell Chair in Organizations &amp; Society. Her research is focused on private entrepreneurship in the public interest.  She has written on industry change, sustainable competitive advantage and the establishment of new fields. An area of particular interest is global health and the diffusion of knowledge across international boundaries.",
+    "htmlStripped": "Anita McGahan is University Professor, Professor at the Munk School of Global Affairs &amp; Public Policy, and a Professor of Strategic Management at the Rotman School of Management, where she holds the George E. Connell Chair in Organizations &amp; Society. Her research is focused on private entrepreneurship in the public interest.  She has written on industry change, sustainable competitive advantage and the establishment of new fields. An area of particular interest is global health and the diffusion of knowledge across international boundaries."
+  },
+  "linkedObjectIds": {
+    "publications": [
+      60663,
+      60673,
+      60681,
+      60717,
+      60787,
+      60819,
+      114700,
+      127069,
+      141863,
+      185219,
+      185232,
+      155639,
+      200260,
+      200262,
+      202342,
+      210070,
+      210071,
+      210072,
+      210073,
+      210074,
+      210075,
+      210076,
+      210077,
+      210078,
+      210079,
+      210080,
+      210081,
+      210082,
+      210083,
+      210084,
+      210085,
+      210086,
+      210087,
+      210088,
+      210089,
+      210090,
+      210091,
+      210092,
+      210093,
+      210094,
+      210095,
+      210096,
+      210097,
+      210098,
+      210099,
+      210100,
+      210101,
+      210102,
+      210103,
+      210104,
+      210105,
+      210106,
+      210107,
+      210108,
+      210109,
+      349576,
+      399035,
+      410601,
+      410602,
+      410603,
+      410604,
+      450887,
+      478922,
+      480713,
+      485578,
+      489632,
+      452549,
+      452551,
+      452552,
+      493120,
+      528923,
+      529202,
+      530166,
+      530167,
+      530170,
+      530172,
+      530173,
+      530174,
+      530175,
+      530176,
+      530177,
+      530178,
+      530179,
+      530180,
+      530181,
+      530182,
+      530183,
+      530184,
+      530185,
+      530186,
+      530187,
+      530188,
+      530189,
+      530190,
+      530191,
+      530192,
+      530150,
+      530158,
+      530159,
+      530160,
+      530161,
+      530162,
+      530163,
+      530164,
+      530165,
+      530193,
+      530194,
+      530195,
+      530196,
+      530209,
+      530208,
+      530207,
+      530206,
+      530205,
+      530204,
+      530203,
+      530202,
+      530201,
+      530198,
+      530197,
+      530157,
+      530156,
+      530155,
+      530154,
+      530153,
+      530152,
+      530151,
+      530210,
+      530211,
+      541160,
+      544359,
+      530212,
+      530213,
+      530214,
+      576519,
+      578446,
+      585338,
+      588829,
+      592394,
+      595881,
+      595882,
+      602109,
+      602110,
+      602111,
+      602112,
+      602113,
+      620729,
+      620730,
+      626209,
+      640168,
+      736207,
+      742912,
+      758510,
+      736206,
+      803243,
+      821674,
+      922052,
+      980565,
+      991365,
+      1014333,
+      1032109,
+      1062358,
+      1088074,
+      1095584,
+      1117849,
+      1117850,
+      1335351,
+      1335352,
+      1335353,
+      1370658,
+      2119302,
+      2123226,
+      2128448,
+      2287240,
+      2342126,
+      2343093,
+      2346577,
+      2376958,
+      2376959
+    ],
+    "grants": [
+      668063,
+      671604,
+      681616,
+      684013,
+      697642,
+      707057,
+      707067,
+      707147,
+      722046,
+      723101,
+      727273
+    ],
+    "professionalActivities": [
+      560863,
+      567228,
+      567229
+    ]
+  },
+  "degrees": [
+    {
+      "endDate": {
+        "year": 1990,
+        "dateTime": "1990-01-01T00:00:00-06:00"
+      },
+      "startDate": {
+        "year": 1988,
+        "dateTime": "1988-01-01T00:00:00-06:00"
+      },
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Harvard University, Cambridge, United States",
+        "organisation": "Harvard University",
+        "city": "Cambridge",
+        "country": "United States"
+      },
+      "name": "Ph.D. and M.A. in Business Economics"
+    },
+    {
+      "endDate": {
+        "year": 1986,
+        "dateTime": "1986-01-01T00:00:00-06:00"
+      },
+      "startDate": {
+        "year": 1984,
+        "dateTime": "1984-01-01T00:00:00-06:00"
+      },
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Harvard University, Cambridge, United States",
+        "organisation": "Harvard University",
+        "city": "Cambridge",
+        "country": "United States"
+      },
+      "name": "M.B.A."
+    },
+    {
+      "endDate": {
+        "year": 1982,
+        "dateTime": "1982-01-01T00:00:00-06:00"
+      },
+      "startDate": {
+        "year": 1978,
+        "dateTime": "1978-01-01T00:00:00-06:00"
+      },
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Northwestern University, Evanston, United States",
+        "organisation": "Northwestern University",
+        "city": "Evanston",
+        "country": "United States"
+      },
+      "name": "B.A., Humanities"
+    }
+  ],
+  "phoneNumbers": [
+    {
+      "typeDisplayName": "Work",
+      "number": "416-978-6188"
+    }
+  ],
+  "academicAppointments": [
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "position": "George E. Connell Chair in Organizations & Society",
+      "startDate": {
+        "year": 2018,
+        "dateTime": "2018-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Rotman School of Management, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "subOrganisation": "Rotman School of Management",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "position": "Full Professor (tenured) of Strategic Management",
+      "startDate": {
+        "year": 2007,
+        "dateTime": "2007-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Harvard University, Institute for Strategy and Competitiveness, Cambridge, United States",
+        "organisation": "Harvard University",
+        "subOrganisation": "Institute for Strategy and Competitiveness",
+        "city": "Cambridge",
+        "country": "United States"
+      },
+      "position": "Senior Institute Associate",
+      "startDate": {
+        "year": 2002,
+        "dateTime": "2002-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "GB",
+        "singleLineFormat": "University of Cambridge, Cambridge, United Kingdom",
+        "organisation": "University of Cambridge",
+        "city": "Cambridge",
+        "country": "United Kingdom"
+      },
+      "endDate": {
+        "year": 2018,
+        "dateTime": "2018-01-01T00:00:00-06:00"
+      },
+      "position": "Visiting Professor. Sandra Dawson Professorship",
+      "startDate": {
+        "year": 2018,
+        "dateTime": "2018-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Harvard University, Cambridge, United States",
+        "organisation": "Harvard University",
+        "city": "Cambridge",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 2012,
+        "dateTime": "2012-01-01T00:00:00-06:00"
+      },
+      "position": "Instructor in course on global health offered to Harvard undergraduates on site at the Great Lakes University of Kenya in Kisumu",
+      "startDate": {
+        "year": 2012,
+        "dateTime": "2012-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Rotman School of Management, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "subOrganisation": "Rotman School of Management",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2015,
+        "dateTime": "2015-01-01T00:00:00-06:00"
+      },
+      "position": "Associate Dean, Research (ADR)",
+      "startDate": {
+        "year": 2010,
+        "dateTime": "2010-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Rotman School of Management, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "subOrganisation": "Rotman School of Management",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2019,
+        "dateTime": "2019-01-01T00:00:00-06:00"
+      },
+      "position": "Rotman Chair in Management",
+      "startDate": {
+        "year": 2008,
+        "dateTime": "2008-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Harvard Medical School, Boston, United States",
+        "organisation": "Harvard Medical School",
+        "city": "Boston",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 2009,
+        "dateTime": "2009-01-01T00:00:00-06:00"
+      },
+      "position": "Visiting Professor, Division of Social Medicine and Health Inequalities",
+      "startDate": {
+        "year": 2008,
+        "dateTime": "2008-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "GB",
+        "singleLineFormat": "London Business School, London, United Kingdom",
+        "organisation": "London Business School",
+        "city": "London",
+        "country": "United Kingdom"
+      },
+      "endDate": {
+        "year": 2007,
+        "dateTime": "2007-01-01T00:00:00-06:00"
+      },
+      "position": "Visiting Professor, Strategic Management and International Busines",
+      "startDate": {
+        "year": 2007,
+        "dateTime": "2007-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "AU",
+        "singleLineFormat": "Australian Graduate School of Management, Sydney, Australia",
+        "organisation": "Australian Graduate School of Management",
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "endDate": {
+        "year": 2005,
+        "dateTime": "2005-01-01T00:00:00-06:00"
+      },
+      "position": "Visiting Professor, Strategy",
+      "startDate": {
+        "year": 2005,
+        "dateTime": "2005-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Harvard University, Institute for Strategy and Competitiveness, Cambridge, United States",
+        "organisation": "Harvard University",
+        "subOrganisation": "Institute for Strategy and Competitiveness",
+        "city": "Cambridge",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 2002,
+        "dateTime": "2002-01-01T00:00:00-06:00"
+      },
+      "position": "Fellow, Institute for Strategy and Competitiveness",
+      "startDate": {
+        "year": 2001,
+        "dateTime": "2001-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Boston University, Boston, United States",
+        "organisation": "Boston University",
+        "city": "Boston",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 2007,
+        "dateTime": "2007-01-01T00:00:00-06:00"
+      },
+      "position": "Full Professor (tenured), Strategy & Policy",
+      "startDate": {
+        "year": 2000,
+        "dateTime": "2000-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Harvard University, Graduate School of Business Administration, Cambridge, United States",
+        "organisation": "Harvard University",
+        "subOrganisation": "Graduate School of Business Administration",
+        "city": "Cambridge",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 2000,
+        "dateTime": "2000-01-01T00:00:00-06:00"
+      },
+      "position": "Associate Professor, Competition & Strategy",
+      "startDate": {
+        "year": 1996,
+        "dateTime": "1996-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Stanford University, Graduate School of Business, Stanford, United States",
+        "organisation": "Stanford University",
+        "subOrganisation": "Graduate School of Business",
+        "city": "Stanford",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 1997,
+        "dateTime": "1997-01-01T00:00:00-06:00"
+      },
+      "position": "Visiting Scholar, Strategy",
+      "startDate": {
+        "year": 1996,
+        "dateTime": "1996-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Harvard University, Graduate School of Business Administration, Cambridge, United States",
+        "organisation": "Harvard University",
+        "subOrganisation": "Graduate School of Business Administration",
+        "city": "Cambridge",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 1996,
+        "dateTime": "1996-01-01T00:00:00-06:00"
+      },
+      "position": "Assistant Professor, Competition & Strategy",
+      "startDate": {
+        "year": 1991,
+        "dateTime": "1991-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Boston University, Boston, United States",
+        "organisation": "Boston University",
+        "city": "Boston",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 2014,
+        "dateTime": "2014-01-01T00:00:00-06:00"
+      },
+      "position": "Visiting Professor",
+      "startDate": {
+        "year": 2013,
+        "dateTime": "2013-01-01T00:00:00-06:00"
+      }
+    }
+  ],
+  "discoveryId": "17372",
+  "emailAddress": {
+    "address": "anita.mcgahan@rotman.utoronto.ca"
+  },
+  "nonAcademicAppointments": [
+    {
+      "employer": {
+        "countryCode": "US",
+        "singleLineFormat": "Digitas Corporation, Boston, United States",
+        "organisation": "Digitas Corporation",
+        "city": "Boston",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 2002,
+        "dateTime": "2002-01-01T00:00:00-06:00"
+      },
+      "position": "Advisor to senior leadership team",
+      "startDate": {
+        "year": 2001,
+        "dateTime": "2001-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "employer": {
+        "countryCode": "US",
+        "singleLineFormat": "Digitas Corporation, Digital Strategy Group, Boston, United States",
+        "organisation": "Digitas Corporation",
+        "subOrganisation": "Digital Strategy Group",
+        "city": "Boston",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 2000,
+        "dateTime": "2000-01-01T00:00:00-06:00"
+      },
+      "position": "Senior Vice President",
+      "startDate": {
+        "year": 2000,
+        "dateTime": "2000-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "employer": {
+        "countryCode": "US",
+        "singleLineFormat": "Independent, Cambridge & Boston, United States",
+        "organisation": "Independent",
+        "city": "Cambridge & Boston",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 2000,
+        "dateTime": "2000-01-01T00:00:00-06:00"
+      },
+      "position": "Consulting",
+      "startDate": {
+        "year": 1991,
+        "dateTime": "1991-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "employer": {
+        "countryCode": "US",
+        "singleLineFormat": "McKinsey & Company (United States), New York, United States",
+        "organisation": "McKinsey & Company (United States)",
+        "city": "New York",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 1988,
+        "dateTime": "1988-01-01T00:00:00-06:00"
+      },
+      "position": "Consultant",
+      "startDate": {
+        "year": 1986,
+        "dateTime": "1986-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "employer": {
+        "countryCode": "US",
+        "singleLineFormat": "Morgan Stanley (United States), Management Information Systems, New York, United States",
+        "organisation": "Morgan Stanley (United States)",
+        "subOrganisation": "Management Information Systems",
+        "city": "New York",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 1984,
+        "dateTime": "1984-01-01T00:00:00-06:00"
+      },
+      "position": "Financial Analyst",
+      "startDate": {
+        "year": 1982,
+        "dateTime": "1982-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "employer": {
+        "countryCode": "US",
+        "singleLineFormat": "Prudential Financial (United States), Actuarial Department, Newark, United States",
+        "organisation": "Prudential Financial (United States)",
+        "subOrganisation": "Actuarial Department",
+        "city": "Newark",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 1983,
+        "dateTime": "1983-01-01T00:00:00-06:00"
+      },
+      "position": "Corporate Modeling Analyst and Reinsurance Pricing Analyst",
+      "startDate": {
+        "year": 1982,
+        "dateTime": "1982-01-01T00:00:00-06:00"
+      }
+    }
+  ],
+  "explicitGroupMemberships": [
+    81,
+    390
+  ],
+  "firstNameLastName": "Anita McGahan",
+  "equipmentLinkTypes": [],
+  "objectId": 17372,
+  "updatedWhen": "2026-12-05T04:32:27.6649904-06:00",
+  "customFilterFour": [
+    "School of Cities",
+    "Institute of Health Emergencies and Pandemics (IHEP)"
+  ],
+  "tabSummaryGrants": {
+    "value": "<p>Private innovation in the public interest, global health</p>",
+    "htmlStripped": "Private innovation in the public interest, global health"
+  },
+  "elementsUserProfileUrl": "https://utoronto.elements.symplectic.org/userprofile.html?uid=17372",
+  "hasThumbnail": true,
+  "discoveryUrlId": "17372-anita-mcgahan",
+  "initials": "A",
+  "orcid": {
+    "value": "0000-0002-5584-8207",
+    "uri": "https://orcid.org/0000-0002-5584-8207"
+  },
+  "positions": [
+    {
+      "position": "Professor Emeritus/Emerita",
+      "department": "Joseph L. Rotman School of Management",
+      "fromInstitutionalAppointment": false
+    }
+  ],
+  "groupLinkTypes": [],
+  "categoriesWithLinkedFavourites": {
+    "grants": false,
+    "professionalActivities": false,
+    "publications": false,
+    "teachingActivities": false,
+    "impact": false,
+    "projects": false,
+    "groups": false
+  },
+  "labels": [
+    {
+      "schemeDisplayName": "Institutional Strategic Initiatives",
+      "value": "School of Cities"
+    },
+    {
+      "schemeDisplayName": "Institutional Strategic Initiatives",
+      "value": "Institute of Health Emergencies and Pandemics (IHEP)"
+    }
+  ],
+  "firstName": "Anita",
+  "groupMemberships": [
+    81,
+    390
+  ],
+  "showAISummarisationButton": true,
+  "hasCollaborationData": true,
+  "slug": "17372-anita-mcgahan",
+  "profile_url": "https://discover.research.utoronto.ca/17372-anita-mcgahan",
+  "openalex": {
+    "id": "A5026957457",
+    "topics": [
+      "Management and Organizational Studies",
+      "Innovation and Knowledge Management",
+      "Corporate Strategy and Business Model Case Studies",
+      "Innovation and Socioeconomic Development",
+      "Firm Innovation and Growth"
+    ],
+    "top_publications": [
+      {
+        "id": "W1981040307",
+        "doi": "https://doi.org/10.1002/(sici)1097-0266(199707)18:1+<15::aid-smj916>3.0.co;2-1",
+        "title": "HOW MUCH DOES INDUSTRY MATTER, REALLY?",
+        "publication_year": 1997,
+        "authors": [
+          "Anita M. McGahan",
+          "Michael E. Porter"
+        ],
+        "authors_count": 2,
+        "journal": "Strategic Management Journal",
+        "volume": "18",
+        "issue": "S1",
+        "first_page": "15",
+        "last_page": "30",
+        "oa_url": null,
+        "cited_by_count": 2021,
+        "primary_topic": "Firm Innovation and Growth",
+        "topics": [
+          "Firm Innovation and Growth",
+          "Corporate Finance and Governance",
+          "Financial Analysis and Corporate Governance"
+        ],
+        "abstract": "In this paper, we examine the importance of year, industry, corporate-parent, and business-specific effects on the profitability of U.S. public corporations within specific 4-digit SIC categories. Our results indicate that year, industry, corporate-parent, and business-specific effects account for 2 percent, 19 percent, 4 percent, and 32 percent, respectively, of the aggregate variance in profitability. We also find that the importance…",
+        "related_publications": [
+          {
+            "id": "W2149666129",
+            "doi": "https://doi.org/10.1287/mnsc.48.7.834.2816",
+            "title": "What Do We Know About Variance in Accounting Profitability?",
+            "publication_year": 2002,
+            "authors": [
+              "Anita M. McGahan",
+              "Michael E. Porter"
+            ],
+            "authors_count": 2,
+            "journal": "Management Science",
+            "volume": "48",
+            "issue": "7",
+            "first_page": "834",
+            "last_page": "851",
+            "oa_url": null,
+            "cited_by_count": 489,
+            "primary_topic": "Firm Innovation and Growth",
+            "topics": [
+              "Firm Innovation and Growth",
+              "Financial Analysis and Corporate Governance",
+              "Accounting and Organizational Management"
+            ],
+            "abstract": "In this paper, we analyze the variance of accounting profitability among a broad cross-section of forms in the American economy from 1981 to 1994. The purpose of the analysis is to identify the importance of year, industry, corporate-parent, and business-specific effects on accounting profitability among operating businesses across sectors. The findings indicate that industry and corporate-parent effects are important and…"
+          },
+          {
+            "id": "W2082555048",
+            "doi": "https://doi.org/10.1162/003465399767923890",
+            "title": "The Persistence of Shocks to Profitability",
+            "publication_year": 1999,
+            "authors": [
+              "Anita M. McGahan",
+              "Michael E. Porter"
+            ],
+            "authors_count": 2,
+            "journal": "The Review of Economics and Statistics",
+            "volume": "81",
+            "issue": "1",
+            "first_page": "143",
+            "last_page": "153",
+            "oa_url": null,
+            "cited_by_count": 354,
+            "primary_topic": "Firm Innovation and Growth",
+            "topics": [
+              "Firm Innovation and Growth",
+              "Corporate Finance and Governance",
+              "Financial Analysis and Corporate Governance"
+            ],
+            "abstract": "In this study, we use data for 1981 through 1994 on a large sample of U.S. companies to examine the persistence of incremental industry, corporate-parent, and business-specific effects on profitability. Our results indicate that the incremental effects of industry on profitability persist longer than the incremental effects of the corporate parent and of the specific business. Changes in industry structure…"
+          },
+          {
+            "id": "W4285389875",
+            "doi": "https://doi.org/10.1002/smj.3445",
+            "title": "Changes in industry and corporate effects in the United States, 1978–2019",
+            "publication_year": 2022,
+            "authors": [
+              "Ming zhu Wang"
+            ],
+            "authors_count": 1,
+            "journal": "Strategic Management Journal",
+            "volume": "44",
+            "issue": "2",
+            "first_page": "477",
+            "last_page": "490",
+            "oa_url": null,
+            "cited_by_count": 21,
+            "primary_topic": "Corporate Finance and Governance",
+            "topics": [
+              "Corporate Finance and Governance",
+              "Firm Innovation and Growth",
+              "Innovation and Knowledge Management"
+            ],
+            "abstract": "Research Summary I present evidence of a shift in the relative contributions of industry and corporate effects to heterogeneity in business performance in the United States. In a systematic analysis of sequential timeframes between 1978 and 2019, I find a persistent rise in the explanatory power of corporate effects, which has grown to surpass that of industry effects. Consistent with…"
+          }
+        ]
+      },
+      {
+        "id": "W1864567609",
+        "doi": "https://doi.org/10.1111/j.1467-6486.2012.01048.x",
+        "title": "Innovation for Inclusive Growth: Towards a Theoretical Framework and a Research Agenda",
+        "publication_year": 2012,
+        "authors": [
+          "Gerard George",
+          "Anita M. McGahan",
+          "Jaideep C Prabhu"
+        ],
+        "authors_count": 3,
+        "journal": "Journal of Management Studies",
+        "volume": "49",
+        "issue": "4",
+        "first_page": "661",
+        "last_page": "683",
+        "oa_url": null,
+        "cited_by_count": 1250,
+        "primary_topic": "Innovation and Socioeconomic Development",
+        "topics": [
+          "Innovation and Socioeconomic Development",
+          "Innovation, Technology, and Society",
+          "Corporate Strategy and Business Model Case Studies"
+        ],
+        "abstract": "Inclusive innovation, which we define as innovation that benefits the disenfranchised, is a process as well as a performance outcome. Consideration of inclusive innovation points to inequalities that may arise in the development and commercialization of innovations, and also acknowledges the inequalities that may occur as a result of value creation and capture. We outline opportunities for the development of…",
+        "related_publications": [
+          {
+            "id": "W2239726267",
+            "doi": "https://doi.org/10.1016/j.ecin.2016.01.002",
+            "title": "Innovación para el desarrollo inclusivo: Una propuesta para su análisis",
+            "publication_year": 2016,
+            "authors": [
+              "José Luis Sampedro Hernández",
+              "Claudia Díaz Pérez"
+            ],
+            "authors_count": 2,
+            "journal": "Economía Informa",
+            "volume": "396",
+            "issue": null,
+            "first_page": "34",
+            "last_page": "48",
+            "oa_url": "https://doi.org/10.1016/j.ecin.2016.01.002",
+            "cited_by_count": 49,
+            "primary_topic": "Innovation and Socioeconomic Development",
+            "topics": [
+              "Innovation and Socioeconomic Development",
+              "Innovation, Technology, and Society",
+              "Economic Growth and Development"
+            ],
+            "abstract": "ResumenEl estudio de la innovación ha evolucionado en las últimas cinco décadas. Las disciplinas involucradas se han diversificado así como las investigaciones sobre el tema. Los estudios de la innovación tienen entre sus propósitos impulsar el desarrollo de medidas para enfrentar el problema de la inequitativa distribución de la riqueza a través del crecimiento económico. Sin embargo, a pesar del…"
+          },
+          {
+            "id": "W2377344010",
+            "doi": null,
+            "title": "Where Inclusive Innovation Emerges: Conceptual Framework and Research Agenda",
+            "publication_year": 2012,
+            "authors": [
+              "Yanbin Jiang"
+            ],
+            "authors_count": 1,
+            "journal": "系统工程理论方法应用",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 6,
+            "primary_topic": "Innovation and Socioeconomic Development",
+            "topics": [
+              "Innovation and Socioeconomic Development",
+              "Innovation, Technology, and Society",
+              "Contemporary Social and Economic Issues"
+            ],
+            "abstract": "This article mainly explores the new trend of innovation management: the construct of theory for inclusive innovation system. After a comprehensive review of the basic concepts in literature on inclusive innovation,this article proposes the concept of inclusive innovation which enables all groups including the poor participate in economic growth,make contribution and share the fruits of growth reasonably through eliminating the…"
+          },
+          {
+            "id": "W7213965320",
+            "doi": "https://doi.org/10.1016/j.jbusres.2026.116558",
+            "title": "From inclusive innovation to inclusive research: A reflexive journey toward transforming academia Editorial for the Special Issue “Advancing empirics and theory on inclusive innovation and research”",
+            "publication_year": 2026,
+            "authors": [
+              "Ward Ooms",
+              "Christian Hopp",
+              "Jelle Mampaey",
+              "Claudia Werker",
+              "Gloria J. Barczak"
+            ],
+            "authors_count": 5,
+            "journal": "Journal of Business Research",
+            "volume": "218",
+            "issue": null,
+            "first_page": "116558",
+            "last_page": "116558",
+            "oa_url": "https://www.sciencedirect.com/science/article/pii/S014829632600593X/pdf",
+            "cited_by_count": 0,
+            "primary_topic": "Innovation and Socioeconomic Development",
+            "topics": [
+              "Innovation and Socioeconomic Development",
+              "Business Strategies and Management Research",
+              "Innovation, Technology, and Society"
+            ],
+            "abstract": "Inclusive innovation and research involves mechanisms by which marginalized consumers, users, and scholars are involved in producing innovation and research outcomes. In this special issue, we collect empirical studies that (1) shed light on the benefits of inclusion of marginalized groups in innovation and research and (2) propose renewed vocabulary, bold policies, and specific interventions to eradicate systemic biases and…"
+          }
+        ]
+      },
+      {
+        "id": "W2170410390",
+        "doi": "https://doi.org/10.1016/j.lrp.2009.07.009",
+        "title": "Business-Model Innovation: General Purpose Technologies and their Implications for Industry Structure",
+        "publication_year": 2009,
+        "authors": [
+          "Alfonso Gambardella",
+          "Anita M. McGahan"
+        ],
+        "authors_count": 2,
+        "journal": "Long Range Planning",
+        "volume": "43",
+        "issue": "2-3",
+        "first_page": "262",
+        "last_page": "271",
+        "oa_url": null,
+        "cited_by_count": 934,
+        "primary_topic": "Innovation and Knowledge Management",
+        "topics": [
+          "Innovation and Knowledge Management",
+          "Intellectual Property and Patents",
+          "Digital Platforms and Economics"
+        ],
+        "abstract": null,
+        "related_publications": [
+          {
+            "id": "W2395811568",
+            "doi": null,
+            "title": "Business-Model Innovation, General Purpose Technologies, Specialization and Industry Change",
+            "publication_year": 2009,
+            "authors": [
+              "Alfonso Gambardella",
+              "Anita M. McGahan"
+            ],
+            "authors_count": 2,
+            "journal": null,
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 2,
+            "primary_topic": "Innovation and Knowledge Management",
+            "topics": [
+              "Innovation and Knowledge Management",
+              "Intellectual Property and Patents",
+              "Digital Platforms and Economics"
+            ],
+            "abstract": "This paper describes a business model that is growing in prevalence and that carries novel implications: the development of general-purpose technologies for licensing to downstream specialists. In the archetypical format, these general-purpose technologies are constructed to enable subsequent downstream applications but are flexible enough to accommodate differences in the strategies of downstream licensees. This business model has implications for industry…"
+          },
+          {
+            "id": "W4231423376",
+            "doi": "https://doi.org/10.1057/978-1-137-00772-8_345",
+            "title": "General-Purpose Technology",
+            "publication_year": 2018,
+            "authors": [
+              "Alfonso Gambardella",
+              "Marco S. Giarratana"
+            ],
+            "authors_count": 2,
+            "journal": "Palgrave Macmillan UK eBooks",
+            "volume": null,
+            "issue": null,
+            "first_page": "613",
+            "last_page": "616",
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Intellectual Property and Patents",
+            "topics": [
+              "Intellectual Property and Patents",
+              "Digital Platforms and Economics",
+              "Firm Innovation and Growth"
+            ],
+            "abstract": "Technologies are defined as general purpose (GPTs) when they can be applied, with low adaptation costs, to different products or industries. This implies that the benefit of an innovation, when general purpose, propagates across markets and industries. GPTs are more likely to be developed by diversified firms, or when downstream markets are composed of many specialized users rather than a…"
+          },
+          {
+            "id": "W2025700872",
+            "doi": "https://doi.org/10.1016/j.respol.2012.08.002",
+            "title": "General technological capabilities, product market fragmentation, and markets for technology",
+            "publication_year": 2012,
+            "authors": [
+              "Alfonso Gambardella",
+              "Marco S. Giarratana"
+            ],
+            "authors_count": 2,
+            "journal": "Research Policy",
+            "volume": "42",
+            "issue": "2",
+            "first_page": "315",
+            "last_page": "325",
+            "oa_url": null,
+            "cited_by_count": 132,
+            "primary_topic": "Intellectual Property and Patents",
+            "topics": [
+              "Intellectual Property and Patents",
+              "Innovation and Knowledge Management",
+              "Digital Platforms and Economics"
+            ],
+            "abstract": null
+          }
+        ]
+      }
+    ]
+  },
+  "research_interests": [
+    "Management and Organizational Studies",
+    "Innovation and Knowledge Management",
+    "Corporate Strategy and Business Model Case Studies",
+    "Innovation and Socioeconomic Development",
+    "Firm Innovation and Growth"
+  ],
+  "ttw": [
+    {
+      "url": "https://luma.com/ss-ttw-uoft-2026",
+      "slug": "ss-ttw-uoft-2026",
+      "title": "Desjardins Speaker Series: How to Build a $100B Company, Brick by Brick",
+      "description": "University of Toronto's Desjardins Speaker Series joins Toronto Tech Week's citywide lineup celebrating and connecting builders across Toronto!\nJoin Reynold Xin, co-founder of Databricks, a San Francsico-based data & AI infrastructure startup valued at over $130B and one of the fastest growing tech startups in history. Reynold, a proud U of T alumnus (BASc in Engineering Science), in conversation with award-winning business journalist Amanda Lang, will share his story of a founding team that turned a research project into a business with a global footprint, over 8,000 employees and thousands of enterprise customers.\nTopics covered include:\nOrigin story of the company and advice for young founders\nHow to effectively commercialize research and what has changed since 2013 when Databricks was founded\nTrends, opportunities, and threats in the field of big data and artificial intelligence\nLessons learned from a life spent in Silicon Valley\nWhat Canadian business leaders, innovators, investors, and government need to do to compete\nThis event is open to:\nFounders and entrepreneurs in tech\nCorporate innovation leaders and investors\nTech researchers and practitioners\nStudents and professionals interested in tech innovation\nIndustry partners seeking tech collaboration opportunities\nRegistration is required due to limited capacity. If you can't make it in person, register for the livestream. There is also a viewing party on the U of T St. George campus at the Schwartz Reisman Innovation Campus. Register here.\nThis event is presented by:\n\nCelebrating Toronto Tech Week:\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/tiequest-2026",
+      "slug": "tiequest-2026",
+      "title": "TiEQuest Summit 2026",
+      "description": "TiEQuest Summit 2026 brings together founders, operators, investors, and builders for a lively morning of big ideas, honest conversations, and fresh momentum around building in Canada for the world.\n\nSet at the U of T Schwartz Reisman Innovation Campus, the summit will spotlight the challenges and opportunities of scaling ambitious companies from Toronto and beyond, with a focus on what it really takes to turn local talent and bold thinking into global impact.\n\nExpect an energizing mix of sharp talks, practical insights, and plenty of room to connect with people who are actively shaping the future of tech and entrepreneurship in Canada.\n\nWhether you are launching your first company, growing something meaningful, or looking for your next spark, this is a great chance to learn, meet interesting people, and leave feeling fired up for what comes next.\n\n\nTechTO is Canada’s largest community of tech builders - connecting 60,000+ founders, operators, and investors through year-round meetups, curated dinners, peer tables, and media storytelling. Interested in learning more? techto.org. For sponsorship inquiries, reach out to partnerships@techto.org.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com\n\nAll tickets are final sale and may not be transferred or refunded. By attending the event, you consent to being photographed and recorded on video, and to receiving communications from us, including our newsletter."
+    },
+    {
+      "url": "https://luma.com/dbyusoao",
+      "slug": "dbyusoao",
+      "title": "BCCC PowerTech Roundtable 2026",
+      "description": "Event Overview\nCanada and Brazil share strong innovation ecosystems and growing opportunities for collaboration across technology, research and entrepreneurship.\nThe BCCC PowerTech Roundtable 2026 brings together senior leaders from government, academia and industry to explore how the two countries can further strengthen bilateral ties in applied research, technology commercialization, talent integration and intellectual property governance.\nHosted during Toronto Tech Week at Toronto Metropolitan University, this executive-level dialogue will focus on practical pathways for cross-border expansion, nearshore innovation and strategic market diversification.\nAttendees\nThis event welcomes professionals, executives, entrepreneurs, investors, academics, and institutions from the Technology and Education sectors, as well as organizations whose business activities connect with innovation, digital transformation, talent development, research, or international collaboration.\nIt is also an excellent opportunity for those interested in learning more about how the Brazil-Canada Chamber of Commerce (BCCC) is helping strengthen the bilateral innovation and education ecosystem between Brazil and Canada.\nOrganizer\nPromoted by the Brazil-Canada Chamber of Commerce (BCCC), and supported by Toronto Metropolitan University, Science Discovery Zone, Canada Starthub and Prima IP, the roundtable is designed to foster meaningful executive dialogue and strengthen long-term bilateral alignment.\nRegistrations\nApply now to attend the event as an Observer. Attendance is curated to ensure a high-level, focused exchange.\nToronto Tech Week\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/MaRSTTW-NewWorldOrder",
+      "slug": "MaRSTTW-NewWorldOrder",
+      "title": "New world order: Scaling globally in an era of “middle power” ties",
+      "description": "Tariffs and market uncertainty have had detrimental effects on Canadian startups. Amid the upheaval, however, new opportunities are emerging. This panel will explore how Canadian startups can scale internationally amid trade friction and shifting geopolitical alliances.\n\nAgenda\n9:00 a.m. - Registration \n9:15 a.m. - Opening remarks\n9:20 a.m. - Panel discussion\n10:00 a.m. - Networking\n\nPanelists:\nElena Balkos, Partner, Blake, Cassels & Graydon LLP\nMona Minhas, Managing Partner, BDC Thrive Venture Fund & Women in Tech Venture Fund\nWill Ma, Managing Director, MaRS IAF (moderator)\n\nAttend MaRS Mornings during Toronto Tech Week for networking and insights from tech and innovation leaders. Whether you are scaling a startup, managing a fund, or seeking new opportunities this is your \"daily stand-up\" with the innovation community.\nAttendees include:\nFounders from pre-seed to IPO.\nInvestors scouting the next signal in the noise.\nPolicy-makers shaping the regulatory landscape.\nCorporate partners seeking innovation.\nTech media telling the stories of the ecosystem.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/mars-edc-torontoworld",
+      "slug": "mars-edc-torontoworld",
+      "title": "Toronto takes on the world: Winning strategies for global growth",
+      "description": "Global expansion is one of the biggest steps a company can make, but navigating legal requirements, regulatory hurdles and ongoing economic and geopolitical tensions means this journey has never been more complex.\nToronto Takes on the World brings together local founders and who have done exactly that. You’ll hear how Toronto-based ventures approached international expansion, what worked, what did not and how you can get it right — the first time.\nFrom leveraging the city’s diverse talent and globally-connected ecosystem to identifying the correct markets to expand into, this conversation focuses on the decisions behind scaling beyond Canada. Learn how Export Development Canada and the Trade Commissioner Service can support your growth.\nJoin us after the discussion to connect with founders, experts and peers going global.\n\nSpeakers\nOrion Buske, CEO, PhenoTips\nJason Robinson, CEO & Co-Founder, Evoco\nZinnia Jamshed, Trade Commissioner with Global Affairs Canada\nRohit Sethi, CEO, Security Compass\nLindsay Whiston-Babcock, Senior Relationship Manager, Mid-Market Business, Export Development Canada (moderator)\n\nThe product you are registering for is the result of a collaboration between MaRS and EDC. You understand that the information I submit as part of the above registration form will be shared between MaRS and EDC and processed by each party according to their respective Privacy Notices (found here and here). By completing the above registration form I accept the Terms and Conditions for MaRS and the Terms and Conditions for EDC.\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    }
+  ]
+}

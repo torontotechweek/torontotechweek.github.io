@@ -1,0 +1,689 @@
+{
+  "lastName": "Krishnan",
+  "addresses": [
+    {
+      "countryCode": "CA",
+      "singleLineFormat": "University of Toronto, Department of Computer Science, Department of Laboratory Medicine and Pathobiology, Toronto, M5S 3G4, Canada",
+      "organisation": "University of Toronto",
+      "subOrganisation": "Department of Computer Science, Department of Laboratory Medicine and Pathobiology",
+      "city": "Toronto",
+      "zipCode": "M5S 3G4",
+      "country": "Canada"
+    }
+  ],
+  "personalWebsites": [
+    {
+      "label": "Data Sciences Institute",
+      "url": "https://datasciences.utoronto.ca/"
+    },
+    {
+      "typeDisplayName": "Laboratory",
+      "label": "Research Group of Professor Gopalkrishnan",
+      "url": "http://www.cs.toronto.edu/~rahulgk/index.html"
+    },
+    {
+      "typeDisplayName": "LinkedIn",
+      "url": "https://www.linkedin.com/in/rahulgk/?originalSubdomain=ca"
+    },
+    {
+      "typeDisplayName": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=ilJgXHkAAAAJ&hl=en"
+    },
+    {
+      "typeDisplayName": "X (Twitter)",
+      "url": "https://twitter.com/rahulgk"
+    }
+  ],
+  "tabSummaryAbout": {
+    "value": "<p>Rahul G. Krishnan is an assistant professor in the Department of Computer Science and in Laboratory Medicine and Pathobiology within the Temerty Faculty of Medicine. He holds a Tier II Canada Research Chair in Computational Medicine and is a Canada CIFAR AI Chair at the Vector Institute. He received a Ph.D. from the Massachusetts Institute of Technology in 2020, an M.S. from New York University, and a BASc in computer engineering from the University of Toronto. After completing his Ph.D., Krishnan spent a year as a senior researcher with Microsoft Research New England.</p>\n<p>Krishnan's work lies at the intersection of machine learning and health care. Natural phenomena follow laws that explain cause and effect, and people generalize because they can intuit those laws. His group builds neural networks that learn to generalize and extrapolate using ideas from causality, and applies them to problems in health care, biology and finance.</p>",
+    "htmlStripped": "Rahul G. Krishnan is an assistant professor in the Department of Computer Science and in Laboratory Medicine and Pathobiology within the Temerty Faculty of Medicine. He holds a Tier II Canada Research Chair in Computational Medicine and is a Canada CIFAR AI Chair at the Vector Institute. He received a Ph.D. from the Massachusetts Institute of Technology in 2020, an M.S. from New York University, and a BASc in computer engineering from the University of Toronto. After completing his Ph.D., Krishnan spent a year as a senior researcher with Microsoft Research New England.\nKrishnan's work lies at the intersection of machine learning and health care. Natural phenomena follow laws that explain cause and effect, and people generalize because they can intuit those laws. His group builds neural networks that learn to generalize and extrapolate using ideas from causality, and applies them to problems in health care, biology and finance."
+  },
+  "linkedObjectIds": {
+    "publications": [
+      584401,
+      584403,
+      584418,
+      606838,
+      640675,
+      640676,
+      640677,
+      640678,
+      767167,
+      794298,
+      826810,
+      948429,
+      956699,
+      961327,
+      961328,
+      971665,
+      974695,
+      974696,
+      976114,
+      1002421,
+      1013732,
+      1013836,
+      1026790,
+      1047370,
+      1057375,
+      1063206,
+      1087813,
+      1093963,
+      1106889,
+      1132711,
+      1132712,
+      1146545,
+      1146546,
+      1332125,
+      1378332,
+      1570092,
+      1570093,
+      1585025,
+      1586811,
+      1586812,
+      1711509,
+      1713808,
+      1837745,
+      1869224,
+      2087665,
+      2098810,
+      2104154,
+      2106440,
+      2106686,
+      2119975,
+      2122046,
+      2128641,
+      2133936,
+      2133937,
+      2151111,
+      2254436,
+      2275387,
+      2285551,
+      2286906,
+      2286910,
+      2286917,
+      2288010,
+      2289231,
+      2301321,
+      2319700,
+      2333333,
+      2342413,
+      2350356,
+      2350357,
+      2350358,
+      2396798,
+      2399063,
+      2405619,
+      2405620
+    ],
+    "grants": [
+      728200,
+      728201,
+      728495,
+      731937,
+      731980,
+      765696,
+      765877,
+      944954,
+      982179,
+      982769,
+      987056,
+      1354831
+    ],
+    "professionalActivities": [
+      576878,
+      576893,
+      576894,
+      576895,
+      576896,
+      1038426
+    ],
+    "teachingActivities": [
+      576873,
+      576875
+    ]
+  },
+  "degrees": [
+    {
+      "endDate": {
+        "year": 2020,
+        "month": 6,
+        "dateTime": "2020-06-01T00:00:00-05:00"
+      },
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "Massachusetts Institute of Technology, Cambridge, United States",
+        "organisation": "Massachusetts Institute of Technology",
+        "city": "Cambridge",
+        "country": "United States"
+      },
+      "name": "Ph.D., Computer Science"
+    },
+    {
+      "endDate": {
+        "year": 2016,
+        "month": 12,
+        "dateTime": "2016-12-01T00:00:00-06:00"
+      },
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "New York University, New York, United States",
+        "organisation": "New York University",
+        "city": "New York",
+        "country": "United States"
+      },
+      "name": "MS"
+    },
+    {
+      "endDate": {
+        "year": 2013,
+        "month": 6,
+        "dateTime": "2013-06-01T00:00:00-05:00"
+      },
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "name": "BASc, Computer Engineering"
+    }
+  ],
+  "discoveryId": "33309",
+  "emailAddress": {
+    "address": "rahul.gopalkrishnan@utoronto.ca"
+  },
+  "nonAcademicAppointments": [
+    {
+      "employer": {
+        "countryCode": "US",
+        "singleLineFormat": "Microsoft Research, United States",
+        "organisation": "Microsoft Research",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 2021,
+        "month": 8,
+        "dateTime": "2021-08-01T00:00:00-05:00"
+      },
+      "position": "Senior Researcher",
+      "startDate": {
+        "year": 2020,
+        "month": 8,
+        "dateTime": "2020-08-01T00:00:00-05:00"
+      }
+    }
+  ],
+  "explicitGroupMemberships": [
+    10,
+    175
+  ],
+  "firstNameLastName": "Rahul G. Krishnan",
+  "equipmentLinkTypes": [],
+  "objectId": 33309,
+  "updatedWhen": "2026-12-05T04:33:24.8024957-06:00",
+  "customFilterFour": [
+    "Data Sciences Institute (DSI)",
+    "Schwartz Reisman Institute for Technology and Society (SRI)",
+    "PRiME (Precision Medicine Initiative)"
+  ],
+  "tabSummaryGrants": {
+    "value": "<p>Much of the group's recent work concerns causal foundation models: models pre-trained across large families of simulated data-generating processes that can estimate the effect of an intervention on a new dataset in a single forward pass, without retraining or tuning. This line of work spans the estimation of treatment effects, bounds on those effects when they cannot be identified exactly, and the prediction of survival outcomes when follow-up is incomplete. In parallel, the group develops generative models of sequences and high-dimensional data, and studies how large language models acquire and apply domain knowledge.<br /><br /></p>\n<p>A second thread asks when the output of a deployed model can be trusted. Krishnan's group develops statistical tests that detect harmful shifts in data, methods that identify model failures without access to labels, and techniques that remove the influence of particular training data from a model. These methods have been applied to transplant waitlist prioritization, the ordering of laboratory tests in intensive care, automated clinical coding, and computational pathology.<br /><br /></p>\n<p>&#160;</p>",
+    "htmlStripped": "Much of the group's recent work concerns causal foundation models: models pre-trained across large families of simulated data-generating processes that can estimate the effect of an intervention on a new dataset in a single forward pass, without retraining or tuning. This line of work spans the estimation of treatment effects, bounds on those effects when they cannot be identified exactly, and the prediction of survival outcomes when follow-up is incomplete. In parallel, the group develops generative models of sequences and high-dimensional data, and studies how large language models acquire and apply domain knowledge.\nA second thread asks when the output of a deployed model can be trusted. Krishnan's group develops statistical tests that detect harmful shifts in data, methods that identify model failures without access to labels, and techniques that remove the influence of particular training data from a model. These methods have been applied to transplant waitlist prioritization, the ordering of laboratory tests in intensive care, automated clinical coding, and computational pathology.\n&nbsp;"
+  },
+  "elementsUserProfileUrl": "https://utoronto.elements.symplectic.org/userprofile.html?uid=33309",
+  "hasThumbnail": true,
+  "discoveryUrlId": "33309-rahul-g-krishnan",
+  "initials": "R",
+  "positions": [
+    {
+      "position": "Assistant Professor",
+      "department": "Faculty of Arts and Science, Department of Computer Science",
+      "fromInstitutionalAppointment": false
+    }
+  ],
+  "groupLinkTypes": [],
+  "categoriesWithLinkedFavourites": {
+    "grants": false,
+    "professionalActivities": false,
+    "publications": false,
+    "teachingActivities": false,
+    "impact": false,
+    "projects": false,
+    "groups": false
+  },
+  "labels": [
+    {
+      "schemeDisplayName": "Institutional Strategic Initiatives",
+      "value": "Data Sciences Institute (DSI)"
+    },
+    {
+      "schemeDisplayName": "Institutional Strategic Initiatives",
+      "value": "Schwartz Reisman Institute for Technology and Society (SRI)"
+    },
+    {
+      "schemeDisplayName": "Institutional Strategic Initiatives",
+      "value": "PRiME (Precision Medicine Initiative)"
+    }
+  ],
+  "firstName": "Rahul G.",
+  "tabSummaryTeachingActivities": {
+    "value": "<p>Krishnan teaches machine learning at the undergraduate and graduate levels. Trainees from his group have gone on to doctoral programs in North America and Europe and to research positions in industry.</p>",
+    "htmlStripped": "Krishnan teaches machine learning at the undergraduate and graduate levels. Trainees from his group have gone on to doctoral programs in North America and Europe and to research positions in industry."
+  },
+  "groupMemberships": [
+    10,
+    175
+  ],
+  "showAISummarisationButton": true,
+  "embeddableMediaList": [
+    {
+      "accessibleDescription": "This talk will cover some of the recent advances in the use of tools in machine learning to tackle challenges that arise in the management and care of chronic diseases (with a focus on precision oncology). It will highlight recent advances in developing statistical models of clinical biomarkers for patients suffering from multiple myeloma as well as showcase how deep learning can find use in the development and design of risk-stratification tools from histopathological data.",
+      "embedLink": "https://www.youtube-nocookie.com/embed/iVfUxirXleg",
+      "embedLinkAutoplay": "https://www.youtube-nocookie.com/embed/iVfUxirXleg?autoplay=1",
+      "label": "Temerty Centre Speaker Series • Rahul G. Krishnan: Machine learning for precision oncology",
+      "thumbnailLink": "https://img.youtube.com/vi/iVfUxirXleg/default.jpg"
+    },
+    {
+      "accessibleDescription": "Research Talk on What to do with AI",
+      "embedLink": "https://www.youtube-nocookie.com/embed/zKdtcqYtoPA",
+      "embedLinkAutoplay": "https://www.youtube-nocookie.com/embed/zKdtcqYtoPA?autoplay=1",
+      "label": "What should we do with AI?",
+      "thumbnailLink": "https://img.youtube.com/vi/zKdtcqYtoPA/default.jpg"
+    },
+    {
+      "accessibleDescription": "Series of interviews with AI researchers",
+      "embedLink": "https://www.youtube-nocookie.com/embed/PsWmUTAfluE",
+      "embedLinkAutoplay": "https://www.youtube-nocookie.com/embed/PsWmUTAfluE?autoplay=1",
+      "label": "What Now? AI",
+      "thumbnailLink": "https://img.youtube.com/vi/PsWmUTAfluE/default.jpg"
+    }
+  ],
+  "hasCollaborationData": true,
+  "slug": "33309-rahul-g-krishnan",
+  "profile_url": "https://discover.research.utoronto.ca/33309-rahul-g-krishnan",
+  "openalex": {
+    "id": "A5073514348",
+    "topics": [
+      "Machine Learning in Healthcare",
+      "Artificial Intelligence in Healthcare and Education",
+      "Artificial Intelligence in Healthcare",
+      "Topic Modeling",
+      "Bayesian Modeling and Causal Inference"
+    ],
+    "top_publications": [
+      {
+        "id": "W2963085847",
+        "doi": "https://doi.org/10.1145/3178876.3186150",
+        "title": "Variational Autoencoders for Collaborative Filtering",
+        "publication_year": 2018,
+        "authors": [
+          "Dawen Liang",
+          "Rahul G. Krishnan",
+          "Matthew D. Hoffman",
+          "Tony Jebara"
+        ],
+        "authors_count": 4,
+        "journal": "International World Wide Web Conference (WWW)",
+        "volume": null,
+        "issue": null,
+        "first_page": "689",
+        "last_page": "698",
+        "oa_url": "https://dl.acm.org/ft_gateway.cfm?id=3186150&type=pdf",
+        "cited_by_count": 1938,
+        "primary_topic": "Recommender Systems and Techniques",
+        "topics": [
+          "Recommender Systems and Techniques",
+          "Advanced Bandit Algorithms Research",
+          "Information Retrieval and Search Behavior"
+        ],
+        "abstract": "We extend variational autoencoders (VAEs) to collaborative filtering for implicit feedback. This non-linear probabilistic model enables us to go beyond the limited modeling capacity of linear factor models which still largely dominate collaborative filtering research. We introduce a generative model with multinomial likelihood and use Bayesian inference for parameter estimation. Despite widespread use in language modeling and economics, the multinomial…",
+        "related_publications": [
+          {
+            "id": "W4225782343",
+            "doi": "https://doi.org/10.1007/s40747-022-00696-8",
+            "title": "Implicit optimal variational collaborative filtering",
+            "publication_year": 2022,
+            "authors": [
+              "Joojo Walker",
+              "Fan Zhou",
+              "Edward Yellakuor Baagyere",
+              "Emmanuel Ahene",
+              "Fengli Zhang"
+            ],
+            "authors_count": 5,
+            "journal": "Complex & Intelligent Systems",
+            "volume": "8",
+            "issue": "5",
+            "first_page": "4369",
+            "last_page": "4384",
+            "oa_url": "https://link.springer.com/content/pdf/10.1007/s40747-022-00696-8.pdf",
+            "cited_by_count": 3,
+            "primary_topic": "Recommender Systems and Techniques",
+            "topics": [
+              "Recommender Systems and Techniques",
+              "Information Retrieval and Search Behavior",
+              "Advanced Bandit Algorithms Research"
+            ],
+            "abstract": "Recently, variational autoencoder (VAE), a model that supports Bayesian inference and variational posterior distribution approximation, has been used to address the prevailing challenge of inefficient modelling of non-linear user-item interactions in collaborative filtering (CF). However, the choices of prior distributions in these VAE-based CF models are inadequate to determine the underlying distributions, leading to skewed maximum likelihood estimation of model…"
+          },
+          {
+            "id": "W3089306806",
+            "doi": "https://doi.org/10.48550/arxiv.2002.09145",
+            "title": "Leveraging Cross Feedback of User and Item Embeddings with Attention for Variational Autoencoder based Collaborative Filtering",
+            "publication_year": 2020,
+            "authors": [
+              "Yuan Jin",
+              "He Zhao",
+              "Ming Liu",
+              "Ye Zhu",
+              "Lan Du"
+            ],
+            "authors_count": 8,
+            "journal": "arXiv",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://arxiv.org/pdf/2002.09145",
+            "cited_by_count": 2,
+            "primary_topic": "Recommender Systems and Techniques",
+            "topics": [
+              "Recommender Systems and Techniques",
+              "Topic Modeling",
+              "Advanced Bandit Algorithms Research"
+            ],
+            "abstract": "Matrix factorization (MF) has been widely applied to collaborative filtering in recommendation systems. Its Bayesian variants can derive posterior distributions of user and item embeddings, and are more robust to sparse ratings. However, the Bayesian methods are restricted by their update rules for the posterior parameters due to the conjugacy of the priors and the likelihood. Variational autoencoders (VAE) can…"
+          },
+          {
+            "id": "W3127045047",
+            "doi": "https://doi.org/10.3390/fi13020037",
+            "title": "Collaborative Filtering Based on a Variational Gaussian Mixture Model",
+            "publication_year": 2021,
+            "authors": [
+              "Fenglei Yang",
+              "Fei Liu",
+              "Shanshan Liu"
+            ],
+            "authors_count": 3,
+            "journal": "Future Internet",
+            "volume": "13",
+            "issue": "2",
+            "first_page": "37",
+            "last_page": null,
+            "oa_url": "https://www.mdpi.com/1999-5903/13/2/37/pdf?version=1612678806",
+            "cited_by_count": 6,
+            "primary_topic": "Recommender Systems and Techniques",
+            "topics": [
+              "Recommender Systems and Techniques",
+              "Advanced Bandit Algorithms Research",
+              "Information Retrieval and Search Behavior"
+            ],
+            "abstract": "Collaborative filtering (CF) is a widely used method in recommendation systems. Linear models are still the mainstream of collaborative filtering research methods, but non-linear probabilistic models are beyond the limit of linear model capacity. For example, variational autoencoders (VAEs) have been extensively used in CF, and have achieved excellent results. Aiming at the problem of the prior distribution for the…"
+          }
+        ]
+      },
+      {
+        "id": "W4312468136",
+        "doi": "https://doi.org/10.1109/cvpr52688.2022.01567",
+        "title": "Scaling Vision Transformers to Gigapixel Images via Hierarchical Self-Supervised Learning",
+        "publication_year": 2022,
+        "authors": [
+          "Richard J. Chen",
+          "Chengkuan Chen",
+          "Yicong Li",
+          "Tiffany Chen",
+          "Andrew Daniel Trister"
+        ],
+        "authors_count": 7,
+        "journal": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+        "volume": null,
+        "issue": null,
+        "first_page": "16123",
+        "last_page": "16134",
+        "oa_url": "https://arxiv.org/pdf/2206.02647",
+        "cited_by_count": 1051,
+        "primary_topic": "AI in cancer detection",
+        "topics": [
+          "AI in cancer detection",
+          "Radiomics and Machine Learning in Medical Imaging",
+          "Advanced Neural Network Applications"
+        ],
+        "abstract": "Vision Transformers (ViTs) and their multi-scale and hierarchical variations have been successful at capturing image representations but their use has been generally studied for low-resolution images (e.g. 256 × 256, 384 × 384). For gigapixel whole-slide imaging (WSI) in computational pathology, WSIs can be as large as 150000 × 150000 pixels at 20 × magnification and exhibit a hierarchical structure…",
+        "related_publications": [
+          {
+            "id": "W7172500652",
+            "doi": "https://doi.org/10.1007/978-3-032-36969-7_9",
+            "title": "From Multi-resolution Cells to Gigapixel Whole Slide Images Foundation Model for Computational Pathology",
+            "publication_year": 2026,
+            "authors": [
+              "Basit Alawode",
+              "Moshira Ali Abdalla",
+              "Dwarikanath Mahapatra",
+              "Muzammal Naseer",
+              "Sajid Javed"
+            ],
+            "authors_count": 5,
+            "journal": "Lecture notes in computer science",
+            "volume": null,
+            "issue": null,
+            "first_page": "152",
+            "last_page": "173",
+            "oa_url": "https://research-repository.uwa.edu.au/en/publications/c5ba9019-7766-4f96-8743-7f8b2b25fcb9",
+            "cited_by_count": 1,
+            "primary_topic": "AI in cancer detection",
+            "topics": [
+              "AI in cancer detection",
+              "Radiomics and Machine Learning in Medical Imaging",
+              "Digital Imaging for Blood Diseases"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W4408445291",
+            "doi": "https://doi.org/10.1016/j.eswa.2025.127164",
+            "title": "HiViT: Hierarchical attention-based Transformer for multi-scale whole slide histopathological image classification",
+            "publication_year": 2025,
+            "authors": [
+              "Jinze Yu",
+              "Shuo Li",
+              "Luxin Tan",
+              "Haoyi Zhou",
+              "Zhongwu Li"
+            ],
+            "authors_count": 6,
+            "journal": "Expert Systems with Applications",
+            "volume": "277",
+            "issue": null,
+            "first_page": "127164",
+            "last_page": "127164",
+            "oa_url": null,
+            "cited_by_count": 17,
+            "primary_topic": "AI in cancer detection",
+            "topics": [
+              "AI in cancer detection",
+              "Radiomics and Machine Learning in Medical Imaging",
+              "Advanced Neural Network Applications"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W4391766533",
+            "doi": "https://doi.org/10.48550/arxiv.2402.06188",
+            "title": "A self-supervised framework for learning whole slide representations",
+            "publication_year": 2024,
+            "authors": [
+              "Xinhai Hou",
+              "Cheng Jiang",
+              "Akhil Kondepudi",
+              "Yiwei Lyu",
+              "Asadur Chowdury"
+            ],
+            "authors_count": 7,
+            "journal": "arXiv",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://arxiv.org/pdf/2402.06188",
+            "cited_by_count": 21,
+            "primary_topic": "AI in cancer detection",
+            "topics": [
+              "AI in cancer detection",
+              "Radiomics and Machine Learning in Medical Imaging",
+              "Domain Adaptation and Few-Shot Learning"
+            ],
+            "abstract": "Whole slide imaging is fundamental to biomedical microscopy and computational pathology. Previously, learning representations for gigapixel-sized whole slide images (WSIs) has relied on multiple instance learning with weak labels, which do not annotate the diverse morphologic features and spatial heterogeneity of WSIs. A high-quality self-supervised learning method for WSIs would provide transferable visual representations for downstream computational pathology tasks, without…"
+          }
+        ]
+      },
+      {
+        "id": "W2176035349",
+        "doi": "https://doi.org/10.48550/arxiv.1511.05121",
+        "title": "Deep Kalman Filters",
+        "publication_year": 2015,
+        "authors": [
+          "Rahul G. Krishnan",
+          "Uri Shalit",
+          "David Alexander Sontag"
+        ],
+        "authors_count": 3,
+        "journal": "arXiv",
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null,
+        "oa_url": "https://arxiv.org/pdf/1511.05121",
+        "cited_by_count": 496,
+        "primary_topic": "Gaussian Processes and Bayesian Inference",
+        "topics": [
+          "Gaussian Processes and Bayesian Inference",
+          "Target Tracking and Data Fusion in Sensor Networks",
+          "Control Systems and Identification"
+        ],
+        "abstract": "Kalman Filters are one of the most influential models of time-varying phenomena. They admit an intuitive probabilistic interpretation, have a simple functional form, and enjoy widespread adoption in a variety of disciplines. Motivated by recent variational methods for learning deep generative models, we introduce a unified algorithm to efficiently learn a broad spectrum of Kalman filters. Of particular interest is…",
+        "related_publications": [
+          {
+            "id": "W2912752824",
+            "doi": "https://doi.org/10.48550/arxiv.1905.07357",
+            "title": "Recurrent Kalman Networks: Factorized Inference in High-Dimensional Deep Feature Spaces",
+            "publication_year": 2019,
+            "authors": [
+              "Philipp Becker",
+              "Harit Pandya",
+              "Gregor H. W. Gebhardt",
+              "Cheng Zhao",
+              "C. James Taylor"
+            ],
+            "authors_count": 6,
+            "journal": "International Conference on Machine Learning",
+            "volume": null,
+            "issue": null,
+            "first_page": "544",
+            "last_page": "552",
+            "oa_url": "http://proceedings.mlr.press/v97/becker19a/becker19a.pdf",
+            "cited_by_count": 171,
+            "primary_topic": "Target Tracking and Data Fusion in Sensor Networks",
+            "topics": [
+              "Target Tracking and Data Fusion in Sensor Networks",
+              "Gaussian Processes and Bayesian Inference",
+              "Control Systems and Identification"
+            ],
+            "abstract": "In order to integrate uncertainty estimates into deep time-series modelling, Kalman Filters (KFs) (Kalman et al., 1960) have been integrated with deep learning models, however, such approaches typically rely on approximate inference techniques such as variational inference which makes learning more complex and often less scalable due to approximation errors. We propose a new deep approach to Kalman filtering which…"
+          },
+          {
+            "id": "W3035141830",
+            "doi": "https://doi.org/10.48550/arxiv.2006.06485",
+            "title": "Deep Structural Causal Models for Tractable Counterfactual Inference",
+            "publication_year": 2020,
+            "authors": [
+              "Nick Pawlowski",
+              "Daniel C. Castro",
+              "Ben Glocker"
+            ],
+            "authors_count": 3,
+            "journal": "neural information processing systems",
+            "volume": "33",
+            "issue": null,
+            "first_page": "857",
+            "last_page": "869",
+            "oa_url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/0987b8b338d6c90bbedd8631bc499221-Paper.pdf",
+            "cited_by_count": 421,
+            "primary_topic": "Bayesian Modeling and Causal Inference",
+            "topics": [
+              "Bayesian Modeling and Causal Inference",
+              "Advanced Causal Inference Techniques",
+              "Explainable Artificial Intelligence (XAI)"
+            ],
+            "abstract": "We formulate a general framework for building structural causal models (SCMs) with deep learning components. The proposed approach employs normalising flows and variational inference to enable tractable inference of exogenous noise variables - a crucial step for counterfactual inference that is missing from existing deep causal learning methods. Our framework is validated on a synthetic dataset built on MNIST as…"
+          },
+          {
+            "id": "W4309801498",
+            "doi": "https://doi.org/10.48550/arxiv.2211.11119",
+            "title": "Counterfactual Learning with Multioutput Deep Kernels",
+            "publication_year": 2022,
+            "authors": [
+              "Alberto Caron",
+              "Gianluca Baio",
+              "Ioanna Manolopoulou"
+            ],
+            "authors_count": 3,
+            "journal": "Transactions on machine learning research",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://openreview.net/forum?id=iGREAJdULX",
+            "cited_by_count": 4,
+            "primary_topic": "Advanced Causal Inference Techniques",
+            "topics": [
+              "Advanced Causal Inference Techniques",
+              "Bayesian Modeling and Causal Inference",
+              "Gaussian Processes and Bayesian Inference"
+            ],
+            "abstract": "In this paper, we address the challenge of performing counterfactual inference with observational data via Bayesian nonparametric regression adjustment, with a focus on high-dimensional settings featuring multiple actions and multiple correlated outcomes. We present a general class of counterfactual multi-task deep kernels models that estimate causal effects and learn policies proficiently thanks to their sample efficiency gains, while scaling well…"
+          }
+        ]
+      }
+    ]
+  },
+  "research_interests": [
+    "Machine Learning in Healthcare",
+    "Artificial Intelligence in Healthcare and Education",
+    "Artificial Intelligence in Healthcare",
+    "Topic Modeling",
+    "Bayesian Modeling and Causal Inference"
+  ],
+  "ttw": [
+    {
+      "url": "https://luma.com/gi9pffc5",
+      "slug": "gi9pffc5",
+      "title": "Anchored in Innovation: Australia Canada Case Study - Catalyzing Clinical AI",
+      "description": "What happens when frontline clinical reality meets AI innovation, national leadership, and global collaboration?\nAnchoram Canada is pleased to host an executive roundtable featuring Dr. Simon Kos, Global Chief Medical Officer at Heidi Health, and Dr. Rashaad Bhyat, Senior Clinical Leader at Canada Health Infoway, for a focused discussion on the future of AI in healthcare.\nBringing together perspectives from Australia and Canada, this session will explore how leading global practices can be translated into scalable impact within the Canadian healthcare system.\nDr. Kos shares the perspective of a physician leader who has practiced critical care medicine in Australia and led global digital health initiatives at Microsoft and other international organizations over the past two decades. \nDr. Bhyat offers a national view, advancing digital health adoption across Canada and shaping interoperability, clinician engagement, and system-wide innovation.\nAmong our discussion topics, we’ll explore:\nHow AI is moving from pilot to real-world clinical impact\nWhat it takes to drive clinician adoption at scale\nPatient impact of AI\nThe role of interoperability, data quality, and workflow integration\nHow global lessons from Australia can be applied in Canada\nDesigned for senior clinical, technology and policy leaders, this executive roundtable focuses on moving beyond experimentation to measurable transformation.\nSpace is limited and there will be a waitlist for this highly anticipated event.\nExpect a dynamic exchange of practical insights and peer perspectives, centered on one key question:\nHow do we turn global AI innovation into everyday clinical reality for clinicians and patients in Canada?\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/ttw-instalily",
+      "slug": "ttw-instalily",
+      "title": "Building AI for Enterprise with InstaLILY x Google",
+      "description": "What does it actually take to deploy AI inside enterprise systems?\n\nInstaLILY builds AI agents that automate workflows across industrial distribution, healthcare, and construction. We're backed by Insight Partners and supported by the Google, NVIDIA, and Microsoft ecosystems.\n\nJoin us for a rooftop evening in Toronto with drinks and a fireside conversation between our CEO Amit Shah and Naveen Nigam, who leads Google's Americas Startup and Developer Ecosystem. They'll dig into the InstaLILY journey: how we got here, what works, what breaks, and what changes when AI runs in production. Stay for small-group conversations led by the InstaLILY team and Toronto operators building in this space.\n\nSpace is limited. Registration is reviewed.\nMonday, May 25 · Toronto Tech Week · Toronto\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/ept1p4en",
+      "slug": "ept1p4en",
+      "title": "AI Without Borders: Africa–Canada Tech Collaboration & Innovation Forum",
+      "description": "AAAI-Nigeria and PopIn                                                                            Present:\nAI Without Borders: Africa–Canada Tech Collaboration & Innovation Forum\nAI Without Borders is a dynamic international forum designed to connect technology leaders, innovators, entrepreneurs, policymakers, and researchers from Africa and Canada. The event explores the transformative potential of artificial intelligence, software innovation, and digital technologies across key sectors including business, trade, healthcare, education, and sustainable development.\nThrough expert-led panel discussions, interactive sessions, and strategic networking opportunities, participants will examine practical applications of AI, opportunities for cross-border technology collaboration, and pathways for scaling innovation globally. The forum will also highlight emerging opportunities for startup development, technology commercialization, and international knowledge exchange between African and Canadian ecosystems.\nThe event welcomes founders, engineers, investors, creators, students, policymakers, and business professionals interested in leveraging artificial intelligence and emerging technologies to drive innovation and economic growth.\nBy bridging two continents, AI Without Borders aims to foster meaningful partnerships, promote knowledge sharing, and develop actionable strategies that accelerate technology adoption and responsible AI development in global markets.\nFor partnership,  info@aaai.org.ng www.aaai.org.ng\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/sqjb7cy0",
+      "slug": "sqjb7cy0",
+      "title": "Beyond the Baseline: Women's Health x AI",
+      "description": "About Event\n\nBeyond the Baseline: Women’s Health x AI\nA curated evening spotlighting women founders building at the intersection of health and AI as part of the Toronto Tech Week.\nThis session brings together founders working across biomedical AI, FemTech, and data-driven care to share how they are building solutions in Fertility, PCOS, and Menopause.\nFeaturing:\nSuze & Mindy — Sprout Family \nJulie — July Health\nMore speakers to come!\nIf you’ve ever thought,\n“Why does it feel like women’s health is an afterthought in innovation? What is being done about this?”\nThis room is for you.\n\nWhat You’ll Experience\n✨ A high-impact founder panel at the frontier of health + AI\n✨ Honest conversations on building in under-researched spaces\n✨ Interactive breakout activity\n✨ Live audience Q&A\n✨ Curated goodies + giveaway\n✨ A room full of builders, thinkers, and future shapers of care\n\n📘 What We’ll Explore\nAI in Women’s Health\nHow founders are applying AI to real-world challenges across fertility, PCOS, menopause, and beyond.\nBuilding Where Data is Missing\nWhat it actually takes to create in spaces that have been historically ignored.\nThe Next Wave of Innovation\nWhere capital, talent, and technology are moving, and what’s still being overlooked.\nFrom Conversation to Creation\nTurning insights into action through interactive group discussions.\n\n📖 Agenda\n6:30 – 7:00 PM — Guest Arrival + Mingle\nSettle in, grab a drink, and connect with others in the room.\n7:00 – 7:10 PM — Opening Remarks\n7:10 – 8:00 PM — Founder Panel\nA moderated conversation with Suze, Mindy, Julie, and other powerful builders on building at the edge of women's health + AI.\n8:00 – 8:10 PM — Audience Q&A\n8:10 – 8:30 PM — Interactive Case Study Session\nSmall-group case study where you get to:\nAddress one real gap our founders are working to solve in women’s health today\nShowcase, would you address this problem if constraints didn’t exist?\nPotentially win a prize as a team!\n8:30 – 8:40 PM — Group Sharebacks + Closing Reflections\nKey insights, final thoughts, and takeaways.\n8:40 – 9:30 PM — Networking + Giveaway\nStay, connect, and continue the conversation.\n\n✋ Format\nIn-person. Interactive. Thought-provoking.\n\n🎙️ About Your Host\nAkanksha Yeola is building at the intersection of women’s health, community, and commercialization. With a background in health tech and consumer growth, she is passionate about closing systemic gaps in care and bringing women’s health conversations into the spotlight.\n🔗 LinkedIn: https://www.linkedin.com/in/akankshayeola/\n📸 Instagram: https://www.instagram.com/akankshayeola/\n\n🤝 Co-hosted with Toronto Tech Week\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/ik7e50rf",
+      "slug": "ik7e50rf",
+      "title": "Built for Her: Women's Health, AI & the Future of Care",
+      "description": "89% of women feel dismissed by their healthcare providers. Half the population. Centuries of data gaps. One question: what happens when AI finally listens?\nJoin HerSay for an evening of bold conversation, community, and connection at the intersection of women's health and technology. Featuring a keynote from HerSay Founder & CEO Rebecca Lyons, a curated panel of femtech founders, clinicians, and investors, and an open networking hour with a live app demo — this is the room where the women building the future of health come together.\nThis is not a panel about women. It's a panel by them.\nDrinks, dialogue, and a demo. Come ready to connect.\n\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    }
+  ]
+}

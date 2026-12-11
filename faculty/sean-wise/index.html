@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WISE, S. // sean-wise</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Modern Paper TUI Palette */
+            --desk-bg: #E6E2D8;
+            --paper-screen: #FAF8F3;
+            --paper-chrome: #F1EDE3;
+            --tui-border: #BDB5A4;
+            --tui-rule: #D6CFC0;
+            
+            /* Colored Ink Syntax Palette */
+            --ink-primary: #22252A;
+            --ink-muted: #757168;
+            --ink-blue: #1D6496;
+            --ink-green: #246A46;
+            --ink-rust: #B8522E;
+            --ink-purple: #6A488E;
+            --ink-ochre: #A66E1E;
+
+            /* Standardized Type Scale */
+            --font-mono: 'JetBrains Mono', monospace;
+            --text-lg: 0.92rem;
+            --text-md: 0.65rem;
+            --text-base: 0.61rem;
+            --text-sm: 0.58rem;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--desk-bg);
+            color: var(--ink-primary);
+            font-family: var(--font-mono);
+            font-size: var(--text-base);
+            line-height: 1.45;
+            min-height: 100vh;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            padding: 1.5rem 0.75rem;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* =========================
+           LAYOUT & WINDOW CHROME
+           ========================= */
+        .layout {
+            width: 100%;
+            max-width: 1040px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1.25rem;
+        }
+
+        .column {
+            width: 100%;
+            max-width: 332px;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            flex-shrink: 0;
+        }
+
+        .column.wide {
+            flex: 1;
+            min-width: 0;
+        }
+
+        @media (min-width: 780px) {
+            body {
+                align-items: center;
+                padding: 2.5rem 1.5rem;
+            }
+
+            .layout {
+                flex-direction: row;
+                align-items: flex-start;
+                justify-content: center;
+                gap: 1.5rem;
+            }
+
+            .column.wide {
+                max-width: 660px;
+            }
+        }
+
+        .tui-window {
+            width: 100%;
+            background: var(--paper-screen);
+            border: 1px solid var(--tui-border);
+            border-radius: 14px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 
+                0 2px 6px rgba(34, 37, 42, 0.04),
+                0 14px 28px -8px rgba(34, 37, 42, 0.12);
+        }
+
+        .window-header {
+            background: var(--paper-chrome);
+            border-bottom: 1px solid var(--tui-border);
+            padding: 0.6rem 0.95rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+        }
+
+        .window-controls {
+            display: flex;
+            gap: 0.35rem;
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+        }
+
+        .dot-close { background: #E07A5F; }
+        .dot-min   { background: #E9C46A; }
+        .dot-max   { background: #81B29A; }
+
+        .window-title {
+            font-weight: 500;
+            letter-spacing: 0.03em;
+        }
+
+        .tui-canvas {
+            padding: 0.95rem 0.9rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.95rem;
+        }
+
+        .tui-pane {
+            border: 1px solid var(--tui-border);
+            border-radius: 4px;
+            padding: 0.85rem 0.8rem 0.75rem;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            gap: 0.65rem;
+        }
+
+        .pane-title {
+            position: absolute;
+            top: -0.58rem;
+            left: 0.55rem;
+            background: var(--paper-screen);
+            padding: 0 0.35rem;
+            font-size: var(--text-base);
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.04em;
+            white-space: nowrap;
+        }
+
+        /* =========================
+           STANDARDIZED CONTENT RULES
+           ========================= */
+
+        /* Rule 1: Bullets are ONLY for compact inline/wrapped keyword tags */
+        .tag-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.3rem 0.65rem;
+        }
+
+        .tag-item {
+            display: inline-flex;
+            align-items: baseline;
+            gap: 0.28rem;
+            font-size: var(--text-base);
+            color: var(--ink-primary);
+            line-height: 1.35;
+        }
+
+        .tag-glyph {
+            color: var(--ink-green);
+            user-select: none;
+        }
+
+        /* Rule 2: Structured items use clean vertical stacks + dashed rules (no bullets) */
+        .record-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+
+        .record-list.spacious {
+            gap: 0.95rem;
+        }
+
+        .record-list.compact {
+            gap: 0.45rem;
+        }
+
+        .record-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.22rem;
+            min-width: 0;
+        }
+
+        .record-sep {
+            border: 0;
+            border-top: 1px dashed var(--tui-rule);
+        }
+
+        /* Rule 3: Consistent typography & link tokens across all panes */
+        .record-title {
+            font-size: var(--text-md);
+            font-weight: 700;
+            color: var(--ink-primary);
+            line-height: 1.4;
+        }
+
+        .record-title.sub {
+            font-size: var(--text-base);
+        }
+
+        .record-meta {
+            font-size: var(--text-sm);
+            color: var(--ink-blue);
+            line-height: 1.4;
+        }
+
+        .record-meta em {
+            font-style: italic;
+        }
+
+        .record-body {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            line-height: 1.48;
+        }
+
+        .record-footer {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 0.5rem;
+            margin-top: 0.05rem;
+        }
+
+        .record-links {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+        }
+
+        .action-link {
+            font-size: var(--text-sm);
+            font-weight: 700;
+            color: var(--ink-green);
+            text-decoration: none;
+            letter-spacing: 0.02em;
+            transition: color 0.15s ease;
+        }
+
+        .action-link:hover {
+            color: var(--ink-primary);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        /* Nested Subcategory Block */
+        .sub-section {
+            margin-top: 0.35rem;
+            padding: 0.55rem 0.65rem;
+            background: var(--paper-chrome);
+            border: 1px solid var(--tui-rule);
+            border-radius: 4px;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+        }
+
+        .sub-label {
+            font-size: var(--text-sm);
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.04em;
+        }
+
+        .empty-state {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            font-style: italic;
+        }
+
+        /* Identity Header Block */
+        .identity-grid {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.85rem;
+        }
+
+        .portrait-box {
+            width: 80px;
+            height: 80px;
+            aspect-ratio: 1 / 1;
+            margin-top: 0.14rem;
+            background: var(--paper-chrome);
+            border: 1px solid var(--tui-border);
+            border-radius: 3px;
+            overflow: hidden;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .portrait-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+            display: block;
+        }
+
+        .portrait-initials {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink-purple);
+            letter-spacing: 0.06em;
+            user-select: none;
+        }
+
+        .identity-info {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            min-width: 0;
+        }
+
+        .faculty-name {
+            font-size: var(--text-lg);
+            font-weight: 700;
+            color: var(--ink-primary);
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+        }
+
+        .faculty-role {
+            font-size: var(--text-base);
+            color: var(--ink-muted);
+            line-height: 1.45;
+        }
+
+        /* TUI Footer Action Bar */
+        .tui-footer {
+            background: var(--paper-chrome);
+            border-top: 1px solid var(--tui-border);
+            display: flex;
+            align-items: stretch;
+            font-size: var(--text-base);
+        }
+
+        .footer-link {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.55rem 0.4rem;
+            text-decoration: none;
+            color: var(--ink-green);
+            font-weight: 700;
+            letter-spacing: 0.03em;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+
+        .footer-link.secondary {
+            color: var(--ink-rust);
+        }
+
+        .footer-link + .footer-link {
+            border-left: 1px solid var(--tui-border);
+        }
+
+        .footer-link:hover {
+            background: var(--ink-primary);
+            color: var(--paper-screen);
+        }
+    </style>
+</head>
+<body>
+
+    <main class="layout">
+
+        <!-- Column 1 -->
+        <div class="column">
+
+            <!-- Window 1: Faculty Profile -->
+            <section class="tui-window" aria-label="Faculty Profile">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">sean-wise</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Identity -->
+                    <div class="tui-pane">
+                        <span class="pane-title">IDENTITY</span>
+                        <div class="identity-grid">
+                            <div class="portrait-box">
+                                <img src="thumbnail.png" width="80" height="80" alt="Sean Wise">
+                            </div>
+                            <div class="identity-info">
+                                <h1 class="faculty-name">Sean Wise</h1>
+                                <p class="faculty-role">Professor, Department Entrepreneurship &amp; Strategy</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pane: Research Interests -->
+                    <div class="tui-pane">
+                        <span class="pane-title">RESEARCH_INTERESTS</span>
+                        <div class="tag-grid">
+                            <span class="tag-item"><span class="tag-glyph" aria-hidden="true">▸</span><span>Entrepreneurship, Startups, and Venture Finance.</span></span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <footer class="tui-footer">
+                    <a href="https://www.torontomu.ca/tedrogersschool/business-management/majors/entrepreneurship/faculty/sean-wise/" target="_blank" rel="noopener noreferrer" class="footer-link" title="https://www.torontomu.ca/tedrogersschool/business-management/majors/entrepreneurship/faculty/sean-wise/">
+                        Profile ↗
+                    </a>
+                    <a href="mailto:sean.wise@torontomu.ca" class="footer-link secondary" title="sean.wise@torontomu.ca">
+                        Contact ↗
+                    </a>
+                </footer>
+
+            </section>
+
+            <!-- Window 2: TTW Events -->
+            <section class="tui-window" aria-label="Toronto Tech Week Events">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">sean-wise</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Related TTW Events -->
+                    <div class="tui-pane">
+                        <span class="pane-title">RELATED_TTW_EVENTS</span>
+                        <div class="record-list">
+                            <article class="record-item">
+                                <span class="record-title">BCCC PowerTech Roundtable 2026</span>
+                                <p class="record-body">Event Overview Canada and Brazil share strong innovation ecosystems and growing opportunities for collaboration across technology, research and entrepreneurship. The BCCC PowerTech Roundtable 2026…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/dbyusoao" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Early-Stage B2B Founders &amp; Funders Breakfast at Toronto TechWeek</span>
+                                <p class="record-body">In collaboration with YSpace and Black Entrepreneurship Alliance, Forum Ventures is hosting the Early-Stage B2B Founders &amp; Funders Breakfast as part of Toronto TechWeek…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/2eiao3kh" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Find Your POV: Build the Credibility That Gets You Found, Trusted and Chosen in the AI Era</span>
+                                <p class="record-body">In a sea of AI-generated sameness, distinct thinking is a competitive advantage. Both AI search and human decision-makers reward it. In this interactive workshop,…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/kbydo3y7" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Toronto Tech Week 2026: Venture Financing &amp; Term Sheets Masterclass</span>
+                                <p class="record-body">Join Startup Grind Toronto and Goodmans LLP during Toronto Tech Week 2026 for a focused discussion on the components of a venture financing term…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/x3101f26" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <span class="record-title">Robinhood Toronto - Engineering The Future of Finance Information Session &amp; Networking Event</span>
+                                <p class="record-body">Back by popular demand, we’re thrilled to invite you to Robinhood Markets’ first event of 2026 - an Engineering Information Session &amp; Networking Event…</p>
+                                <div class="record-footer">
+                                    <a class="action-link" href="https://luma.com/hup7oglg" target="_blank" rel="noopener noreferrer">Event ↗</a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- Column 2 -->
+        <div class="column wide">
+
+            <!-- Window 3: Publications -->
+            <section class="tui-window" aria-label="Publications">
+                
+                <header class="window-header">
+                    <div class="window-controls">
+                        <span class="dot dot-close"></span>
+                        <span class="dot dot-min"></span>
+                        <span class="dot dot-max"></span>
+                    </div>
+                    <span class="window-title">sean-wise</span>
+                </header>
+
+                <div class="tui-canvas">
+
+                    <!-- Pane: Top Cited Publications -->
+                    <div class="tui-pane">
+                        <span class="pane-title">TOP_PUBLICATIONS</span>
+                        <div id="recent-pub" class="record-list spacious">
+                            <article class="record-item">
+                                <h2 class="record-title">The Impact of Financial Literacy on New Venture Survival</h2>
+                                <div class="record-meta">Wise, S. E. (2013). <em>International Journal of Business and Management</em>, <em>8</em>(23).</div>
+                                <p class="record-body">This is an investigation into the impact of financial literacy on new venture survival. A model is proposed in whichincreased adoption of financial tools (e.g. financial statements and financial ratios) leads to increased frequency offinancial statement…</p>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                    <a class="action-link" href="https://ccsenet.org/journal/index.php/ijbm/article/download/30891/18652" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                        <a class="action-link" href="https://doi.org/10.5539/ijbm.v8n23p30" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Effect of Financial Literacy on Starting a New Business: Using Survival Analysis to Examine Differences between Older and Younger Entrepreneurs</div>
+                                        <div class="record-meta">Kabo, F. W. (2020). <em>ESIC MARKET Economic and Business Journal</em>, 343–372.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://revistasinvestigacion.esic.edu/esicmarket/index.php/esicm/article/download/268/550" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.7200/esicm.169.0522.2" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Financial Literacy and Entrepreneurship</div>
+                                        <div class="record-meta">Calcagno, R., Alperovych, Y., &amp; Quas, A. (2019). <em>WORLD SCIENTIFIC eBooks</em>, 271–297.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1142/9789811202766_0010" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">FINANCIAL LITERACY AND NEW BUSINESS ENTRY</div>
+                                        <div class="record-meta">Skica, T., Mikuš, J., &amp; Holienka, M. (2022). <em>Financial Internet Quarterly</em>, <em>18</em>(2), 42–66.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://sciendo.com/pdf/10.2478/fiqf-2022-0012" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.2478/fiqf-2022-0012" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <h2 class="record-title">Can a team have too much cohesion? The dark side to network density</h2>
+                                <div class="record-meta">Wise, S. E. (2014). <em>European Management Journal</em>, <em>32</em>(5), 703–711.</div>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                        <a class="action-link" href="https://doi.org/10.1016/j.emj.2013.12.005" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Predicting Group Performance Using Cohesion and Social Network Density: A Comparative Analysis</div>
+                                        <div class="record-meta">Peterson, F. W. (2007). Monograph / Archive.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://openalex.org/W62465079" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">The demographic antecedents and performance consequences of the social‐network structure in work teams</div>
+                                        <div class="record-meta">Henttonen, K. et al. (2010). <em>Team Performance Management</em>, <em>16</em>(7/8), 388–412.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1108/13527591011090655" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Team Dynamics: A Social Network Perspective</div>
+                                        <div class="record-meta">Warner, S. M., Bowers, M. T., &amp; Dixon, M. A. (2012). <em>Journal of Sport Management</em>, <em>26</em>(1), 53–66.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1123/jsm.26.1.53" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                            <hr class="record-sep">
+                            <article class="record-item">
+                                <h2 class="record-title">Entrepreneurial ecosystems and the lifecycle of university business incubators: An integrative case study</h2>
+                                <div class="record-meta">Nicholls‐Nixon, C. L. et al. (2020). <em>International Entrepreneurship and Management Journal</em>, <em>17</em>(2), 809–837.</div>
+                                <div class="record-footer">
+                                    <div class="record-links">
+                                        <a class="action-link" href="https://doi.org/10.1007/s11365-019-00622-4" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                    </div>
+                                </div>
+                                <div class="sub-section" aria-label="Related OpenAlex papers">
+                                    <div class="sub-label">RELATED</div>
+                                    <div class="record-list compact">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Configuring university-affiliated incubators and accelerators: an evolutionary view</div>
+                                        <div class="record-meta">Cervini, M., Cucari, N., &amp; Pastore, A. (2026). <em>International Journal of Entrepreneurial Behaviour &amp; Research</em>, 1–36.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                
+                                                <a class="action-link" href="https://doi.org/10.1108/ijebr-05-2025-0731" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">Exploring the role of Malaysian research university-based incubators in facilitating the entrepreneurial process</div>
+                                        <div class="record-meta">Liow, G. E. &amp; Wong, H. M. (2021). <em>International Journal of Innovation</em>, <em>9</em>(2), 239–266.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://periodicos.uninove.br/innovation/article/download/18578/9187" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.5585/iji.v9i2.18578" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <hr class="record-sep">
+                                    <div class="record-item">
+                                        <div class="record-title sub">KEY POINTS OF UNIVERSITY BUSINESS INCUBATORS : A SYSTEMATIC REVIEW AND FUTURE RESEARCH DIRECTIONS</div>
+                                        <div class="record-meta">Syahputra, W. &amp; Agustina, T. S. (2024). <em>Jurnal Ilmiah Manajemen Ekonomi &amp; Akuntansi (MEA)</em>, <em>8</em>(3), 3057–3067.</div>
+                                        <div class="record-footer">
+                                            <div class="record-links">
+                                                <a class="action-link" href="https://journal.stiemb.ac.id/index.php/mea/article/download/4849/2137" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                                                <a class="action-link" href="https://doi.org/10.31955/mea.v8i3.4849" target="_blank" rel="noopener noreferrer">Read ↗</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

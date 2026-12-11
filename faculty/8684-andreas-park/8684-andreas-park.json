@@ -1,0 +1,844 @@
+{
+  "lastName": "Park",
+  "addresses": [
+    {
+      "countryCode": "CA",
+      "singleLineFormat": "University of Toronto, Rotman School of Managment, 105 St George St, Toronto, Toronto, ON, M5S 3E6, Canada",
+      "organisation": "University of Toronto",
+      "subOrganisation": "Rotman School of Managment",
+      "streetAddress": "105 St George St, Toronto",
+      "city": "Toronto",
+      "state": "ON",
+      "zipCode": "M5S 3E6",
+      "country": "Canada"
+    },
+    {
+      "countryCode": "CA",
+      "singleLineFormat": "University of Toronto Mississauga, Finance/Management, Kaneff Centre 207, 3359 Mississauga Rd N., Mississauga, Ontario, L5L 1C6, Canada",
+      "organisation": "University of Toronto Mississauga",
+      "subOrganisation": "Finance/Management",
+      "streetAddress": "Kaneff Centre 207, 3359 Mississauga Rd N.",
+      "city": "Mississauga",
+      "state": "Ontario",
+      "zipCode": "L5L 1C6",
+      "country": "Canada"
+    }
+  ],
+  "personalWebsites": [
+    {
+      "typeDisplayName": "Personal",
+      "label": "Prof. Park's Personal Website",
+      "url": "https://sites.google.com/site/parkandreas/home?authuser=0"
+    },
+    {
+      "typeDisplayName": "X (Twitter)",
+      "label": "Prof. Andreas's Twitter Profile",
+      "url": "https://twitter.com/financeutm?lang=en"
+    },
+    {
+      "typeDisplayName": "LinkedIn",
+      "label": "Prof. Park's LinkedIn Profile",
+      "url": "https://www.linkedin.com/in/andreaspark/?originalSubdomain=ca"
+    },
+    {
+      "typeDisplayName": "Google Scholar",
+      "label": "Prof. Park's Google Scholar Profile",
+      "url": "https://scholar.google.ca/citations?user=d68d39AAAAAJ&hl=en"
+    },
+    {
+      "typeDisplayName": "ResearchGate",
+      "label": "Prof. Andreas's ResearchGate Profile",
+      "url": "https://www.researchgate.net/profile/Andreas-Park"
+    },
+    {
+      "typeDisplayName": "Department",
+      "label": "Prof. Park's UofT Profile",
+      "url": "https://www.utm.utoronto.ca/management/people/andreas-park"
+    },
+    {
+      "typeDisplayName": "Other",
+      "label": "Prof. Andreas's CV",
+      "url": "https://www.dropbox.com/s/gg06lqcm1vdesj7/andreasparkCV.pdf?dl=0"
+    }
+  ],
+  "tabSummaryAbout": {
+    "value": "Andreas Park is a Professor of Finance at the University of Toronto, appointed to the Rotman School of Management and the Department of Management at UTM, and he currently holds the Canadian Securities Institute’s Research Foundation Limited-Term Chair. He serves as the Research Director at the FinHub, Rotman’s Financial Innovation Lab, he is the co-founder of the LedgerHub, the University of Toronto’s blockchain research lab. He has served as a lab economist for the Blockchain stream at the Creative Destruction Lab (a world-leading start-up accelerator program), and as a consultant to the Ontario Securities Commission (OSC) and the Investment Industry’s Regulatory Organization of Canada (IIROC). He served two terms on the Ontario Securities Commission’s Market Structure Advisory Committee.<br /><br />Media availability: TV, Radio, Print/Online",
+    "htmlStripped": "Andreas Park is a Professor of Finance at the University of Toronto, appointed to the Rotman School of Management and the Department of Management at UTM, and he currently holds the Canadian Securities Institute’s Research Foundation Limited-Term Chair. He serves as the Research Director at the FinHub, Rotman’s Financial Innovation Lab, he is the co-founder of the LedgerHub, the University of Toronto’s blockchain research lab. He has served as a lab economist for the Blockchain stream at the Creative Destruction Lab (a world-leading start-up accelerator program), and as a consultant to the Ontario Securities Commission (OSC) and the Investment Industry’s Regulatory Organization of Canada (IIROC). He served two terms on the Ontario Securities Commission’s Market Structure Advisory Committee.Media availability: TV, Radio, Print/Online"
+  },
+  "languageCompetencies": [
+    {
+      "canPeerReview": true,
+      "canRead": true,
+      "canSpeak": true,
+      "canUnderstandSpoken": true,
+      "canWrite": true,
+      "code": "ger",
+      "displayName": "German"
+    }
+  ],
+  "linkedObjectIds": {
+    "publications": [
+      171997,
+      255871,
+      255872,
+      255883,
+      255885,
+      255887,
+      255888,
+      255882,
+      255873,
+      255874,
+      255877,
+      255878,
+      255879,
+      441633,
+      468428,
+      468431,
+      468432,
+      468433,
+      468429,
+      468430,
+      550429,
+      573009,
+      937418,
+      971701,
+      1359460,
+      2127994,
+      2141145,
+      2141146,
+      2347138,
+      2395961
+    ],
+    "grants": [
+      657300,
+      662938,
+      670732,
+      671051,
+      673915,
+      674860,
+      675050,
+      677323,
+      681658,
+      684682,
+      684683,
+      684756,
+      688319,
+      688762,
+      692533,
+      693182,
+      697710,
+      702723,
+      711314,
+      711556,
+      712257,
+      722781,
+      731784
+    ],
+    "professionalActivities": [
+      640187,
+      640188,
+      640189
+    ]
+  },
+  "customFilterThree": [
+    "Media enquiries",
+    "Industry Projects",
+    "Membership of an advisory committee"
+  ],
+  "degrees": [
+    {
+      "endDate": {
+        "year": 2003,
+        "dateTime": "2003-01-01T00:00:00-06:00"
+      },
+      "startDate": {
+        "year": 1999,
+        "dateTime": "1999-01-01T00:00:00-06:00"
+      },
+      "institution": {
+        "countryCode": "GB",
+        "singleLineFormat": "Cambridge University, Cambridge, United Kingdom",
+        "organisation": "Cambridge University",
+        "city": "Cambridge",
+        "country": "United Kingdom"
+      },
+      "name": "PhD"
+    },
+    {
+      "endDate": {
+        "year": 1999,
+        "dateTime": "1999-01-01T00:00:00-06:00"
+      },
+      "startDate": {
+        "year": 1998,
+        "dateTime": "1998-01-01T00:00:00-06:00"
+      },
+      "institution": {
+        "countryCode": "GB",
+        "singleLineFormat": "Cambridge University, Cambridge, United Kingdom",
+        "organisation": "Cambridge University",
+        "city": "Cambridge",
+        "country": "United Kingdom"
+      },
+      "name": "M.Phil"
+    },
+    {
+      "endDate": {
+        "year": 1998,
+        "dateTime": "1998-01-01T00:00:00-06:00"
+      },
+      "startDate": {
+        "year": 1992,
+        "dateTime": "1992-01-01T00:00:00-06:00"
+      },
+      "institution": {
+        "countryCode": "DE",
+        "singleLineFormat": "Bielefeld University, Bielefeld, Germany",
+        "organisation": "Bielefeld University",
+        "city": "Bielefeld",
+        "country": "Germany"
+      },
+      "name": "Diplom (MSc) Wirtschaftsmathematik"
+    }
+  ],
+  "academicAppointments": [
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "position": "Professor",
+      "startDate": {
+        "year": 2021,
+        "month": 7,
+        "day": 1,
+        "dateTime": "2021-07-01T00:00:00-05:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "Rotman Financial Innovation Hub in Advanced An, Toronto, Canada",
+        "organisation": "Rotman Financial Innovation Hub in Advanced An",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2023,
+        "dateTime": "2023-01-01T00:00:00-06:00"
+      },
+      "position": "Research Director and Co-Founder",
+      "startDate": {
+        "year": 2018,
+        "dateTime": "2018-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "UofT LedgerHub: UofT’s Interdisciplinary Research Institute on Blockchain Technology, Toronto, Canada",
+        "organisation": "UofT LedgerHub: UofT’s Interdisciplinary Research Institute on Blockchain Technology",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2021,
+        "dateTime": "2021-01-01T00:00:00-06:00"
+      },
+      "position": "Co-Founder",
+      "startDate": {
+        "year": 2019,
+        "dateTime": "2019-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "DK",
+        "singleLineFormat": "Copenhagen Business School, Copenhagen, Denmark",
+        "organisation": "Copenhagen Business School",
+        "city": "Copenhagen",
+        "country": "Denmark"
+      },
+      "endDate": {
+        "year": 2015,
+        "dateTime": "2015-01-01T00:00:00-06:00"
+      },
+      "position": "Visiting Professor of Finance",
+      "startDate": {
+        "year": 2014,
+        "dateTime": "2014-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Mississauga, Canada",
+        "organisation": "University of Toronto",
+        "city": "Mississauga",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2021,
+        "dateTime": "2021-01-01T00:00:00-06:00"
+      },
+      "position": "Associate Professor",
+      "startDate": {
+        "year": 2010,
+        "dateTime": "2010-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Mississauga, Canada",
+        "organisation": "University of Toronto",
+        "city": "Mississauga",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2010,
+        "dateTime": "2010-01-01T00:00:00-06:00"
+      },
+      "position": "Assistant Professor",
+      "startDate": {
+        "year": 2003,
+        "dateTime": "2003-01-01T00:00:00-06:00"
+      }
+    }
+  ],
+  "discoveryId": "8684",
+  "emailAddress": {
+    "address": "andreas.park@utoronto.ca"
+  },
+  "explicitGroupMemberships": [
+    133,
+    138,
+    573
+  ],
+  "firstNameLastName": "Andreas Park",
+  "equipmentLinkTypes": [],
+  "objectId": 8684,
+  "updatedWhen": "2026-12-05T04:31:28.5362462-06:00",
+  "tabSummaryGrants": {
+    "value": "* Banking<br />* Bitcoin<br />* Blockchain technology<br />* Canada; U.S.; Europe<br />* Capital markets<br />* Distributed Ledger Technology<br />* Economics<br />* Equity market trading<br />* Financial economics<br />* Financial markets; services<br />* FinTech<br />* Game theory (timing games)<br />* Herding<br />* High frequency trading<br />* Securities<br />* Stock market<br /><br />His current research focuses on the economic impact of technological transformations such as blockchain technology. He works in market microstructure, equity and crypto trading, Canadian equity market structure, decentralized finance, crypto-economics, token design, and asset tokenization. He co-authored a design proposal for a central bank-issued digital currency, commissioned by the Bank of Canada.",
+    "htmlStripped": "* Banking* Bitcoin* Blockchain technology* Canada; U.S.; Europe* Capital markets* Distributed Ledger Technology* Economics* Equity market trading* Financial economics* Financial markets; services* FinTech* Game theory (timing games)* Herding* High frequency trading* Securities* Stock marketHis current research focuses on the economic impact of technological transformations such as blockchain technology. He works in market microstructure, equity and crypto trading, Canadian equity market structure, decentralized finance, crypto-economics, token design, and asset tokenization. He co-authored a design proposal for a central bank-issued digital currency, commissioned by the Bank of Canada."
+  },
+  "elementsUserProfileUrl": "https://utoronto.elements.symplectic.org/userprofile.html?uid=8684",
+  "hasThumbnail": true,
+  "discoveryUrlId": "8684-andreas-park",
+  "initials": "A",
+  "customFilterTwo": [
+    "Financial systems and banking",
+    "Financial economics",
+    "Financial management",
+    "Finance",
+    "Stock markets",
+    "Economics",
+    "Economics and business administration"
+  ],
+  "positions": [
+    {
+      "position": "Professor",
+      "department": "University of Toronto Mississauga, Department of Management",
+      "fromInstitutionalAppointment": false
+    }
+  ],
+  "groupLinkTypes": [],
+  "otherEmailAddresses": [
+    {
+      "address": "andreas.park@utoronto.ca",
+      "typeDisplayName": "Work"
+    }
+  ],
+  "categoriesWithLinkedFavourites": {
+    "grants": false,
+    "professionalActivities": false,
+    "publications": false,
+    "teachingActivities": false,
+    "impact": false,
+    "projects": false,
+    "groups": false
+  },
+  "tags": {
+    "explicit": [
+      {
+        "value": "Financial systems and banking"
+      },
+      {
+        "value": "Financial economics"
+      },
+      {
+        "value": "Financial management"
+      },
+      {
+        "value": "Finance"
+      },
+      {
+        "value": "Stock markets"
+      },
+      {
+        "value": "Economics"
+      },
+      {
+        "value": "Economics and business administration"
+      }
+    ],
+    "implicit": [
+      "Financial systems and banking",
+      "Financial economics",
+      "Financial management",
+      "Finance",
+      "Stock markets",
+      "Economics",
+      "Economics and business administration"
+    ]
+  },
+  "labels": [
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Media enquiries"
+    },
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Industry Projects"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Financial systems and banking"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Financial economics"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Financial management"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Finance"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Stock markets"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Economics"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Economics and business administration"
+    },
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Membership of an advisory committee"
+    }
+  ],
+  "firstName": "Andreas",
+  "tabSummaryTeachingActivities": {
+    "value": "Andreas teaches undergraduate, graduate, and executive courses on payments innovation, decentralized finance, and financial market trading. He currently teaches two courses on decentralized finance (DeFi) for the MBA and BCom program, he teaches a segment on DeFi for the MFRM, a course on FinTech for BCom, and a course on trading for the BCom. He is the academic director for the Business of Payments program, and he designed two online courses in Payments Innovation and Decentralized Finance with Rotman Executive Education and 2UGetSmarter.",
+    "htmlStripped": "Andreas teaches undergraduate, graduate, and executive courses on payments innovation, decentralized finance, and financial market trading. He currently teaches two courses on decentralized finance (DeFi) for the MBA and BCom program, he teaches a segment on DeFi for the MFRM, a course on FinTech for BCom, and a course on trading for the BCom. He is the academic director for the Business of Payments program, and he designed two online courses in Payments Innovation and Decentralized Finance with Rotman Executive Education and 2UGetSmarter."
+  },
+  "groupMemberships": [
+    133,
+    560,
+    138,
+    573
+  ],
+  "showAISummarisationButton": true,
+  "embeddableMediaList": [
+    {
+      "accessibleDescription": "Prof Park's YouTube Channel",
+      "embedLink": "https://www.youtube-nocookie.com/embed/Ma5w5DtTy2A",
+      "embedLinkAutoplay": "https://www.youtube-nocookie.com/embed/Ma5w5DtTy2A?autoplay=1",
+      "label": "Prof Park's YouTube Channel",
+      "thumbnailLink": "https://img.youtube.com/vi/Ma5w5DtTy2A/default.jpg"
+    },
+    {
+      "accessibleDescription": "Andreas Park on Cryptocurrency: What You Need to Know",
+      "embedLink": "https://www.youtube-nocookie.com/embed/I7FzBXMOeIE",
+      "embedLinkAutoplay": "https://www.youtube-nocookie.com/embed/I7FzBXMOeIE?autoplay=1",
+      "label": "Andreas Park on Cryptocurrency: What You Need to Know",
+      "thumbnailLink": "https://img.youtube.com/vi/I7FzBXMOeIE/default.jpg"
+    },
+    {
+      "accessibleDescription": "The video provides a short introduction to blockchain technology and decentralized finance for novices. This video was prepared for a presentation for UofT alumni and alumnae.",
+      "embedLink": "https://www.youtube-nocookie.com/embed/V4zVlr5lDVQ",
+      "embedLinkAutoplay": "https://www.youtube-nocookie.com/embed/V4zVlr5lDVQ?autoplay=1",
+      "label": "Intro to DeFi for UofT Alumni and Alumnae",
+      "thumbnailLink": "https://img.youtube.com/vi/V4zVlr5lDVQ/default.jpg"
+    }
+  ],
+  "hasCollaborationData": true,
+  "slug": "8684-andreas-park",
+  "profile_url": "https://discover.research.utoronto.ca/8684-andreas-park",
+  "openalex": {
+    "id": "A5001823971",
+    "topics": [
+      "Financial Markets and Investment Strategies",
+      "Stochastic processes and financial applications",
+      "Blockchain Technology Applications and Security",
+      "FinTech, Crowdfunding, Digital Finance",
+      "Experimental Behavioral Economics Studies"
+    ],
+    "top_publications": [
+      {
+        "id": "W3125528352",
+        "doi": "https://doi.org/10.3982/ecta8602",
+        "title": "Herding and Contrarian Behavior in Financial Markets",
+        "publication_year": 2011,
+        "authors": [
+          "Andreas Park",
+          "Hamid Sabourian"
+        ],
+        "authors_count": 2,
+        "journal": "Econometrica",
+        "volume": "79",
+        "issue": "4",
+        "first_page": "973",
+        "last_page": "1026",
+        "oa_url": null,
+        "cited_by_count": 228,
+        "primary_topic": "Financial Markets and Investment Strategies",
+        "topics": [
+          "Financial Markets and Investment Strategies",
+          "Stochastic processes and financial applications",
+          "Economic theories and models"
+        ],
+        "abstract": "Rational herd behavior and informationally efficient security prices have long been considered to be mutually exclusive but for exceptional cases. In this paper we describe the conditions on the underlying information structure that are necessary and sufficient for informational herding and contrarianism. In a standard sequential security trading model, subject to sufficient noise trading, people herd if and only if,…",
+        "related_publications": [
+          {
+            "id": "W2154883875",
+            "doi": "https://doi.org/10.2139/ssrn.913728",
+            "title": "Herding and Contrarian Behavior in Financial Markets",
+            "publication_year": 2006,
+            "authors": [
+              "Andreas Park",
+              "Hamid Sabourian"
+            ],
+            "authors_count": 2,
+            "journal": "SSRN Electronic Journal",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://files.econ.cam.ac.uk/repec/cam/pdf/cwpe0939.pdf",
+            "cited_by_count": 27,
+            "primary_topic": "Financial Markets and Investment Strategies",
+            "topics": [
+              "Financial Markets and Investment Strategies",
+              "Stochastic processes and financial applications",
+              "Economic theories and models"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W2162404865",
+            "doi": null,
+            "title": "Herd Behavior in Efficient Financial Markets",
+            "publication_year": 2006,
+            "authors": [
+              "Andreas Park",
+              "Hamid Sabourian"
+            ],
+            "authors_count": 2,
+            "journal": "RePEc: Research Papers in Economics",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://www.economics.utoronto.ca/public/workingPapers/herding.pdf",
+            "cited_by_count": 18,
+            "primary_topic": "Financial Markets and Investment Strategies",
+            "topics": [
+              "Financial Markets and Investment Strategies",
+              "Stochastic processes and financial applications",
+              "Economic theories and models"
+            ],
+            "abstract": "Rational herd behavior and informationally efficient security prices have long been considered to be mutually exclusive but for exceptional cases. In this paper we describe conditions on the underlying information structure that are necessary and sufficient for informational herding. Employing a standard sequential security trading model, we argue that people may be subject to herding if and only if there…"
+          },
+          {
+            "id": "W1521293952",
+            "doi": "https://doi.org/10.17863/cam.5320",
+            "title": "Herding and Contrarian Behavior in Financial Markets: An Experimental Analysis",
+            "publication_year": 2009,
+            "authors": [
+              "Andreas Park",
+              "Daniel Sgroi"
+            ],
+            "authors_count": 2,
+            "journal": "Apollo (University of Cambridge)",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://www.repository.cam.ac.uk/bitstreams/8201395a-5602-4b57-a9e7-ac5c0d5d9629/download",
+            "cited_by_count": 7,
+            "primary_topic": "Financial Markets and Investment Strategies",
+            "topics": [
+              "Financial Markets and Investment Strategies",
+              "Experimental Behavioral Economics Studies",
+              "Decision-Making and Behavioral Economics"
+            ],
+            "abstract": "We are the first paper to analyze and confirm the existence and extent of rational informational herding and rational informational contrarianism in a financial market experiment, and to compare and contrast these with the equivalent irrational phenomena. In our study, subjects generally behave according to benchmark rationality. Traders who should herd or be contrarian in theory are the significant source…"
+          }
+        ]
+      },
+      {
+        "id": "W4394881644",
+        "doi": "https://doi.org/10.1111/jofi.13337",
+        "title": "Nonstandard Errors",
+        "publication_year": 2024,
+        "authors": [
+          "Albert J. Menkveld",
+          "Anna Dreber",
+          "Felix Holzmeister",
+          "Jürgen Huber",
+          "Magnus Johannesson"
+        ],
+        "authors_count": 100,
+        "journal": "The Journal of Finance",
+        "volume": "79",
+        "issue": "3",
+        "first_page": "2339",
+        "last_page": "2390",
+        "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jofi.13337",
+        "cited_by_count": 155,
+        "primary_topic": "Meta-analysis and systematic reviews",
+        "topics": [
+          "Meta-analysis and systematic reviews",
+          "scientometrics and bibliometrics research",
+          "Academic Publishing and Open Access"
+        ],
+        "abstract": "In statistics, samples are drawn from a population in a data‐generating process (DGP). Standard errors measure the uncertainty in estimates of population parameters. In science, evidence is generated to test hypotheses in an evidence‐generating process (EGP). We claim that EGP variation across researchers adds uncertainty—nonstandard errors (NSEs). We study NSEs by letting 164 teams test the same hypotheses on the…",
+        "related_publications": [
+          {
+            "id": "W4236827512",
+            "doi": "https://doi.org/10.1201/9781315180700-9",
+            "title": "Common Problems",
+            "publication_year": 2017,
+            "authors": [
+              "Peter J. Veazie"
+            ],
+            "authors_count": 1,
+            "journal": "Chapman & Hall/CRC eBooks",
+            "volume": null,
+            "issue": null,
+            "first_page": "103",
+            "last_page": "142",
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Statistical Methods and Bayesian Inference",
+            "topics": [
+              "Statistical Methods and Bayesian Inference",
+              "Spatial and Panel Data Analysis",
+              "Statistical Methods and Applications"
+            ],
+            "abstract": "This chapter addresses some of the vexing problems and the most challenging conceptual errors that applied researchers face. It considers that the phrase \"standard error\" is meaningful solely in terms of capturing a consequence of a data generating process. The chapter interprets the standard error as reflecting the variation in a statistic due to the possibility of obtaining different data…"
+          },
+          {
+            "id": "W2515626589",
+            "doi": "https://doi.org/10.20982/tqmp.10.2.p107",
+            "title": "Standard errors: A review and evaluation of standard error estimators using Monte Carlo simulations",
+            "publication_year": 2014,
+            "authors": [
+              "Bradley Harding",
+              "Christophe Tremblay",
+              "Denis Cousineau"
+            ],
+            "authors_count": 3,
+            "journal": "The Quantitative Methods for Psychology",
+            "volume": "10",
+            "issue": "2",
+            "first_page": "107",
+            "last_page": "123",
+            "oa_url": "https://www.tqmp.org/RegularArticles/vol10-2/p107/p107.pdf",
+            "cited_by_count": 123,
+            "primary_topic": "Probability and Statistical Research",
+            "topics": [
+              "Probability and Statistical Research",
+              "Survey Sampling and Estimation Techniques",
+              "Statistical Distribution Estimation and Applications"
+            ],
+            "abstract": "Characteristics of a population are often unknown. To estimate such characteristics, random sampling must be used. Sampling is the process by which a subgroup of a population is examined in order to infer the values of the population's true characteristics. Estimates based on samples are approximations of the population's true value; therefore, it is often useful to know the reliability…"
+          },
+          {
+            "id": "W4407872118",
+            "doi": "https://doi.org/10.2139/ssrn.5124127",
+            "title": "Non-standard errors: some theory",
+            "publication_year": 2025,
+            "authors": [
+              "Guillaume Coqueret"
+            ],
+            "authors_count": 1,
+            "journal": "SSRN Electronic Journal",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://doi.org/10.2139/ssrn.5124127",
+            "cited_by_count": 2,
+            "primary_topic": "Decision-Making and Behavioral Economics",
+            "topics": [
+              "Decision-Making and Behavioral Economics",
+              "Probability and Statistical Research",
+              "Statistical Methods and Applications"
+            ],
+            "abstract": null
+          }
+        ]
+      },
+      {
+        "id": "W2527797060",
+        "doi": "https://doi.org/10.2139/ssrn.2785626",
+        "title": "Market Design with Blockchain Technology",
+        "publication_year": 2016,
+        "authors": [
+          "Katya Malinova",
+          "Andreas Park"
+        ],
+        "authors_count": 2,
+        "journal": "SSRN Electronic Journal",
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null,
+        "oa_url": "https://doi.org/10.2139/ssrn.2785626",
+        "cited_by_count": 144,
+        "primary_topic": "Blockchain Technology Applications and Security",
+        "topics": [
+          "Blockchain Technology Applications and Security",
+          "Financial Markets and Investment Strategies",
+          "FinTech, Crowdfunding, Digital Finance"
+        ],
+        "abstract": null,
+        "related_publications": [
+          {
+            "id": "W7163550242",
+            "doi": "https://doi.org/10.36871/u.i.k.2026.05.03.014",
+            "title": "FINTECH EVOLUTION: THE IMPACT OF BLOCKCHAIN TECHNOLOGY ON THE TRANSPARENCY OF INVESTMENT TRANSACTIONS",
+            "publication_year": 2026,
+            "authors": [
+              "Nadezhda Olegovna Sergeeva",
+              "Anastasia Albertovna Khairullina",
+              "Tatyana Yurievna Dunaeva"
+            ],
+            "authors_count": 3,
+            "journal": "ACCOUNTING AND CONTROL",
+            "volume": "5/3",
+            "issue": null,
+            "first_page": "135",
+            "last_page": "148",
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Blockchain Technology Applications and Security",
+            "topics": [
+              "Blockchain Technology Applications and Security",
+              "FinTech, Crowdfunding, Digital Finance",
+              "Digital Transformation in Financial Services"
+            ],
+            "abstract": "The article explores the transformation of financial technologies under the influence of blockchain, focusing on changing the transparency of investment transactions. Based on the analysis of theoretical approaches to trust and empirical studies of the practices of using distributed ledgers in asset management, crowdfunding and syndicated lending, three key mechanisms for increasing transparency have been identified: cryptographic verification, smart contract…"
+          },
+          {
+            "id": "W2889288141",
+            "doi": "https://doi.org/10.3905/pa.6.2.294",
+            "title": "Practical Applications of Footprints on a Blockchain: Trading and Information Leakage in Distributed Ledgers",
+            "publication_year": 2018,
+            "authors": [
+              "Rune Tevasvold Aune",
+              "Adam Krellenstein",
+              "Maureen O’Hara",
+              "Ouziel Slama"
+            ],
+            "authors_count": 4,
+            "journal": "Practical Applications",
+            "volume": "6",
+            "issue": "2",
+            "first_page": "1.12",
+            "last_page": "5",
+            "oa_url": null,
+            "cited_by_count": 1,
+            "primary_topic": "Blockchain Technology Applications and Security",
+            "topics": [
+              "Blockchain Technology Applications and Security",
+              "Financial Markets and Investment Strategies",
+              "Blockchain Technology in Education and Learning"
+            ],
+            "abstract": "Practical Applications Summary In Footprints on a Blockchain: Trading and Information Leakage in Distributed Ledgers, from the Summer 2017 issue of The Journal of Trading, authors Rune Tevasvold Aune, Adam Krellenstein (both of Symbiont) Maureen O’Hara (Cornell University School of Management) and Ouziel Slama (formerly of Symbiont and now with Legolas), describe a creative solution to a potential limitation to…"
+          },
+          {
+            "id": "W2137018945",
+            "doi": "https://doi.org/10.2139/ssrn.2022612",
+            "title": "Can Investors Benefit from Market Transparency? - An Asset Allocation Perspective",
+            "publication_year": 2012,
+            "authors": [
+              "Michalis Vasios",
+              "Ingmar Nolte",
+              "Richard G. Payne"
+            ],
+            "authors_count": 3,
+            "journal": "SSRN Electronic Journal",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://doi.org/10.2139/ssrn.2022612",
+            "cited_by_count": 0,
+            "primary_topic": "Financial Markets and Investment Strategies",
+            "topics": [
+              "Financial Markets and Investment Strategies",
+              "Financial Risk and Volatility Modeling",
+              "Stochastic processes and financial applications"
+            ],
+            "abstract": null
+          }
+        ]
+      }
+    ]
+  },
+  "research_interests": [
+    "Financial systems and banking",
+    "Financial economics",
+    "Financial management",
+    "Finance",
+    "Stock markets",
+    "Economics",
+    "Economics and business administration"
+  ],
+  "ttw": [
+    {
+      "url": "https://luma.com/hup7oglg",
+      "slug": "hup7oglg",
+      "title": "Robinhood Toronto - Engineering The Future of Finance Information Session & Networking Event",
+      "description": "Back by popular demand, we’re thrilled to invite you to Robinhood Markets’ first event of 2026 - an Engineering Information Session & Networking Event at our Toronto Head Quarters on May 28th at 5:30pm in downtown Toronto, focused on Engineering the Future of Finance.\nWe invite you to join us for a dynamic evening where we’ll unpack the technologies engineering and how they inform what we’re building next. This is a truly unique opportunity to connect with  Senior Leadership along with Engineers from our Brokerage, Crypto, and Infrastructure teams.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/cfu15o75",
+      "slug": "cfu15o75",
+      "title": "From Signal to Execution: The AI Trading Frontier",
+      "description": "Moomoo Trade will host an exclusive, high-impact session at its Bloor Street flagship store, bringing together advanced traders, technologists, and media for a first look at the next evolution of AI-powered investing.\nThis is not another conversation about AI-generated insights. It’s about what comes next.\nFrom Signal to Execution: The AI Trading Frontier explores the shift from information overload to intelligent action, where trading strategies can be expressed in natural language and executed with institutional-grade precision. As the first platform to bring this capability to market in Canada, moomoo is setting a new standard for how investors interact with markets—transforming intent into execution with unprecedented speed and accessibility.\nAttendees will experience how moomoo’s newly launched API Skills are redefining the interface between human intent and market execution, enabling faster, more structured decision-making without the friction of traditional coding or manual workflows.\nThrough a live demonstration and expert discussion, the session will unpack:\nHow “agentic” AI is transforming trading from reactive to systematic\nThe closing gap between retail and institutional capabilities\nPractical applications of zero-code strategy execution in real market conditions\nThe evolving role of AI as an assistive layer—enhancing, not replacing, trader control\nThis event offers media and sophisticated market participants a front-row seat to a pivotal shift in how trading decisions are made—and executed.\nSpace is limited. RSVP to secure your spot by emailing: cynthiafeng@ca.moomoo.com\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/ss16uemv",
+      "slug": "ss16uemv",
+      "title": "Market Mindfulness and Finliti's Game of Gains",
+      "description": "Market Mindfulness is a beginner-friendly board game about investing, designed to make the stock market fun, social, and easy to understand.\nAt the Finliti Game of Gains Fintech Tournament, players step into the role of investors and learn how emotions like fear, confidence, regret, and ambition can shape financial decisions.\nSponsored by NEXT AI and hosted by Jennifer Schell, fintech founder of Finliti, this interactive event blends financial literacy, strategy, behavioural finance, and friendly competition. Inspired by poker, blackjack, and Dungeons & Dragons, the game takes players through bull markets, downturns, surprise events, and behavioural traps that mirror real investing scenarios.\nWhether you are a founder, builder, student, finance professional, or simply curious about the markets, this is a welcoming chance to learn, play, compete for prizes, and experience investing in a whole new way.\nAbout NEXT AI\nNEXT AI is a world-class accelerator for AI-enabled startups, helping founders build and scale ambitious ventures through mentorship, education, technical support, and access to an exceptional entrepreneurial network.\nAbout Finliti\nFinliti builds behavioural finance software for the investment industry, helping advisors and investors better understand money decisions, risk, and personality. Its Game of Gains brings that mission to life through a fun investing game, first played on the floor of the New York Stock Exchange.\nAbout Toronto Tech Week:\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/4oig8vtj",
+      "slug": "4oig8vtj",
+      "title": "Mantle's AI Showcase: Fintech Agents",
+      "description": "Join us at Mantle HQ for an afternoon of deep-dive technical demos, networking, and a look into the future of AI in financial technology.\n\n🎙️ Featured Presentation: Cap Table Copilot\nTo kick things off, Jarrett Quan-Hin (co-founder of Mantle) will be showcasing Mantle's Cap Table Copilot. Mantle Copilot is an AI collaborator that encodes decades of operational equity expertise to help founders manage complex ownership scenarios without needing to be cap table experts.\n\n🚀 Call for Demos: Show Us What You’re Building\nAre you building something cool in the AI space? We want to see it! We are specifically looking for demos that touch on:\nAI in Fintech: Risk modeling, automated compliance, agentic workflows for finance, personalized banking, etc.\nInfrastructure: Unique ways you’re deploying, monitoring, or optimizing LLMs.\nDeveloper Tools: Utilities that make the AI dev experience better.\n\n👉 Submit your demo here\nOur team will review demo submissions on a rolling basis, and you'll be notified by May 15th to confirm your demo slot.\n\nAGENDA\n4:00 PM — Doors Open & Networking (pizza + drinks provided)\n4:30 PM — Welcome & Intros\n4:35 PM — Feature Presentation: Jarrett Quan-Hin\n5:00 PM — Community Lightning Demos\n6:00 PM — Post-Demo Mingling\n\nAn RSVP via Luma is required for entry. Capacity is limited to ensure a high-quality environment for builders.\n\nAbout Mantle\nMantle is a Toronto-based startup offering a modern, founder-friendly cap table management platform for startups and high-growth companies. The company is backed by a host of investors, including the Leaders Fund, Eniac Ventures, Craft Ventures, Sierra Ventures, and Vaynerfund.\nWe're giving away free cap table management to founders with our Mantle Starter plan.\nSign up for your free account or a demo at withmantle.com.\n\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/pxxqxcfy",
+      "slug": "pxxqxcfy",
+      "title": "Carta: Engineering the Future of Private Markets (Tech Talk and Happy Hour)",
+      "description": "Join us at our brand-new Toronto office for an evening of deep-tech discussions, tactical AI applications, and a first look at how Carta is architecting the next generation of financial infrastructure.\n\nAs we plant our flag in Toronto, we’re opening our doors to the city’s engineering community to discuss the complex challenges of moving from a \"cap table tool\" to a full-scale Financial ERP. If you’re interested in how high-scale data infrastructure meets the cutting edge of Agentic AI, this is the room you want to be in.\n\nThe Agenda:\n\n6:00 PM: Doors Open | Drinks, snacks, and Networking\n\n6:30 PM: Talk 1: Architecture for the ERP Vision\n\nExplore how we built the Customer Data Warehouse (DWH), a centerpiece of our modern data stack. We’ll dive into the technical hurdles of centralizing multi-product data and how we use Agentic AI to turn static records into dynamic, custom product experiences.\n\n7:15 PM: Talk 2: Mastering Unstructured Data at Scale\nLearn how we transform fragmented documents into a structured, queryable data repository. We’ll showcase how our platform team bridges the gap between raw LLM outputs and production-grade data products\n\n8:00 PM: Mix & Mingle with the Carta Engineering team\nDrinks and food will be provided!\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    }
+  ]
+}

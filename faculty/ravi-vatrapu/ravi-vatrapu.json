@@ -1,0 +1,636 @@
+{
+  "slug": "ravi-vatrapu",
+  "profile_url": "https://www.torontomu.ca/information-technology-management/faculty-research/ravi-vatrapu/",
+  "firstNameLastName": "Ravi Vatrapu",
+  "title": "Professor",
+  "department": "Department Information Technology Management",
+  "institution": "Toronto Metropolitan University",
+  "email": "vatrapu@torontomu.ca",
+  "telephone": "Phone 416-979-5000 x 544461",
+  "photo_url": "https://www.torontomu.ca/content/ryerson/information-technology-management/faculty-research/ravi-vatrapu/jcr%3acontent/resBiographyEmbed/thumbnailImage.img.jpg/1783440172678.jpg",
+  "biography": "Ravi Vatrapu is director of the Centre for Digital Enterprise Analytics and Leadership (DEAL), Loretta Rogers Research Chair in Digital Enterprise, and professor of computational social science at the School of Information Technology Management, Ted Rogers School of Management, Toronto Metropolitan University, Canada. Currently, he is a professor of computational social science (on leave) at the Department of Digitalization, Copenhagen Business School, Denmark; adjunct faculty at the Indian Institute of Management Rohtak, India; visiting professor at the Indian Institute of Management Visakhapatnam, India; and honorary visiting professor for the Engineering Schools of GITAM deemed to be University, India. He was the founding director of the Centre for Business Data Analytics ( bda.cbs.dk ) at the Copenhagen Business School. Formerly, he was an adjunct professor of applied computing at the Kristiania University College, Norway.\n\nProf. Vatrapu conducts transdisciplinary basic research on big data at the socio-technical intersections of computer science and social science with specific applications to managers in organizations, teachers in schools, and residents in communities. His current research, education, and service encompasses Big Social Data Analytics, Geospatial Analysis, Building Usage Analytics, and Bitcoin Blockchain Analytics.\n\nProf. Vatrapu’s current research focus is on big data analytics to design, develop and evaluate a novel set-theoretical approach to computational social science called Social Set Analytics (SSA) . Based on the enactive approach to the philosophy of mind, the phenomenological approach to sociology, and the mathematics of set theory, SSA conceptualizes digital interactions as social associations to identities, ideas, values, aspirations etc. SSA consists of a generative framework for the philosophy of computational social science, a theory of social data, conceptual and formal models of social data, and an analytical framework for combining big datasets with organizational and societal datasets. SSA seeks to generate meaningful facts, actionable insights, valuable insights, and sustainable impacts for multiple stakeholders.\n\nProf. Vatrapu’s publication record consists of 2 edited books, 8 book chapters, 25 journal articles, 127 conference proceedings, 16 tool demonstrations, 1 doctoral consortium paper, and 2 theses and dissertation monographs. His co-authored papers have received 5 best paper awards (HICSS, ICCE, CSCL, & CABS) and 4 best paper nominations (CHI, CSCL, CABS, & LDIC) at premier conferences in the academic disciplines of information systems, learning sciences, human-computer interaction, and operations management.\n\nDr. Vatrapu has successfully graduated 4 PhD students and mentored 5 Post-Doctoral Fellows. He currently supervises 2 PhD students at TRSM in Canada, and 4 PhD students at the Copenhagen Business School in Denmark. Since 2009, he successfully supervised and graduated more than 125 Master Thesis students from multiple degree programs (Computer Science, Communications, Marketing, Management, Finance and Economics) at Copenhagen Business School and The IT University of Copenhagen in Denmark and Kristiania University College in Norway.\n\nProf. Vatrapu had secured about 5 million CAD as PI/Co-PI in 11 different external research grants in competitive calls at the institutional, national and international levels.\n\nDr. Vatrapu holds a PhD in Communication and Information Sciences from the University of Hawaii at Manoa (USA), a Graduate Certificate in International Cultural Studies from East-West Centre (USA), a Master of Science in Computer Science and Applications from Virginia Tech (USA), and a Bachelor of Technology in Computer Science and Systems Engineering from Andhra University (India).",
+  "research_interests": [
+    "Business Data Analytics, Computational Social Science, Social Set Analysis, Learning Analytics & Teaching Analytics, Computer Supported Collaborative Learning (CSCL), Comparative Informatics"
+  ],
+  "select_research_and_professional_contributions": [
+    {
+      "publications_in_refereed_journals": "Kunst, K., Ringberg, T., & Vatrapu, R. (2021). Beyond Popularity: A User Perspective on Observable Behaviours in a Digital Platform. Information Systems Journal . https://doi.org/10.1111/isj.12365."
+    },
+    {
+      "publications_in_refereed_journals": "Kinra, A., Hald, K. S., Mukkamala, R. R., & Vatrapu, R. (2020). An Unstructured Big Data Approach for Country Logistics Performance Assessment in Global Supply Chains. International Journal of Operations and Production Management, 40(4), 439-458. https://doi.org/10.1108/IJOPM-07-2019-0544."
+    },
+    {
+      "publications_in_refereed_journals": "Yin, H. H. S., Langenheldt, K., Harlev, M., Mukkamala, R. R., & Vatrapu, R. (2019). Regulating Cryptocurrencies: A Supervised Machine Learning Approach to De-Anonymizing the Bitcoin Blockchain. Journal of Management Information Systems , 36 (1), 37-73. https://doi.org/10.1080/07421222.2018.1550550."
+    },
+    {
+      "publications_in_refereed_journals": "Zheng, X., Sun, S., Mukkamala, R. R., Vatrapu, R., & Ordieres-Meré, J. (2019). Accelerating Health Data Sharing: A Solution Based on the Internet of Things and Distributed Ledger Technologies. Journal of Medical Internet Research, 21(6), [e13583]. https://doi.org/10.2196/13583",
+      "url": "https://doi.org/10.2196/13583"
+    },
+    {
+      "publications_in_refereed_journals": "Jensen, T., Vatrapu, R., & Bjorn-Andersen, N. (2018). Avocados Crossing Borders: The Problem of Runaway Objects and the Solution of a Shipping Information Pipeline for Improving International Trade. Information Systems Journal."
+    },
+    {
+      "publications_in_refereed_journals": "Kunst, K., & Vatrapu, R. (2018). Understanding electronic word of behavior: conceptualization of the observable digital traces of consumers’ behaviors. Electronic Markets. doi:10.1007/s12525-018-0301-x"
+    },
+    {
+      "publications_in_refereed_journals": "Siikanen, M., Baltakys, K., Kanniainen, J., Vatrapu, R., Mukkamala, R., & Hussain, A. (2018). Facebook Drives Behavior of Passive Households in Stock Markets. Finance Research Letters, https://doi.org/10.1016/j.frl.2018.1003.1020."
+    },
+    {
+      "publications_in_refereed_journals": "Menon, K., Kärkkäinen, H., Jussila, J., Huhtamäki, J., Mukkamala, R. R., Lasrado, L., Vatrapu, R., & Hussain, A. (2018). Analysing the Role of Crowdfunding in Entrepreneurial Ecosystems: A Social Media Event Study of Two Competing Product Launches. International Journal of Entrepreneurship and Small Business."
+    },
+    {
+      "publications_in_refereed_journals": "Vatrapu, R., Mukkamala, R. R., Hussain, A., & Flesch, B. (2016). Social Set Analysis: A Set Theoretical Approach to Big Data Analytics. IEEE Access, 4, 2542-2571. [7462188]. DOI: 10.1109/ACCESS.2016.2559584"
+    },
+    {
+      "publications_in_refereed_journals": "Reimann, P., Bull, S., Kickmeier-Rust, M., Vatrapu,R., & Wasson, B (Editors). (2016). Measuring and Visualizing Learning in the Information-Rich Classroom . Routledge, New York.",
+      "url": "https://www.routledge.com/products/9781138021136"
+    }
+  ],
+  "research_funding": [
+    {
+      "grant_or_project_title": "Social Media & Society, Carlsberg Foundation (PI)",
+      "year": "2018",
+      "amount": "65,000 DKK"
+    },
+    {
+      "grant_or_project_title": "Big Social Data Analytics for Public Health: Copenhagen Health Innovation (PI)",
+      "year": "2016-2018",
+      "amount": "3,042,000 DKK",
+      "url": "https://copenhagenhealthinnovation.dk/oversigt/projektcases/"
+    },
+    {
+      "grant_or_project_title": "Big Social Data Analytics for Business: Industriens Fond: Big Data Tema (PI)",
+      "year": "2015-2018",
+      "amount": "6,200,000 DKK"
+    },
+    {
+      "grant_or_project_title": "Online Review Analytics, GN Audio (PI)",
+      "year": "2017",
+      "amount": "120,000 DKK"
+    },
+    {
+      "grant_or_project_title": "Rio Til Roskilde , Big Data Analytics Project for Roskilde Festival w/ IBM (Co-PI)",
+      "year": "2015-2018",
+      "amount": "450.000 DKK",
+      "url": "http://riotilroskilde.dk/"
+    },
+    {
+      "grant_or_project_title": "Networked Business Institute: Public-Private Partnership (PI)",
+      "year": "2014-2017",
+      "amount": "3,363,837 DKK",
+      "url": "http://www.networkedbusiness.org/"
+    },
+    {
+      "grant_or_project_title": "Novel Augmented Reality Services : Nordic Innovation (Co-PI)",
+      "year": "2012-2013",
+      "amount": "CBS: 140,000/1,501,500 NOK",
+      "url": "http://www.vtt.fi/inf/pdf/technology/2013/T126.pdf"
+    },
+    {
+      "grant_or_project_title": "International Networking Grants : Danish Ministry of Science (PI)",
+      "year": "2010-2012",
+      "amount": "1,080,000 DKK",
+      "url": "https://www.cbs.dk/en/research"
+    },
+    {
+      "grant_or_project_title": "NEXT-TELL : EU FP7 Large-Scale Integrating Project (Co-PI)",
+      "year": "2010-2014",
+      "amount": "CBS: 589,954/8,176,135 EUR",
+      "url": "http://www.next-tell.eu/"
+    }
+  ],
+  "teaching": [
+    {
+      "course_code": "ITM 830",
+      "course_title": "Blockchain in the Enterprise (Winter 2022)",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/information-technology-management/ITM/830.html"
+    },
+    {
+      "course_code": "ITM 330",
+      "course_title": "Supply Chain Process Architectures (Winter 2022)",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/information-technology-management/ITM/330.html"
+    },
+    {
+      "course_code": "ITM 501",
+      "course_title": "Predictive Analytics and Simulation (Fall 2021)",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/information-technology-management/ITM/501.html"
+    },
+    {
+      "course_code": "ITM 711",
+      "course_title": "Cloud Computing (Fall 2021)",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/information-technology-management/ITM/711.html"
+    },
+    {
+      "course_code": "MG 9205",
+      "course_title": "Directed Reading : Homophily & Conspiracy Theories (Winter 2022)"
+    },
+    {
+      "course_code": "MT 8310",
+      "course_title": "FinTech: Principles and Applications (Spring/Summer 2020)"
+    }
+  ],
+  "education": [
+    "PhD, Communication and Information Sciences, University of Hawai‘i at Mānoa, USA",
+    "MSc, Computer Science and Applications, Virginia Tech, USA",
+    "BTech, Computer Science and Systems Engineering, Andhra University, India"
+  ],
+  "special_awards_honors_and_professional_memberships": [
+    "Best Paper Award # , HICSS 2018, Hawaii, USA (List of Publications: C.114)",
+    "Best Student Paper Award # , HICSS 2018, Hawaii, USA ( # same paper, List of Publications: C.114)",
+    "Best Paper Nomination , LDIC 2016, Bremen, Germany (List of Publications: C.97)",
+    "Best Paper Award , ACM CABS 2014, Kyoto, Japan (List of Publications: C.62)",
+    "Best Paper Nomination , ACM CABS 2014, Kyoto, Japan (List of Publications: C.61)",
+    "Best Student Paper Award* , CSCL 2009, Rhodes, Greece (List of Publications: C.22)",
+    "Best Paper Nomination* , CSCL 2009, Rhodes, Greece (*same paper, List of Publications: C.22)",
+    "Best Paper Nomination , ACM CHI 2009, Boston, USA (List of Publications: C.18)",
+    "Best Paper Award , ICCE 2007, Hiroshima, Japan (List of Publications: C.13)",
+    "Research Prize Nomination 2018, Danish Society for Education in Business (DSEB)",
+    "Research Dissemination Prize 2016 , Danish Society for Education in Business (DSEB)",
+    {
+      "title": "Research Impact : UN Report: Mobilizing Sustainable Transport for Development , former United Nation General Secretary, Ban Ki-Moon mentions Shipping Information Pipeline (SIP) as an example of IT solutions that support mobilizing sustainable transport for containerized shipping. (List of Publications: J17, C.62, C.63 & C.64)",
+      "url": "https://www.dropbox.com/s/2r5al2re7d1h038/mobilizing-sustainable-transport-for-development-en.pdf?dl=0"
+    },
+    "Research Excellence and Industry Investment Assessment: Copenhagen Capital Region (Region H): Greater Copenhagen From Science to Business: Social Big Data"
+  ],
+  "in_the_media": [
+    {
+      "title": "Techgiganter slipper for let - på fem punkter , Danish National Newspaper, Politiken on 10 Nov 2018, p. 4",
+      "url": "https://research.cbs.dk/en/publications/techgiganter-slipper-for-let-p%C3%A5-fem-punkter"
+    },
+    {
+      "title": "Extracts: Statement by Mariya Gabriel, Member of the EC, on the Code of Practice on Online Disinformation",
+      "url": "https://research.cbs.dk/en/clippings/extracts-from-the-statement-by-mariya-gabriel-member-of-the-ec-on"
+    },
+    {
+      "title": "Big Social Data Analytics in Equity Trading: TV2 Business; Original Airing Date: 28-Dec-2016. ( video )",
+      "url": "https://www.dropbox.com/s/q85tgimajqi28vo/RaviVatrapu-TV2Business-Interview-28DEC2016.mp4?dl=0"
+    },
+    "Flash Mob Marketing: 21 SØNDAG of Danish Radio (DR); Original Airing Date: 30-May-2010. (video)",
+    {
+      "title": "EU Commission Takes Aim at Disinformation, Admits Funding Deficit",
+      "url": "https://research.cbs.dk/en/clippings/eu-commission-takes-aim-at-disinformation-admits-funding-deficit"
+    },
+    {
+      "title": "Code of Practice on Disinformation Fails to Tackle the Scourge of Fake News",
+      "url": "https://research.cbs.dk/en/clippings/code-of-practice-on-disinformation-fails-to-tackle-the-scourge-of"
+    },
+    {
+      "title": "Facebook og Twitter vil tøjle brugen af bots for at bekæmpe misinformation",
+      "url": "https://research.cbs.dk/en/clippings/facebook-og-twitter-vil-t%C3%B8jle-brugen-af-bots-for-at-bek%C3%A6mpe-misin"
+    },
+    {
+      "title": "Sounding Board of Forum on Disinformation Online Issues Unanimous Opinion on So-called Code of Practice",
+      "url": "https://research.cbs.dk/en/clippings/sounding-board-of-forum-on-disinformation-online-issues-unanimous"
+    },
+    {
+      "title": "Fake news fighter: Nation sponsored disinformation worries me",
+      "url": "https://research.cbs.dk/en/clippings/fake-news-fighter-nation-sponsored-disinformation-worries-me"
+    }
+  ],
+  "external_links": [
+    {
+      "label": "bda.cbs.dk",
+      "url": "http://bda.cbs.dk/"
+    },
+    {
+      "label": "Social Set Analytics (SSA)",
+      "url": "https://ieeexplore.ieee.org/document/7462188"
+    },
+    {
+      "label": "Google Scholar Citations",
+      "url": "https://scholar.google.com/citations?user=_wMf25IAAAAJ&amp;hl=en"
+    },
+    {
+      "label": "https://doi.org/10.2196/13583",
+      "url": "https://doi.org/10.2196/13583"
+    },
+    {
+      "label": "Measuring and Visualizing Learning in the Information-Rich Classroom",
+      "url": "https://www.routledge.com/products/9781138021136"
+    },
+    {
+      "label": "Copenhagen Health Innovation",
+      "url": "https://copenhagenhealthinnovation.dk/oversigt/projektcases/"
+    },
+    {
+      "label": "Rio Til Roskilde",
+      "url": "http://riotilroskilde.dk/"
+    },
+    {
+      "label": "Networked Business Institute:",
+      "url": "http://www.networkedbusiness.org/"
+    },
+    {
+      "label": "Novel Augmented Reality Services",
+      "url": "http://www.vtt.fi/inf/pdf/technology/2013/T126.pdf"
+    },
+    {
+      "label": "International Networking Grants",
+      "url": "https://www.cbs.dk/en/research"
+    },
+    {
+      "label": "NEXT-TELL",
+      "url": "http://www.next-tell.eu/"
+    },
+    {
+      "label": "UN Report: Mobilizing Sustainable Transport for Development",
+      "url": "https://www.dropbox.com/s/2r5al2re7d1h038/mobilizing-sustainable-transport-for-development-en.pdf?dl=0"
+    },
+    {
+      "label": "Techgiganter slipper for let - på fem punkter",
+      "url": "https://research.cbs.dk/en/publications/techgiganter-slipper-for-let-p%C3%A5-fem-punkter"
+    },
+    {
+      "label": "Extracts: Statement by Mariya Gabriel, Member of the EC, on the Code of Practice on Online Disinformation",
+      "url": "https://research.cbs.dk/en/clippings/extracts-from-the-statement-by-mariya-gabriel-member-of-the-ec-on"
+    },
+    {
+      "label": "video",
+      "url": "https://www.dropbox.com/s/q85tgimajqi28vo/RaviVatrapu-TV2Business-Interview-28DEC2016.mp4?dl=0"
+    },
+    {
+      "label": "EU Commission Takes Aim at Disinformation, Admits Funding Deficit",
+      "url": "https://research.cbs.dk/en/clippings/eu-commission-takes-aim-at-disinformation-admits-funding-deficit"
+    },
+    {
+      "label": "Code of Practice on Disinformation Fails to Tackle the Scourge of Fake News",
+      "url": "https://research.cbs.dk/en/clippings/code-of-practice-on-disinformation-fails-to-tackle-the-scourge-of"
+    },
+    {
+      "label": "Facebook og Twitter vil tøjle brugen af bots for at bekæmpe misinformation",
+      "url": "https://research.cbs.dk/en/clippings/facebook-og-twitter-vil-t%C3%B8jle-brugen-af-bots-for-at-bek%C3%A6mpe-misin"
+    },
+    {
+      "label": "Sounding Board of Forum on Disinformation Online Issues Unanimous Opinion on So-called Code of Practice",
+      "url": "https://research.cbs.dk/en/clippings/sounding-board-of-forum-on-disinformation-online-issues-unanimous"
+    },
+    {
+      "label": "Fake news fighter: Nation sponsored disinformation worries me",
+      "url": "https://research.cbs.dk/en/clippings/fake-news-fighter-nation-sponsored-disinformation-worries-me"
+    }
+  ],
+  "openalex": {
+    "id": "A5074288048",
+    "topics": [
+      "Digital Marketing and Social Media",
+      "Online Learning and Analytics",
+      "Innovative Teaching and Learning Methods",
+      "Data Visualization and Analytics",
+      "Usability and User Interface Design"
+    ],
+    "top_publications": [
+      {
+        "id": "W2900659066",
+        "doi": "https://doi.org/10.1109/healthcom.2018.8531125",
+        "title": "Blockchain-based Personal Health Data Sharing System Using Cloud Storage",
+        "publication_year": 2018,
+        "authors": [
+          "Xiaochen Zheng",
+          "Raghava Rao Mukkamala",
+          "Ravi Kiran Vatrapu",
+          "Joaqun Ordieres-Mere"
+        ],
+        "authors_count": 4,
+        "journal": "IEEE International Conference on e-Health Networking, Applications and Services (Healthcom)",
+        "volume": null,
+        "issue": null,
+        "first_page": "1",
+        "last_page": "6",
+        "oa_url": "https://research.cbs.dk/en/publications/29673192-6d93-4040-9bbe-dcedcdca968c",
+        "cited_by_count": 320,
+        "primary_topic": "Blockchain Technology Applications and Security",
+        "topics": [
+          "Blockchain Technology Applications and Security",
+          "Cloud Data Security Solutions",
+          "Blockchain Technology in Education and Learning"
+        ],
+        "abstract": "With the advent of rapid development of wearable technology and mobile computing, huge amount of personal health-related data is being generated and accumulated on continuous basis at every moment. These personal datasets contain valuable information and they belong to and asset of the individual users, hence should be owned and controlled by themselves. Currently most of such datasets are stored…",
+        "related_publications": [
+          {
+            "id": "W4296443549",
+            "doi": "https://doi.org/10.1109/icesc54411.2022.9885686",
+            "title": "Secured Health Data Sharing System using Cloud Technology and Blockchain with Machine learning",
+            "publication_year": 2022,
+            "authors": [
+              "S Jayanthy",
+              "P. Gomathi",
+              "Kirshna Kumar",
+              "R.S. Haresh Ram"
+            ],
+            "authors_count": 4,
+            "journal": "International Conference on Electronics and Sustainable Communication Systems (ICESC)",
+            "volume": null,
+            "issue": null,
+            "first_page": "656",
+            "last_page": "661",
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Blockchain Technology Applications and Security",
+            "topics": [
+              "Blockchain Technology Applications and Security",
+              "Cloud Data Security Solutions",
+              "Internet of Things and AI"
+            ],
+            "abstract": "This paper proposes a systematic approach for storing and managing personal health related dynamic data using the concept of blockchain supported with cloud storage to store huge amounts of records with high integrity and security. In addition, this paper gives out a data segregation and quality inspection module which works on the concept of Naive Bayes Classification algorithm. The main…"
+          },
+          {
+            "id": "W4281992310",
+            "doi": "https://doi.org/10.1007/978-981-19-0098-3_55",
+            "title": "Cloud-Based Patient Health Information Exchange System Using Blockchain Technology",
+            "publication_year": 2022,
+            "authors": [
+              "Prashant Singh",
+              "Dhyanendra Jain",
+              "Anupam Kumar Sharma",
+              "Ashu Jain",
+              "Prashant Vats"
+            ],
+            "authors_count": 5,
+            "journal": "Lecture notes in networks and systems",
+            "volume": null,
+            "issue": null,
+            "first_page": "569",
+            "last_page": "577",
+            "oa_url": null,
+            "cited_by_count": 25,
+            "primary_topic": "Blockchain Technology Applications and Security",
+            "topics": [
+              "Blockchain Technology Applications and Security",
+              "Electronic Health Records Systems",
+              "Cloud Data Security Solutions"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W2908126445",
+            "doi": "https://doi.org/10.1007/978-3-319-99058-3_5",
+            "title": "Blockchain-Based Decentralized Accountability and Self-Sovereignty in Healthcare Systems",
+            "publication_year": 2018,
+            "authors": [
+              "Sachin S. Shetty",
+              "Xueping Liang",
+              "Daniel Bowden",
+              "Juan Zhao",
+              "Lingchen Zhang"
+            ],
+            "authors_count": 5,
+            "journal": "Springer eBooks",
+            "volume": null,
+            "issue": null,
+            "first_page": "119",
+            "last_page": "149",
+            "oa_url": null,
+            "cited_by_count": 16,
+            "primary_topic": "Blockchain Technology Applications and Security",
+            "topics": [
+              "Blockchain Technology Applications and Security",
+              "Blockchain Technology in Education and Learning",
+              "Cloud Data Security Solutions"
+            ],
+            "abstract": null
+          }
+        ]
+      },
+      {
+        "id": "W2927143629",
+        "doi": "https://doi.org/10.1080/07421222.2018.1550550",
+        "title": "Regulating Cryptocurrencies: A Supervised Machine Learning Approach to De-Anonymizing the Bitcoin Blockchain",
+        "publication_year": 2019,
+        "authors": [
+          "Hao Hua Sun Yin",
+          "Klaus Christian Langenheldt",
+          "Mikkel Alexander Harlev",
+          "Raghava Rao Mukkamala",
+          "Ravi Kiran Vatrapu"
+        ],
+        "authors_count": 5,
+        "journal": "Journal of Management Information Systems",
+        "volume": "36",
+        "issue": "1",
+        "first_page": "37",
+        "last_page": "73",
+        "oa_url": null,
+        "cited_by_count": 278,
+        "primary_topic": "Blockchain Technology Applications and Security",
+        "topics": [
+          "Blockchain Technology Applications and Security",
+          "Privacy-Preserving Technologies in Data",
+          "Internet Traffic Analysis and Secure E-voting"
+        ],
+        "abstract": "Bitcoin is a cryptocurrency whose transactions are recorded on a distributed, openly accessible ledger. On the Bitcoin Blockchain, an owning entity’s real-world identity is hidden behind a pseudonym, a so-called address. Therefore, Bitcoin is widely assumed to provide a high degree of anonymity, which is a driver for its frequent use for illicit activities. This paper presents a novel approach…",
+        "related_publications": [
+          {
+            "id": "W2782052028",
+            "doi": "https://doi.org/10.24251/hicss.2018.443",
+            "title": "Breaking Bad: De-Anonymising Entity Types on the Bitcoin Blockchain Using Supervised Machine Learning",
+            "publication_year": 2018,
+            "authors": [
+              "Mikkel Alexander Harlev",
+              "Haohua Sun Yin",
+              "Klaus Christian Langenheldt",
+              "Raghava Rao Mukkamala",
+              "Ravi Kiran Vatrapu"
+            ],
+            "authors_count": 5,
+            "journal": "Hawaii International Conference on System Sciences (HICSS)",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://scholarspace.manoa.hawaii.edu/bitstream/10125/50331/1/paper0444.pdf",
+            "cited_by_count": 183,
+            "primary_topic": "Blockchain Technology Applications and Security",
+            "topics": [
+              "Blockchain Technology Applications and Security",
+              "Privacy-Preserving Technologies in Data",
+              "Internet Traffic Analysis and Secure E-voting"
+            ],
+            "abstract": "Bitcoin is a cryptocurrency whose transactions are recorded on a distributed, openly accessible ledger. On the Bitcoin Blockchain, an entity’s real-world identity is hidden behind a pseudonym, a so-called address. Therefore, Bitcoin is widely assumed to provide a high degree of anonymity, which is a driver for its frequent use for illicit activities. This paper presents a novel approach for…"
+          },
+          {
+            "id": "W4389681535",
+            "doi": "https://doi.org/10.21203/rs.3.rs-3734345/v1",
+            "title": "Supervised Machine Learning Framework for Deanonymization of Transactional Entities in Decentralized Infrastructure Environment",
+            "publication_year": 2023,
+            "authors": [
+              "Rohit Saxena",
+              "Deepak Arora",
+              "Vishal Nagar"
+            ],
+            "authors_count": 3,
+            "journal": "Research Square",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://www.researchsquare.com/article/rs-3734345/latest.pdf",
+            "cited_by_count": 2,
+            "primary_topic": "Blockchain Technology Applications and Security",
+            "topics": [
+              "Blockchain Technology Applications and Security",
+              "Privacy-Preserving Technologies in Data",
+              "Internet Traffic Analysis and Secure E-voting"
+            ],
+            "abstract": "A public ledger is used by Bitcoin, a digital currency, to keep track of transactions. The owner of the Bitcoin keeps their identity secret and is identified only by their unique address. This indicates that because Bitcoin offers anonymity, it may be utilized for illicit purposes on a regular basis. This study presents a supervised machine learning approach for predicting…"
+          },
+          {
+            "id": "W4399673660",
+            "doi": "https://doi.org/10.1504/ijesdf.2025.147182",
+            "title": "A supervised machine learning based framework for deanonymisation of blockchain transactions",
+            "publication_year": 2024,
+            "authors": [
+              "Vishal Nagar",
+              "Deepak Arora",
+              "Rohit Saxena"
+            ],
+            "authors_count": 3,
+            "journal": "International Journal of Electronic Security and Digital Forensics",
+            "volume": "17",
+            "issue": "4",
+            "first_page": "535",
+            "last_page": "561",
+            "oa_url": null,
+            "cited_by_count": 1,
+            "primary_topic": "Blockchain Technology Applications and Security",
+            "topics": [
+              "Blockchain Technology Applications and Security",
+              "Internet Traffic Analysis and Secure E-voting",
+              "Privacy-Preserving Technologies in Data"
+            ],
+            "abstract": "As a cryptocurrency, Bitcoin serves as a decentralised ledger for recording transactions. The owner of a Bitcoin keeps their identity secret and hides it behind a special address known as a pseudonym. Because Bitcoin offers anonymity, it has evolved into the favoured option for cybercriminals involved in illegal activities. In this research, supervised machine learning has been used to propose…"
+          }
+        ]
+      },
+      {
+        "id": "W2061388204",
+        "doi": "https://doi.org/10.1016/j.compedu.2006.10.007",
+        "title": "Beyond threaded discussion: Representational guidance in asynchronous collaborative learning environments",
+        "publication_year": 2007,
+        "authors": [
+          "Daniel D. Suthers",
+          "Ravi Kiran Vatrapu",
+          "Richard Medina",
+          "Samuel Joseph",
+          "Nathan Dwyer"
+        ],
+        "authors_count": 5,
+        "journal": "Computers & Education",
+        "volume": "50",
+        "issue": "4",
+        "first_page": "1103",
+        "last_page": "1127",
+        "oa_url": "https://scholarspace.manoa.hawaii.edu/bitstreams/fcda5647-14a5-4e9c-88e2-b840fddf9364/download",
+        "cited_by_count": 240,
+        "primary_topic": "Innovative Teaching and Learning Methods",
+        "topics": [
+          "Innovative Teaching and Learning Methods",
+          "Online and Blended Learning",
+          "Visual and Cognitive Learning Processes"
+        ],
+        "abstract": null,
+        "related_publications": [
+          {
+            "id": "W2130437265",
+            "doi": "https://doi.org/10.3115/1599600.1599729",
+            "title": "Conceptual representations enhance knowledge construction in asynchronous collaboration",
+            "publication_year": 2007,
+            "authors": [
+              "Daniel D. Suthers",
+              "Ravi Kiran Vatrapu",
+              "Richard Medina",
+              "Sam Joseph",
+              "Nathan Dwyer"
+            ],
+            "authors_count": 5,
+            "journal": "Computer-supported collaborative learning/The Computer-Supported Collaborative Learning Conference",
+            "volume": null,
+            "issue": null,
+            "first_page": "705",
+            "last_page": "714",
+            "oa_url": "https://scholarspace.manoa.hawaii.edu/bitstreams/babd1b86-a382-44d5-a82c-33c796d7c939/download",
+            "cited_by_count": 24,
+            "primary_topic": "Innovative Teaching and Learning Methods",
+            "topics": [
+              "Innovative Teaching and Learning Methods",
+              "Online and Blended Learning",
+              "Visual and Cognitive Learning Processes"
+            ],
+            "abstract": "An experimental study of asynchronously communicating dyads tested the claim that conceptual representations could more effectively support collaborative knowledge construction in online learning than threaded discussions. Results showed that users of conceptual representations created more hypotheses earlier in the experimental sessions and elaborated on hypotheses more than users of threaded discussions. Participants using conceptual representations were more likely to converge…"
+          },
+          {
+            "id": "W2131973587",
+            "doi": "https://doi.org/10.1109/hicss.2006.417",
+            "title": "Representational Effects in Asynchronous Collaboration: A Research Paradigm and Initial Analysis",
+            "publication_year": 2006,
+            "authors": [
+              "Daniel D. Suthers",
+              "Ravi Kiran Vatrapu",
+              "Samuel Joseph",
+              "Nathan Dwyer",
+              "Richard Medina"
+            ],
+            "authors_count": 5,
+            "journal": "Hawaii International Conference on System Sciences (HICSS)",
+            "volume": null,
+            "issue": null,
+            "first_page": "3b",
+            "last_page": "3b",
+            "oa_url": "https://scholarspace.manoa.hawaii.edu/bitstreams/2403848b-8f87-4253-b51c-b08ce118f4d4/download",
+            "cited_by_count": 12,
+            "primary_topic": "Online and Blended Learning",
+            "topics": [
+              "Online and Blended Learning",
+              "Innovative Teaching and Learning Methods",
+              "Visual and Cognitive Learning Processes"
+            ],
+            "abstract": "Researchers have argued that tools for online learning should provide representational support for the conceptual structure of a problem area in order to address issues of coherence and convergence and more effectively support collaborative knowledge construction. The study described in this paper sets out to investigate the merits of knowledge representations and of two alternative ways they may be related…"
+          },
+          {
+            "id": "W1592233086",
+            "doi": null,
+            "title": "Analysis of science knowledge construction in an asynchronous discussion group",
+            "publication_year": 2010,
+            "authors": [
+              "Kok Pin Chia"
+            ],
+            "authors_count": 1,
+            "journal": "NIE Digital Repository (National Institute of Education, Nanyang Technological University)",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Innovative Teaching and Learning Methods",
+            "topics": [
+              "Innovative Teaching and Learning Methods",
+              "Online and Blended Learning",
+              "Science Education and Pedagogy"
+            ],
+            "abstract": "This dissertation introduces two methodologies - Knowledge Construction – Message Map (KCMM) and Knowledge Construction – Message Graph (KCMG), for analyzing knowledge-construction as well as mis-construction occurring in an online asynchronous discussion forum that could potentially advance understanding of these processes. The ubiquitous adoption of online asynchronous discussion forum in the field of Computer Supported Collaborative Learning (CSCL) has far…"
+          }
+        ]
+      }
+    ]
+  },
+  "ttw": [
+    {
+      "url": "https://luma.com/dbyusoao",
+      "slug": "dbyusoao",
+      "title": "BCCC PowerTech Roundtable 2026",
+      "description": "Event Overview\nCanada and Brazil share strong innovation ecosystems and growing opportunities for collaboration across technology, research and entrepreneurship.\nThe BCCC PowerTech Roundtable 2026 brings together senior leaders from government, academia and industry to explore how the two countries can further strengthen bilateral ties in applied research, technology commercialization, talent integration and intellectual property governance.\nHosted during Toronto Tech Week at Toronto Metropolitan University, this executive-level dialogue will focus on practical pathways for cross-border expansion, nearshore innovation and strategic market diversification.\nAttendees\nThis event welcomes professionals, executives, entrepreneurs, investors, academics, and institutions from the Technology and Education sectors, as well as organizations whose business activities connect with innovation, digital transformation, talent development, research, or international collaboration.\nIt is also an excellent opportunity for those interested in learning more about how the Brazil-Canada Chamber of Commerce (BCCC) is helping strengthen the bilateral innovation and education ecosystem between Brazil and Canada.\nOrganizer\nPromoted by the Brazil-Canada Chamber of Commerce (BCCC), and supported by Toronto Metropolitan University, Science Discovery Zone, Canada Starthub and Prima IP, the roundtable is designed to foster meaningful executive dialogue and strengthen long-term bilateral alignment.\nRegistrations\nApply now to attend the event as an Observer. Attendance is curated to ensure a high-level, focused exchange.\nToronto Tech Week\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/77gsy7qj",
+      "slug": "77gsy7qj",
+      "title": "IEEE Canada Blockchain Forum 2026 (4th edition)",
+      "description": "The IEEE Blockchain Forum is returning for the fourth time as part of Toronto Tech Week. The goal of this compact one-day event is to congregate builders, researchers, academics, and engineers building blockchain protocols, infrastructure, and decentralized software applications.\nThe call for speakers is live!\nTheme\nJoin us to explore the intersection of payments and agentic AI, where stablecoins might meet OpenClaw and ERC-8004 among others...\nLunch will be provided.\nHow to register (IMPORTANT: it's not on Luma!)\n\nThis Luma page is only a façade to showcase the event. More information about the program and the registration process is provided on the official IEEE site.\nEarly bid pricing is in effect (70% off) until mid-April.\nBuilt by Toronto, for the World\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/hup7oglg",
+      "slug": "hup7oglg",
+      "title": "Robinhood Toronto - Engineering The Future of Finance Information Session & Networking Event",
+      "description": "Back by popular demand, we’re thrilled to invite you to Robinhood Markets’ first event of 2026 - an Engineering Information Session & Networking Event at our Toronto Head Quarters on May 28th at 5:30pm in downtown Toronto, focused on Engineering the Future of Finance.\nWe invite you to join us for a dynamic evening where we’ll unpack the technologies engineering and how they inform what we’re building next. This is a truly unique opportunity to connect with  Senior Leadership along with Engineers from our Brokerage, Crypto, and Infrastructure teams.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    }
+  ]
+}

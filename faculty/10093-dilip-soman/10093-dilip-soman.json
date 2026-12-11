@@ -1,0 +1,857 @@
+{
+  "lastName": "Soman",
+  "personalWebsites": [
+    {
+      "typeDisplayName": "Department",
+      "label": "Data Sciences Institute",
+      "url": "https://datasciences.utoronto.ca/"
+    },
+    {
+      "typeDisplayName": "LinkedIn",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/dilip-soman-7039bb/"
+    },
+    {
+      "typeDisplayName": "Google Scholar",
+      "label": "Google Scholar",
+      "url": "https://scholar.google.ca/citations?hl=en&user=rrdBLIIAAAAJ"
+    },
+    {
+      "typeDisplayName": "Department",
+      "label": "Department",
+      "url": "https://www.rotman.utoronto.ca/"
+    },
+    {
+      "typeDisplayName": "X (Twitter)",
+      "url": "https://twitter.com/dilipsoman?ref_src=twsrc^google|twcamp^serp|twgr^author"
+    },
+    {
+      "typeDisplayName": "Other",
+      "label": "Dilip Soman | UNSSC  United Nations System Staff College",
+      "url": "https://www.unssc.org/about-unssc/speakers-and-collaborators/dilip-soman"
+    }
+  ],
+  "tabSummaryAbout": {
+    "value": "<p>Dilip Soman is a Canada Research Chair in Behavioural Science and Economics. His research is in the area of behavioural science and its applications to consumer wellbeing, marketing and policy. He is the author of \"The Last Mile\" [University of Toronto Press] and teaches a massive open online course [MOOC] \"BE101X: Behavioural Economics in Action\" on EdX.<br /><br />Areas of expertise: Behavioural economics, Behavioural finance, Consumer behaviour, Consumer psychology and decision making, Data-driven decision making, Digital marketing, Market research, Marketing, Pricing, Public policy<br /><br />Media availability: TV, Radio, Print/Online</p>",
+    "htmlStripped": "Dilip Soman is a Canada Research Chair in Behavioural Science and Economics. His research is in the area of behavioural science and its applications to consumer wellbeing, marketing and policy. He is the author of \"The Last Mile\" [University of Toronto Press] and teaches a massive open online course [MOOC] \"BE101X: Behavioural Economics in Action\" on EdX.Areas of expertise: Behavioural economics, Behavioural finance, Consumer behaviour, Consumer psychology and decision making, Data-driven decision making, Digital marketing, Market research, Marketing, Pricing, Public policyMedia availability: TV, Radio, Print/Online"
+  },
+  "linkedObjectIds": {
+    "publications": [
+      60663,
+      73743,
+      73744,
+      99564,
+      105484,
+      105493,
+      115226,
+      115236,
+      115243,
+      127565,
+      141526,
+      148574,
+      158011,
+      158022,
+      158025,
+      158030,
+      158032,
+      166262,
+      167860,
+      167861,
+      167862,
+      167863,
+      167864,
+      167865,
+      167866,
+      167867,
+      167868,
+      167869,
+      167870,
+      167871,
+      167872,
+      167873,
+      167874,
+      167875,
+      167876,
+      167858,
+      167859,
+      167856,
+      167857,
+      396790,
+      440836,
+      442631,
+      442749,
+      410335,
+      410336,
+      446579,
+      446580,
+      446582,
+      471659,
+      474277,
+      493489,
+      530188,
+      530584,
+      530585,
+      530586,
+      530587,
+      530588,
+      530589,
+      530590,
+      530591,
+      530592,
+      530583,
+      530582,
+      530581,
+      530580,
+      530579,
+      530578,
+      530577,
+      530576,
+      530575,
+      530574,
+      544362,
+      554350,
+      530595,
+      530596,
+      530597,
+      576520,
+      585339,
+      605059,
+      607185,
+      608886,
+      626207,
+      626208,
+      764438,
+      769554,
+      769738,
+      802865,
+      804662,
+      926578,
+      1015272,
+      1030339,
+      1033172,
+      1033182,
+      1033183,
+      1033184,
+      919769,
+      1044658,
+      1084370,
+      1015273,
+      1015274,
+      1084371,
+      1084372,
+      1084373,
+      1361881,
+      1377232,
+      1384410,
+      1584809,
+      1704838,
+      1721907,
+      1853737,
+      2103258
+    ],
+    "grants": [
+      657013,
+      660343,
+      663274,
+      665323,
+      667603,
+      668312,
+      677297,
+      680803,
+      681593,
+      684007,
+      684232,
+      684885,
+      687214,
+      687939,
+      687988,
+      688546,
+      691708,
+      691978,
+      692438,
+      696488,
+      701225,
+      701519,
+      701544,
+      702305,
+      706586,
+      706728,
+      707578,
+      707580,
+      711344,
+      711473,
+      711791,
+      712861,
+      712862,
+      716802,
+      716803,
+      717224,
+      717225,
+      718404,
+      722233,
+      722312,
+      723045,
+      723872,
+      731849
+    ],
+    "professionalActivities": [
+      633983,
+      633984,
+      633986,
+      633988,
+      633990,
+      633991,
+      633993,
+      633995,
+      1043536
+    ]
+  },
+  "customFilterThree": [
+    "Industry Projects",
+    "Media enquiries",
+    "Masters Research or PhD student supervision"
+  ],
+  "degrees": [
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "University of Chicago, Chicago, United States",
+        "organisation": "University of Chicago",
+        "city": "Chicago",
+        "country": "United States"
+      },
+      "name": "PhD"
+    },
+    {
+      "institution": {
+        "countryCode": "IN",
+        "singleLineFormat": "Indian Institute of Mananagement, India",
+        "organisation": "Indian Institute of Mananagement",
+        "country": "India"
+      },
+      "name": "MBA"
+    },
+    {
+      "institution": {
+        "countryCode": "IN",
+        "singleLineFormat": "University of Bombay, India",
+        "organisation": "University of Bombay",
+        "country": "India"
+      },
+      "name": "BE"
+    }
+  ],
+  "phoneNumbers": [
+    {
+      "typeDisplayName": "Work",
+      "number": "416-946-0195"
+    }
+  ],
+  "academicAppointments": [
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "Rotman School, University of Toronto, Canada",
+        "organisation": "Rotman School, University of Toronto",
+        "country": "Canada"
+      },
+      "position": "Corus Chair in Communication Strategy and Professor of Marketing; then Canada Research Chair",
+      "startDate": {
+        "year": 2003,
+        "dateTime": "2003-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "Behavioural Economics in Action at Rotman [BEAR], University of Toronto, Canada",
+        "organisation": "Behavioural Economics in Action at Rotman [BEAR], University of Toronto",
+        "country": "Canada"
+      },
+      "position": "Director",
+      "startDate": {
+        "year": 2015,
+        "dateTime": "2015-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, India Innovation Institute, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "subOrganisation": "India Innovation Institute",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "endDate": {
+        "year": 2015,
+        "dateTime": "2015-01-01T00:00:00-06:00"
+      },
+      "position": "Director",
+      "startDate": {
+        "year": 2011,
+        "dateTime": "2011-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "CN",
+        "singleLineFormat": "Hong Kong University of Science and Technology, Hong Kong, China",
+        "organisation": "Hong Kong University of Science and Technology",
+        "city": "Hong Kong",
+        "country": "China"
+      },
+      "endDate": {
+        "year": 2003,
+        "dateTime": "2003-01-01T00:00:00-06:00"
+      },
+      "position": "Assistant, then Associate Professor of Marketing",
+      "startDate": {
+        "year": 1999,
+        "dateTime": "1999-01-01T00:00:00-06:00"
+      }
+    },
+    {
+      "institution": {
+        "countryCode": "US",
+        "singleLineFormat": "University of Colorado Boulder, Boulder, United States",
+        "organisation": "University of Colorado Boulder",
+        "city": "Boulder",
+        "country": "United States"
+      },
+      "endDate": {
+        "year": 1999,
+        "dateTime": "1999-01-01T00:00:00-06:00"
+      },
+      "position": "Assistant Professor of Marketing",
+      "startDate": {
+        "year": 1996,
+        "dateTime": "1996-01-01T00:00:00-06:00"
+      }
+    }
+  ],
+  "discoveryId": "10093",
+  "emailAddress": {
+    "address": "dilip.soman@rotman.utoronto.ca"
+  },
+  "explicitGroupMemberships": [
+    81,
+    291
+  ],
+  "firstNameLastName": "Dilip Soman",
+  "equipmentLinkTypes": [],
+  "objectId": 10093,
+  "updatedWhen": "2026-12-05T04:31:36.5682127-06:00",
+  "tabSummaryGrants": {
+    "value": "* Behavioural economics<br />* Behavioural finance<br />* Consumer behaviour<br />* Consumer psychology and decision making<br />* Data-driven decision making<br />* Digital marketing<br />* Market research<br />* Marketing<br />* Pricing<br />* Public policy<br /><br />Professor Soman teaches courses in Behavioural Economics, Managing Customer Value, Pricing, Managerial Decision Making, and Marketing Strategy. His research interests are primarily in the areas of Behavioral Economics, Consumer Behavior, Spending and Saving, Mental Accounting, Sales Promotion and Services Management.",
+    "htmlStripped": "* Behavioural economics* Behavioural finance* Consumer behaviour* Consumer psychology and decision making* Data-driven decision making* Digital marketing* Market research* Marketing* Pricing* Public policyProfessor Soman teaches courses in Behavioural Economics, Managing Customer Value, Pricing, Managerial Decision Making, and Marketing Strategy. His research interests are primarily in the areas of Behavioral Economics, Consumer Behavior, Spending and Saving, Mental Accounting, Sales Promotion and Services Management."
+  },
+  "elementsUserProfileUrl": "https://utoronto.elements.symplectic.org/userprofile.html?uid=10093",
+  "hasThumbnail": true,
+  "discoveryUrlId": "10093-dilip-soman",
+  "initials": "D",
+  "customFilterTwo": [
+    "Psychology, social and behavioural aspects",
+    "Finance",
+    "Economic systems",
+    "Economics",
+    "Social psychology",
+    "Decisions and risk analysis"
+  ],
+  "orcid": {
+    "value": "0000-0001-5998-4153",
+    "uri": "https://orcid.org/0000-0001-5998-4153"
+  },
+  "positions": [
+    {
+      "position": "Professor",
+      "department": "Joseph L. Rotman School of Management",
+      "fromInstitutionalAppointment": false
+    }
+  ],
+  "groupLinkTypes": [],
+  "categoriesWithLinkedFavourites": {
+    "grants": false,
+    "professionalActivities": false,
+    "publications": false,
+    "teachingActivities": false,
+    "impact": false,
+    "projects": false,
+    "groups": false
+  },
+  "tags": {
+    "explicit": [
+      {
+        "value": "Psychology, social and behavioural aspects"
+      },
+      {
+        "value": "Finance"
+      },
+      {
+        "value": "Economic systems"
+      },
+      {
+        "value": "Economics"
+      },
+      {
+        "value": "Social psychology"
+      },
+      {
+        "value": "Decisions and risk analysis"
+      }
+    ],
+    "implicit": [
+      "Psychology, social and behavioural aspects",
+      "Finance",
+      "Economic systems",
+      "Economics",
+      "Social psychology",
+      "Decisions and risk analysis"
+    ]
+  },
+  "labels": [
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Industry Projects"
+    },
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Media enquiries"
+    },
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Masters Research or PhD student supervision"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Psychology, social and behavioural aspects"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Finance"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Economic systems"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Economics"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Social psychology"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Decisions and risk analysis"
+    }
+  ],
+  "firstName": "Dilip",
+  "groupMemberships": [
+    81,
+    291
+  ],
+  "showAISummarisationButton": true,
+  "embeddableMediaList": [
+    {
+      "accessibleDescription": "BEAR at the University of Toronto is home to the Behaviourally Informed Organizations partnership (www.biorgpartnership.com). With our many organizational partners, we seek to co-create agenda setting research on how organizations can best harness the promise of behavioural science. \n\nOur edited book \"Behavioral Science in the Wild\" (Nina Mazar and Dilip Soman, UTP) helps managers understand how best to translate and scale key research findings to solve their own behaviour change challenges in the real world – from lab to field.",
+      "embedLink": "https://www.youtube-nocookie.com/embed/LYKtpyySnHw",
+      "embedLinkAutoplay": "https://www.youtube-nocookie.com/embed/LYKtpyySnHw?autoplay=1",
+      "label": "Nina Mažar and Dilip Soman on \"Behavioral Science in the Wild\" at Nudgestock 2022",
+      "thumbnailLink": "https://img.youtube.com/vi/LYKtpyySnHw/default.jpg"
+    },
+    {
+      "accessibleDescription": "Speakers:  Dilip Soman, Canada Research Chair in Behavioral Science and Economics, and Director - Behavioral Economics in Action Research Centre at Rotman (BEAR), Rotman School of Management, University of Toronto; Author\n\nCatherine Yeung, Associate professor, Marketing, The Chinese University of Hong Kong (CUHK) Business School; Author\n\nTopic: \"The Behaviorally Informed Organization\" (UTP Publishing, March 1, 2021)\n\nBehavioral Insights Speaker Series at Rotman Livestream: Tuesday March 02, 2021",
+      "embedLink": "https://www.youtube-nocookie.com/embed/OyRqitHkut4",
+      "embedLinkAutoplay": "https://www.youtube-nocookie.com/embed/OyRqitHkut4?autoplay=1",
+      "label": "The Behaviorally Informed Organization: Dilip Soman",
+      "thumbnailLink": "https://img.youtube.com/vi/OyRqitHkut4/default.jpg"
+    },
+    {
+      "accessibleDescription": "In today's conversation, I am joined by Dr. Dilip Soman, coauthor of Behavioral Science in the Wild. Dilip is a Canada Research Chair in Behavioural Science and Economics and serves as a Director of the Behavioural Economics in Action Research Centre at Rotman [BEAR]. His research is in the area of behavioral science and its applications to consumer well-being, marketing, and policy. He has written multiple books including The Last Mile, The Behaviorally Informed Organization, and Behavioral Science in the Wild (all of which we will discuss a bit today) and he also teaches a massive open online course called \"BE101X: Behavioural Economics in Action\" on EdX.\n\nThat is actually how he and I first got introduced years ago when someone who was taking BE101X tagged us both on Twitter suggesting my podcast as a resource for students taking his class. We had connected a bit then but didn't end up making it the \"last mile\" to getting a meeting in the books (see what I did there?). So when this new book, Behavioral Science in the Wild came out, I knew it was the perfect time for us to have this first chat and it was so much fun! Listen in to hear about the pain of paying (and some interesting thoughts and research about dental work), the duration heuristic, the importance of virtual progress and supposedly irrelevant factors (SIFs) and so much more!",
+      "embedLink": "https://www.youtube-nocookie.com/embed/dxwMEVdpsyc",
+      "embedLinkAutoplay": "https://www.youtube-nocookie.com/embed/dxwMEVdpsyc?autoplay=1",
+      "label": "Behavioral Science in the Wild with Dilip Soman | The Brainy Business podcast ep 241",
+      "thumbnailLink": "https://img.youtube.com/vi/dxwMEVdpsyc/default.jpg"
+    },
+    {
+      "accessibleDescription": "April 29, 2022 Q&A with BCFG Team Scientists Nina Mažar and Dilip Soman about their upcoming book, Behavioural Science in the Wild.",
+      "embedLink": "https://www.youtube-nocookie.com/embed/u2qhrkpOjHQ",
+      "embedLinkAutoplay": "https://www.youtube-nocookie.com/embed/u2qhrkpOjHQ?autoplay=1",
+      "label": "Behavioral Science Authors Series - Nina Mažar and Dilip Soman",
+      "thumbnailLink": "https://img.youtube.com/vi/u2qhrkpOjHQ/default.jpg"
+    },
+    {
+      "accessibleDescription": "Promo video for 2016 Alumni Online Course on Behavioural Economics in Action with Professor Dilip Soman.",
+      "embedLink": "https://www.youtube-nocookie.com/embed/lzgrfouPa64",
+      "embedLinkAutoplay": "https://www.youtube-nocookie.com/embed/lzgrfouPa64?autoplay=1",
+      "label": "Professor Dilip Soman, Behavioural Economics in Action",
+      "thumbnailLink": "https://img.youtube.com/vi/lzgrfouPa64/default.jpg"
+    },
+    {
+      "accessibleDescription": "Rotman Management Magazine Speaker Series \nBehavioural Insights: 4 Short Talks \nSpeaker: Dilip Soman, Canada Research Chair in Behavioural Science and Economics; Director, Behavioural Economics in Action Research Centre at Rotman [BEAR]; Author, The Last Mile: Creating Social and Economic Value from Behavioural Insights (Rotman-UTP Publishing, 2015) \n\nTopic: Nudge’s Evil Cousin: Sludge (Featured in the Spring 2020 issue of Rotman Management) \n\nDate: May 26, 2020",
+      "embedLink": "https://www.youtube-nocookie.com/embed/K639i1h4aik",
+      "embedLinkAutoplay": "https://www.youtube-nocookie.com/embed/K639i1h4aik?autoplay=1",
+      "label": "Rotman Management Magazine Speaker Series - Dilip Soman: Nudge’s Evil Cousin: Sludge",
+      "thumbnailLink": "https://img.youtube.com/vi/K639i1h4aik/default.jpg"
+    }
+  ],
+  "hasCollaborationData": true,
+  "slug": "10093-dilip-soman",
+  "profile_url": "https://discover.research.utoronto.ca/10093-dilip-soman",
+  "openalex": {
+    "id": "A5031646434",
+    "topics": [
+      "Decision-Making and Behavioral Economics",
+      "Financial Literacy, Pension, Retirement Analysis",
+      "Consumer Market Behavior and Pricing",
+      "Behavioral Health and Interventions",
+      "Experimental Behavioral Economics Studies"
+    ],
+    "top_publications": [
+      {
+        "id": "W2062786849",
+        "doi": "https://doi.org/10.1086/319621",
+        "title": "Effects of Payment Mechanism on Spending Behavior: The Role of Rehearsal and Immediacy of Payments",
+        "publication_year": 2001,
+        "authors": [
+          "Dilip Soman"
+        ],
+        "authors_count": 1,
+        "journal": "Journal of Consumer Research",
+        "volume": "27",
+        "issue": "4",
+        "first_page": "460",
+        "last_page": "474",
+        "oa_url": null,
+        "cited_by_count": 657,
+        "primary_topic": "Decision-Making and Behavioral Economics",
+        "topics": [
+          "Decision-Making and Behavioral Economics",
+          "Consumer Market Behavior and Pricing",
+          "Financial Literacy, Pension, Retirement Analysis"
+        ],
+        "abstract": "Past expenses have been shown to influence future spending behavior by depleting available budgets. However, a prerequisite for this relationship is the accurate recall of past payments and the experiencing of the full aversive impact associated with them. This article shows that the use of different payment mechanisms influences both these factors and hence moderates the effects of past payments…",
+        "related_publications": [
+          {
+            "id": "W4416581039",
+            "doi": "https://doi.org/10.2139/ssrn.5710222",
+            "title": "The Impact of Digital Payment Systems (Buy Now, Pay Later) on Consumer Spending Behavior",
+            "publication_year": 2025,
+            "authors": [
+              "Mudassar Ahmad"
+            ],
+            "authors_count": 1,
+            "journal": "SSRN Electronic Journal",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://doi.org/10.2139/ssrn.5710222",
+            "cited_by_count": 1,
+            "primary_topic": "Consumer Market Behavior and Pricing",
+            "topics": [
+              "Consumer Market Behavior and Pricing",
+              "Consumer Behavior and Marketing Influence",
+              "Consumer Retail Behavior Studies"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W3043766935",
+            "doi": null,
+            "title": "The Effects of Consumer Payment Patterns on Consumers’ Judgment of Past Spendings",
+            "publication_year": 2010,
+            "authors": [
+              "Young Won Ha",
+              "Chung Sung Hee"
+            ],
+            "authors_count": 2,
+            "journal": "Journal of Consumer Studies",
+            "volume": "21",
+            "issue": "1",
+            "first_page": "201",
+            "last_page": "221",
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Decision-Making and Behavioral Economics",
+            "topics": [
+              "Decision-Making and Behavioral Economics",
+              "Financial Literacy, Pension, Retirement Analysis",
+              "Consumer Market Behavior and Pricing"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W2883204953",
+            "doi": "https://doi.org/10.1016/j.im.2018.07.007",
+            "title": "An empirical study of payment technologies, the psychology of consumption, and spending behavior in a retailing context",
+            "publication_year": 2018,
+            "authors": [
+              "Eric W.K. See-To",
+              "Eric W.T. Ngai"
+            ],
+            "authors_count": 2,
+            "journal": "Information & Management",
+            "volume": "56",
+            "issue": "3",
+            "first_page": "329",
+            "last_page": "342",
+            "oa_url": "https://www.sciencedirect.com/science/article/pii/S0378720618301496",
+            "cited_by_count": 77,
+            "primary_topic": "Consumer Market Behavior and Pricing",
+            "topics": [
+              "Consumer Market Behavior and Pricing",
+              "Consumer Behavior and Marketing Influence",
+              "Decision-Making and Behavioral Economics"
+            ],
+            "abstract": null
+          }
+        ]
+      },
+      {
+        "id": "W2005512101",
+        "doi": "https://doi.org/10.1287/mksc.1040.0109",
+        "title": "Overchoice and Assortment Type: When and Why Variety Backfires",
+        "publication_year": 2005,
+        "authors": [
+          "John T. Gourville",
+          "Dilip Soman"
+        ],
+        "authors_count": 2,
+        "journal": "Marketing Science",
+        "volume": "24",
+        "issue": "3",
+        "first_page": "382",
+        "last_page": "395",
+        "oa_url": null,
+        "cited_by_count": 573,
+        "primary_topic": "Consumer Market Behavior and Pricing",
+        "topics": [
+          "Consumer Market Behavior and Pricing",
+          "Decision-Making and Behavioral Economics",
+          "Consumer Behavior and Marketing Influence"
+        ],
+        "abstract": "Almost universally, research and practice suggest that a brand that increases its product assortment, or variety, should benefit through increased market share. In this paper, we show this is not always the case. We introduce the construct “assortment type” and demonstrate that the effect of assortment size on brand share is systematically moderated by assortment type. We define an “alignable”…",
+        "related_publications": [
+          {
+            "id": "W2339298251",
+            "doi": "https://doi.org/10.1007/978-3-319-10963-3_64",
+            "title": "Effects of Product Assortment on Consumers’ Brand Preference in Retailing",
+            "publication_year": 2014,
+            "authors": [
+              "Shan Feng",
+              "Yi Liao"
+            ],
+            "authors_count": 2,
+            "journal": "Developments in marketing science: proceedings of the Academy of Marketing Science",
+            "volume": null,
+            "issue": null,
+            "first_page": "125",
+            "last_page": "125",
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Consumer Market Behavior and Pricing",
+            "topics": [
+              "Consumer Market Behavior and Pricing",
+              "Consumer Behavior in Brand Consumption and Identification",
+              "Consumer Retail Behavior Studies"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W3107246328",
+            "doi": "https://doi.org/10.1016/j.jretconser.2020.102386",
+            "title": "Disentangling the respective impacts of assortment size and alignability on perceived assortment variety",
+            "publication_year": 2020,
+            "authors": [
+              "Victor D. Mejía",
+              "Philippe Aurier",
+              "Richard Huaman‐Ramirez"
+            ],
+            "authors_count": 3,
+            "journal": "Journal of Retailing and Consumer Services",
+            "volume": "59",
+            "issue": null,
+            "first_page": "102386",
+            "last_page": "102386",
+            "oa_url": null,
+            "cited_by_count": 15,
+            "primary_topic": "Consumer Market Behavior and Pricing",
+            "topics": [
+              "Consumer Market Behavior and Pricing",
+              "Consumer Retail Behavior Studies",
+              "Consumer Behavior and Marketing Influence"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W4406583053",
+            "doi": "https://doi.org/10.1007/s11747-024-01075-0",
+            "title": "Assortment management strategies that people see: Insights from a meta-analysis of experimental research on perceived assortment variety",
+            "publication_year": 2025,
+            "authors": [
+              "Victor D. Mejía"
+            ],
+            "authors_count": 1,
+            "journal": "Journal of the Academy of Marketing Science",
+            "volume": "53",
+            "issue": "4",
+            "first_page": "1230",
+            "last_page": "1259",
+            "oa_url": null,
+            "cited_by_count": 6,
+            "primary_topic": "Consumer Market Behavior and Pricing",
+            "topics": [
+              "Consumer Market Behavior and Pricing",
+              "Consumer Retail Behavior Studies",
+              "Supply Chain and Inventory Management"
+            ],
+            "abstract": null
+          }
+        ]
+      },
+      {
+        "id": "W2031538264",
+        "doi": "https://doi.org/10.1086/209533",
+        "title": "Payment Depreciation: the Behavioral Effects of Temporally Separating Payments From Consumption",
+        "publication_year": 1998,
+        "authors": [
+          "John T. Gourville",
+          "Dilip Soman"
+        ],
+        "authors_count": 2,
+        "journal": "Journal of Consumer Research",
+        "volume": "25",
+        "issue": "2",
+        "first_page": "160",
+        "last_page": "174",
+        "oa_url": null,
+        "cited_by_count": 433,
+        "primary_topic": "Decision-Making and Behavioral Economics",
+        "topics": [
+          "Decision-Making and Behavioral Economics",
+          "Consumer Market Behavior and Pricing",
+          "Financial Literacy, Pension, Retirement Analysis"
+        ],
+        "abstract": "Research suggests that individuals mentally track the costs and benefits of a consumer transaction for the purpose of reconciling those costs and benefits on completion of the transaction (Prelec and Loewenstein 1998; Thaler 1980, 1985). In transactions where costs precede benefits, this can lead to a systematic and economically irrational attention to sunk costs (Arkes and Blumer 1985; Thaler 1980).…",
+        "related_publications": [
+          {
+            "id": "W7167559894",
+            "doi": null,
+            "title": "The Loss of Mental Money Over Time?",
+            "publication_year": 2026,
+            "authors": [
+              "Sarah Marauli"
+            ],
+            "authors_count": 1,
+            "journal": "FH JOANNEUM ePUB",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Decision-Making and Behavioral Economics",
+            "topics": [
+              "Decision-Making and Behavioral Economics",
+              "Financial Literacy, Pension, Retirement Analysis",
+              "Consumer Market Behavior and Pricing"
+            ],
+            "abstract": "Bereits vielfach wurde gezeigt, dass Konsumentenverhalten zum Teil irrational und inkonsistent ist. Ein Beispiel dafür ist eine Verringerung des wahrgenommenen Werts von vergangenen Zahlungen im Laufe der Zeit. Dieser Effekt wird als „Payment Depreciation“ bezeichnet und ist eine Erweiterung von „Mental Accounting“. Forschung zeigt, dass der Prozess der Payment Depreciation über kurze Zeiträume diskret und über längere Zeithorizonte kontinuierlich verläuft.…"
+          },
+          {
+            "id": "W3092132217",
+            "doi": "https://doi.org/10.1093/jcr/ucaa049",
+            "title": "Budget Depreciation: When Budgeting Early Increases Spending",
+            "publication_year": 2020,
+            "authors": [
+              "Yuna Choe",
+              "Christina Kan"
+            ],
+            "authors_count": 2,
+            "journal": "Journal of Consumer Research",
+            "volume": "47",
+            "issue": "6",
+            "first_page": "937",
+            "last_page": "958",
+            "oa_url": null,
+            "cited_by_count": 62,
+            "primary_topic": "Decision-Making and Behavioral Economics",
+            "topics": [
+              "Decision-Making and Behavioral Economics",
+              "Financial Literacy, Pension, Retirement Analysis",
+              "Consumer Market Behavior and Pricing"
+            ],
+            "abstract": "While budgeting in advance is seen as a good practice to control spending, this research shows that budgeting too early for a specific purchase may increase spending. We argue that as the temporal separation between budget setting and actual purchase increases, consumers become more willing to overspend because of what we term “budget depreciation.” Consumers adapt to the reference point…"
+          },
+          {
+            "id": "W2144183883",
+            "doi": "https://doi.org/10.1002/bdm.564",
+            "title": "When consumption benefits precede costs: towards an understanding of ‘buy now, pay later’ transactions",
+            "publication_year": 2007,
+            "authors": [
+              "Jennifer Christie Siemens"
+            ],
+            "authors_count": 1,
+            "journal": "Journal of Behavioral Decision Making",
+            "volume": "20",
+            "issue": "5",
+            "first_page": "521",
+            "last_page": "531",
+            "oa_url": null,
+            "cited_by_count": 44,
+            "primary_topic": "Decision-Making and Behavioral Economics",
+            "topics": [
+              "Decision-Making and Behavioral Economics",
+              "Customer Service Quality and Loyalty",
+              "Consumer Market Behavior and Pricing"
+            ],
+            "abstract": "An experiment investigates a real‐money ‘buy now, pay later’ transaction, whereby subjects experienced a varied time‐delay between transaction benefits and costs. Individuals were more satisfied when transaction benefits and costs occurred temporally together. When a time‐delay was imposed, respondents preferred a short delay to a long delay. Transaction satisfaction was found to mediate the effect of time‐delay on behavioral intentions…"
+          }
+        ]
+      }
+    ]
+  },
+  "research_interests": [
+    "Psychology, social and behavioural aspects",
+    "Finance",
+    "Economic systems",
+    "Economics",
+    "Social psychology",
+    "Decisions and risk analysis"
+  ],
+  "ttw": [
+    {
+      "url": "https://luma.com/z2kal958",
+      "slug": "z2kal958",
+      "title": "Market Mindfulness and Finliti's Game of Gains",
+      "description": "Market Mindfulness is a beginner-friendly board game about investing, designed to make the stock market fun, social, and easy to understand.\nAt the Finliti Game of Gains Fintech Tournament, players step into the role of investors and learn how emotions like fear, confidence and regret can shape financial decisions.\nCo-hosted by Jennifer Schell, fintech founder of Finliti and Highline Beta, this interactive event blends financial literacy, strategy, and friendly competition. Inspired by poker, blackjack, and Dungeons & Dragons, the game takes players through bull markets, downturns and behavioral traps that mirror real investing scenarios.\nWhether you're a founder, builder, student, or simply curious about the markets, this is a welcoming chance to learn, play, and compete for prizes in an unforgettable experience.\nAbout Highline Beta:\nHighline Beta is a venture studio and venture capital firm working with corporate partners and family offices in the United States, Canada and globally to build and fund new ventures and launch venture studios. We validate unsolved problems, access untapped markets and leverage under-utilized assets, to drive growth, new revenue streams and innovation.\nAbout Finliti:\nFinliti builds behavioural finance software for the investment industry — helping advisors and investors better understand money decisions, risk, and personality. Our Game of Gains brings that mission to life through a fun investing game, first played on the floor of the New York Stock Exchange.\nAbout Toronto Tech Week:\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/ss16uemv",
+      "slug": "ss16uemv",
+      "title": "Market Mindfulness and Finliti's Game of Gains",
+      "description": "Market Mindfulness is a beginner-friendly board game about investing, designed to make the stock market fun, social, and easy to understand.\nAt the Finliti Game of Gains Fintech Tournament, players step into the role of investors and learn how emotions like fear, confidence, regret, and ambition can shape financial decisions.\nSponsored by NEXT AI and hosted by Jennifer Schell, fintech founder of Finliti, this interactive event blends financial literacy, strategy, behavioural finance, and friendly competition. Inspired by poker, blackjack, and Dungeons & Dragons, the game takes players through bull markets, downturns, surprise events, and behavioural traps that mirror real investing scenarios.\nWhether you are a founder, builder, student, finance professional, or simply curious about the markets, this is a welcoming chance to learn, play, compete for prizes, and experience investing in a whole new way.\nAbout NEXT AI\nNEXT AI is a world-class accelerator for AI-enabled startups, helping founders build and scale ambitious ventures through mentorship, education, technical support, and access to an exceptional entrepreneurial network.\nAbout Finliti\nFinliti builds behavioural finance software for the investment industry, helping advisors and investors better understand money decisions, risk, and personality. Its Game of Gains brings that mission to life through a fun investing game, first played on the floor of the New York Stock Exchange.\nAbout Toronto Tech Week:\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/hup7oglg",
+      "slug": "hup7oglg",
+      "title": "Robinhood Toronto - Engineering The Future of Finance Information Session & Networking Event",
+      "description": "Back by popular demand, we’re thrilled to invite you to Robinhood Markets’ first event of 2026 - an Engineering Information Session & Networking Event at our Toronto Head Quarters on May 28th at 5:30pm in downtown Toronto, focused on Engineering the Future of Finance.\nWe invite you to join us for a dynamic evening where we’ll unpack the technologies engineering and how they inform what we’re building next. This is a truly unique opportunity to connect with  Senior Leadership along with Engineers from our Brokerage, Crypto, and Infrastructure teams.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/8ft57ipn",
+      "slug": "8ft57ipn",
+      "title": "PersonyFi Demo Night: Your Money Has a Story. Does Your App Know It?",
+      "description": "You've got a solid income, multiple accounts, RSUs on the way, a mortgage, a lease. On paper, you're doing well. But ask your finance app \"can I afford to buy a house?\" and it stares blankly back at you because it only knows your transactions.\nThe rules of your financial life aren't in your bank feed. They're in PDFs. Contracts. Grant letters. Documents no app has ever been able to read, until now.\nPersonyFi fuses structured bank data with unstructured financial documents to build a complete financial picture. Join us for an evening demo during Toronto Tech Week.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/qj2syu93",
+      "slug": "qj2syu93",
+      "title": "Beyond Automation: How AI Reveals What Customers Really Want",
+      "description": "AI is changing how businesses understand their customers. Yet most companies are still missing valuable signals hidden in everyday interactions. In this online webinar, we will explore how conversations, searches, and customer questions contain insights that businesses often overlook. Attendees will learn how modern AI tools can help capture and analyze these signals to better understand what customers actually want. The session will explain key concepts behind AI-driven business intelligence, how customer conversations can become useful data, and why understanding these signals is becoming essential for growth. This webinar is designed for business owners, operators, and anyone interested in learning how AI is shaping the future of customer insight and decision making.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    }
+  ]
+}

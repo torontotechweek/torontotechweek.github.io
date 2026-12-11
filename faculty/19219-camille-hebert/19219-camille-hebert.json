@@ -1,0 +1,597 @@
+{
+  "lastName": "Hebert",
+  "addresses": [
+    {
+      "countryCode": "CA",
+      "singleLineFormat": "University of Toronto, 3359 Mississauga Road, Mississauga, ON, L5L 1C6, Canada",
+      "organisation": "University of Toronto",
+      "streetAddress": "3359 Mississauga Road",
+      "city": "Mississauga",
+      "state": "ON",
+      "zipCode": "L5L 1C6",
+      "country": "Canada"
+    },
+    {
+      "countryCode": "CA",
+      "singleLineFormat": "Rotman School of Management, 105 St George St, Toronto, ON, M5S 2E8, Canada",
+      "organisation": "Rotman School of Management",
+      "streetAddress": "105 St George St",
+      "city": "Toronto",
+      "state": "ON",
+      "zipCode": "M5S 2E8",
+      "country": "Canada"
+    }
+  ],
+  "personalWebsites": [
+    {
+      "typeDisplayName": "Personal",
+      "label": "My Website",
+      "url": "https://sites.google.com/site/camhebert/"
+    },
+    {
+      "typeDisplayName": "LinkedIn",
+      "label": "My LinkedIn",
+      "url": "https://ca.linkedin.com/in/camille-g-hebert-/en?trk=people-guest_people_search-card"
+    }
+  ],
+  "tabSummaryAbout": {
+    "value": "<p>Camille Hebert is an Assistant Professor of Finance at the University of Toronto. She is appointed in the Department of Management at UTM and cross-appointed at the Rotman School of Management. Her research combines insights from finance, labor economics, and behavioral economics to identify frictions that impede the growth of young and private firms.</p>",
+    "htmlStripped": "Camille Hebert is an Assistant Professor of Finance at the University of Toronto. She is appointed in the Department of Management at UTM and cross-appointed at the Rotman School of Management. Her research combines insights from finance, labor economics, and behavioral economics to identify frictions that impede the growth of young and private firms."
+  },
+  "languageCompetencies": [
+    {
+      "canPeerReview": true,
+      "canRead": true,
+      "canSpeak": true,
+      "canUnderstandSpoken": true,
+      "canWrite": true,
+      "code": "fre",
+      "displayName": "French"
+    },
+    {
+      "canPeerReview": true,
+      "canRead": true,
+      "canSpeak": true,
+      "canUnderstandSpoken": true,
+      "canWrite": true,
+      "code": "eng",
+      "displayName": "English"
+    }
+  ],
+  "linkedObjectIds": {
+    "publications": [
+      90889,
+      444008,
+      444009,
+      574622,
+      767369,
+      1014413,
+      1108434
+    ],
+    "grants": [
+      723947,
+      723958,
+      766000,
+      766008,
+      1703235
+    ],
+    "professionalActivities": [
+      2362331
+    ],
+    "teachingActivities": [
+      2159385
+    ]
+  },
+  "customFilterThree": [
+    "Media enquiries",
+    "Masters Research or PhD student supervision"
+  ],
+  "degrees": [
+    {
+      "institution": {
+        "countryCode": "NL",
+        "singleLineFormat": "Tilburg University, Tilburg, Netherlands",
+        "organisation": "Tilburg University",
+        "city": "Tilburg",
+        "country": "Netherlands"
+      },
+      "name": "PhD"
+    },
+    {
+      "institution": {
+        "countryCode": "FR",
+        "singleLineFormat": "Paris Dauphine University, Paris, France",
+        "organisation": "Paris Dauphine University",
+        "city": "Paris",
+        "country": "France"
+      },
+      "name": "MSc"
+    }
+  ],
+  "phoneNumbers": [
+    {
+      "typeDisplayName": "Work",
+      "number": "905-569-5802"
+    }
+  ],
+  "academicAppointments": [
+    {
+      "institution": {
+        "countryCode": "CA",
+        "singleLineFormat": "University of Toronto, Toronto, Canada",
+        "organisation": "University of Toronto",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "position": "Assistant Professor",
+      "startDate": {
+        "year": 2019,
+        "month": 7,
+        "day": 1,
+        "dateTime": "2019-07-01T00:00:00-05:00"
+      }
+    }
+  ],
+  "discoveryId": "19219",
+  "emailAddress": {
+    "address": "cam.hebert@utoronto.ca"
+  },
+  "explicitGroupMemberships": [
+    133,
+    138
+  ],
+  "firstNameLastName": "Camille Hebert",
+  "equipmentLinkTypes": [],
+  "objectId": 19219,
+  "updatedWhen": "2026-12-05T04:32:38.1899435-06:00",
+  "tabSummaryGrants": {
+    "value": "<p>* Corporate finance</p>\n<p>* Entrepreneurial finance</p>\n<p>* Gender economics</p>",
+    "htmlStripped": "* Corporate finance\n* Entrepreneurial finance\n* Gender economics"
+  },
+  "elementsUserProfileUrl": "https://utoronto.elements.symplectic.org/userprofile.html?uid=19219",
+  "hasThumbnail": true,
+  "discoveryUrlId": "19219-camille-hebert",
+  "initials": "C",
+  "customFilterTwo": [
+    "Finance",
+    "Entrepreneurship",
+    "Gender studies"
+  ],
+  "orcid": {
+    "value": "0009-0006-3040-581X",
+    "uri": "https://orcid.org/0009-0006-3040-581X"
+  },
+  "positions": [
+    {
+      "position": "Assistant Professor",
+      "department": "University of Toronto Mississauga, Department of Management",
+      "fromInstitutionalAppointment": false
+    }
+  ],
+  "groupLinkTypes": [],
+  "otherEmailAddresses": [
+    {
+      "address": "camille.hebert@rotman.utoronto.ca",
+      "typeDisplayName": "Work"
+    }
+  ],
+  "categoriesWithLinkedFavourites": {
+    "grants": false,
+    "professionalActivities": false,
+    "publications": false,
+    "teachingActivities": false,
+    "impact": false,
+    "projects": false,
+    "groups": false
+  },
+  "tags": {
+    "explicit": [
+      {
+        "value": "Finance"
+      },
+      {
+        "value": "Entrepreneurship"
+      },
+      {
+        "value": "Gender studies"
+      }
+    ],
+    "implicit": [
+      "Finance",
+      "Entrepreneurship",
+      "Gender studies"
+    ]
+  },
+  "labels": [
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Finance"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Entrepreneurship"
+    },
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Media enquiries"
+    },
+    {
+      "schemeDisplayName": "Availability",
+      "value": "Masters Research or PhD student supervision"
+    },
+    {
+      "schemeDisplayName": "Canadian Research and Development Classification (CRDC)",
+      "value": "Gender studies"
+    }
+  ],
+  "firstName": "Camille",
+  "tabSummaryTeachingActivities": {
+    "value": "<p>Teaching: Entrepreneurial Finance</p>",
+    "htmlStripped": "Teaching: Entrepreneurial Finance"
+  },
+  "groupMemberships": [
+    133,
+    138
+  ],
+  "showAISummarisationButton": true,
+  "hasCollaborationData": false,
+  "slug": "19219-camille-hebert",
+  "profile_url": "https://discover.research.utoronto.ca/19219-camille-hebert",
+  "openalex": {
+    "id": "A5088590060",
+    "topics": [
+      "Corporate Finance and Governance",
+      "Private Equity and Venture Capital",
+      "Entrepreneurship Studies and Influences",
+      "FinTech, Crowdfunding, Digital Finance",
+      "Innovation and Knowledge Management"
+    ],
+    "top_publications": [
+      {
+        "id": "W4412489727",
+        "doi": "https://doi.org/10.1093/rfs/hhaf049",
+        "title": "Gender Stereotypes and Entrepreneur Financing",
+        "publication_year": 2025,
+        "authors": [
+          "Camille Hébert"
+        ],
+        "authors_count": 1,
+        "journal": "Review of Financial Studies",
+        "volume": "39",
+        "issue": "7",
+        "first_page": "1970",
+        "last_page": "2017",
+        "oa_url": "https://academic.oup.com/rfs/advance-article-pdf/doi/10.1093/rfs/hhaf049/63772938/hhaf049.pdf",
+        "cited_by_count": 66,
+        "primary_topic": "Private Equity and Venture Capital",
+        "topics": [
+          "Private Equity and Venture Capital",
+          "Entrepreneurship Studies and Influences",
+          "FinTech, Crowdfunding, Digital Finance"
+        ],
+        "abstract": "I document a significant gender gap in entrepreneurs’ access to early-stage equity financing. Using unique administrative data on French startups, I show that this gap is particularly pronounced in male-dominated sectors. Controlling for a comprehensive set of entrepreneur and startup characteristics—including demographics, backgrounds, and motivations—accounts for 42% of the average gender gap. However, in male-dominated sectors, 80% of the gap…",
+        "related_publications": [
+          {
+            "id": "W4400440295",
+            "doi": "https://doi.org/10.5465/amproc.2024.10513abstract",
+            "title": "Gender Disparities in Entrepreneurial Equity Financing – A Systematic Literature Review",
+            "publication_year": 2024,
+            "authors": [
+              "Kevin Koziol",
+              "Maja Schmitz",
+              "Suleika Bort"
+            ],
+            "authors_count": 3,
+            "journal": "Academy of Management Proceedings",
+            "volume": "2024",
+            "issue": "1",
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 2,
+            "primary_topic": "Private Equity and Venture Capital",
+            "topics": [
+              "Private Equity and Venture Capital",
+              "Entrepreneurship Studies and Influences",
+              "FinTech, Crowdfunding, Digital Finance"
+            ],
+            "abstract": "A growing body of research addresses the question of whether and why female-led and male-led ventures differ in their funding success. With this systematic literature review we aim to shed light on the multiple sources and mechanisms of gender disparities in entrepreneurial equity financing. Based on 71 carefully selected studies, we identified various boundary conditions, which we organized into five…"
+          },
+          {
+            "id": "W2913861071",
+            "doi": null,
+            "title": "Investigation of the gender gap in access to equity financing",
+            "publication_year": 2018,
+            "authors": [
+              "Ingrid Skrede",
+              "Martine Gripp Bay"
+            ],
+            "authors_count": 2,
+            "journal": "NVA (Nasjonalt vitenarkiv)",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://nva.sikt.no/registration/0198ef695c2d-13d5e7f0-2d2f-44fa-8563-3262c56d0ac9",
+            "cited_by_count": 2,
+            "primary_topic": "Entrepreneurship Studies and Influences",
+            "topics": [
+              "Entrepreneurship Studies and Influences",
+              "Private Equity and Venture Capital",
+              "Gender Diversity and Inequality"
+            ],
+            "abstract": "Today, there is an overwhelming gender gap in the equity funding rates in the U.S. Last year, only 6% of the entrepreneurs that received funding from business angels were women, though 27% of the entrepreneurs seeking angel investments were female. Today, 17% of the male and 11% of female population is working in startups. This means that the equity funding…"
+          },
+          {
+            "id": "W4406474987",
+            "doi": "https://doi.org/10.1007/s11187-024-00989-x",
+            "title": "Gender differences in entrepreneurial equity financing—a systematic literature review",
+            "publication_year": 2025,
+            "authors": [
+              "Kevin Koziol",
+              "Maja Schmitz",
+              "Suleika Bort"
+            ],
+            "authors_count": 3,
+            "journal": "Small Business Economics",
+            "volume": "65",
+            "issue": "1",
+            "first_page": "231",
+            "last_page": "286",
+            "oa_url": "https://link.springer.com/content/pdf/10.1007/s11187-024-00989-x.pdf",
+            "cited_by_count": 45,
+            "primary_topic": "Private Equity and Venture Capital",
+            "topics": [
+              "Private Equity and Venture Capital",
+              "Entrepreneurship Studies and Influences",
+              "FinTech, Crowdfunding, Digital Finance"
+            ],
+            "abstract": "A growing body of literature explores whether and why female and male entrepreneurs differ in their access to equity financing. This trend has led to an increasing fragmentation of the research field, as many studies analyze various mechanisms and focus on a certain form of equity financing. To advance research on gender differences in equity financing, it is necessary to…"
+          }
+        ]
+      },
+      {
+        "id": "W4406634541",
+        "doi": "https://doi.org/10.1093/rfs/hhaf004",
+        "title": "Build or Buy? Human Capital and Corporate Diversification",
+        "publication_year": 2025,
+        "authors": [
+          "Paul Beaumont",
+          "Camille Hébert",
+          "Victor Lyonnet"
+        ],
+        "authors_count": 3,
+        "journal": "Review of Financial Studies",
+        "volume": "38",
+        "issue": "5",
+        "first_page": "1333",
+        "last_page": "1367",
+        "oa_url": "https://academic.oup.com/rfs/advance-article-pdf/doi/10.1093/rfs/hhaf004/61530958/hhaf004.pdf",
+        "cited_by_count": 20,
+        "primary_topic": "Corporate Finance and Governance",
+        "topics": [
+          "Corporate Finance and Governance",
+          "Innovation and Knowledge Management",
+          "International Business and FDI"
+        ],
+        "abstract": "Firms enter new sectors by either building on their resources or buying existing companies. Using French administrative data, we propose a measure of human capital distance between a firm and a sector of entry. Using a shift-share instrument, we show that firms build in close sectors and buy in distant sectors in terms of human capital distance. Firms build by…",
+        "related_publications": [
+          {
+            "id": "W3121901458",
+            "doi": "https://doi.org/10.2139/ssrn.239871",
+            "title": "Human Capital and Regional Entry of Firms",
+            "publication_year": 2000,
+            "authors": [
+              "Elisabet Berglund"
+            ],
+            "authors_count": 1,
+            "journal": "SSRN Electronic Journal",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://doi.org/10.2139/ssrn.239871",
+            "cited_by_count": 2,
+            "primary_topic": "Agglomeration and Urban Systems",
+            "topics": [
+              "Agglomeration and Urban Systems",
+              "Firm Innovation and Growth",
+              "Economic Growth and Productivity"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W586621987",
+            "doi": null,
+            "title": "Sectoral shifts with industry-specific human capital",
+            "publication_year": 1996,
+            "authors": [
+              "Bruce A. Weinberg"
+            ],
+            "authors_count": 1,
+            "journal": null,
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Labor market dynamics and wage inequality",
+            "topics": [
+              "Labor market dynamics and wage inequality",
+              "Economic Growth and Productivity",
+              "Education and Labor Relations"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W159894213",
+            "doi": null,
+            "title": "Human Capital in Newly Established Firms - Four Empirical Investigations",
+            "publication_year": 2011,
+            "authors": [
+              "Kathrin Müller"
+            ],
+            "authors_count": 1,
+            "journal": null,
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Entrepreneurship Studies and Influences",
+            "topics": [
+              "Entrepreneurship Studies and Influences",
+              "Firm Innovation and Growth",
+              "Innovation and Knowledge Management"
+            ],
+            "abstract": null
+          }
+        ]
+      },
+      {
+        "id": "W2899779201",
+        "doi": "https://doi.org/10.2139/ssrn.3184965",
+        "title": "Are Investors Aware of Ownership Connections?",
+        "publication_year": 2017,
+        "authors": [
+          "Édith Ginglinger",
+          "Camille Hébert",
+          "Luc D. R. Renneboog"
+        ],
+        "authors_count": 3,
+        "journal": "SSRN Electronic Journal",
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null,
+        "oa_url": "https://doi.org/10.2139/ssrn.3184965",
+        "cited_by_count": 11,
+        "primary_topic": "Financial Markets and Investment Strategies",
+        "topics": [
+          "Financial Markets and Investment Strategies",
+          "Corporate Finance and Governance",
+          "Auditing, Earnings Management, Governance"
+        ],
+        "abstract": null,
+        "related_publications": [
+          {
+            "id": "W3125859031",
+            "doi": "https://doi.org/10.2139/ssrn.3040576",
+            "title": "Connected Firms and Investor Myopia",
+            "publication_year": 2017,
+            "authors": [
+              "Édith Ginglinger",
+              "Camille Hébert",
+              "Luc D. R. Renneboog"
+            ],
+            "authors_count": 3,
+            "journal": "SSRN Electronic Journal",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://doi.org/10.2139/ssrn.3040576",
+            "cited_by_count": 2,
+            "primary_topic": "Corporate Finance and Governance",
+            "topics": [
+              "Corporate Finance and Governance",
+              "Financial Markets and Investment Strategies",
+              "Auditing, Earnings Management, Governance"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W2127121488",
+            "doi": "https://doi.org/10.1080/00014788.1997.9728896",
+            "title": "Parent and Subsidiary Earnings Announcements and Parent and Subsidiary Valuation",
+            "publication_year": 1997,
+            "authors": [
+              "Roger C. Graham",
+              "Craig E. Lefanowicz"
+            ],
+            "authors_count": 2,
+            "journal": "Accounting and Business Research",
+            "volume": "28",
+            "issue": "1",
+            "first_page": "3",
+            "last_page": "17",
+            "oa_url": null,
+            "cited_by_count": 4,
+            "primary_topic": "Financial Markets and Investment Strategies",
+            "topics": [
+              "Financial Markets and Investment Strategies",
+              "Auditing, Earnings Management, Governance",
+              "Financial Analysis and Corporate Governance"
+            ],
+            "abstract": "A firm's earnings announcements are an important source of value relevant information to market participants. They are, however, only one such source of information. The study reported in this paper involves another source of information: the earnings announcements within pairs of parents and their majority-held subsidiaries. We examine both firms ‘security price reactions to both firms’ earnings announcements for evidence…"
+          },
+          {
+            "id": "W2076219699",
+            "doi": "https://doi.org/10.2308/jiar.2002.1.1.45",
+            "title": "The Effects of Investor Informativeness and Earnings Persistence on the Japanese Subsidiary Earnings Anomaly",
+            "publication_year": 2002,
+            "authors": [
+              "Don Herrmann",
+              "Tatsuo Inoue",
+              "Wayne B. Thomas"
+            ],
+            "authors_count": 3,
+            "journal": "Journal of International Accounting Research",
+            "volume": "1",
+            "issue": "1",
+            "first_page": "45",
+            "last_page": "59",
+            "oa_url": null,
+            "cited_by_count": 5,
+            "primary_topic": "Financial Markets and Investment Strategies",
+            "topics": [
+              "Financial Markets and Investment Strategies",
+              "Auditing, Earnings Management, Governance",
+              "Financial Analysis and Corporate Governance"
+            ],
+            "abstract": "Herrmann et al. (2001) provide evidence in support of a pricing anomaly whereby the Japanese market underestimates the persistence of current changes in subsidiary earnings for future changes in consolidated earnings. They find a positive relation between changes in subsidiary earnings and year-ahead stock returns (i.e., the Japanese subsidiary earnings anomaly) and are able to use this information to form…"
+          }
+        ]
+      }
+    ]
+  },
+  "research_interests": [
+    "Finance",
+    "Entrepreneurship",
+    "Gender studies"
+  ],
+  "ttw": [
+    {
+      "url": "https://luma.com/74mdxonk",
+      "slug": "74mdxonk",
+      "title": "Women in Tech, Consulting and Finance: Networking and Leading the Future | by Synergi Club",
+      "description": "About the Event\nJoin Synergi Club on May 26, 2026 for an exclusive evening designed for women with careers across tech, finance, and consulting. From boardrooms to startups, from strategic deals to scaling tech products, these are the women shaping what's next in the new age of AI. They lead teams, drive innovation, and build the new future.\n\nWho Should Attend\nWomen with 5+ YOE who currently or in the past worked across:\nTech: Operators at startups, scale-ups, or tech companies\nFinance: Investment banking, private equity, Big 4, corporate finance, asset management\nConsulting: Strategy, operations, tech, and management consulting\nRoles include: Manager, Director, VP, Principal, Partner\nAttendees are looking for:\n🤝 Peer-level connections with ambitious professionals\n💡 Insights on innovation, leadership, and shaping industries\n✨ A curated, high-caliber networking experience\n\nAgenda\n🕕 5:30 – 5:45 PM · Arrival & Check-In\n🎤 5:45 – 6:15 PM · Speakers + Q&A\n🤝 6:15 – 7:30 PM · Networking & Connections\n\nHosted By\nElena D. Kaiache – Founder of Synergi Club, ex Director of Strategic Finance at an AI startup, and former management consultant who led 40+ M&A and strategy projects for private equity clients. Connect with her on LinkedIn\n\nAbout Synergi Club\nSynergi Club is a private, curated network and career platform for professionals across the USA and Canada with backgrounds in consulting, Big 4, IB, BizOps, and adjacent fields.\nMembers gain access to:\n✅ Honest conversations about career moves, money, work-life balance, and life transitions\n✅ Curated peer connections via coffee chats, online discussions, and in-person events\n✅ Real insights from professionals navigating exits to tech, startups, entrepreneurship, or unconventional paths\n✅ Workshops, skill-building sessions, and paid mentorship opportunities\n✅ Founding member perks: complimentary membership during soft launch, priority event access, and recognition on the website\n\n📌 Stay Connected with Synergi Club\n📅 Apply here for priority waitlist to become a founding member\n🔗 Follow Synergi Club on LinkedIn\n📩 Subscribe to our newsletter for updates\n\nPhotography & Videography Notice\nBy registering, you consent to being photographed and filmed. Media may be shared on social media and other platforms.\n\nMarketing Notice\nBy registering, you consent to receiving event updates and marketing emails. You can opt-out any time.\n\nCorporate Partner Opportunities\nInterested in putting your brand in front of a curated audience of women leaders in tech, finance, and consulting? Benefits include branding, access to high-caliber professionals, and association with a premium event. Contact us here.\n\nSpeaker Opportunities\nWe’re looking for women leaders to share insights on innovation, leadership, and career growth. Contact us here.\n\n📍 Location\nExact address shared upon registration (TBD).\n\nAbout Toronto Tech Week\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/clnick63",
+      "slug": "clnick63",
+      "title": "Unscripted: How Bias Shapes Investor Decisions — and How We Change It (Panel discussion)",
+      "description": "Women and Gender-Diverse founders are asked different questions — and it costs them millions in lost investment.\nJoin the Canadian Women's Chamber of Commerce for an unfiltered and deeply needed conversation during Toronto Tech Week as we bring together investors, founders, and ecosystem leaders to examine one of the most persistent barriers in entrepreneurship: bias in investment decision‑making.\nDespite the innovation, resilience, and economic impact of women and gender‑diverse founders, funding gaps remain staggering. This panel goes beyond the statistics to explore the real dynamics at play — the assumptions, narratives, and unconscious biases that shape who gets funded, who gets overlooked, and what we can collectively do to change the system.\nUnscripted means exactly that: an honest, unapologetic dialogue about the structural and cultural forces that influence investor behaviour. Our panelists will share their lived experiences navigating the investment landscape, from pitching to gatekeepers to challenging outdated norms about what a “successful entrepreneur” looks like. Investors will also speak candidly about the pressures, blind spots, and decision‑making patterns that shape their choices — and how the industry can evolve toward more equitable, evidence‑based practices.\nTogether, we’ll explore:\nHow bias shows up in pitch rooms, due diligence, and portfolio strategy\nThe myths and stereotypes that continue to shape investor perceptions\nWhat founders can do — and shouldn’t have to do — to navigate biased systems\nHow investors can adopt more inclusive frameworks and accountability measures\nWhat collective action across the ecosystem could look like\nDesigned for founders, investors, ecosystem partners, and anyone committed to building a more equitable and inclusive entrepreneurial economy, the conversation will be bold, practical, and grounded in real‑world experience, with space for meaningful connection, reflection, and action.\nThis event is part of Canadian Women's Chamber of Commerce’s Flip the Script Investment Readiness Program a self‑paced online learning experience that helps women‑identified and non‑binary entrepreneurs master a communication style proven to secure up to 60% more funding from investors through a licensed CanWCC AI‑powered training simulation.\nFor more visit : www.canwcc.ca /ttps://fts.canwcc.ca/\nModerator: Nancy Wilson , CPA, CGA, CEO & FOUNDER at CANWCC\n\nNancy is a Chartered Professional Accountant with over a decade of accounting and finance experience in the private sector working with start-ups, small businesses, and multinational corporations.  Nancy launched the Canadian Women’s Chamber of Commerce in January 2018. She has been working ever since to build a powerful national network and drive the policy changes needed to create lasting gender and economic equity in Canada. Nancy is also a monthly columnist withrabble.ca, where she writes about feminism, economic justice, and public policy\nMEET OUR  PANELISTS\nDiane Wolfenden, General Partner with Phoenix Fire https://www.archangelnetwork.ca/\n\nDiane Wolfenden is an active angel investor. Since 2009, she’s been a charter member of the Golden Triangle Angel Network (GTAN) and has twice been on its board. In 2016, she received GTAN’s David Borges Community Builder of the Year Award. Formerly an investor advisor with RBC Dominion Securities, she also gives back as a community volunteer. She sits on the board of Stratford Summer Music, and chairs the Community Aid Fund for the Kitchener Conestoga Rotary Club. She’s a former chair of Equation Angels, the board of Governors of the Grand River Hospital Foundation and the Greater Kitchener-Waterloo Chamber of Commerce.\n\nLaura Venier, Founder & CEO of Arche Biotechnologies www.archebiotech.ca (2026 Winter Cohort FTS Participant)\n\nLaura Venier holds an Honours Bachelor of Health Science and a Master of Biomedical Innovation from McMaster University. She is Founder & CEO of Arche Biotechnologies, a medical device startup focused on improving clinical monitoring in acute care, where she has raised over $250k in dilutive investment and won over $100k in nondilutive grants. She is an author on multiple peer-reviewed publications and patents, including multiple filings where she is the sole inventor. Laura has successfully pitched at several competitive venues, including the McMaster Student Seed Fund, the American Urological Association Innovation Nexus Bootcamp, and the OBIO Investment Summit, and brings experience at the intersection of clinical research, technology development, early-stage venture creation, and fundraising.\n\nFaith Oloruntoba, Founder/CEO, Cotriply (2026 Winter Cohort FTS Participant)\n\nFaith Oloruntoba is a serial entrepreneur and travel industry expert with a global background spanning multiple markets. She is the Founder of Cotriply, an AI-powered platform transforming how organizations plan and coordinate group travel. Built from her experience managing complex group trips globally, Cotriply replaces the fragmented process of emails, spreadsheets, and manual coordination with a single AI system that brings structure, visibility, and efficiency to every stage of the group travel experience.\n\nJanice Byrne, Associate Professor in Entrepreneurship at the Ivey Business School.\n\nJanice is an educator, a researcher and scholar-activist. She has studied gender & entrepreneurship for the last 20 years – in a variety of different geographical locations (France, New Zealand, Canada) and contexts (family business; incubators and accelerators, the media).\nHer work has been published in numerous international, peer reviewed journals. Her recent work has focused on gender dynamics in the entrepreneurial finance space – with a specific focus on women investors and investor support for women-led firms.   She is bi-lingual (English and French) and an ardent feminist.  Janice is the current holder of the Corus Entertainment Chair in Women in Management at Ivey Business School\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/hup7oglg",
+      "slug": "hup7oglg",
+      "title": "Robinhood Toronto - Engineering The Future of Finance Information Session & Networking Event",
+      "description": "Back by popular demand, we’re thrilled to invite you to Robinhood Markets’ first event of 2026 - an Engineering Information Session & Networking Event at our Toronto Head Quarters on May 28th at 5:30pm in downtown Toronto, focused on Engineering the Future of Finance.\nWe invite you to join us for a dynamic evening where we’ll unpack the technologies engineering and how they inform what we’re building next. This is a truly unique opportunity to connect with  Senior Leadership along with Engineers from our Brokerage, Crypto, and Infrastructure teams.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/4oig8vtj",
+      "slug": "4oig8vtj",
+      "title": "Mantle's AI Showcase: Fintech Agents",
+      "description": "Join us at Mantle HQ for an afternoon of deep-dive technical demos, networking, and a look into the future of AI in financial technology.\n\n🎙️ Featured Presentation: Cap Table Copilot\nTo kick things off, Jarrett Quan-Hin (co-founder of Mantle) will be showcasing Mantle's Cap Table Copilot. Mantle Copilot is an AI collaborator that encodes decades of operational equity expertise to help founders manage complex ownership scenarios without needing to be cap table experts.\n\n🚀 Call for Demos: Show Us What You’re Building\nAre you building something cool in the AI space? We want to see it! We are specifically looking for demos that touch on:\nAI in Fintech: Risk modeling, automated compliance, agentic workflows for finance, personalized banking, etc.\nInfrastructure: Unique ways you’re deploying, monitoring, or optimizing LLMs.\nDeveloper Tools: Utilities that make the AI dev experience better.\n\n👉 Submit your demo here\nOur team will review demo submissions on a rolling basis, and you'll be notified by May 15th to confirm your demo slot.\n\nAGENDA\n4:00 PM — Doors Open & Networking (pizza + drinks provided)\n4:30 PM — Welcome & Intros\n4:35 PM — Feature Presentation: Jarrett Quan-Hin\n5:00 PM — Community Lightning Demos\n6:00 PM — Post-Demo Mingling\n\nAn RSVP via Luma is required for entry. Capacity is limited to ensure a high-quality environment for builders.\n\nAbout Mantle\nMantle is a Toronto-based startup offering a modern, founder-friendly cap table management platform for startups and high-growth companies. The company is backed by a host of investors, including the Leaders Fund, Eniac Ventures, Craft Ventures, Sierra Ventures, and Vaynerfund.\nWe're giving away free cap table management to founders with our Mantle Starter plan.\nSign up for your free account or a demo at withmantle.com.\n\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/8ft57ipn",
+      "slug": "8ft57ipn",
+      "title": "PersonyFi Demo Night: Your Money Has a Story. Does Your App Know It?",
+      "description": "You've got a solid income, multiple accounts, RSUs on the way, a mortgage, a lease. On paper, you're doing well. But ask your finance app \"can I afford to buy a house?\" and it stares blankly back at you because it only knows your transactions.\nThe rules of your financial life aren't in your bank feed. They're in PDFs. Contracts. Grant letters. Documents no app has ever been able to read, until now.\nPersonyFi fuses structured bank data with unstructured financial documents to build a complete financial picture. Join us for an evening demo during Toronto Tech Week.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    }
+  ]
+}

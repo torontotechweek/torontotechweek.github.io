@@ -1,0 +1,432 @@
+{
+  "slug": "alireza-sadeghian",
+  "profile_url": "https://www.torontomu.ca/cs/our-people/alireza-sadeghian/",
+  "firstNameLastName": "Alireza Sadeghian",
+  "title": "Professor",
+  "department": "Department of Computer Science",
+  "institution": "Toronto Metropolitan University",
+  "email": "asadeghi@torontomu.ca",
+  "telephone": "416-979-5000 ext. 556961",
+  "photo_url": "https://www.torontomu.ca/content/ryerson/cs/our-people/alireza-sadeghian/jcr%3acontent/resBiographyEmbed/thumbnailImage.img.jpg/1765226183915.jpg",
+  "research_interests": [
+    "Artificial Intelligence",
+    "Deep Learning",
+    "Machine Learning"
+  ],
+  "selected_course_taught": [
+    {
+      "course_code": "CP 8206",
+      "course_name": "Soft Computing and Machine Intelligence"
+    },
+    {
+      "course_code": "CP 8321",
+      "course_name": "Introduction to Deep Learning"
+    }
+  ],
+  "research_groups_labs": [
+    "Advanced Artificial Intelligence Lab"
+  ],
+  "honours_and_awards": [
+    "YSGS Outstanding Contribution to Graduate Education Award, Ryerson University, 2020",
+    "Top 25 Canadian Scientists, Royal Canadian Institute for the Advancement of Science, 2014",
+    "Distinguished Award, Faculty of Engineering, Architecture & Science, Ryerson University, 2012"
+  ],
+  "education": [
+    {
+      "year": "1999",
+      "degree": "PhD",
+      "university": "University of Toronto"
+    }
+  ],
+  "linkedin_profile": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/alireza-sadeghian-a02073178/"
+    }
+  ],
+  "recent_tmu_coverage": [
+    {
+      "title": "App designed by St. Michael’s researchers offers 24/7 support to people with gambling concerns",
+      "url": "https://unityhealth.to/2023/04/app-for-gambling-concerns/"
+    }
+  ],
+  "external_links": [
+    {
+      "label": "http://cs.torontomu.ca/~asadeghi",
+      "url": "http://cs.torontomu.ca/~asadeghi"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/alireza-sadeghian-a02073178/"
+    },
+    {
+      "label": "App designed by St. Michael’s researchers offers 24/7 support to people with gambling concerns",
+      "url": "https://unityhealth.to/2023/04/app-for-gambling-concerns/"
+    }
+  ],
+  "openalex": {
+    "id": "A5101846166",
+    "topics": [
+      "Fuzzy Logic and Control Systems",
+      "Neural Networks and Applications",
+      "Advanced Algebra and Logic",
+      "Rough Sets and Fuzzy Logic",
+      "Fuzzy and Soft Set Theory"
+    ],
+    "top_publications": [
+      {
+        "id": "W2012290038",
+        "doi": "https://doi.org/10.1109/tie.2003.819682",
+        "title": "Current signature analysis of induction motor mechanical faults by wavelet packet decomposition",
+        "publication_year": 2003,
+        "authors": [
+          "Zhongming Ye",
+          "Bin Wu",
+          "Alireza Sadeghian"
+        ],
+        "authors_count": 3,
+        "journal": "IEEE Transactions on Industrial Electronics",
+        "volume": "50",
+        "issue": "6",
+        "first_page": "1217",
+        "last_page": "1228",
+        "oa_url": null,
+        "cited_by_count": 207,
+        "primary_topic": "Machine Fault Diagnosis Techniques",
+        "topics": [
+          "Machine Fault Diagnosis Techniques",
+          "Electric Motor Design and Analysis",
+          "Sensorless Control of Electric Motors"
+        ],
+        "abstract": "This paper presents a novel approach to induction motor current signature analysis based on wavelet packet decomposition (WPD) of the stator current. The novelty of the proposed method lies in the fact that by using WPD method the inherent nonstationary nature of stator current can be accurately considered. The key characteristics of the proposed method are its ability to provide…",
+        "related_publications": [
+          {
+            "id": "W2143656584",
+            "doi": "https://doi.org/10.1109/apec.2001.912492",
+            "title": "Signature analysis of induction motor mechanical faults by wavelet packet decomposition",
+            "publication_year": 2002,
+            "authors": [
+              "Zongjin Ye",
+              "B. Wu",
+              "Alireza Sadeghian"
+            ],
+            "authors_count": 3,
+            "journal": "Conference proceedings/Conference proceedings - IEEE Applied Power Electronics Conference and Exposition",
+            "volume": "2",
+            "issue": null,
+            "first_page": "1022",
+            "last_page": "1029",
+            "oa_url": null,
+            "cited_by_count": 20,
+            "primary_topic": "Machine Fault Diagnosis Techniques",
+            "topics": [
+              "Machine Fault Diagnosis Techniques",
+              "Electrical Fault Detection and Protection",
+              "Electric Motor Design and Analysis"
+            ],
+            "abstract": "New feature coefficients for induction motor mechanical faults are obtained by wavelet packet decomposition of the stator current. The feature coefficients differentiate the healthy and faulty conditions with obvious difference and can be used for the purpose of stator current based fault detection and diagnosis. This method can be extended to other fault detection applications."
+          },
+          {
+            "id": "W1682109001",
+            "doi": "https://doi.org/10.1109/icpst.2000.897122",
+            "title": "Induction motor mechanical fault simulation and stator current signature analysis",
+            "publication_year": 2002,
+            "authors": [
+              "Zhongming Ye",
+              "Bin Wu"
+            ],
+            "authors_count": 2,
+            "journal": "International Conference on Power System Technology (POWERCON)",
+            "volume": "2",
+            "issue": null,
+            "first_page": "789",
+            "last_page": "794",
+            "oa_url": null,
+            "cited_by_count": 11,
+            "primary_topic": "Machine Fault Diagnosis Techniques",
+            "topics": [
+              "Machine Fault Diagnosis Techniques",
+              "Electric Motor Design and Analysis",
+              "Sensorless Control of Electric Motors"
+            ],
+            "abstract": "This paper addresses the simulation of induction machines with mechanical faults and the fault signature analysis of stator current. Models for three-phase induction motors with broken rotor bars by winding function method are developed. Current waveforms of an induction motor under normal and faulty conditions are simulated. New feature coefficients for signature analysis of the stator current are proposed based…"
+          },
+          {
+            "id": "W2545110198",
+            "doi": "https://doi.org/10.1109/epe.2007.4417512",
+            "title": "Fault detection in induction machines by using continuous and discrete wavelet decomposition",
+            "publication_year": 2007,
+            "authors": [
+              "J. Cusidó",
+              "Luis Romeral",
+              "A. García",
+              "Javier Rosero García",
+              "J. A. Ortega"
+            ],
+            "authors_count": 5,
+            "journal": "European Conference on Power Electronics and Applications",
+            "volume": null,
+            "issue": null,
+            "first_page": "1",
+            "last_page": "8",
+            "oa_url": null,
+            "cited_by_count": 14,
+            "primary_topic": "Machine Fault Diagnosis Techniques",
+            "topics": [
+              "Machine Fault Diagnosis Techniques",
+              "Electric Motor Design and Analysis",
+              "Electrical Fault Detection and Protection"
+            ],
+            "abstract": "Motor current signature analysis has been successfully used in induction machines for fault diagnosis. The method however does not always achieve good results when the load torque is not constant. This paper proposes a new approach to motor fault detection, by wavelet decomposition analysis. Theoretical development and experimental results are presented to support the research."
+          }
+        ]
+      },
+      {
+        "id": "W1908962573",
+        "doi": "https://doi.org/10.1109/access.2015.2485943",
+        "title": "Short-Term Electric Load Forecasting Using Echo State Networks and PCA Decomposition",
+        "publication_year": 2015,
+        "authors": [
+          "Filippo Maria Bianchi",
+          "Enrico De Santis",
+          "Antonello Rizzi",
+          "Alireza Sadeghian"
+        ],
+        "authors_count": 4,
+        "journal": "IEEE Access",
+        "volume": "3",
+        "issue": null,
+        "first_page": "1931",
+        "last_page": "1943",
+        "oa_url": "https://ieeexplore.ieee.org/ielx7/6287639/7042252/07286732.pdf",
+        "cited_by_count": 187,
+        "primary_topic": "Energy Load and Power Forecasting",
+        "topics": [
+          "Energy Load and Power Forecasting",
+          "Neural Networks and Reservoir Computing",
+          "Time Series Analysis and Forecasting"
+        ],
+        "abstract": "In this paper, we approach the problem of forecasting a time series (TS) of an electrical load measured on the Azienda Comunale Energia e Ambiente (ACEA) power grid, the company managing the electricity distribution in Rome, Italy, with an echo state network (ESN) considering two different leading times of 10 min and 1 day. We use a standard approach for…",
+        "related_publications": [
+          {
+            "id": "W1978737491",
+            "doi": "https://doi.org/10.1109/iccitechn.2012.6509763",
+            "title": "Electrical load forecasting using echo state network",
+            "publication_year": 2012,
+            "authors": [
+              "Md. Jubayer Alam Rabin",
+              "Mohammad Safayet Hossain",
+              "Md. Solaiman Ahsan",
+              "Shahab Mollah",
+              "A. N. M Enamul Kabir"
+            ],
+            "authors_count": 6,
+            "journal": "International Conference on Computer and Information Technology (ICCIT)",
+            "volume": null,
+            "issue": null,
+            "first_page": "50",
+            "last_page": "54",
+            "oa_url": null,
+            "cited_by_count": 3,
+            "primary_topic": "Energy Load and Power Forecasting",
+            "topics": [
+              "Energy Load and Power Forecasting",
+              "Neural Networks and Reservoir Computing",
+              "Neural Networks and Applications"
+            ],
+            "abstract": "An algorithm for half hourly electrical load forecasting based on echo state neural networks (ESN) is proposed in this paper. Electrical load forecasting is one of the most challenging real life time series prediction problems. This demands a dynamic network. ESN is a new epitome for using recurrent neural networks (RNNs) with a simpler training method. Several versions of ESN…"
+          },
+          {
+            "id": "W1980735774",
+            "doi": "https://doi.org/10.4028/www.scientific.net/amr.651.910",
+            "title": "Short-Term Power Load Forecasting Based on EMD and ESN",
+            "publication_year": 2013,
+            "authors": [
+              "Yong Luo",
+              "Xue Jia",
+              "Shu Wei Chen"
+            ],
+            "authors_count": 3,
+            "journal": "Advanced materials research",
+            "volume": "651",
+            "issue": null,
+            "first_page": "910",
+            "last_page": "916",
+            "oa_url": null,
+            "cited_by_count": 3,
+            "primary_topic": "Energy Load and Power Forecasting",
+            "topics": [
+              "Energy Load and Power Forecasting",
+              "Grey System Theory Applications",
+              "Stock Market Forecasting Methods"
+            ],
+            "abstract": "With the continuous development of power market, the precision requirement for short-term power load forecasting is constantly being improved. In order to obtain higher prediction accuracy, this paper put forward a method of combining empirical mode decomposition (EMD) with echo state network (ESN) for short-term power load forecasting. First, original data had been decomposed into several independent components, whose features…"
+          },
+          {
+            "id": "W2001631452",
+            "doi": "https://doi.org/10.1016/j.energy.2012.01.007",
+            "title": "Application of echo state networks in short-term electric load forecasting",
+            "publication_year": 2012,
+            "authors": [
+              "Ali Deihimi",
+              "Hemen Showkati"
+            ],
+            "authors_count": 2,
+            "journal": "Energy",
+            "volume": "39",
+            "issue": "1",
+            "first_page": "327",
+            "last_page": "340",
+            "oa_url": null,
+            "cited_by_count": 141,
+            "primary_topic": "Energy Load and Power Forecasting",
+            "topics": [
+              "Energy Load and Power Forecasting",
+              "Neural Networks and Reservoir Computing",
+              "Traffic Prediction and Management Techniques"
+            ],
+            "abstract": null
+          }
+        ]
+      },
+      {
+        "id": "W2158812543",
+        "doi": "https://doi.org/10.1109/tim.2009.2013743",
+        "title": "Online Detection of Broken Rotor Bars in Induction Motors by Wavelet Packet Decomposition and Artificial Neural Networks",
+        "publication_year": 2009,
+        "authors": [
+          "Alireza Sadeghian",
+          "Zhongming Ye",
+          "Bin Wu"
+        ],
+        "authors_count": 3,
+        "journal": "IEEE Transactions on Instrumentation and Measurement",
+        "volume": "58",
+        "issue": "7",
+        "first_page": "2253",
+        "last_page": "2263",
+        "oa_url": null,
+        "cited_by_count": 172,
+        "primary_topic": "Machine Fault Diagnosis Techniques",
+        "topics": [
+          "Machine Fault Diagnosis Techniques",
+          "Sensorless Control of Electric Motors",
+          "Electric Motor Design and Analysis"
+        ],
+        "abstract": "We present an algorithm for the online detection of rotor bar breakage in induction motors through the use of wavelet packet decomposition (WPD) and neural networks. The system provides a feature representation of multiple frequency resolutions for faulty modes and accurately differentiates between healthy and faulty conditions, and its main applicability is to dynamic time-variant signals experienced in induction motors…",
+        "related_publications": [
+          {
+            "id": "W2137117156",
+            "doi": "https://doi.org/10.1109/pesc.2001.954448",
+            "title": "Online rotor bar breakage detection of three phase induction motors by wavelet packet decomposition and artificial neural network",
+            "publication_year": 2002,
+            "authors": [
+              "Zhongming Ye",
+              "Bin Wu"
+            ],
+            "authors_count": 2,
+            "journal": "IEEE Power Electronics Specialists Conference (PESC)",
+            "volume": "4",
+            "issue": null,
+            "first_page": "2209",
+            "last_page": "2216",
+            "oa_url": null,
+            "cited_by_count": 16,
+            "primary_topic": "Machine Fault Diagnosis Techniques",
+            "topics": [
+              "Machine Fault Diagnosis Techniques",
+              "Sensorless Control of Electric Motors",
+              "Electrical Fault Detection and Protection"
+            ],
+            "abstract": "Online detection algorithm for induction motor rotor bar breakage is presented using a multi-layer perception network (MLP) and wavelet packet decomposition (WPD). New features of rotor bar faults are obtained by wavelet packet decomposition of the stator current. These features are of multiple frequency resolutions and obviously differentiate the healthy and faulty conditions. Features with different frequency resolutions are used…"
+          },
+          {
+            "id": "W2249534405",
+            "doi": "https://doi.org/10.1109/tencon.2015.7372854",
+            "title": "Identification of broken rotor bar fault and degree of loading in induction motor using neuro-wavelets",
+            "publication_year": 2015,
+            "authors": [
+              "Sridhar S.",
+              "K. Uma Rao",
+              "Sukrutha Jade"
+            ],
+            "authors_count": 3,
+            "journal": "IEEE Region 10 Conference (TENCON)",
+            "volume": null,
+            "issue": null,
+            "first_page": "1",
+            "last_page": "5",
+            "oa_url": null,
+            "cited_by_count": 5,
+            "primary_topic": "Machine Fault Diagnosis Techniques",
+            "topics": [
+              "Machine Fault Diagnosis Techniques",
+              "Sensorless Control of Electric Motors",
+              "Electric Motor Design and Analysis"
+            ],
+            "abstract": "This paper presents a methodology for the detection of broken rotor bar fault in induction motor at different load conditions. Wavelet transform is applied to the stator current, for the extraction of the signature of the fault. These wavelet coefficients are fed as input to a feedforward neural network. The output of the neural network classifies the health of the…"
+          },
+          {
+            "id": "W2547636001",
+            "doi": null,
+            "title": "Detection of Broken Bars in Induction Motors, Using Neural Network",
+            "publication_year": 2004,
+            "authors": [
+              "M. Moradiyan",
+              "Mohammad Ebrahimi",
+              "Mohammad Danesh",
+              "M. baiat"
+            ],
+            "authors_count": 4,
+            "journal": "International Conference on Performance Engineering",
+            "volume": null,
+            "issue": null,
+            "first_page": "70",
+            "last_page": "74",
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Machine Fault Diagnosis Techniques",
+            "topics": [
+              "Machine Fault Diagnosis Techniques",
+              "Electric Motor Design and Analysis",
+              "Sensorless Control of Electric Motors"
+            ],
+            "abstract": "This paper presents a method based on neural network to detect the broken rotor bars and end rings of squirrel cage induction motors. At first, detection methods are studied, and then traditional methods of fault detection and dynamic model of induction motors by using winding function model are introduced. In this method, all of the stator slots and rotor bars…"
+          }
+        ]
+      }
+    ]
+  },
+  "ttw": [
+    {
+      "url": "https://luma.com/3z6xgd4m",
+      "slug": "3z6xgd4m",
+      "title": "Agentics Foundation Toronto Tech Week",
+      "description": "AGI, ruVector, Cognitum.One...\n\nJoin Reuven Cohen, the #1 trending engineer globally on Github and the Agentics Foundation for an evening of frontier AI exploration.\n\nruVector and ruFlo have garnered international adoption and Cognitum.One has just launched as the worlds first Agentic co-processor semi-conductor.\n\nWe'll walk through functional cutting edge tools, use cases, and have a myriad of projects and case studies with guest speakers from afar. \n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.\n\nNotice of Filming & Photography\nBy registering for and entering this Agentics Foundation meetup, you acknowledge that audio, video, and photographic recording may occur. Your continued presence constitutes consent to the capture and subsequent use of your image, voice, or likeness by the Foundation for educational, archival,and promotional purposes."
+    },
+    {
+      "url": "https://luma.com/wiupfm5m",
+      "slug": "wiupfm5m",
+      "title": "Mapping the Pulse of the Grid: Space, Time, and Physics. ⚡🌍",
+      "description": "Mapping the Pulse of the Grid: Space, Time, and Physics. ⚡🌍\nJoin Kraftgene AI for a Toronto Tech Week deep-dive into the \"Big Three\" of Energy AI. See how we’re building the universal intelligence layer for a decentralized future using GNNs, LSTMs/Transformers, and Physics-Informed Learning.\nAs the global energy transition accelerates, our aging power grids are facing unprecedented stress. Kraftgene AI is at the forefront of this challenge, developing \"EnergyEminence\"—an AI-native platform designed as a comprehensive framework for orchestrating stability across the entire energy ecosystem.\nIn this intimate, high-level technical workshop, our founding team will pull back the curtain on:\nSpatial Intelligence (GNNs): Why Graph Neural Networks are the superior architecture for mapping complex energy networks, from Microgrids to EV charging.\nTemporal Forecasting (LSTMs/Transformers): Mastering the \"Time\" element—predicting the exact timing and propagation paths of cascade failures before they occur to enable proactive de-energization.\nPhysics-Informed Learning: Bridging the gap between \"Black Box\" AI and power engineering to ensure industrial-grade reliability.\nInteractive Demo: A live, real-time look at our models simulating and mitigating grid risks.\nWho should attend? Whether you are a utility professional, an AI researcher, or an investor interested in the \"AI for Sustainability\" movement, join us to see how we are leveraging the Toronto tech ecosystem to build a more resilient global energy infrastructure.\nEvent Details:\n\n📅 Date/Time: May 26, 2026 | 3:00 PM – 5:00 PM EDT\n\n🎟️ Tickets: $20 CAD (Includes complimentary coffee/tea and snacks)\n\n(Note: Capacity is limited to 40 guests. Registration is subject to host approval to ensure a high-quality networking environment.)\n\n\nAbout Toronto Tech Week\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/0r3ggn9i",
+      "slug": "0r3ggn9i",
+      "title": "Developers At Tech Week TO",
+      "description": "Attention Devs & CTOs\nStop watching and start building. Join our BUILD with AI hands-on session led by an official Google Developer Expert Tanmay Bakshi.\n\nTalk Title: From First Principles to Agentic AI: How Language Models Learn and Generalize\nJoin us for a hands-on workshop exploring the machine learning fundamentals behind modern agentic AI applications. We’ll start from first principles: how models learn from data, how training changes behavior, and why generalization matters when building systems that need to reason, adapt, and act reliably. Through a practical language-model experiment using JAX and Google Cloud TPUs, attendees will see how different model sizes respond to the same learning task and how well they transfer that learning to examples they have never seen before. By the end, participants will have a grounded understanding of the core ML ideas that underpin today’s AI-powered and agentic applications\nTo participate, you must bring your own laptop and power cable. The activities are intended for laptops and cannot be completed on a tablet or phone.\n\nAgenda:\nRegistration and Breakfast Bites - 10:00 - 11:00AM\nWorkshop - 11:00- 12:30PM\n“Toronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com”"
+    },
+    {
+      "url": "https://luma.com/7jmsyz04",
+      "slug": "7jmsyz04",
+      "title": "Build a Multi-Agent AI App on AWS - Hands On Workshop",
+      "description": "Build a multi-agent AI app on Amazon Bedrock AgentCore, from first line of code to production deployment, in a single afternoon.\nHosted by the AWS Startup Team Canada at YYZ18 (18 York St, Toronto). Sponsored by Caylent.\nAgenda\n1:30 PM / Welcome\n2:15 PM / Introduction (AWS + Caylent)\n2:30 PM / Hands-on workshop (Nima Arki & Victor Fonne, AWS)\n4:30 PM / Workshop wrap-up\n4:45 PM / Production use case walkthrough (Caylent)\n5:00 PM / Happy hour (light food and drinks)\n7:00 PM / End\nWhat you'll build\nThree specialist agents (Brand Intelligence, Content Generation, Campaign Planning) coordinated via A2A protocol, each on its own AgentCore Runtime\nAgents connected to external tools and analytics through MCP Gateway with Lambda-backed tools\nCedar policies enforcing guardrails at the gateway: live demos of policies blocking oversized recipient lists and quiet-hour sends that agents cannot bypass\nBrand preferences and campaign history persisted across sessions with AgentCore Memory, plus sandboxed analytics via Code Interpreter\nCognito JWT for human users (Auth Code + PKCE) and M2M JWT via Token Vault for agent-to-agent calls\nAgent quality evaluation with built-in evaluators, on-demand or continuous\nAgent Registry for discovery and lifecycle governance\nCDK deployment of the entire stack with an Amplify-hosted React frontend\nWhat you leave with A reference architecture for production agentic apps on AWS: orchestration, tools, policy, memory, auth, and IaC in one stack.\nWhat to bring Your laptop. Everything else is provided.\nWho should attend Engineers, architects, and technical founders building or evaluating production AI agent systems.\nHosts AWS (Amazon Bedrock AgentCore) + Caylent (AWS Premier Tier Services Partner, multi-time AWS Partner of the Year)\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/3429l8ir",
+      "slug": "3429l8ir",
+      "title": "The RAG Blueprint: Hands-On Retrieval-Augmented Generation (RAG) Lab",
+      "description": "Most AI tutorials teach you how to call an API.\nThey don’t teach you how to build systems that return reliable answers from your own data.\nThis workshop is different.\nWe’ll go beyond “chat with your docs” demos and build a production-grade Retrieval-Augmented Generation (RAG) system—one you can actually debug, evaluate, and improve.\nThis is a hands-on, high-intensity session for developers and architects who want to understand how these systems really work.\n\n🛠 What You’ll Learn (and Build)\nWe’ll break down RAG into the core components that actually matter:\nEnd-to-End Architecture\nFrom ingestion → chunking → retrieval → generation → evaluation\nSmart Chunking\nWhy naive chunking fails—and how to structure data for better retrieval\nAdvanced Retrieval Strategies\nMove beyond “top-k similarity” to get relevant, grounded answers\nEvaluation That Isn’t Guesswork\nHow to measure answer quality instead of relying on vibes\nObservability & Debugging\nHow to see where your pipeline breaks—and fix it\nHands-On Implementation\nBuild a working RAG pipeline step-by-step\n\n🎯 Who This Is For\nFrustrated Builders\nYour RAG app works… sometimes\nEngineers & Developers\nYou know Python/JS and LLM basics, but want real systems thinking\nSolution Architects\nYou need to evaluate trade-offs across vector DBs, embeddings, and retrieval\nCareer Pivoters\nMove from prompt engineering → building full AI pipelines\n\n📦 What You’ll Walk Away With\nA working RAG boilerplate you can reuse\nA reference architecture you can explain and defend\nA mental model for debugging poor outputs\nA framework for improving answer quality and performance\n\nBring your laptop.\nLet’s stop “chatting” with AI—and start building systems that actually work.\n\n“Toronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com”"
+    }
+  ]
+}

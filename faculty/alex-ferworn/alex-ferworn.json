@@ -1,0 +1,460 @@
+{
+  "slug": "alex-ferworn",
+  "profile_url": "https://www.torontomu.ca/cs/our-people/alex-ferworn/",
+  "firstNameLastName": "Alexander Ferworn",
+  "title": "Professor, Associate Chair, Graduate Program Director, Senator",
+  "department": "Department of Computer Science",
+  "institution": "Toronto Metropolitan University",
+  "email": "aferworn@torontomu.ca",
+  "telephone": null,
+  "photo_url": "https://www.torontomu.ca/content/ryerson/cs/our-people/alex-ferworn/jcr%3acontent/resBiographyEmbed/thumbnailImage.img.jpg/1778784276210.jpg",
+  "research_interests": [
+    "Computational Public Safety",
+    "Cybersecurity",
+    "Response Robotics"
+  ],
+  "selected_courses_taught": [
+    {
+      "course_code": "CP 8101",
+      "course_name": "Research Methods for Doctoral Students"
+    },
+    {
+      "course_code": "CP 8215",
+      "course_name": "Research Methods in Computer Science"
+    },
+    {
+      "course_code": "CP 9101",
+      "course_name": "Method of Instruction"
+    },
+    {
+      "course_code": "CPS 40A/B",
+      "course_name": "Thesis",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/40A.html"
+    },
+    {
+      "course_code": "CPS 412",
+      "course_name": "Social Issues, Ethics and Professionalism",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/412.html"
+    }
+  ],
+  "research_groups_labs": [
+    {
+      "title": "Computational Public Safety Lab",
+      "url": "https://computationalpublicsafetylab.com/"
+    }
+  ],
+  "publications": [
+    {
+      "label": "Publications on Google Scholar",
+      "url": "https://scholar.google.ca/citations?user=dcBz9dYAAAAJ&hl=en AND https://scholar.google.com/citations?hl=en&view_op=list_works&gmla=AL3_zijjk0jQboERoVKtCaU2TFiWDwzn5MiBoBb-wcQuFwxKNX6hx-aw33SAkPqkele5juiWqS6yCMh_yX5q6bJjKLQM&user=f9CwUA4AAAAJ"
+    }
+  ],
+  "honours_and_awards": [
+    "2014, Partner In Research (PIR) national “Technology Ambassador”",
+    "2013, EURAXESS “Science Slam” Canadian champion",
+    "2011, National Institute of Standards and Technology (NIST) award--Contributions to Response Robot Evaluation Exercises",
+    "2009, Nominated as “best lecturer” for TVO’s program “Big Ideas, Named “Information Technology Hero” by the Information Technology Association of Canada (ITAC)",
+    "2007, Ontario Government Showcase of Excellence awards (Gold and Diamond awards) for “project achievement--Canine Augmentation Technology”.",
+    "1992, Canadian Forces Decoration (CD) awarded"
+  ],
+  "professional_memberships_activities": [
+    "ACM",
+    "ASTM",
+    "IEEE"
+  ],
+  "education": [
+    {
+      "year": "1997",
+      "degree": "PhD (System Design Engineering)",
+      "university": "University of Waterloo"
+    },
+    {
+      "year": "1992",
+      "degree": "MSc (Computer Science)",
+      "university": "Guelph University"
+    },
+    {
+      "year": "1988",
+      "degree": "BTech",
+      "university": "Ryerson Polytechnical Institute"
+    }
+  ],
+  "linkedin_profile": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/alex-ferworn-b808584/"
+    }
+  ],
+  "recent_tmu_coverage": [
+    {
+      "title": "The Forefront: As real as it gets",
+      "url": "https://www.torontomu.ca/content/ryerson/alumni/podcasts/the-forefront/season-4/the-forefront-s04e05/"
+    }
+  ],
+  "external_links": [
+    {
+      "label": "http://cs.torontomu.ca/~aferworn",
+      "url": "http://cs.torontomu.ca/~aferworn"
+    },
+    {
+      "label": "Computational Public Safety Lab",
+      "url": "https://computationalpublicsafetylab.com/"
+    },
+    {
+      "label": "Publications on Google Scholar",
+      "url": "https://scholar.google.ca/citations?user=dcBz9dYAAAAJ&hl=en AND https://scholar.google.com/citations?hl=en&view_op=list_works&gmla=AL3_zijjk0jQboERoVKtCaU2TFiWDwzn5MiBoBb-wcQuFwxKNX6hx-aw33SAkPqkele5juiWqS6yCMh_yX5q6bJjKLQM&user=f9CwUA4AAAAJ"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/alex-ferworn-b808584/"
+    }
+  ],
+  "openalex": {
+    "id": "A5031309674",
+    "topics": [
+      "Simulation and Modeling Applications",
+      "3D Surveying and Cultural Heritage",
+      "Teleoperation and Haptic Systems",
+      "Robotics and Sensor-Based Localization",
+      "Mobile Ad Hoc Networks"
+    ],
+    "top_publications": [
+      {
+        "id": "W3047947179",
+        "doi": "https://doi.org/10.1177/1046878120944197",
+        "title": "Challenges in Serious Game Design and Development: Educators’ Experiences",
+        "publication_year": 2020,
+        "authors": [
+          "Anastasia Dimitriadou",
+          "Naza Djafarova",
+          "Ozgur Turetken",
+          "Margaret Anne Verkuyl",
+          "Alexander Ferworn"
+        ],
+        "authors_count": 5,
+        "journal": "Simulation & Gaming",
+        "volume": "52",
+        "issue": "2",
+        "first_page": "132",
+        "last_page": "152",
+        "oa_url": null,
+        "cited_by_count": 192,
+        "primary_topic": "Educational Games and Gamification",
+        "topics": [
+          "Educational Games and Gamification",
+          "Innovative Teaching Methodologies in Social Sciences",
+          "Digital Games and Media"
+        ],
+        "abstract": "Background. Relatively little is known about the role of educators in serious game design and development and their experiences with serious game implementation. We investigate educators’ perceived challenges deriving from their involvement as subject matter experts during the serious game development trajectory. Methods. A secondary analysis of data collected through an exploratory survey about serious game design and development approaches…",
+        "related_publications": [
+          {
+            "id": "W2848942880",
+            "doi": "https://doi.org/10.1007/978-981-13-0755-3_4",
+            "title": "A Co-design Methodology to Design and Develop Serious Educational Games: Integrating the Actors and Challenges in Each Phase",
+            "publication_year": 2018,
+            "authors": [
+              "Neha Tuli",
+              "Archana Mantri"
+            ],
+            "authors_count": 2,
+            "journal": "Communications in computer and information science",
+            "volume": null,
+            "issue": null,
+            "first_page": "42",
+            "last_page": "52",
+            "oa_url": null,
+            "cited_by_count": 5,
+            "primary_topic": "Educational Games and Gamification",
+            "topics": [
+              "Educational Games and Gamification",
+              "Innovative Teaching Methodologies in Social Sciences",
+              "Multimedia Learning Systems"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W1857747210",
+            "doi": "https://doi.org/10.20368/1971-8829/1071",
+            "title": "Serious games design: A mapping of the problems novice game designers experience in designing games",
+            "publication_year": 2015,
+            "authors": [
+              "Sevasti Theodosiou",
+              "Ilias Karasavvidis"
+            ],
+            "authors_count": 2,
+            "journal": "JE-LKS. Journal of E-Learning and Knowledge Society",
+            "volume": "11",
+            "issue": "3",
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://doi.org/10.20368/1971-8829/1071",
+            "cited_by_count": 37,
+            "primary_topic": "Educational Games and Gamification",
+            "topics": [
+              "Educational Games and Gamification",
+              "Digital Games and Media",
+              "Innovative Teaching Methodologies in Social Sciences"
+            ],
+            "abstract": "One of the main problems the field of Serious Game Design is facing concerns the gap between game design and educational design. It has become evident that to optimize the learning from serious games, pedagogical experts should be actively involved. There have been few documented systematic efforts to engage teachers in the design process. To address this limitation, the present…"
+          },
+          {
+            "id": "W4415994447",
+            "doi": "https://doi.org/10.36615/mpynat09",
+            "title": "Design and Development of a Serious Game in Service of Higher Education",
+            "publication_year": 2025,
+            "authors": [
+              "Willem H. Oliver"
+            ],
+            "authors_count": 1,
+            "journal": "Journal of ExoTechnology and Education",
+            "volume": "1",
+            "issue": "2",
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://journals.uj.ac.za/index.php/jexed/article/download/4463/2487",
+            "cited_by_count": 1,
+            "primary_topic": "Educational Games and Gamification",
+            "topics": [
+              "Educational Games and Gamification",
+              "Innovative Teaching Methodologies in Social Sciences",
+              "Digital Games and Media"
+            ],
+            "abstract": "Serious games are a commodity that students need to understand certain boring or very difficult parts of their curriculum better. Therefore educators are motivated to employ a serious game in their curriculum. There are two ways in which an educator can obtain a serious game: First to get hold of an existing one and get the necessary permission to use…"
+          }
+        ]
+      },
+      {
+        "id": "W2965361756",
+        "doi": "https://doi.org/10.1109/sds.2019.8768669",
+        "title": "Blockchain Based Transparent Vehicle Insurance Management",
+        "publication_year": 2019,
+        "authors": [
+          "Mehmet Demir",
+          "Ozgur Turetken",
+          "Alexander Ferworn"
+        ],
+        "authors_count": 3,
+        "journal": "International Conference on Software Defined Systems (SDS)",
+        "volume": null,
+        "issue": null,
+        "first_page": "213",
+        "last_page": "220",
+        "oa_url": null,
+        "cited_by_count": 76,
+        "primary_topic": "Blockchain Technology Applications and Security",
+        "topics": [
+          "Blockchain Technology Applications and Security",
+          "Blockchain Technology in Education and Learning",
+          "Vehicular Ad Hoc Networks (VANETs)"
+        ],
+        "abstract": "The automotive industry is re-blooming with recent enhances in technology. Electric vehicles and autonomous vehicles are already attracting attention to the industry and providing momentum for adoption of other emerging technologies. This has its impact on a diverse range of stakeholders from manufacturers to consumers. There is a new frontier that can lend its abilities to the experiences built around…",
+        "related_publications": [
+          {
+            "id": "W3153223935",
+            "doi": "https://doi.org/10.1007/978-3-030-74717-6_18",
+            "title": "Blockchain Technology in Automobile Insurance Claim Systems Research",
+            "publication_year": 2021,
+            "authors": [
+              "Han Deng",
+              "Chong Wang",
+              "Qiaohong Wu",
+              "Qin Nie",
+              "Weihong Huang"
+            ],
+            "authors_count": 6,
+            "journal": "Lecture notes in computer science",
+            "volume": null,
+            "issue": null,
+            "first_page": "163",
+            "last_page": "172",
+            "oa_url": null,
+            "cited_by_count": 2,
+            "primary_topic": "Blockchain Technology Applications and Security",
+            "topics": [
+              "Blockchain Technology Applications and Security",
+              "Blockchain Technology in Education and Learning",
+              "Insurance and Financial Risk Management"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W4402001184",
+            "doi": "https://doi.org/10.1201/9781003450306-6",
+            "title": "Blockchain Technology for Car Insurance",
+            "publication_year": 2024,
+            "authors": [
+              "Anupam Tiwari"
+            ],
+            "authors_count": 1,
+            "journal": "CRC Press eBooks",
+            "volume": null,
+            "issue": null,
+            "first_page": "81",
+            "last_page": "98",
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Blockchain Technology Applications and Security",
+            "topics": [
+              "Blockchain Technology Applications and Security",
+              "Insurance and Financial Risk Management",
+              "Blockchain Technology in Education and Learning"
+            ],
+            "abstract": "The arrival of blockchain technology has pioneered new possibilities for the insurance industry. In particular, the use of blockchain in car insurance has the potential to transform unique ways insurance policies are dealt, claims are processed, and fraud is detected. This chapter provides an overview of how blockchain technology can be applied to car insurance, exploring the benefits and challenges…"
+          },
+          {
+            "id": "W3113054880",
+            "doi": "https://doi.org/10.11591/ijece.v11i3.pp2443-2456",
+            "title": "Blockchain for automotive: An insight towards the IPFS blockchain-based auto insurance sector",
+            "publication_year": 2021,
+            "authors": [
+              "Nishara Nizamuddin",
+              "Ahed Abugabah"
+            ],
+            "authors_count": 2,
+            "journal": "International Journal of Power Electronics and Drive Systems/International Journal of Electrical and Computer Engineering",
+            "volume": "11",
+            "issue": "3",
+            "first_page": "2443",
+            "last_page": "2456",
+            "oa_url": "https://ijece.iaescore.com/index.php/IJECE/article/download/23986/14795",
+            "cited_by_count": 52,
+            "primary_topic": "Blockchain Technology Applications and Security",
+            "topics": [
+              "Blockchain Technology Applications and Security",
+              "Blockchain Technology in Education and Learning",
+              "Vehicular Ad Hoc Networks (VANETs)"
+            ],
+            "abstract": "The advancing technology and industrial revolution have taken the automotive industry by storm in recent times. The auto sector’s constantly growing demand has paved the way for the automobile sector to embrace new technologies and disruptive innovations. The multi-trillion dollar, complex auto insurance sector is still stuck in the regulations of the past. Most of the customers still contact the…"
+          }
+        ]
+      },
+      {
+        "id": "W3118464080",
+        "doi": "https://doi.org/10.34257/gjcstcvol20is2pg7",
+        "title": "A Comparison between Agile and Traditional Software Development Methodologies",
+        "publication_year": 2020,
+        "authors": [
+          "Anika Islam",
+          "Alexander Ferworn"
+        ],
+        "authors_count": 2,
+        "journal": "Global Journal of Computer Science and Technology",
+        "volume": null,
+        "issue": null,
+        "first_page": "7",
+        "last_page": "42",
+        "oa_url": "https://computerresearch.org/index.php/computer/article/download/1987/1971",
+        "cited_by_count": 59,
+        "primary_topic": "Software Engineering Techniques and Practices",
+        "topics": [
+          "Software Engineering Techniques and Practices",
+          "Advanced Software Engineering Methodologies",
+          "Software Engineering Research"
+        ],
+        "abstract": "Agile and Traditional software development methodologies, both are being used in different projects of software development industry. Agile software development technology is an incremental software development process. On the other hand, Traditional software development methodologies or plan-driven software can be explained as a more formal approach to software development. These methodologies come with a fully completed set of systems requirements…",
+        "related_publications": [
+          {
+            "id": "W2998791756",
+            "doi": "https://doi.org/10.15282/ijsecs.5.2.2019.1.0057",
+            "title": "Comparison of Traditional & Agile Software Development Methodology: A Short Survey",
+            "publication_year": 2020,
+            "authors": [
+              "Sarang Shaikh",
+              "Sindhu Abro"
+            ],
+            "authors_count": 2,
+            "journal": "International Journal of Computer Systems & Software Engineering",
+            "volume": "5",
+            "issue": "2",
+            "first_page": "1",
+            "last_page": "14",
+            "oa_url": "https://journal.ump.edu.my/ijsecs/article/download/2583/627/11925",
+            "cited_by_count": 41,
+            "primary_topic": "Software Engineering Techniques and Practices",
+            "topics": [
+              "Software Engineering Techniques and Practices",
+              "Advanced Software Engineering Methodologies",
+              "Safety Systems Engineering in Autonomy"
+            ],
+            "abstract": "This paper explains comparison between traditional and agile software development methodologies. Due to the significant use of software development processes, in product development this discussion is quite important. For discussion, their definitions, development life cycles, critical practices, advantages, disadvantages used as evaluative parameters including six different modes, three from each. This research also summarizes limitations and factors used to control…"
+          },
+          {
+            "id": "W9883722",
+            "doi": null,
+            "title": "A comparative study on Traditional Software Development Methods and Agile Software Development Methods",
+            "publication_year": 2011,
+            "authors": [
+              "Gulshan Aslam",
+              "Faisal Farooq"
+            ],
+            "authors_count": 2,
+            "journal": "DiVA - Jönköping University",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://hj.diva-portal.org/smash/get/diva2:423243/FULLTEXT01.pdf",
+            "cited_by_count": 2,
+            "primary_topic": "Software Engineering Techniques and Practices",
+            "topics": [
+              "Software Engineering Techniques and Practices",
+              "Advanced Software Engineering Methodologies",
+              "Usability and User Interface Design"
+            ],
+            "abstract": "Everyone is talking about the software development methods but these methods are categorised into the different parts and the most important are two categories, one is agile software development methods and second is using the traditional software development methods. Agile software methods are relatively considered to be quick and for the small teams. Our main mission is to check which…"
+          },
+          {
+            "id": "W2733044309",
+            "doi": "https://doi.org/10.11606/d.3.2017.tde-11042017-143311",
+            "title": "Fatores de escolha entre metodologias de desenvolvimento de software tradicionais e ágeis.",
+            "publication_year": 2017,
+            "authors": [
+              "Guilherme Augusto Machado de Almeida"
+            ],
+            "authors_count": 1,
+            "journal": "Digital Library of Theses and Dissertations  (Universidade de São Paulo)",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "http://www.teses.usp.br/teses/disponiveis/3/3136/tde-11042017-143311/publico/GuilhermeAugustoMachadodeAlmeidaCorr17.pdf",
+            "cited_by_count": 10,
+            "primary_topic": "Software Engineering Techniques and Practices",
+            "topics": [
+              "Software Engineering Techniques and Practices",
+              "Advanced Software Engineering Methodologies",
+              "Software Engineering Research"
+            ],
+            "abstract": "The choice between agile or traditional software development methodologies continues to be widely discussed in several aspects, being one of these aspects that certain factors presence or absence must be identified for methodologies usage to be successful. In this study, both agile and traditional methodologies are discussed on the domain literature from their emergence, historical facts and evolution, to comparative…"
+          }
+        ]
+      }
+    ]
+  },
+  "ttw": [
+    {
+      "url": "https://luma.com/5kvw2iol",
+      "slug": "5kvw2iol",
+      "title": "Arctic Edge: Canadian Defence Tech & Investment",
+      "description": "Canadian Strategic Missions Corporation and The Icebreaker Presents:\nArctic Edge: Canadian Defence Tech & Investment\nCanada is entering a defining era for Arctic sovereignty and geopolitical strategy. As the nation strengthens its presence in the North, a new wave of homegrown defence tech startups is rising to meet critical capability needs—supported by government-driven innovation and growing interest from capital markets. Arctic Edge brings together leaders from across the innovation ecosystem, public sector, and investment community to explore the opportunities and challenges shaping Canada’s defence future.\nAgenda\n8:00 – 9:00 AM — Networking & Coffee\n9:00 AM – 12:00 PM — Keynotes, panel discussions, fireside chat, and curated networking breaks*\n12:00 PM - 1:00 PM — Lunch & Closing Remarks\nJoin us on May 26, 2026 at this official Toronto Tech Week 2026 event for a morning of insight, connection, and forward-looking discussion at the intersection of defence, technology, and investment.\n*Agenda subject to change. Speakers and panelists will be confirmed at a later date.\nCohosted by Torys and RBCx.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/x233b8ez",
+      "slug": "x233b8ez",
+      "title": "Grand Opening: Canada's First and Largest Neighbourhood Built with Onsite Robotics",
+      "description": "Start your afternoon with a community BBQ and open house at Horizon Legacy’s Gananoque project site — home to Canada’s first and largest neighbourhood built using on-site robotics.\nThis event brings together community and industry to experience firsthand how emerging construction technologies are shaping the future of housing.\nStop by for a guided tour of the site, enjoy a community BBQ, and learn why a Toronto-based real estate development company chose Gananoque for this groundbreaking project. We’ll also share our excitement about the future of robotics in construction and skilled trades.\nPop in for a quick visit or stay for the afternoon. This is a family-friendly event, and guests of all ages are welcome.\nWhat to Expect\nGuided Project Walkthroughs – Learn what was built, how the robotics work, and why this approach matters\nCommunity BBQ – Food, music, and an opportunity to connect with neighbours and guests\nRibbon Cutting – Celebrating this milestone project with community and government leaders\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/jxj32nm2",
+      "slug": "jxj32nm2",
+      "title": "The Business Case for Safe Autonomy: Efficiency, Accountability, and Remote Oversight",
+      "description": "Autonomy can deliver real efficiency , lower operating costs, better utilization, and more consistent service , but only when deployments are designed with clear accountability and a credible safety approach. \n\nThis virtual session is for founders and companies evaluating autonomy as an operational advantage. We will share a practical, non-proprietary framework to assess autonomy initiatives: where ROI is most achievable, how to define measurable efficiency outcomes, what “safe enough” means in day-to-day operations, and how remote oversight (human-in-the-loop support and escalation) helps maintain control, uptime, and responsible decision-making. \n\nWe will also cover common reasons pilots fail, mis-scoped use cases, unclear success metrics, missing incident processes, and stakeholder misalignment and how to structure pilots that can progress toward scalable deployments. Attendees will leave with a buyer-ready checklist for evaluating autonomy solutions and designing pilots that satisfy both efficiency goals and safety requirements. Q&A included.\nAbout Speaker\nOmid Sadeghi, a Toronto-based product leader with 15 years of experience in bridging innovation and commercialization. Over the past 5 years in mobility product commercialization domain, I have built over 20 partnerships worth $3M+ through grants, pilots, and industry collaborations, aligning R&D with market goals. As an early-stage product developer and commercialization strategist, I help startups validate products faster, refine investor narratives, and turn complex tech into scalable solutions.\n\nAbout Telebotics\nTelebotics is developing cost-effective autonomy for urban and campus fleets, helping them operate more safely and efficiently.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/v907d7rc",
+      "slug": "v907d7rc",
+      "title": "Tested in Toronto: TTC Partnerships Driving Transit Innovation",
+      "description": "The TTC is forging new partnerships with Toronto’s brightest innovators – start‑ups, academic institutions, and industry trailblazers. This collaboration model is a win‑win for the city, strengthening the local tech ecosystem while enabling the TTC to trial cutting‑edge transit solutions. The approach is speeding up innovation, shaping a more modern rider experience, and redefining what transit looks like in a world‑class city.\nJoin us and our collaborators from the Ontario Vehicle Innovation Network, Centennial College, Toronto Metropolitan University, and the DMZ for an inside look at how we are transforming transit through collision‑avoidance technology, digital twins, advanced analytics, and other emerging tools.\nPanelists:\nNaina Dewan - New Technology & Innovation Manager, TTC (Moderator)\nJosh Colle - Chief of Strategy & Customer Experience, TTC\nHayley Waldman - Head of Communications & Marketing, TTC\nAndrea Kerswill - Expert in Residence, DMZ\nMona Eghanian - Deputy Head, OVIN\nWenzi Ckurshumova - Head of Research & Innovation, Centennial College\nItinerary:\n9:30 – 10:00 am: Arrival, Refreshments & Networking to settle in and connect with fellow attendees\n10:00 – 11:30am: Panel Discussion featuring innovators from OVIN, Centennial College, TMU, and the DMZ\n11:30 am – 12:00 pm: Audience Q&A with an open question period for the full panel\nWhy You Should Be Here:\nGet an inside look at how the TTC is partnering with startups, colleges, and industry to pilot cutting-edge transit solutions\nHear directly from innovators working on collision-avoidance technology, digital twins, and advanced analytics\nConnect with leaders from OVIN, Centennial College, Toronto Metropolitan University, and the DMZ\nExplore partnership and collaboration opportunities within Toronto's growing transit innovation ecosystem\nBe part of the conversation shaping the future of transit in a world-class city\nWho Should Attend:\nTransit planners, enthusiasts and urban mobility strategists\nStartups and entrepreneurs in the mobility and tech space\nAcademic researchers and students\nIndustry and corporate partners interested in urban innovation\nAccess Information: DMZ is located on the northeast corner of Yonge and Dundas Streets, in the same building as Cineplex. Take the office tower elevator (located in front of Starbucks) to the 6th floor.\nRecommended Parking: Underground Parking at the Atrium building is available 24/7. The garage entrance is located at 39-41 Edward Street (one block north of Dundas Street, between Yonge and Bay Sts). Once parked, walk up to street level and look for the Yonge Street exit doors. Then walk south half a block to Dundas Street.\nNearest subway station: TMU Station (formerly Dundas Station)"
+    }
+  ]
+}

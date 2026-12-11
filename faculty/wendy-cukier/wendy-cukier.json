@@ -1,0 +1,368 @@
+{
+  "slug": "wendy-cukier",
+  "profile_url": "https://www.torontomu.ca/tedrogersschool/business-management/majors/entrepreneurship/faculty/wendy-cukier/",
+  "firstNameLastName": "Wendy Cukier",
+  "title": "Professor",
+  "department": "Department Entrepreneurship & Strategy",
+  "institution": "Toronto Metropolitan University",
+  "email": null,
+  "telephone": null,
+  "photo_url": "https://www.torontomu.ca/content/ryerson/tedrogersschool/business-management/majors/entrepreneurship/faculty/wendy-cukier/jcr%3acontent/resBiographyEmbed/thumbnailImage.img.jpg/1759797686989.jpg",
+  "biography": "Dr. Wendy Cukier is one of Canada's leading experts in disruptive technologies, innovation processes and diversity. She has written more than 200 papers on technology, innovation and management and is coauthor of the bestseller “Innovation Nation: Canadian Leadership from Java to Jurassic Park.” She is the Founder of Ryerson University’s Diversity Institute, which she founded in 1999 and has led projects aimed at promoting the participation and advancement of underrepresented groups. Dr. Cukier has assisted organizations in becoming more inclusive through innovative programs such as DiversityLeads funded by the Social Sciences and Humanities Research Council, which tracks the progress, impediments and evidenced-based strategies for promoting diversity in organizations.\n\nDuring her five-year term as Ryerson University's Vice-President of Research and Innovation, she transformed her unit to support the growth of research and to promote innovation and commercialization. Under her leadership, research and partnerships expanded, driving an increase in external funding by more than 60% over 5 years.\n\nDr. Cukier spearheaded Ryerson’s social innovation strategy to help engage faculty and students from across the university in all disciplines in the innovation agenda. This included leading the bid to become Canada’s first Ashoka Changemaker Campus. She also created innovative programs to support student learning, experiential learning and applied research (iSTEM, ADaPT, Summer Company, RECODE, RBC) with particular focus on levelling the playing field between Science, Technology, Engineering and Math (STEM), and Social Science and Humanities (SSH) funding and opportunities.\n\nPreviously, Dr. Cukier was the first Associate Dean of the Ted Rogers School of Management, leading the development of new MBA programs, dramatically expanding research activities, and gaining accreditation by the Association for the Advancement of Collegiate Schools of Business. She continues to teach and mentor students in several programs at Ryerson University. An active volunteer, her work has been widely recognized for its impact. She is a recipient of the Governor General's Meritorious Cross, one of Canada’s highest civilian honours. She was also named one of the University of Toronto's 100 Alumni Who Shaped the Century, was selected in 2013 as one of Canada’s Top 25 Women of Influence and in 2010 was selected as one of 25 Transformational Canadians by The Globe and Mail, La Presse and CTV. More recently, she received the Black Business Professional Association's Harry Jerome Diversity Award, and in November of 2016, became a Fellow of the Canadian Geographic Society.\n\nDr. Cukier holds an MA and MBA from the University of Toronto, a PhD from the Schulich School of Business, York University. She has also received an honorary doctorate from Laval University in medicine, dentistry and nursing and an honorary Doctor of Laws from Concordia University.",
+  "openalex": {
+    "id": "A5083347809",
+    "topics": [
+      "Gender Diversity and Inequality",
+      "Gun Ownership and Violence Research",
+      "Entrepreneurship Studies and Influences",
+      "Career Development and Diversity",
+      "Migration, Ethnicity, and Economy"
+    ],
+    "top_publications": [
+      {
+        "id": "W2000955602",
+        "doi": "https://doi.org/10.1057/palgrave.ejis.3000614",
+        "title": "Is mobile email functional or dysfunctional? Two perspectives on mobile email usage",
+        "publication_year": 2006,
+        "authors": [
+          "Catherine A. Middleton",
+          "Wendy Cukier"
+        ],
+        "authors_count": 2,
+        "journal": "European Journal of Information Systems",
+        "volume": "15",
+        "issue": "3",
+        "first_page": "252",
+        "last_page": "260",
+        "oa_url": "https://doi.org/10.32920/14638230",
+        "cited_by_count": 304,
+        "primary_topic": "Personal Information Management and User Behavior",
+        "topics": [
+          "Personal Information Management and User Behavior",
+          "Work-Family Balance Challenges",
+          "Technostress in Professional Settings"
+        ],
+        "abstract": "This paper offers a study of contradiction in the usage of mobile email. Using qualitative data, the paper identifies mobile email usage patterns that are dangerous, distracting, anti-social and that infringe on work-life boundaries. Mobile email users were forthcoming in describing these dysfunctional usage patterns, but they made a convincing argument that their mobile devices are highly functional and allow…",
+        "related_publications": [
+          {
+            "id": "W62520232",
+            "doi": null,
+            "title": "DOMESTICATION OF MOBILE EMAIL",
+            "publication_year": 2007,
+            "authors": [
+              "Katarina Stanoevska‐Slabeva",
+              "Judith Granat"
+            ],
+            "authors_count": 2,
+            "journal": "Alexandria (UniSG) (University of St.Gallen)",
+            "volume": null,
+            "issue": null,
+            "first_page": "6",
+            "last_page": null,
+            "oa_url": "https://aisel.aisnet.org/cgi/viewcontent.cgi?article=1163&context=icis2007",
+            "cited_by_count": 0,
+            "primary_topic": "Personal Information Management and User Behavior",
+            "topics": [
+              "Personal Information Management and User Behavior",
+              "Work-Family Balance Challenges",
+              "Technology Adoption and User Behaviour"
+            ],
+            "abstract": "Mobile email is a recent phenomenon, and has not been researched broadly yet. This paper provides a contribution to fill this gap and investigates the domestication of mobile email in Swiss companies. The research showed that mobile email is becoming an important tool, in particular for mobile workers. It enables an efficient use of short down times; it is used…"
+          },
+          {
+            "id": "W3132824732",
+            "doi": null,
+            "title": "A Study of Contextual Factors Influencing Mobile Personal Email Use",
+            "publication_year": 2018,
+            "authors": [
+              "Yevgeniya Kolpakova"
+            ],
+            "authors_count": 1,
+            "journal": "OakTrust (Texas A&M University Libraries)",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://oaktrust.library.tamu.edu/bitstreams/290cac21-5702-40f5-a1df-b151e7b44491/download",
+            "cited_by_count": 0,
+            "primary_topic": "Personal Information Management and User Behavior",
+            "topics": [
+              "Personal Information Management and User Behavior",
+              "Usability and User Interface Design",
+              "Technology Adoption and User Behaviour"
+            ],
+            "abstract": "Email use, productivity, overload, and management in a work setting has been studied and researched since the creation of electronic mail in the early 1970s. Much of the existing literature studies in depth the impact of work email on the person’s everyday tasks, behavior, and other factors in relation to business. The findings of recent studies suggest that the spread…"
+          },
+          {
+            "id": "W1970936941",
+            "doi": "https://doi.org/10.1145/1735223.1735237",
+            "title": "Is mobile email addiction overlooked?",
+            "publication_year": 2010,
+            "authors": [
+              "Ofir Turel",
+              "Alexander Serenko"
+            ],
+            "authors_count": 2,
+            "journal": "Communications of the ACM",
+            "volume": "53",
+            "issue": "5",
+            "first_page": "41",
+            "last_page": "43",
+            "oa_url": null,
+            "cited_by_count": 148,
+            "primary_topic": "Personal Information Management and User Behavior",
+            "topics": [
+              "Personal Information Management and User Behavior",
+              "Impact of Technology on Adolescents",
+              "Cyberloafing and Workplace Behavior"
+            ],
+            "abstract": "Studying the prevalence of mobile email addiction and the associated possible implications for organizations."
+          }
+        ]
+      },
+      {
+        "id": "W2146148291",
+        "doi": null,
+        "title": "Social entrepreneurship: a content analysis",
+        "publication_year": null,
+        "authors": [
+          "Wendy Cukier",
+          "Susan Trenholm",
+          "Dale E. Carl",
+          "George Gekas"
+        ],
+        "authors_count": 4,
+        "journal": null,
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null,
+        "oa_url": null,
+        "cited_by_count": 221,
+        "primary_topic": "Entrepreneurship Studies and Influences",
+        "topics": [
+          "Entrepreneurship Studies and Influences",
+          "Innovation, Technology, and Society",
+          "Community Development and Social Impact"
+        ],
+        "abstract": "Competing definitions and limited empirical research are impediments to the emerging field of social entrepreneurship. Our study provides a systematic review of the literature and empirical materials used. A standardized search of academic databases and citation analyses revealed trends in the literature. Content analysis was applied to a total of 567 unique articles from 1987 to 2008 revealing patterns in…",
+        "related_publications": [
+          {
+            "id": "W4312857900",
+            "doi": "https://doi.org/10.15332/24631140.7796",
+            "title": "Emprendimiento social: una revisión sistemática de literatura",
+            "publication_year": 2022,
+            "authors": [
+              "Victorina Manuel Reyes",
+              "Yúber Liliana Rodríguez Rojas",
+              "Maricela Castillo Leal"
+            ],
+            "authors_count": 3,
+            "journal": "Signos",
+            "volume": "14",
+            "issue": "2",
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://doi.org/10.15332/24631140.7796",
+            "cited_by_count": 7,
+            "primary_topic": "Entrepreneurship Studies and Influences",
+            "topics": [
+              "Entrepreneurship Studies and Influences",
+              "Social Sciences and Governance",
+              "Innovation, Technology, and Society"
+            ],
+            "abstract": "La literatura sobre el emprendimiento social ha cobrado importancia. Simembargo, sigue fragmentada en el ámbito académico y para facilitar eldesarrollo de un cuerpo unificado necesita un marco teórico. El objetivo de estearticulo fue revisar críticamente la investigación sobre el emprendimientosocial y evaluar que aspectos abordan de manera favorable. Para esto, seanalizaron 94 artículos científicos disponibles y distribuidos en diferentesbases de…"
+          },
+          {
+            "id": "W2129953895",
+            "doi": null,
+            "title": "What Do We Know about Social Entrepreneurship: An Analysis of Empirical Research",
+            "publication_year": 2009,
+            "authors": [
+              "Brigitte Hoogendoorn",
+              "Enrico Pennings",
+              "Roy Thurik"
+            ],
+            "authors_count": 3,
+            "journal": "ERIM Report Series Research in Management",
+            "volume": "8",
+            "issue": "2",
+            "first_page": "71",
+            "last_page": "112",
+            "oa_url": "https://repub.eur.nl/pub/16558/ERS-2009-044-ORG.pdf",
+            "cited_by_count": 335,
+            "primary_topic": "Entrepreneurship Studies and Influences",
+            "topics": [
+              "Entrepreneurship Studies and Influences",
+              "Community Development and Social Impact",
+              "Innovation and Socioeconomic Development"
+            ],
+            "abstract": "Despite the growing attention to social entrepreneurship as a scholarly field of research, it is still in a stage of infancy. Research in the past two decades has been primarily dedicated to establishing a conceptual foundation, which has resulted in a considerable stream of conceptual papers. Empirical articles have gradually appeared since the turn of the century. Although they are…"
+          },
+          {
+            "id": "W3186841525",
+            "doi": "https://doi.org/10.5465/ambpp.2021.13208abstract",
+            "title": "Review of Social Entrepreneurship Literature: Developments from 2009 to 2019",
+            "publication_year": 2021,
+            "authors": [
+              "Yunchul Shin",
+              "Moon Gyu Kim"
+            ],
+            "authors_count": 2,
+            "journal": "Academy of Management Proceedings",
+            "volume": "2021",
+            "issue": "1",
+            "first_page": "13208",
+            "last_page": "13208",
+            "oa_url": null,
+            "cited_by_count": 0,
+            "primary_topic": "Entrepreneurship Studies and Influences",
+            "topics": [
+              "Entrepreneurship Studies and Influences",
+              "Community Development and Social Impact",
+              "Innovation, Technology, and Society"
+            ],
+            "abstract": "Social entrepreneurship has seen significant growth in number and impact in the past decade, establishing itself as a significant part of modern society. How has academic research on social entrepreneurship changed meanwhile? The current research utilizes both quantitative, bibliometric analysis and qualitative content analysis of 51 articles published in top management journals (i.e., as of UTD’s list) to review the…"
+          }
+        ]
+      },
+      {
+        "id": "W2039417307",
+        "doi": "https://doi.org/10.1111/j.1365-2575.2008.00296.x",
+        "title": "A critical analysis of media discourse on information technology: preliminary results of a proposed method for critical discourse analysis",
+        "publication_year": 2009,
+        "authors": [
+          "Wendy Cukier",
+          "Ojelanki K. Ngwenyama",
+          "Robert Bauer",
+          "Catherine A. Middleton"
+        ],
+        "authors_count": 4,
+        "journal": "Information Systems Journal",
+        "volume": "19",
+        "issue": "2",
+        "first_page": "175",
+        "last_page": "196",
+        "oa_url": null,
+        "cited_by_count": 216,
+        "primary_topic": "Media Discourse and Social  Analysis",
+        "topics": [
+          "Media Discourse and Social  Analysis",
+          "Critical Theory and Philosophy",
+          "Information Systems Theories and Implementation"
+        ],
+        "abstract": "Since the 1980s, there has been a growing body of critical theory in information systems research. A central theoretical foundation of this research is Habermas’ theory of communicative action, which focuses on implications of speech and proposes general normative standards for communication. Habermas also places particular emphasis on the importance of the public sphere in a democratic society, critiquing the…",
+        "related_publications": [
+          {
+            "id": "W44534337",
+            "doi": "https://doi.org/10.1007/1-4020-8095-6_14",
+            "title": "Applying Habermas’ Validity Claims as a Standard for Critical Discourse Analysis",
+            "publication_year": 2004,
+            "authors": [
+              "Wendy Cukier",
+              "Robert Bauer",
+              "Catherine A. Middleton"
+            ],
+            "authors_count": 3,
+            "journal": "IFIP International Federation for Information Processing/IFIP",
+            "volume": null,
+            "issue": null,
+            "first_page": "233",
+            "last_page": "258",
+            "oa_url": "https://rshare.library.ryerson.ca/articles/journal_contribution/Applying_Habermas_validity_claims_as_a_standard_for_critical_discourse_analysis/14637003/1/files/28111902.pdf",
+            "cited_by_count": 78,
+            "primary_topic": "Critical Theory and Philosophy",
+            "topics": [
+              "Critical Theory and Philosophy",
+              "Information Systems Theories and Implementation",
+              "Media Discourse and Social  Analysis"
+            ],
+            "abstract": "It has been proposed that the theory and practice of information systems development could benefit from a more explicit consideration of concepts of rationality. Habermas’ communicative rationality has been proposed as an approach to improve the conditions for rational discourse in systems development, thereby improving outcomes (Klein and Hirschheim 1991), and applied at the project level (Ulrich 2001) and to…"
+          },
+          {
+            "id": "W1963877551",
+            "doi": "https://doi.org/10.1016/j.infoandorg.2011.06.001",
+            "title": "Habermas and information systems research: New directions",
+            "publication_year": 2011,
+            "authors": [
+              "Alain Ross",
+              "Mike W. Chiasson"
+            ],
+            "authors_count": 2,
+            "journal": "Information and Organization",
+            "volume": "21",
+            "issue": "3",
+            "first_page": "123",
+            "last_page": "141",
+            "oa_url": "https://eprints.lancs.ac.uk/id/eprint/45840/1/10.pdf",
+            "cited_by_count": 67,
+            "primary_topic": "Information Systems Theories and Implementation",
+            "topics": [
+              "Information Systems Theories and Implementation",
+              "Critical Theory and Philosophy",
+              "Information Society and Technology Trends"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W7199906990",
+            "doi": null,
+            "title": "Information systems and critical theory : a critical assesment",
+            "publication_year": 1990,
+            "authors": [
+              "Kalle Lyytinen"
+            ],
+            "authors_count": 1,
+            "journal": "Jyväskylä University Digital Archive (University of Jyväskylä)",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 3,
+            "primary_topic": "Information Systems Theories and Implementation",
+            "topics": [
+              "Information Systems Theories and Implementation",
+              "Critical Theory and Philosophy",
+              "Information Systems Education and Curriculum Development"
+            ],
+            "abstract": "We examine the diffusion of critical thinking, and especially Habermas' Critical Theory, into information systems (IS) research. Our goals are: 1) to solicit and classify research in IS informed by Critical Theory, 2) to discuss and critically evaluate research findings and 3) to set a research agenda for critically oriented IS research. We conclude that so far Critical Theory based…"
+          }
+        ]
+      }
+    ]
+  },
+  "research_interests": [
+    "Gender Diversity and Inequality",
+    "Gun Ownership and Violence Research",
+    "Entrepreneurship Studies and Influences",
+    "Career Development and Diversity",
+    "Migration, Ethnicity, and Economy"
+  ],
+  "ttw": [
+    {
+      "url": "https://luma.com/dbyusoao",
+      "slug": "dbyusoao",
+      "title": "BCCC PowerTech Roundtable 2026",
+      "description": "Event Overview\nCanada and Brazil share strong innovation ecosystems and growing opportunities for collaboration across technology, research and entrepreneurship.\nThe BCCC PowerTech Roundtable 2026 brings together senior leaders from government, academia and industry to explore how the two countries can further strengthen bilateral ties in applied research, technology commercialization, talent integration and intellectual property governance.\nHosted during Toronto Tech Week at Toronto Metropolitan University, this executive-level dialogue will focus on practical pathways for cross-border expansion, nearshore innovation and strategic market diversification.\nAttendees\nThis event welcomes professionals, executives, entrepreneurs, investors, academics, and institutions from the Technology and Education sectors, as well as organizations whose business activities connect with innovation, digital transformation, talent development, research, or international collaboration.\nIt is also an excellent opportunity for those interested in learning more about how the Brazil-Canada Chamber of Commerce (BCCC) is helping strengthen the bilateral innovation and education ecosystem between Brazil and Canada.\nOrganizer\nPromoted by the Brazil-Canada Chamber of Commerce (BCCC), and supported by Toronto Metropolitan University, Science Discovery Zone, Canada Starthub and Prima IP, the roundtable is designed to foster meaningful executive dialogue and strengthen long-term bilateral alignment.\nRegistrations\nApply now to attend the event as an Observer. Attendance is curated to ensure a high-level, focused exchange.\nToronto Tech Week\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/xm0n26ve",
+      "slug": "xm0n26ve",
+      "title": "Vertex Health Presents: The experience of raising early-stage VC fund for a health tech. A real life example and industry mixer.",
+      "description": "Vertex Health presents CAPITAL AND COMMUNITY IN HEALTH TECH, a live showcase and an industry mixer for exploring the perspectives of early-stage entrepreneurs, investors and community builders on early-stage VC funding in Canada.\nHosted in collaboration with the Canada Startup Association, Toronto Tech Week, Toronto Metropolitan University and  Brampton Venture Zone this event brings together first-hand experience of founders, investors & community builders on raising capital for early-stage health tech startups in Canada.\nCanada’s health-technology investment market staged a notable rebound in 2025, but the recovery was narrow with capital flowing into fewer companies, larger financings and later-stage opportunities. This reveals cautious optimism rather than a broad-based resurgence even as total disclosed funding in the industry reached approximately $1.3 billion in 2025, marking a sharp increase from the prior year.\nWith exit markets still constrained and early-stage financing tight, the Canadian health-tech ecosystem remains in a selective growth phase. For market watchers, the message is that opportunity exists, but it increasingly favours companies that can prove clinical relevance, economic value and a realistic path to liquidity. The sector’s next chapter will depend not just on innovation, but on execution.\n\n Toronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com\n\n\nHosted By\nVertex Health Inc. \nDr. Saira Siddique\nCo-Hosted By \nCanada Startup Association \ntehmina@canadastartups.co\nToronto Tech Week \ncontact@torontotechweek.com\nBrampton Venture Zone\nbramptonzone@torontomu.ca"
+    },
+    {
+      "url": "https://luma.com/v907d7rc",
+      "slug": "v907d7rc",
+      "title": "Tested in Toronto: TTC Partnerships Driving Transit Innovation",
+      "description": "The TTC is forging new partnerships with Toronto’s brightest innovators – start‑ups, academic institutions, and industry trailblazers. This collaboration model is a win‑win for the city, strengthening the local tech ecosystem while enabling the TTC to trial cutting‑edge transit solutions. The approach is speeding up innovation, shaping a more modern rider experience, and redefining what transit looks like in a world‑class city.\nJoin us and our collaborators from the Ontario Vehicle Innovation Network, Centennial College, Toronto Metropolitan University, and the DMZ for an inside look at how we are transforming transit through collision‑avoidance technology, digital twins, advanced analytics, and other emerging tools.\nPanelists:\nNaina Dewan - New Technology & Innovation Manager, TTC (Moderator)\nJosh Colle - Chief of Strategy & Customer Experience, TTC\nHayley Waldman - Head of Communications & Marketing, TTC\nAndrea Kerswill - Expert in Residence, DMZ\nMona Eghanian - Deputy Head, OVIN\nWenzi Ckurshumova - Head of Research & Innovation, Centennial College\nItinerary:\n9:30 – 10:00 am: Arrival, Refreshments & Networking to settle in and connect with fellow attendees\n10:00 – 11:30am: Panel Discussion featuring innovators from OVIN, Centennial College, TMU, and the DMZ\n11:30 am – 12:00 pm: Audience Q&A with an open question period for the full panel\nWhy You Should Be Here:\nGet an inside look at how the TTC is partnering with startups, colleges, and industry to pilot cutting-edge transit solutions\nHear directly from innovators working on collision-avoidance technology, digital twins, and advanced analytics\nConnect with leaders from OVIN, Centennial College, Toronto Metropolitan University, and the DMZ\nExplore partnership and collaboration opportunities within Toronto's growing transit innovation ecosystem\nBe part of the conversation shaping the future of transit in a world-class city\nWho Should Attend:\nTransit planners, enthusiasts and urban mobility strategists\nStartups and entrepreneurs in the mobility and tech space\nAcademic researchers and students\nIndustry and corporate partners interested in urban innovation\nAccess Information: DMZ is located on the northeast corner of Yonge and Dundas Streets, in the same building as Cineplex. Take the office tower elevator (located in front of Starbucks) to the 6th floor.\nRecommended Parking: Underground Parking at the Atrium building is available 24/7. The garage entrance is located at 39-41 Edward Street (one block north of Dundas Street, between Yonge and Bay Sts). Once parked, walk up to street level and look for the Yonge Street exit doors. Then walk south half a block to Dundas Street.\nNearest subway station: TMU Station (formerly Dundas Station)"
+    },
+    {
+      "url": "https://luma.com/ityq2j78",
+      "slug": "ityq2j78",
+      "title": "Democracy & AI at Toronto Tech Week 2026",
+      "description": "Join us during Toronto Tech Week for a panel discussion that will bring together civil society and academic perspectives to consider how advances in AI and declining transparency from social media platforms are shaping Canada's democratic culture.\nHow can citizens be equipped to navigate online spaces and engage with accurate and trustworthy political information online? How can our government respond to this moment of rapid change with effective and common-sense methods to safeguard our country’s security?\nThis event includes a 45-minute discussion with a networking reception to follow.\nThe Samara Centre for Democracy is Canada’s leading non-partisan organization focused on strengthening and protecting Canadian democracy.\nSpeakers List:\nSabreena Delhon - CEO of the Samara Centre for Democracy\nDr. Beatrice Wayne - Director of Research and Policy at the Samara Centre for Democracy\nPhilip Mai - Executive Director and Senior Researcher, Social Media Lab at Toronto Metropolitan University\nAna Brandusescu - PhD Candidate at McGill University\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech."
+    }
+  ]
+}

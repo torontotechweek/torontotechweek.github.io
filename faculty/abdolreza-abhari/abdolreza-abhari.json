@@ -1,0 +1,491 @@
+{
+  "slug": "abdolreza-abhari",
+  "profile_url": "https://www.torontomu.ca/cs/our-people/abdolreza-abhari/",
+  "firstNameLastName": "Abdolreza Abhari",
+  "title": "Professor",
+  "department": "Department of Computer Science",
+  "institution": "Toronto Metropolitan University",
+  "email": "aabhari@torontomu.ca",
+  "telephone": "416-979-5000 ext. 56972",
+  "photo_url": "https://www.torontomu.ca/content/ryerson/cs/our-people/abdolreza-abhari/jcr%3acontent/resBiographyEmbed/thumbnailImage.img.jpg/1778784170126.jpg",
+  "research_interests": [
+    "Artificial Intelligence and Agent Systems",
+    "Data Science",
+    "Distributed Systems",
+    "Modeling and Simulation",
+    "Network Simulation",
+    "Web Mining and Social Networks",
+    "Digital Twins"
+  ],
+  "selected_course_taught": [
+    {
+      "course_code": "CP 8203",
+      "course_name": "Advanced Database Systems"
+    },
+    {
+      "course_code": "CP 8210",
+      "course_name": "Topics in Data Science"
+    },
+    {
+      "course_code": "CP 8304",
+      "course_name": "Distributed Systems"
+    },
+    {
+      "course_code": "CPS 209",
+      "course_name": "Computer Science II",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/209.html"
+    },
+    {
+      "course_code": "CPS 213",
+      "course_name": "Computer Organization I",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/213.html"
+    },
+    {
+      "course_code": "CPS 406",
+      "course_name": "Introduction to Software Engineering",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/406.html"
+    },
+    {
+      "course_code": "CPS 510",
+      "course_name": "Database Systems",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/510.html"
+    },
+    {
+      "course_code": "CPS 521",
+      "course_name": "Introduction to Data Science",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/521.html"
+    },
+    {
+      "course_code": "CPS 610",
+      "course_name": "Database Systems II",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/610.html"
+    },
+    {
+      "course_code": "CPS 730",
+      "course_name": "Web Technology and Performance Measurement",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/730.html"
+    },
+    {
+      "course_code": "CPS 801",
+      "course_name": "Operating Systems",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/801.html"
+    }
+  ],
+  "research_groups_labs": [
+    "Data Science research group",
+    {
+      "title": "Distributed and Multimedia Processing (DSMP) lab",
+      "url": "http://dsmp.ryerson.ca/"
+    }
+  ],
+  "publications": [
+    {
+      "label": "Publications on Google Scholar",
+      "url": "https://scholar.google.com/citations?user=V8hkFhcAAAAJ"
+    }
+  ],
+  "honours_and_awards": [
+    "Recipient of CFI,NSERC and OGS and several industry-related grants including AutoDesk Inc.",
+    "Recipient of Nortel Network Scholarship for Ph.D. studies, Ottawa, Canada"
+  ],
+  "professional_memberships_activities": [
+    "Conference/Track Chair and Organizer of Spring Simulation Conference, Communication Network Track (CNS)",
+    "IEEE Senior Member, ACM and SCS professional member",
+    "Technology and Network Simulation Track (CNS)",
+    "Winter Simulation Conference, Data Science for Simulation Track"
+  ],
+  "education": [
+    {
+      "year": "2003",
+      "degree": "PhD",
+      "university": "Carleton University"
+    }
+  ],
+  "linkedin_profile": [
+    {
+      "label": "LinkedIn Profile",
+      "url": "https://www.linkedin.com/in/abdolreza-abhari-b45452/"
+    }
+  ],
+  "external_links": [
+    {
+      "label": "http://cs.torontomu.ca/~aabhari",
+      "url": "http://cs.torontomu.ca/~aabhari"
+    },
+    {
+      "label": "Distributed and Multimedia Processing (DSMP) lab",
+      "url": "http://dsmp.ryerson.ca/"
+    },
+    {
+      "label": "Publications on Google Scholar",
+      "url": "https://scholar.google.com/citations?user=V8hkFhcAAAAJ"
+    },
+    {
+      "label": "LinkedIn Profile",
+      "url": "https://www.linkedin.com/in/abdolreza-abhari-b45452/"
+    }
+  ],
+  "openalex": {
+    "id": "A5006529589",
+    "topics": [
+      "Network Traffic and Congestion Control",
+      "Caching and Content Delivery",
+      "Recommender Systems and Techniques",
+      "IoT and Edge/Fog Computing",
+      "Simulation and Modeling Applications"
+    ],
+    "top_publications": [
+      {
+        "id": "W2021137601",
+        "doi": "https://doi.org/10.1007/s11042-009-0309-5",
+        "title": "Workload generation for YouTube",
+        "publication_year": 2009,
+        "authors": [
+          "Abdolreza Abhari",
+          "Mojgan Soraya"
+        ],
+        "authors_count": 2,
+        "journal": "Multimedia Tools and Applications",
+        "volume": "46",
+        "issue": "1",
+        "first_page": "91",
+        "last_page": "118",
+        "oa_url": null,
+        "cited_by_count": 138,
+        "primary_topic": "Caching and Content Delivery",
+        "topics": [
+          "Caching and Content Delivery",
+          "Network Traffic and Congestion Control",
+          "Internet Traffic Analysis and Secure E-voting"
+        ],
+        "abstract": null,
+        "related_publications": [
+          {
+            "id": "W2126146094",
+            "doi": "https://doi.org/10.1109/ccece.2008.4564769",
+            "title": "Modeling of multimedia files on the Web 2.0",
+            "publication_year": 2008,
+            "authors": [
+              "Mojgan Soraya",
+              "Masood Zamani",
+              "Abdolreza Abhari"
+            ],
+            "authors_count": 3,
+            "journal": "Conference proceedings - Canadian Conference on Electrical and Computer Engineering",
+            "volume": null,
+            "issue": null,
+            "first_page": "001387",
+            "last_page": "001392",
+            "oa_url": null,
+            "cited_by_count": 8,
+            "primary_topic": "Caching and Content Delivery",
+            "topics": [
+              "Caching and Content Delivery",
+              "Network Traffic and Congestion Control",
+              "Internet Traffic Analysis and Secure E-voting"
+            ],
+            "abstract": "In this paper we introduced a workload characterization study of the most popular video sharing service, YouTube, on the Web 2.0. For approximately a two-month period we collected the information of more than 17,000 video files and investigated the file attributes and popularity characteristics of YouTube. Since YouTube is considered as a huge video library, its access pattern has an…"
+          },
+          {
+            "id": "W2100426494",
+            "doi": "https://doi.org/10.1145/1367497.1367674",
+            "title": "Understanding internet video sharing site workload: a view from data center design",
+            "publication_year": 2008,
+            "authors": [
+              "Xiaozhu Kang",
+              "Hui Zhang",
+              "Guofei Jiang",
+              "Haifeng Chen",
+              "Xiaoqiao Meng"
+            ],
+            "authors_count": 6,
+            "journal": "International World Wide Web Conference (WWW)",
+            "volume": null,
+            "issue": null,
+            "first_page": "1097",
+            "last_page": "1098",
+            "oa_url": null,
+            "cited_by_count": 5,
+            "primary_topic": "Cloud Computing and Resource Management",
+            "topics": [
+              "Cloud Computing and Resource Management",
+              "Caching and Content Delivery",
+              "Network Traffic and Congestion Control"
+            ],
+            "abstract": "In this paper we measured and analyzed the workload on Yahoo! Video, the 2nd largest U.S. video sharing site, to understand its nature and the impact on online video data center design. We discovered interesting statistical properties on both static and temporal dimensions of the workload including file duration and popularity distributions, arrival rate dynamics and predictability, and workload stationarity…"
+          },
+          {
+            "id": "W2122142421",
+            "doi": "https://doi.org/10.1109/icws.2008.28",
+            "title": "Measurement, Modeling, and Analysis of Internet Video Sharing Site Workload: A Case Study",
+            "publication_year": 2008,
+            "authors": [
+              "Xiaozhu Kang",
+              "Hui Zhang",
+              "Guofei Jiang",
+              "Haifeng Chen",
+              "Xiaoqiao Meng"
+            ],
+            "authors_count": 6,
+            "journal": "IEEE International Conference on Web Services (ICWS)",
+            "volume": null,
+            "issue": null,
+            "first_page": "278",
+            "last_page": "285",
+            "oa_url": null,
+            "cited_by_count": 25,
+            "primary_topic": "Cloud Computing and Resource Management",
+            "topics": [
+              "Cloud Computing and Resource Management",
+              "Caching and Content Delivery",
+              "Network Traffic and Congestion Control"
+            ],
+            "abstract": "In this paper we measured and analyzed the workload on Yahoo! Video, the 2nd largest U.S. video sharing site, to understand its nature and the impact on online video data center design. We discovered interesting statistical properties on both static and temporal dimensions of the workload; they include file duration and popularity distributions, arrival rate dynamics and predictability, and workload…"
+          }
+        ]
+      },
+      {
+        "id": "W2575420350",
+        "doi": "https://doi.org/10.1109/ftc.2016.7821702",
+        "title": "Application of multilayer perceptron neural networks and support vector machines in classification of healthcare data",
+        "publication_year": 2016,
+        "authors": [
+          "Parisa Naraei",
+          "Abdolreza Abhari",
+          "Alireza Sadeghian"
+        ],
+        "authors_count": 3,
+        "journal": "Future Technologies Conference",
+        "volume": null,
+        "issue": null,
+        "first_page": "848",
+        "last_page": "852",
+        "oa_url": null,
+        "cited_by_count": 97,
+        "primary_topic": "Artificial Intelligence in Healthcare",
+        "topics": [
+          "Artificial Intelligence in Healthcare",
+          "Data Mining and Machine Learning Applications",
+          "Machine Learning and ELM"
+        ],
+        "abstract": "A large volume of data is steadily produced by the healthcare industry on daily basis. Data mining and machine learning approaches are two effective techniques applicable for data analysis and finding the hidden patterns which can be utilized for medical decision making. As the decisions in medical field are dealing with patient outcome, a high level of accuracy in data…",
+        "related_publications": [
+          {
+            "id": "W3017105181",
+            "doi": "https://doi.org/10.1109/eict48899.2019.9068755",
+            "title": "Prediction of Heart Disease Using Multi-Layer Perceptron Neural Network and Support Vector Machine",
+            "publication_year": 2019,
+            "authors": [
+              "Md. Nahiduzzaman",
+              "Md. Julker Nayeem",
+              "Md. Toukir Ahmed",
+              "Md. Shahid Uz Zaman"
+            ],
+            "authors_count": 4,
+            "journal": "International Conference on Electrical Information and Communication Technology (EICT)",
+            "volume": null,
+            "issue": null,
+            "first_page": "1",
+            "last_page": "6",
+            "oa_url": null,
+            "cited_by_count": 55,
+            "primary_topic": "Artificial Intelligence in Healthcare",
+            "topics": [
+              "Artificial Intelligence in Healthcare",
+              "Data Mining and Machine Learning Applications",
+              "ECG Monitoring and Analysis"
+            ],
+            "abstract": "In recent years, heart disease is one of the major causes of death. So it is necessary to design a system that correctly diagnoses heart disease. In this study, we have proposed two classifiers. One is a Multi-Layer Perceptron neural network (MLP) and another is Support Vector Machine (SVM). Our work is to classify two-class of heart disease and five…"
+          },
+          {
+            "id": "W2078738711",
+            "doi": "https://doi.org/10.1109/iccct.2010.5640377",
+            "title": "Decision support system for heart disease based on support vector machine and Artificial Neural Network",
+            "publication_year": 2010,
+            "authors": [
+              "Mrudula M Gudadhe",
+              "Kapil Keshao Wankhade",
+              "Snehlata Dongre"
+            ],
+            "authors_count": 3,
+            "journal": "International Conference on Computer and Communication Technology",
+            "volume": null,
+            "issue": null,
+            "first_page": "741",
+            "last_page": "745",
+            "oa_url": null,
+            "cited_by_count": 210,
+            "primary_topic": "Artificial Intelligence in Healthcare",
+            "topics": [
+              "Artificial Intelligence in Healthcare",
+              "Data Mining and Machine Learning Applications",
+              "ECG Monitoring and Analysis"
+            ],
+            "abstract": "The medical diagnosis process can be interpreted as a decision making process, during which the physician induces the diagnosis of a new and unknown case from an available set of clinical data and from his/her clinical experience. This process can be computerized in order to present medical diagnostic procedures in a rational, objective, accurate and fast way. This paper presents…"
+          },
+          {
+            "id": "W2971515142",
+            "doi": "https://doi.org/10.1109/iccct2.2019.8824913",
+            "title": "An Efficient Deep Neural Network Multilayer Perceptron Based Classifier in Healthcare System",
+            "publication_year": 2019,
+            "authors": [
+              "Chittem Leela Krishna",
+              "Poli Venkata Subba Reddy"
+            ],
+            "authors_count": 2,
+            "journal": "International Conference on Computing and Communications Technologies (ICCCT)",
+            "volume": null,
+            "issue": null,
+            "first_page": "1",
+            "last_page": "6",
+            "oa_url": null,
+            "cited_by_count": 14,
+            "primary_topic": "Artificial Intelligence in Healthcare",
+            "topics": [
+              "Artificial Intelligence in Healthcare",
+              "Data Mining and Machine Learning Applications",
+              "Neural Networks and Applications"
+            ],
+            "abstract": "The amount of data being stored in various repositories has been growing rapidly. In order to uncover hidden information from such data, there is a need for information extraction techniques. This resulted in the use of Data Mining and Machine Learning tasks such as Classification. One among the industries producing huge number of records on a daily basis is the…"
+          }
+        ]
+      },
+      {
+        "id": "W2015503141",
+        "doi": "https://doi.org/10.1016/j.jocs.2014.11.004",
+        "title": "Cluster-discovery of Twitter messages for event detection and trending",
+        "publication_year": 2014,
+        "authors": [
+          "Shakira Banu Kaleel",
+          "Abdolreza Abhari"
+        ],
+        "authors_count": 2,
+        "journal": "Journal of Computational Science",
+        "volume": "6",
+        "issue": null,
+        "first_page": "47",
+        "last_page": "57",
+        "oa_url": null,
+        "cited_by_count": 93,
+        "primary_topic": "Advanced Clustering Algorithms Research",
+        "topics": [
+          "Advanced Clustering Algorithms Research",
+          "Topic Modeling",
+          "Text and Document Classification Technologies"
+        ],
+        "abstract": null,
+        "related_publications": [
+          {
+            "id": "W4313123597",
+            "doi": "https://doi.org/10.1007/978-981-19-4687-5_36",
+            "title": "Event Detection in Live Twitter Streams Using Tf-Idf and Clustering Algorithms",
+            "publication_year": 2022,
+            "authors": [
+              "Tavishi Jain",
+              "Bhavya Singh",
+              "Rupesh Kumar Dewang"
+            ],
+            "authors_count": 3,
+            "journal": "Lecture notes in electrical engineering",
+            "volume": null,
+            "issue": null,
+            "first_page": "469",
+            "last_page": "480",
+            "oa_url": null,
+            "cited_by_count": 1,
+            "primary_topic": "Advanced Clustering Algorithms Research",
+            "topics": [
+              "Advanced Clustering Algorithms Research",
+              "Topic Modeling",
+              "Advanced Text Analysis Techniques"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W2927669757",
+            "doi": "https://doi.org/10.5281/zenodo.2553159",
+            "title": "Online clustering and classification for real-time event detection in Twitter",
+            "publication_year": 2018,
+            "authors": [
+              "Federico Angaramo",
+              "Claudio Rossi"
+            ],
+            "authors_count": 2,
+            "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": "https://zenodo.org/record/2553160",
+            "cited_by_count": 11,
+            "primary_topic": "Topic Modeling",
+            "topics": [
+              "Topic Modeling",
+              "Text and Document Classification Technologies",
+              "Advanced Clustering Algorithms Research"
+            ],
+            "abstract": "Event detection from social media is a challenging task due to the volume, the velocity and the variety of user-generated data requiring real-time processing. Despite recent works on this subject, a generalized and scalable approach that could be applied across languages and topics has not been consolidated, yet. In this paper, we propose a methodology for real-time event detection from…"
+          },
+          {
+            "id": "W2966969968",
+            "doi": "https://doi.org/10.1145/3332185",
+            "title": "Bursty Event Detection in Twitter Streams",
+            "publication_year": 2019,
+            "authors": [
+              "Carmela Comito",
+              "Agostino Forestiero",
+              "Clara Pizzuti"
+            ],
+            "authors_count": 3,
+            "journal": "ACM Transactions on Knowledge Discovery from Data",
+            "volume": "13",
+            "issue": "4",
+            "first_page": "1",
+            "last_page": "28",
+            "oa_url": null,
+            "cited_by_count": 60,
+            "primary_topic": "Advanced Clustering Algorithms Research",
+            "topics": [
+              "Advanced Clustering Algorithms Research",
+              "Topic Modeling",
+              "Public Relations and Crisis Communication"
+            ],
+            "abstract": "Social media, in recent years, have become an invaluable source of information for both public and private organizations to enhance the comprehension of people interests and the onset of new events. Twitter, especially, allows a fast spread of news and events happening real time that can contribute to situation awareness during emergency situations, but also to understand trending topics of…"
+          }
+        ]
+      }
+    ]
+  },
+  "ttw": [
+    {
+      "url": "https://luma.com/4eciyuzk",
+      "slug": "4eciyuzk",
+      "title": "Anchored In Innovation - Agentic AI, Data Architecture & Governance",
+      "description": "This ‘Anchored In Innovation Executive Session’ is designed for senior technology leaders responsible for enabling AI-driven transformation while maintaining operational stability, trust, and control.\nAs organizations move beyond experimentation into AI systems that can plan, decide, and act, technology executives sit at the center of a rapidly expanding mandate—balancing innovation velocity with security, governance, and enterprise risk.\nThis executive technology briefing session provides a practical, executive‑level forum to explore how Agentic AI, modern data architecture, and AI governance must evolve together to support scalable, defensible adoption.\nThis session is deliberately non‑vendor, non‑theoretical, and grounded in real operating environments.\nThis session is deliberately non vendor, non theoretical, and grounded in real operating environments.\nAgentic AI in Practice\r\n• What distinguishes Agentic AI from GenAI, RPA, and traditional automation\r\n• Where enterprises are realistically deploying agents today\r\n• Early signals that indicate whether an initiative can scale safely\nData Architecture as an Enabler (and Governor)\r\nTechnology executives will explore:\r\n• Why agentic systems are only as reliable as their underlying data architecture\r\n• Architectural controls for:\r\no Data quality and validation\r\no Lineage, traceability, and explainability\r\no Context management and grounding\r\n• Patterns that allow innovation without sacrificing operability or auditability\nEngineering Governance into the Stack\r\nMoving governance “left” into solution design, including:\r\n• Embedding guardrails into platforms rather than relying on downstream controls\r\n• Integrating AI governance with existing SDLC, platform, and risk practices\r\n• Defining clear ownership for agent behaviour, outcomes, and failures\r\n• Designing for human in the loop and human on the loop oversight where it matters\nSecurity, Resilience & Trust\r\n• How agentic AI expands the attack surface across data pipelines and orchestration layers\r\n• Risks introduced by tool calling agents and autonomous decision flows\r\n• Practical controls to preserve trust without slowing teams down\nFormat\r\n• Closed door, peer level executive session\r\n• Facilitated discussion with shared problem solving\r\n• Designed to surface patterns, pitfalls, and pragmatic solutions\r\nThe session prioritizes technology leader realities—budget pressure, constrained talent, legacy platforms, and rising expectations from boards and regulators.\nOutcomes for Technology Executives\r\nParticipants will leave with:\r\n• A clearer mental model of where Agentic AI belongs (and doesn’t)\r\n• Reference architecture patterns for enabling autonomous systems safely\r\n• Practical governance models aligned to engineering and platform teams\r\n• Better questions to ask vendors, architects, and delivery teams\r\n• Peer validated insights from leaders facing similar challenges\nWhy Anchoram Consulting / Harry Cheema\r\nAnchoram Consulting works with organizations operating in regulated, security sensitive, and mission critical environments, specializing in:\r\n• AI governance and responsible AI implementation\r\n• Data architecture and digital strategy\r\n• Cybersecurity and enterprise risk\r\n• Complex transformation under operational constraints\nHarpreet (Harry) Cheema brings hands on experience advising technology leaders where failure is not an option, translating governance and risk into architectural and operational decisions that teams can actually implement.\nThis session is particularly well suited for:\r\n• CIOs, CTOs, and CDOs\r\n• Heads of Engineering, Architecture, and Platforms\r\n• CISOs and technology risk leaders\r\n• Digital and transformation executives preparing for AI scale\nSpace is limited and there will be a waitlist for this highly anticipated event.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/3z6xgd4m",
+      "slug": "3z6xgd4m",
+      "title": "Agentics Foundation Toronto Tech Week",
+      "description": "AGI, ruVector, Cognitum.One...\n\nJoin Reuven Cohen, the #1 trending engineer globally on Github and the Agentics Foundation for an evening of frontier AI exploration.\n\nruVector and ruFlo have garnered international adoption and Cognitum.One has just launched as the worlds first Agentic co-processor semi-conductor.\n\nWe'll walk through functional cutting edge tools, use cases, and have a myriad of projects and case studies with guest speakers from afar. \n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 26–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com.\n\nNotice of Filming & Photography\nBy registering for and entering this Agentics Foundation meetup, you acknowledge that audio, video, and photographic recording may occur. Your continued presence constitutes consent to the capture and subsequent use of your image, voice, or likeness by the Foundation for educational, archival,and promotional purposes."
+    },
+    {
+      "url": "https://luma.com/7wuig10w",
+      "slug": "7wuig10w",
+      "title": "Shopify Tech Talks",
+      "description": "Making the Impossible Possible: How Shopify goes beyond step change to redefine commerce intelligence\nStep inside Shopify for a day made for engineers, by engineers!\nJoin us for an afternoon of technical sessions on the new problems we're tackling from Toronto that impact merchants worldwide — the kind of work that only happens when you're building at the frontier of commerce and AI.\nOn the agenda:\nUniversal Commerce Protocol and Agentic Commerce — Designing the open protocol powering this new world\nSimGym — Simulating human behavior with Shopify's AI Shoppers\nDev Tooling for the Agentic Age — Rebuilding Shopify's infrastructure around a monorepo\nWe're not done.\nClose out the afternoon with Shopify Head of Engineering Farhan Thawar in conversation with Christian Weedbrook, Founder & CEO of Xanadu  — on building things that don't exist yet, the intersection of quantum computing and AI, and what's next.\nCap it off with a reception from 5 to 6:30pm — drinks, lite bites, and good conversation with the most vibrant devs in the Toronto tech community.\nPlease note: Registration is subject to review — approved attendees will receive a confirmation and ticket via email. Last year's event had a wait list of over 500, so if your plans change, please release your ticket via lu.ma so that we may accommodate additional guests from the community.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/wiupfm5m",
+      "slug": "wiupfm5m",
+      "title": "Mapping the Pulse of the Grid: Space, Time, and Physics. ⚡🌍",
+      "description": "Mapping the Pulse of the Grid: Space, Time, and Physics. ⚡🌍\nJoin Kraftgene AI for a Toronto Tech Week deep-dive into the \"Big Three\" of Energy AI. See how we’re building the universal intelligence layer for a decentralized future using GNNs, LSTMs/Transformers, and Physics-Informed Learning.\nAs the global energy transition accelerates, our aging power grids are facing unprecedented stress. Kraftgene AI is at the forefront of this challenge, developing \"EnergyEminence\"—an AI-native platform designed as a comprehensive framework for orchestrating stability across the entire energy ecosystem.\nIn this intimate, high-level technical workshop, our founding team will pull back the curtain on:\nSpatial Intelligence (GNNs): Why Graph Neural Networks are the superior architecture for mapping complex energy networks, from Microgrids to EV charging.\nTemporal Forecasting (LSTMs/Transformers): Mastering the \"Time\" element—predicting the exact timing and propagation paths of cascade failures before they occur to enable proactive de-energization.\nPhysics-Informed Learning: Bridging the gap between \"Black Box\" AI and power engineering to ensure industrial-grade reliability.\nInteractive Demo: A live, real-time look at our models simulating and mitigating grid risks.\nWho should attend? Whether you are a utility professional, an AI researcher, or an investor interested in the \"AI for Sustainability\" movement, join us to see how we are leveraging the Toronto tech ecosystem to build a more resilient global energy infrastructure.\nEvent Details:\n\n📅 Date/Time: May 26, 2026 | 3:00 PM – 5:00 PM EDT\n\n🎟️ Tickets: $20 CAD (Includes complimentary coffee/tea and snacks)\n\n(Note: Capacity is limited to 40 guests. Registration is subject to host approval to ensure a high-quality networking environment.)\n\n\nAbout Toronto Tech Week\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    },
+    {
+      "url": "https://luma.com/axp0tudp",
+      "slug": "axp0tudp",
+      "title": "LangChain Meetup: Building Deep Agents and Deploying to Production (Toronto)",
+      "description": "Join us for an evening in Toronto with Haider Zaidi, Deployed Engineer @ LangChain, and Jasen Mackie, Senior Principal AI Engineer @ Questrade.\nMost teams can build agents, but far fewer have the infrastructure or know-how to run them reliably in production. In this meetup, Haider Zaidi will walk through what it actually takes to deploy long-running agents and the runtime capabilities that make it possible. We'll cover how to:\nDeploy agents with durable execution so runs survive crashes, deploys, and long waits for human input\nUse checkpoints and memory stores\nAdd human-in-the-loop gates for consequential decisions\nWe'll also discuss how teams operationalize this in practice, from sandboxed code execution to scheduled runs and open integrations via MCP and A2A.\nThen, see deep agents in practice with Jasen! Jasen will share his journey partnering with LangChain, and using LangSmith and deep agents at Questrade.\nFeaturing:\nHaider Zaidi, Deployed Engineer @ LangChain\nJasen Mackie, Senior Principal AI Engineer @ Questrade\nAgenda ⏰\n5:15 PM: Doors Open + Refreshments + Pizza\n6:00 PM: Presentation with Haider Zaidi (LangChain) - Building Deep Agents and Deploying to Production\n6:20 PM: Presentation with Jasen Mackie (Questrade) -Deep Agents: See them in Practice!\n6:40 PM: Q&A Session\n6:55 PM: Networking + Pizza + Refreshments\n8:30 PM: Event Ends\n🎤 Please note this event is fully in-person in Toronto and will not be live-streamed online\n📍 Location: Financial District – address provided upon approval.\n🎟️ We can only admit guests with approved registrations. If you’re still on the waitlist or haven’t received a confirmation yet, please stay tuned for future events—but please sit this one out.\n\nAbout LangChain:\nLangChain provides the agent engineering platform used by millions of developers globally. LangSmith brings observability, evaluation, and deployment together in one platform so teams can iterate and improve production agents. LangSmith works with any stack, including our open source frameworks like Deep Agents and custom code.\n\nLangSmith powers top AI teams, from startups to global enterprises -- including Cloudflare, Toyota, Rippling, and Clay. Learn more: https://www.langchain.com/\n\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com”"
+    }
+  ]
+}

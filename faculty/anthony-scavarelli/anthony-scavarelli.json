@@ -1,0 +1,439 @@
+{
+  "slug": "anthony-scavarelli",
+  "profile_url": "https://www.torontomu.ca/cs/our-people/anthony-scavarelli/",
+  "firstNameLastName": "Anthony Scavarelli",
+  "title": "Assistant Professor",
+  "department": "Department of Computer Science",
+  "institution": "Toronto Metropolitan University",
+  "email": "anthony.scavarelli@torontomu.ca",
+  "telephone": "1-416-979-5000 ext. 545083",
+  "photo_url": "https://www.torontomu.ca/content/ryerson/cs/our-people/anthony-scavarelli/jcr%3acontent/resBiographyEmbed/thumbnailImage.img.jpg/1765824772774.jpg",
+  "research_interests": [
+    "Virtual Reality",
+    "Human-Computer Interaction",
+    "Blended Realities in Social Learning Spaces",
+    "Inclusive Immersive Interactions"
+  ],
+  "selected_courses_taught": [
+    "Course Code | Course Name",
+    {
+      "text": "CPS 613 | Human-Computer Interaction",
+      "url": "https://www.torontomu.ca/content/ryerson/calendar/2026-2027/courses/computer-science/CPS/613.html"
+    }
+  ],
+  "research_groups_labs": [
+    {
+      "title": "VRiend Lab",
+      "url": "http://vriendlab.org"
+    },
+    {
+      "title": "uni-vr-sity Lab",
+      "url": "https://uni-vr-sity.ca"
+    }
+  ],
+  "publications": [
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.ca/citations?user=mrk7AfEAAAAJ&hl=en"
+    }
+  ],
+  "professional_membership_activities": [
+    "ACM",
+    "IEEE",
+    {
+      "title": "Member of the board for Artengine , a non-profit technology arts organization in Ottawa, Ontario, Canada",
+      "url": "https://artengine.ca"
+    }
+  ],
+  "education": [
+    {
+      "year": "2023",
+      "degree": "PhD, Information Technology",
+      "university": "Carleton University"
+    }
+  ],
+  "linkedin_profile": [
+    {
+      "label": "LinkedIn Profile",
+      "url": "https://www.linkedin.com/in/anthonyscavarelli/"
+    }
+  ],
+  "recent_tmu_coverage": [
+    {
+      "title": "Welcoming two new professors pushing the boundaries of human exploration",
+      "url": "https://www.torontomu.ca/content/ryerson/science/news-events/2026/01/welcoming-two-new-professors-pushing-the-boundaries-of-human-exploration/"
+    }
+  ],
+  "external_links": [
+    {
+      "label": "VRiend Lab",
+      "url": "http://vriendlab.org"
+    },
+    {
+      "label": "uni-vr-sity Lab",
+      "url": "https://uni-vr-sity.ca"
+    },
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.ca/citations?user=mrk7AfEAAAAJ&hl=en"
+    },
+    {
+      "label": "Artengine",
+      "url": "https://artengine.ca"
+    },
+    {
+      "label": "LinkedIn Profile",
+      "url": "https://www.linkedin.com/in/anthonyscavarelli/"
+    }
+  ],
+  "openalex": {
+    "id": "A5062158868",
+    "topics": [
+      "Virtual Reality Applications and Impacts",
+      "Augmented Reality Applications",
+      "Interactive and Immersive Displays",
+      "Education and Learning Interventions",
+      "Innovative Human-Technology Interaction"
+    ],
+    "top_publications": [
+      {
+        "id": "W3028790033",
+        "doi": "https://doi.org/10.1007/s10055-020-00444-8",
+        "title": "Virtual reality and augmented reality in social learning spaces: a literature review",
+        "publication_year": 2020,
+        "authors": [
+          "Anthony Scavarelli",
+          "Ali Arya",
+          "Robert J. Teather"
+        ],
+        "authors_count": 3,
+        "journal": "Virtual Reality",
+        "volume": "25",
+        "issue": "1",
+        "first_page": "257",
+        "last_page": "277",
+        "oa_url": null,
+        "cited_by_count": 612,
+        "primary_topic": "Virtual Reality Applications and Impacts",
+        "topics": [
+          "Virtual Reality Applications and Impacts",
+          "Augmented Reality Applications",
+          "Education and Learning Interventions"
+        ],
+        "abstract": null,
+        "related_publications": [
+          {
+            "id": "W4412626053",
+            "doi": "https://doi.org/10.1016/j.lecon.2025.100004",
+            "title": "Social virtual reality as learning space: Conceptualising context through spatial and sociotechnological perspectives",
+            "publication_year": 2025,
+            "authors": [
+              "Fiona Schmidbauer",
+              "Matthias Wölfel"
+            ],
+            "authors_count": 2,
+            "journal": "Learning in Context",
+            "volume": "2",
+            "issue": "1-2",
+            "first_page": "100004",
+            "last_page": "100004",
+            "oa_url": "https://doi.org/10.1016/j.lecon.2025.100004",
+            "cited_by_count": 9,
+            "primary_topic": "Virtual Reality Applications and Impacts",
+            "topics": [
+              "Virtual Reality Applications and Impacts",
+              "Digital Education and Society",
+              "Online and Blended Learning"
+            ],
+            "abstract": "This theoretical-conceptual contribution examines how learning contexts in social virtual reality (VR) can be theoretically conceptualised and how this theoretical framework can inform a methodological approach for their analysis. Social VR creates three-dimensional, immersive learning environments for multiple participants, thereby promoting a sense of presence and connectedness, which supports social aspects of learning. However, the immersive virtual spaces of social…"
+          },
+          {
+            "id": "W4387894789",
+            "doi": "https://doi.org/10.1515/9783110981445",
+            "title": "Augmented and Virtual Reality in Social Learning: Technological Impacts and Challenges",
+            "publication_year": 2023,
+            "authors": [
+              "Rajendra Kumar",
+              "Vishal Jain",
+              "Ahmed A. Elngar",
+              "Ahed Al-Haraizah"
+            ],
+            "authors_count": 4,
+            "journal": "De Gruyter eBooks",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 24,
+            "primary_topic": "Augmented Reality Applications",
+            "topics": [
+              "Augmented Reality Applications",
+              "Virtual Reality Applications and Impacts",
+              "Education and Learning Interventions"
+            ],
+            "abstract": "This book focuses on the design, development, and analysis of augmented and virtual reality (AR/VR)-based systems, along with the technological impacts and challenges in social learning. Social Learning provides a comprehensive approach to researching methods in the emerging fields of AR/VR. The contributors of this book outline the state-of-the-art implementation of AR/VR for the Internet of Things, Blockchains, Big Data,…"
+          },
+          {
+            "id": "W98353881",
+            "doi": "https://doi.org/10.1007/978-3-642-39238-2_38",
+            "title": "Virtual Reality Applied to the Study of the Interaction between the User and the Built Space: A Literature Review",
+            "publication_year": 2013,
+            "authors": [
+              "Alexana Vilar Soares Calado",
+              "Marcelo Marcio Soares",
+              "Fábio Campos",
+              "Walter Franklin Marques Correia"
+            ],
+            "authors_count": 4,
+            "journal": "Lecture notes in computer science",
+            "volume": null,
+            "issue": null,
+            "first_page": "345",
+            "last_page": "351",
+            "oa_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-39238-2_38.pdf",
+            "cited_by_count": 16,
+            "primary_topic": "Virtual Reality Applications and Impacts",
+            "topics": [
+              "Virtual Reality Applications and Impacts",
+              "Augmented Reality Applications",
+              "Architecture and Computational Design"
+            ],
+            "abstract": null
+          }
+        ]
+      },
+      {
+        "id": "W2610482803",
+        "doi": "https://doi.org/10.1145/3027063.3053180",
+        "title": "VR Collide! Comparing Collision-Avoidance Methods Between Co-located Virtual Reality Users",
+        "publication_year": 2017,
+        "authors": [
+          "Anthony Scavarelli",
+          "Robert J. Teather"
+        ],
+        "authors_count": 2,
+        "journal": "CHI Conference Extended Abstracts on Human Factors in Computing Systems (CHI EA)",
+        "volume": null,
+        "issue": null,
+        "first_page": "2915",
+        "last_page": "2921",
+        "oa_url": null,
+        "cited_by_count": 57,
+        "primary_topic": "Virtual Reality Applications and Impacts",
+        "topics": [
+          "Virtual Reality Applications and Impacts",
+          "Interactive and Immersive Displays",
+          "Teleoperation and Haptic Systems"
+        ],
+        "abstract": "We present a pilot study comparing visual feedback mechanisms for preventing physical collisions between co-located VR users. These include Avatar (a 3D avatar in co-located with the other user), BoundingBox (similar to HTC's \"chaperone\"), and CameraOverlay (live video feed overlaid on the virtual environment). Using a simulated second user, we found that CameraOverlay and Avatar had the fastest travel time…",
+        "related_publications": [
+          {
+            "id": "W2805392130",
+            "doi": "https://doi.org/10.1007/978-3-319-92279-9_37",
+            "title": "Capability for Collision Avoidance of Different User Avatars in Virtual Reality",
+            "publication_year": 2018,
+            "authors": [
+              "Adrian H. Hoppe",
+              "Roland Reeb",
+              "Florian van de Camp",
+              "Rainer Stiefelhagen"
+            ],
+            "authors_count": 4,
+            "journal": "Communications in computer and information science",
+            "volume": null,
+            "issue": null,
+            "first_page": "273",
+            "last_page": "279",
+            "oa_url": "http://publica.fraunhofer.de/documents/N-503765.html",
+            "cited_by_count": 4,
+            "primary_topic": "Virtual Reality Applications and Impacts",
+            "topics": [
+              "Virtual Reality Applications and Impacts",
+              "Interactive and Immersive Displays",
+              "Social Robot Interaction and HRI"
+            ],
+            "abstract": null
+          },
+          {
+            "id": "W2799853778",
+            "doi": "https://doi.org/10.1145/3190834.3190845",
+            "title": "Mutual collision avoidance during walking in real and collaborative virtual environments",
+            "publication_year": 2018,
+            "authors": [
+              "Iana Podkosova",
+              "Hannes Kaufmann"
+            ],
+            "authors_count": 2,
+            "journal": "ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games (I3D)",
+            "volume": null,
+            "issue": null,
+            "first_page": "1",
+            "last_page": "9",
+            "oa_url": null,
+            "cited_by_count": 38,
+            "primary_topic": "Virtual Reality Applications and Impacts",
+            "topics": [
+              "Virtual Reality Applications and Impacts",
+              "Interactive and Immersive Displays",
+              "Evacuation and Crowd Dynamics"
+            ],
+            "abstract": "In walkable multi-user HMD-based VR immersed users have to avoid colliding with each other while performing tasks or exploring the virtual environment. This paper presents an experiment in which we compare mutual collision avoidance behaviour of pairs of users walking in the matched real and virtual environments. To generalize our study, we investigate two types of multi-user VR setup: one…"
+          },
+          {
+            "id": "W4394825465",
+            "doi": "https://doi.org/10.1109/vr58804.2024.00068",
+            "title": "Exploring the Role of Expected Collision Feedback in Crowded Virtual Environments",
+            "publication_year": 2024,
+            "authors": [
+              "Haoran Yun",
+              "José Luis Pontón",
+              "Alejandro Beacco",
+              "Carlos Andújar",
+              "Nuria Pelechano"
+            ],
+            "authors_count": 5,
+            "journal": "IEEE Conference on Virtual Reality and 3D User Interfaces (VR)",
+            "volume": null,
+            "issue": null,
+            "first_page": "472",
+            "last_page": "481",
+            "oa_url": "https://hdl.handle.net/2117/410576",
+            "cited_by_count": 12,
+            "primary_topic": "Virtual Reality Applications and Impacts",
+            "topics": [
+              "Virtual Reality Applications and Impacts",
+              "Interactive and Immersive Displays",
+              "Evacuation and Crowd Dynamics"
+            ],
+            "abstract": "An increasing number of virtual reality applications require environments that emulate real-world conditions. These environments often involve dynamic virtual humans showing realistic behaviors. Understanding user perception and navigation among these virtual agents is key for designing realistic and effective environments featuring groups of virtual humans. While collision risk significantly influences human locomotion in the real world, this risk is largely…"
+          }
+        ]
+      },
+      {
+        "id": "W2967843858",
+        "doi": "https://doi.org/10.1109/vr.2019.8798100",
+        "title": "Towards a Framework on Accessible and Social VR in Education",
+        "publication_year": 2019,
+        "authors": [
+          "Anthony Scavarelli",
+          "Ali Arya",
+          "Robert J. Teather"
+        ],
+        "authors_count": 3,
+        "journal": "IEEE Conference on Virtual Reality and 3D User Interfaces (VR)",
+        "volume": null,
+        "issue": null,
+        "first_page": "1148",
+        "last_page": "1149",
+        "oa_url": null,
+        "cited_by_count": 24,
+        "primary_topic": "Virtual Reality Applications and Impacts",
+        "topics": [
+          "Virtual Reality Applications and Impacts",
+          "Education and Learning Interventions",
+          "Augmented Reality Applications"
+        ],
+        "abstract": "In this extended abstract, we argue that for virtual reality to be a successful tool in social learning spaces (e.g. classrooms or museums) we must also look outside the virtual reality literature to provide greater focus on accessible and social collaborative content. We explore work within Computer Supported Collaborative Learning (CSCL) and social VR domains to move towards developing a…",
+        "related_publications": [
+          {
+            "id": "W2985326486",
+            "doi": "https://doi.org/10.1109/gem.2019.8897532",
+            "title": "Circles: exploring multi-platform accessible, socially scalable VR in the classroom",
+            "publication_year": 2019,
+            "authors": [
+              "Anthony Scavarelli",
+              "Ali Arya",
+              "Robert J. Teather"
+            ],
+            "authors_count": 3,
+            "journal": "IEEE Games, Entertainment, Media Conference (GEM)",
+            "volume": null,
+            "issue": null,
+            "first_page": "1",
+            "last_page": "4",
+            "oa_url": null,
+            "cited_by_count": 20,
+            "primary_topic": "Virtual Reality Applications and Impacts",
+            "topics": [
+              "Virtual Reality Applications and Impacts",
+              "Augmented Reality Applications",
+              "Education and Learning Interventions"
+            ],
+            "abstract": "In this paper, we describe a work-in-progress VR platform for education called Circles, as well as its associated background motivations, and relevant related work. We highlight the platform's experiential learning opportunities, but also its contributions towards developing socially scalable interactions to enhance collaborative learning and increased VR accessibility by supporting multiple virtual reality platforms (desktop, mobile, and HMD). We also…"
+          },
+          {
+            "id": "W4399341635",
+            "doi": "https://doi.org/10.56198/u6c0wwzcx",
+            "title": "Circles: A Framework for Creating Inclusive Virtual Reality Learning Activities in Social Learning Spaces",
+            "publication_year": 2024,
+            "authors": [
+              "Anthony Scavarelli",
+              "Ali Arya",
+              "Robert J. Teather"
+            ],
+            "authors_count": 3,
+            "journal": "International Conference of the Immersive Learning Research Network (iLRN)",
+            "volume": null,
+            "issue": null,
+            "first_page": "1",
+            "last_page": "11",
+            "oa_url": "https://publications.immersivelrn.org/index.php/academic/article/download/228/152",
+            "cited_by_count": 4,
+            "primary_topic": "Virtual Reality Applications and Impacts",
+            "topics": [
+              "Virtual Reality Applications and Impacts",
+              "Online and Blended Learning",
+              "Education and Learning Interventions"
+            ],
+            "abstract": "This paper describes a practical framework for creating inclusive virtual reality learning activities called Circles. Researchers built Circles to address greater engagement and inclusion within virtual reality learning, explore alternative virtual reality learning foundations, and disseminate the design decisions behind creating a virtual reality framework to enhance rather than replace existing social learning spaces. This paper highlights the framework’s experiential…"
+          },
+          {
+            "id": "W4285217836",
+            "doi": "https://doi.org/10.54941/ahfe1002541",
+            "title": "User Experience of Social Web-based Virtual Reality for the Hybrid and Blended Learning Classroom",
+            "publication_year": 2022,
+            "authors": [
+              "Laura Anne Huisinga"
+            ],
+            "authors_count": 1,
+            "journal": "AHFE international",
+            "volume": null,
+            "issue": null,
+            "first_page": null,
+            "last_page": null,
+            "oa_url": null,
+            "cited_by_count": 1,
+            "primary_topic": "Virtual Reality Applications and Impacts",
+            "topics": [
+              "Virtual Reality Applications and Impacts",
+              "Online and Blended Learning",
+              "Augmented Reality Applications"
+            ],
+            "abstract": "The use of social webVR for a classroom can offer a collaborative real-time environment that bridges the gap between virtual video conferences and gaming platforms. This paper examines how to use social webVR in a virtual classroom. It addresses some of the unique UX challenges of designing for a social VR classroom space. Finally, it will address access to the…"
+          }
+        ]
+      }
+    ]
+  },
+  "ttw": [
+    {
+      "url": "https://luma.com/c66v5smo",
+      "slug": "c66v5smo",
+      "title": "From Idea to Clickable Prototype in Minutes: A Practical Miro AI Workshop",
+      "description": "EVENT FULL. Please sign up for afternoon event. https://luma.com/0412yjqr\n\n---\nMost teams do not fail because they lack talent.\nThey fail because they start building before they are aligned.\nIdeas move into development too early. Feedback arrives too late. Halfway through delivery everyone realises they had a different vision of the outcome.\nThe result is predictable: rework, delays, frustrated stakeholders, and wasted budget.\nThis hands-on workshop during Toronto Tech Week shows how modern teams solve that problem using Miro’s AI-powered prototyping capabilities.\nHosted by Generation Digital, a workplace AI consultancy working with organisations across the UK and Canada, this interactive session will demonstrate how teams can go from a rough concept to a working clickable prototype in minutes.\nYou will also hear from Michelle Johannessen, Group Product Marketing Manager at Miro, who will share insights into how teams are using Miro’s latest AI capabilities to accelerate product thinking, collaboration, and innovation.\nRather than theory, you will see the process happen live.\nIn this workshop you will learn:\n• How AI-powered prototyping helps teams visualise ideas faster\n• How early prototypes dramatically reduce costly development rework\n• How product, marketing, and operations teams can collaborate around a shared visual concept\n• How Miro’s AI capabilities accelerate innovation and improve decision making\nBy the end of the session you will see how quickly an idea can become something tangible that teams can test, critique, and refine before development begins.\nWho should attend\nThis session is designed for leaders and teams responsible for:\n• Product development\n• Digital transformation\n• Innovation and service design\n• Operational improvement\nIf your organisation wants faster alignment, clearer communication, and more confident decision making before projects begin, this workshop will show how AI-powered prototyping helps teams move from idea to execution far more efficiently.\nSeats are limited to keep the session practical and interactive.\n\nAbout Toronto Tech Week\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25 to 29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people across the Canadian tech ecosystem.\nTorontotechweek.com"
+    },
+    {
+      "url": "https://luma.com/cortjpyg",
+      "slug": "cortjpyg",
+      "title": "Invisible Friends: AI Motion Design Day for Artists & Builders At Toronto Tech Week",
+      "description": "Invisible Friends is a hands on workshop and gathering for artists, designers, and builders who want to use AI tools with more clarity, taste, and intention.\nThe session will focus on making visual material with prompts and AI tools, including images for posters, artwork, social media, and other creative projects.\nWe’re happy to have Dré Labre as the guest facilitator for the evening. Dré works across AI, motion, images, and visual work, bringing a practical approach to making images.\nCurated by JER Creative Lab, Invisible Friends is the first session in a new series built around creative tools, process, and good music.\nWorkshop participation is limited and requires an application.\nIf you would like to be considered for the workshop, please complete the application form here: APPLY\nPublic RSVP is for the gathering after the workshop.\nThe workshop begins at 7:00 PM.\nThe gathering begins at 8:00 PM, with a DJ set and conversation."
+    },
+    {
+      "url": "https://luma.com/hup7oglg",
+      "slug": "hup7oglg",
+      "title": "Robinhood Toronto - Engineering The Future of Finance Information Session & Networking Event",
+      "description": "Back by popular demand, we’re thrilled to invite you to Robinhood Markets’ first event of 2026 - an Engineering Information Session & Networking Event at our Toronto Head Quarters on May 28th at 5:30pm in downtown Toronto, focused on Engineering the Future of Finance.\nWe invite you to join us for a dynamic evening where we’ll unpack the technologies engineering and how they inform what we’re building next. This is a truly unique opportunity to connect with  Senior Leadership along with Engineers from our Brokerage, Crypto, and Infrastructure teams.\nToronto Tech Week is a citywide celebration of the people building what’s next. From May 25–29, 2026, founders, investors, and builders come together for hundreds of community-led events across Toronto, connecting tens of thousands of people around Canadian tech. Torontotechweek.com."
+    }
+  ]
+}
